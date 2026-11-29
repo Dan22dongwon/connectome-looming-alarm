@@ -1,0 +1,101 @@
+{
+ "registered": "D425 (초기 STAND 과도응답 진단 - E-1·E-2)",
+ "approved": "사용자 승인 2026-11-20 (E-1·E-2만 · PPO 재학습 불승인)",
+ "policy": "r0clip (D421 기준 정책 · **가중치와 설정을 바꾸지 않는다**)",
+ "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+ "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+ "hand_clip": "on",
+ "command": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "total_s": 60.0,
+ "windows": [
+  {
+   "id": "W1",
+   "t0_s": 0.0,
+   "t1_s": 3.0,
+   "what": "초기 자세 안정화 과정",
+   "why": "[확실] D424는 이 구간을 **재지 않았다** - `collect_from`이 안정화 뒤였다. 초기부터 서 있는 능력(A)은 이 창에서만 보인다"
+  },
+  {
+   "id": "W2",
+   "t0_s": 3.0,
+   "t1_s": 33.0,
+   "what": "기존 정지 측정 기준 (D424와 같은 창)",
+   "why": "[확실] 안정화 3 s + 창 30 s는 등록된 측정 조건이다. 같은 창이어야 D424의 수치(중앙값 0.019288 m)와 견줄 수 있다"
+  },
+  {
+   "id": "W3",
+   "t0_s": 30.0,
+   "t1_s": 60.0,
+   "what": "긴 안정화 이후의 정지 상태",
+   "why": "[확실] 과도응답이 시간상수 ≈145 s로 가라앉는다면 이 창의 값은 W2보다 작아야 한다. 정상 상태 값을 재는 창이다"
+  }
+ ],
+ "window_note": "[확실] W2와 W3는 30~33 s를 **일부러 겹친다** - 지시서가 그 경계를 그렇게 적었다. 겹침을 없애려고 창을 옮기면 W2가 기존 기준(3~33 s)과 달라져 D424와 견줄 수 없게 된다. 겹치는 3 s는 두 창 모두에 들어가므로 두 값은 **독립 표본이 아니다** - 차를 적을 때 이 사실을 함께 적는다",
+ "window_drift_rates_mm_s": {
+  "W1": 5.0,
+  "W2": 0.5,
+  "W3": 0.5
+ },
+ "num_envs": 512,
+ "num_envs_why": "[확실] 되풀이하지 말 것 ⑤ - 폭주 비율의 정확 95 % 상한을 판정하려면 256환경에서는 통과 가능한 개수가 0이 된다. 정지 평가는 512환경을 쓴다",
+ "seed": 20261119,
+ "final_seed_forbidden": 20271119,
+ "runs": 1,
+ "wiring_check": 1,
+ "training": 0,
+ "instruments": [
+  "E-1(3구간 계측)",
+  "E-2(발별 세계 좌표 xy)"
+ ],
+ "measures_per_window": [
+  "발 시작점 대비 최대 변위",
+  "양발 접촉률",
+  "개별 발 들림(횟수·지속)",
+  "실제 접촉점 미끄러짐",
+  "몸통 속도",
+  "몸통 각속도"
+ ],
+ "definitions_source": "[확실] D424와 **같은 정의**를 쓴다 - 접촉은 force_matrix_w의 ‖force‖ 최대값 > 1.0 N, 법선력은 z 성분 합, 구름은 v_c = v_원점 + ω × r로 뺀다",
+ "reference_point_rule": "[확실] 변위의 기준점은 **각 구간의 시작 시각**에 다시 집는다 - 창 길이가 다르면 같은 문턱도 다른 기준이다(되풀이 ⑭)",
+ "verdict_rule": "[확실] A(초기부터) · B(안정화 뒤) · C(회피 즉시성)를 **따로** 판정한다. C는 이번에 재지 않으므로 `[모름]`이고 기존 회피 성능이 유지된다고 가정하지 않는다",
+ "criteria_source": "D423 PREREGISTER_STAGE1 (문턱을 바꾸지 않는다)",
+ "thresholds": {
+  "slip_median_m": 0.015,
+  "slip_p95_m": 0.03,
+  "lift_free_share_min": 1.0,
+  "base_speed_m_s": 0.03,
+  "head_rate_rad_s": 0.148
+ },
+ "gpu_hours_reference": 0.04,
+ "gpu_hours_rule": "[확실] 60 s 관찰의 실제 비용을 **배선 확인 실행으로 먼저 재고**, 측정된 모형으로 예측한 뒤 돌린다. 예측과 실측을 모두 적는다",
+ "out_of_scope": [
+  "PPO 재학습",
+  "D(안정화 연장) 적용 학습",
+  "B(단계별 보상)",
+  "GF 폐루프 실행",
+  "회피·복귀 평가",
+  "실물 전송"
+ ],
+ "preserved": [
+  "D403 논문의 수치와 판정",
+  "D424의 기준·결과 파일 (덮어쓰지 않는다 - 새 파일 이름)",
+  "R0clip 체크포인트와 손 관절 제한 설정",
+  "기존 평가 경로 (새 깃발은 기본 꺼짐)"
+ ],
+ "forbidden_claims": "[확실] ① 30 s 기다려 통과한 것을 '초기부터 완전 정지'로 적지 않는다 ② 회피를 재지 않았으므로 회피 비퇴화를 가정하지 않는다 ③ 접촉점 미끄러짐과 발 원점 변위를 섞어 적지 않는다 ④ 창 길이가 다른 문턱을 같은 물리 기준으로 다루지 않는다 ⑤ 1시드 결과를 일반적 우월성으로 단정하지 않는다",
+ "_provenance": {
+  "source": "reports/f4/f4_stand_e1_registration.json",
+  "script": "scripts/f4_stand_e1_report.py",
+  "run_id": "f4_stand_e1_registration",
+  "generating_commit_inferred": "eaa6ee863c9d",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "de1b7d2428f237c8890dac6cbbdd7673cd7f2859f2e9c383e520e57e7e01e608",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

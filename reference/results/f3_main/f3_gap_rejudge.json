@@ -1,0 +1,189 @@
+{
+ "stage": "f3_gap_rejudge",
+ "registered": "D178 · D207",
+ "tables": {
+  "pre_reshoot": "./reports/f3_loop_table.json",
+  "registered": "./reports/f3_loopc_table.json"
+ },
+ "n_runs": {
+  "pre": 25,
+  "post": 25
+ },
+ "only_calibration_changed": {
+  "mark": "[확실]",
+  "surrogate_drift_limit": 0.0306,
+  "inputs_that_drifted": [],
+  "why": "대리 쪽은 **같은 표**(`f3_closed_loop_records.json`)를 썼으므로 거의 그대로여야 한다. 넘는 입력이 있으면 '보정만 바꿨다'를 그대로 쓸 수 없다 - 그 입력을 적는다 (D209)"
+ },
+ "per_input": [
+  {
+   "input": "surrogate_circuit_gf",
+   "surrogate": {
+    "pre": 0.3575,
+    "post": 0.3506,
+    "drift": -0.0069,
+    "within_spread": true
+   },
+   "closed_loop": {
+    "pre": 0.5788,
+    "post": 0.39,
+    "change": -0.1888
+   },
+   "gap": {
+    "pre": 0.2213,
+    "post": 0.0396,
+    "pre_over": true,
+    "post_over": false,
+    "change": -0.1817
+   },
+   "status": "측정"
+  },
+  {
+   "input": "surrogate_circuit_pattern",
+   "surrogate": {
+    "pre": 0.1959,
+    "post": 0.1992,
+    "drift": 0.0033,
+    "within_spread": true
+   },
+   "closed_loop": {
+    "pre": 0.2257,
+    "post": 0.2241,
+    "change": -0.0016
+   },
+   "gap": {
+    "pre": 0.0297,
+    "post": 0.0249,
+    "pre_over": false,
+    "post_over": false,
+    "change": -0.0048
+   },
+   "status": "측정"
+  },
+  {
+   "input": "surrogate_circuit_shuffled",
+   "surrogate": {
+    "pre": 0.1477,
+    "post": 0.1582,
+    "drift": 0.0105,
+    "within_spread": true
+   },
+   "closed_loop": {
+    "pre": 0.3123,
+    "post": 0.1657,
+    "change": -0.1466
+   },
+   "gap": {
+    "pre": 0.1646,
+    "post": 0.0075,
+    "pre_over": true,
+    "post_over": false,
+    "change": -0.1571
+   },
+   "status": "측정"
+  },
+  {
+   "input": "surrogate_engineered",
+   "surrogate": {
+    "pre": 0.2059,
+    "post": 0.205,
+    "drift": -0.0009,
+    "within_spread": true
+   },
+   "closed_loop": {
+    "pre": 0.2374,
+    "post": 0.2146,
+    "change": -0.0228
+   },
+   "gap": {
+    "pre": 0.031,
+    "post": 0.0097,
+    "pre_over": false,
+    "post_over": false,
+    "change": -0.0213
+   },
+   "status": "측정"
+  },
+  {
+   "input": "surrogate_ttc_integrator",
+   "surrogate": {
+    "pre": 0.1432,
+    "post": 0.1454,
+    "drift": 0.0022,
+    "within_spread": true
+   },
+   "closed_loop": {
+    "pre": 0.1326,
+    "post": 0.1466,
+    "change": 0.014
+   },
+   "gap": {
+    "pre": 0.0107,
+    "post": 0.0011,
+    "pre_over": false,
+    "post_over": false,
+    "change": -0.0096
+   },
+   "status": "측정"
+  }
+ ],
+ "order": {
+  "pre": [
+   "surrogate_circuit_gf",
+   "surrogate_circuit_shuffled",
+   "surrogate_engineered",
+   "surrogate_circuit_pattern",
+   "surrogate_ttc_integrator"
+  ],
+  "post": [
+   "surrogate_circuit_gf",
+   "surrogate_circuit_pattern",
+   "surrogate_engineered",
+   "surrogate_circuit_shuffled",
+   "surrogate_ttc_integrator"
+  ],
+  "same": false,
+  "note": "폐루프 회피율 내림차순 (군집 = 시드)"
+ },
+ "verdict": {
+  "registered": "D178 (기준 0.05) · 재실행 등록 D207",
+  "threshold": 0.05,
+  "gaps": {
+   "surrogate_circuit_gf": 0.0396,
+   "surrogate_circuit_pattern": 0.0249,
+   "surrogate_circuit_shuffled": 0.0075,
+   "surrogate_engineered": 0.0097,
+   "surrogate_ttc_integrator": 0.0011
+  },
+  "over": [],
+  "missing": [],
+  "triggered": false,
+  "reason": "다섯 입력 전부 0.05 이내 (최대 0.0396)",
+  "start_retraining": false,
+  "action": "판정만 적는다. **64시간 갱신 재학습은 사용자 결정 사항**이고 이 보고서가 시작하지 않는다",
+  "d199_preserved": {
+   "mark": "보정 불일치 하의 판정 (D203·D206)",
+   "triggered": true,
+   "gaps": {
+    "surrogate_circuit_gf": 0.2213,
+    "surrogate_circuit_pattern": 0.0297,
+    "surrogate_circuit_shuffled": 0.1646,
+    "surrogate_engineered": 0.031,
+    "surrogate_ttc_integrator": 0.0107
+   },
+   "why_kept": "D199는 지우지 않는다 - 그때의 자료로 그 기준을 적용한 결과다. 대체 여부는 사용자가 정한다"
+  }
+ },
+ "note": "[확실] 학습 없음 - 같은 체크포인트를 같은 시드로 다시 쟀고 **보정만** 바꿨다. 대리 쪽 표와 규모는 그대로다",
+ "_provenance": {
+  "source": "reports/f3_gap_rejudge.json",
+  "script": "scripts/f3_gap_rejudge.py",
+  "run_id": "f3_gap_rejudge",
+  "generating_commit_inferred": "0824b16e4104",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4b9de565b6f0ee8369a041097ff44ce930af1e502f4b687346834c3cf3395bb4",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

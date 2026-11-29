@@ -1,0 +1,45 @@
+note: '[확실] 2026-10-19 승인(D35) 후 받은 자산의 기록. 파일 자체는 data/raw/(커밋 제외)에 있고 해시는 여기에 남긴다.'
+asset_root: https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.1
+isaaclab_prefix: Isaac/IsaacLab
+local_dir: data/raw/isaac/g1
+manifest: data/raw/isaac/g1/MANIFEST.json
+eula:
+  name: NVIDIA Omniverse End User License Agreement
+  url: https://docs.omniverse.nvidia.com/eula
+  accepted_by: 사용자 (2026-10-19, 직접 읽고 동의)
+physics_backend:
+  chosen: newton_mjwarp
+  reason: RoughPhysicsCfg.default = newton_mjwarp (core/velocity/velocity_env_cfg.py:72) [확실]
+files:
+- path: PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Flat-G1_newtonmjwarp_none_rsl_rl.pt
+  bytes: 2027701
+  sha256: 3436a12f1f5f6ab51ae2f0c4e386656833bc7df6f1eed10986fef50606fbadaf
+  last_modified: Fri, 14 Aug 2026 02:15:22 GMT
+  fetched_at: '2026-10-19T05:44:39Z'
+  etag: '"adbd16641cb6e426af5593a3f0aa5da7"'
+  license: 전용 라이선스 문서 미확인 [모름] / 같은 Omniverse 버킷
+  used_for: Flat 정책 (관측 123). T05 무외력 30초에서 19~24 % 넘어짐 (D42)
+- path: PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Rough-G1_newtonmjwarp_none_rsl_rl.pt
+  bytes: 7843061
+  sha256: 369fba846102dd3ead7553665540dd13d5a592b56ddf273547f159ef5364dc6c
+  last_modified: Fri, 14 Aug 2026 02:15:23 GMT
+  fetched_at: '2026-10-19T05:44:39Z'
+  etag: '"88e30918cd9be8e3373a2a7444c8686e"'
+  license: 전용 라이선스 문서 미확인 [모름] / 같은 Omniverse 버킷
+  used_for: Rough 정책 (관측 310, 높이 스캔 포함). 평지에서 T05 0/256 통과 (D42·D43)
+- path: Robots/Unitree/G1/g1.usd
+  bytes: 22165731
+  sha256: 8a86fa451cfcf2743ec31e7dfaefe25b3d3583c891bc9f1813d7525f534252bf
+  last_modified: Fri, 14 Aug 2026 02:15:31 GMT
+  fetched_at: '2026-10-19T05:44:39Z'
+  etag: '"1f0c4a07529668bddceb14df86bf01c1-3"'
+  license: BSD-3-Clause (Unitree) / 호스팅은 NVIDIA Omniverse EULA
+  used_for: G1_CFG - 전 링크 충돌체 (E2 접촉 후보)
+- path: Robots/Unitree/G1/g1_minimal.usd
+  bytes: 22164053
+  sha256: 9dfe7a710aa791e49abf2d9ea74ad3163e291f02f21f59bda9bfcc40f3fab428
+  last_modified: Fri, 14 Aug 2026 02:15:31 GMT
+  fetched_at: '2026-10-19T05:44:39Z'
+  etag: '"35891b7293d1f6e4dbbbcc58faf3dd58-3"'
+  license: BSD-3-Clause (Unitree) / 호스팅은 NVIDIA Omniverse EULA
+  used_for: G1_MINIMAL_CFG - Isaac-Velocity-*-G1이 쓰는 자산 (E0~E1 보행)

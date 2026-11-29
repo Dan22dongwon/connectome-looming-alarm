@@ -1,0 +1,13 @@
+{
+  "local_home": "/configured/local/home",
+  "isaac_python": "/configured/isaac/python",
+  "source_root": "reference",
+  "inputs": {
+    "data/derived/v0.3.0": "/configured/graph-v0.3.0",
+    "data/derived/v0.2.0": "/configured/graph-v0.2.0",
+    "third_party/Drosophila_brain_model": "/configured/pinned-model",
+    "data/raw/isaac/g1": "/configured/g1-assets",
+    "stimuli/dev": "/configured/development-clips"
+  },
+  "note": "Replace paths locally. Policies/decoders/calibration inputs are additionally required by each archived run."
+}

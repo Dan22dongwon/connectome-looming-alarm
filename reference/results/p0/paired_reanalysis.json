@@ -1,0 +1,1925 @@
+{
+ "stage": "p0_paired_reanalysis",
+ "registered": "P0-3 (지도교수 1차 심사)",
+ "date": "2026-11-16",
+ "note": "[확실] 새 시뮬레이션 없음 - 기존 폐루프 기록을 (env_id, episode_index)로 짝지어 다시 센다. 계획 서명(has_ball·bearing_deg·episode_steps)이 다른 자리는 버리고 그 수를 적는다. 바닥 칸(4.4 m·중앙)은 판정에서 뺀다",
+ "pairs": {
+  "circuit_gf-circuit_shuffled_gf_s1": {
+   "label": "⑥ − circuit_shuffled_gf_s1",
+   "reference": "circuit_gf",
+   "arm": "circuit_shuffled_gf_s1",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_global_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 810,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1648,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 2,
+     "match_fraction_ref": 0.9988,
+     "ref_dodge": 0.1444,
+     "arm_dodge": 0.0753,
+     "paired_diff": 0.0691
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1602,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.2953,
+     "paired_diff": 0.1684
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1537,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.4865,
+     "paired_diff": 0.2622
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1498,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 19,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5144,
+     "paired_diff": 0.3274
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1629,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 3,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0051,
+     "paired_diff": 0.0114
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 766,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1580,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 8,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.1488,
+     "arm_dodge": 0.0731,
+     "paired_diff": 0.0757
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1523,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.1619,
+     "paired_diff": 0.1456
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1514,
+    "cell_mean_ci95_pairboot": [
+     0.138,
+     0.1648
+    ],
+    "cell_mean_ci95_envboot": [
+     0.1375,
+     0.1648
+    ],
+    "pooled": 0.1483,
+    "n_pairs": 5340,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1142,
+    "mcnemar_c_arm_only_dodge": 350,
+    "mcnemar_chi2_cc": 419.3572,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_shuffled_gf_s2": {
+   "label": "⑥ − circuit_shuffled_gf_s2",
+   "reference": "circuit_gf",
+   "arm": "circuit_shuffled_gf_s2",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_global_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 810,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1652,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 6,
+     "match_fraction_ref": 0.9988,
+     "ref_dodge": 0.1444,
+     "arm_dodge": 0.0951,
+     "paired_diff": 0.0494
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1601,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3044,
+     "paired_diff": 0.1593
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1534,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5149,
+     "paired_diff": 0.2338
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1497,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5667,
+     "paired_diff": 0.2751
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1629,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 3,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0127,
+     "paired_diff": 0.0038
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 766,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1577,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 5,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.1488,
+     "arm_dodge": 0.111,
+     "paired_diff": 0.0379
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1518,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 11,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2531,
+     "paired_diff": 0.0544
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1162,
+    "cell_mean_ci95_pairboot": [
+     0.1027,
+     0.1298
+    ],
+    "cell_mean_ci95_envboot": [
+     0.1022,
+     0.13
+    ],
+    "pooled": 0.1139,
+    "n_pairs": 5340,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1032,
+    "mcnemar_c_arm_only_dodge": 424,
+    "mcnemar_chi2_cc": 253.0556,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_shuffled_gf_s3": {
+   "label": "⑥ − circuit_shuffled_gf_s3",
+   "reference": "circuit_gf",
+   "arm": "circuit_shuffled_gf_s3",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_global_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 811,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1654,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 7,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1443,
+     "arm_dodge": 0.0358,
+     "paired_diff": 0.1085
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1611,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 25,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.1813,
+     "paired_diff": 0.2824
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1545,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 26,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.3635,
+     "paired_diff": 0.3851
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1504,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 25,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.4484,
+     "paired_diff": 0.3934
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1630,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 4,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0025,
+     "paired_diff": 0.0139
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 767,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1584,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 11,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1486,
+     "arm_dodge": 0.0391,
+     "paired_diff": 0.1095
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1528,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 21,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.1293,
+     "paired_diff": 0.1782
+    }
+   },
+   "stats": {
+    "cell_mean": 0.2102,
+    "cell_mean_ci95_pairboot": [
+     0.1971,
+     0.2231
+    ],
+    "cell_mean_ci95_envboot": [
+     0.196,
+     0.2241
+    ],
+    "pooled": 0.2065,
+    "n_pairs": 5342,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1315,
+    "mcnemar_c_arm_only_dodge": 212,
+    "mcnemar_chi2_cc": 795.2875,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_shuffled_gf_s4": {
+   "label": "⑥ − circuit_shuffled_gf_s4",
+   "reference": "circuit_gf",
+   "arm": "circuit_shuffled_gf_s4",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_global_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 810,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1651,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 5,
+     "match_fraction_ref": 0.9988,
+     "ref_dodge": 0.1444,
+     "arm_dodge": 0.0963,
+     "paired_diff": 0.0481
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1602,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3446,
+     "paired_diff": 0.1192
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1532,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 13,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5041,
+     "paired_diff": 0.2446
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1497,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5722,
+     "paired_diff": 0.2696
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1628,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.019,
+     "paired_diff": -0.0025
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 765,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1577,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 6,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.1477,
+     "arm_dodge": 0.102,
+     "paired_diff": 0.0458
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1517,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 10,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2844,
+     "paired_diff": 0.0231
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1068,
+    "cell_mean_ci95_pairboot": [
+     0.0932,
+     0.1207
+    ],
+    "cell_mean_ci95_envboot": [
+     0.0926,
+     0.121
+    ],
+    "pooled": 0.1045,
+    "n_pairs": 5339,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1026,
+    "mcnemar_c_arm_only_dodge": 468,
+    "mcnemar_chi2_cc": 207.6633,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_shuffled_gf_s5": {
+   "label": "⑥ − circuit_shuffled_gf_s5",
+   "reference": "circuit_gf",
+   "arm": "circuit_shuffled_gf_s5",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_global_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 811,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1652,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 5,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1443,
+     "arm_dodge": 0.0986,
+     "paired_diff": 0.0456
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1599,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 13,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3627,
+     "paired_diff": 0.101
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1535,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5189,
+     "paired_diff": 0.2297
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1497,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5763,
+     "paired_diff": 0.2655
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1630,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 4,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0139,
+     "paired_diff": 0.0025
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 765,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1577,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 6,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.149,
+     "arm_dodge": 0.1242,
+     "paired_diff": 0.0248
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1517,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 10,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2599,
+     "paired_diff": 0.0476
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1024,
+    "cell_mean_ci95_pairboot": [
+     0.0888,
+     0.1156
+    ],
+    "cell_mean_ci95_envboot": [
+     0.0876,
+     0.1172
+    ],
+    "pooled": 0.1,
+    "n_pairs": 5340,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 983,
+    "mcnemar_c_arm_only_dodge": 449,
+    "mcnemar_chi2_cc": 198.3862,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_hemi_gf_s2": {
+   "label": "⑥ − circuit_hemi_gf_s2",
+   "reference": "circuit_gf",
+   "arm": "circuit_hemi_gf_s2",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_hemi_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 809,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1644,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9975,
+     "ref_dodge": 0.1446,
+     "arm_dodge": 0.1817,
+     "paired_diff": -0.0371
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 769,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1585,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 5,
+     "n_arm_only": 4,
+     "match_fraction_ref": 0.9961,
+     "ref_dodge": 0.4655,
+     "arm_dodge": 0.4954,
+     "paired_diff": -0.0299
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 737,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1515,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 5,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9959,
+     "ref_dodge": 0.749,
+     "arm_dodge": 0.8426,
+     "paired_diff": -0.0936
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 726,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1470,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 9,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9986,
+     "ref_dodge": 0.8416,
+     "arm_dodge": 0.9284,
+     "paired_diff": -0.0868
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 789,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1625,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0241,
+     "paired_diff": -0.0076
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 764,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1571,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 2,
+     "match_fraction_ref": 0.9961,
+     "ref_dodge": 0.1492,
+     "arm_dodge": 0.1662,
+     "paired_diff": -0.017
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1506,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.4041,
+     "paired_diff": -0.0966
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0527,
+    "cell_mean_ci95_pairboot": [
+     -0.0664,
+     -0.0388
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0674,
+     -0.0378
+    ],
+    "pooled": -0.0516,
+    "n_pairs": 5329,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 570,
+    "mcnemar_c_arm_only_dodge": 845,
+    "mcnemar_chi2_cc": 53.0572,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_hemi_gf_s3": {
+   "label": "⑥ − circuit_hemi_gf_s3",
+   "reference": "circuit_gf",
+   "arm": "circuit_hemi_gf_s3",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d327_hemi_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 807,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1644,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9951,
+     "ref_dodge": 0.145,
+     "arm_dodge": 0.1537,
+     "paired_diff": -0.0087
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 770,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1584,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.4636,
+     "arm_dodge": 0.4494,
+     "paired_diff": 0.0143
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1519,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 0,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.75,
+     "paired_diff": -0.0014
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 726,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1476,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9986,
+     "ref_dodge": 0.8416,
+     "arm_dodge": 0.8691,
+     "paired_diff": -0.0275
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 789,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1625,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0304,
+     "paired_diff": -0.0139
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 761,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1567,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 8,
+     "n_arm_only": 2,
+     "match_fraction_ref": 0.9922,
+     "ref_dodge": 0.1485,
+     "arm_dodge": 0.1656,
+     "paired_diff": -0.0171
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1505,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 1,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.3837,
+     "paired_diff": -0.0762
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0186,
+    "cell_mean_ci95_pairboot": [
+     -0.0323,
+     -0.0053
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0334,
+     -0.0041
+    ],
+    "pooled": -0.0182,
+    "n_pairs": 5328,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 639,
+    "mcnemar_c_arm_only_dodge": 736,
+    "mcnemar_chi2_cc": 6.7025,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_hemi_gf_s1": {
+   "label": "⑥ − circuit_hemi_gf_s1",
+   "reference": "circuit_gf",
+   "arm": "circuit_hemi_gf_s1",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d376_hemi_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 808,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1643,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9963,
+     "ref_dodge": 0.1448,
+     "arm_dodge": 0.13,
+     "paired_diff": 0.0149
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 769,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1583,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 6,
+     "n_arm_only": 3,
+     "match_fraction_ref": 0.9961,
+     "ref_dodge": 0.4629,
+     "arm_dodge": 0.5202,
+     "paired_diff": -0.0572
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1517,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 0,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.7986,
+     "paired_diff": -0.05
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 724,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1472,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 8,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9959,
+     "ref_dodge": 0.8425,
+     "arm_dodge": 0.913,
+     "paired_diff": -0.0704
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1626,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 0,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0114,
+     "paired_diff": 0.0051
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 762,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1569,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 6,
+     "n_arm_only": 2,
+     "match_fraction_ref": 0.9935,
+     "ref_dodge": 0.1496,
+     "arm_dodge": 0.1535,
+     "paired_diff": -0.0039
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1504,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 5,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.381,
+     "paired_diff": -0.0735
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0336,
+    "cell_mean_ci95_pairboot": [
+     -0.0475,
+     -0.0196
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0486,
+     -0.0189
+    ],
+    "pooled": -0.0325,
+    "n_pairs": 5328,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 612,
+    "mcnemar_c_arm_only_dodge": 785,
+    "mcnemar_chi2_cc": 21.1768,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_hemi_gf_s4": {
+   "label": "⑥ − circuit_hemi_gf_s4",
+   "reference": "circuit_gf",
+   "arm": "circuit_hemi_gf_s4",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d376_hemi_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 808,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1644,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9963,
+     "ref_dodge": 0.1448,
+     "arm_dodge": 0.1856,
+     "paired_diff": -0.0408
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 768,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1583,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 6,
+     "n_arm_only": 3,
+     "match_fraction_ref": 0.9948,
+     "ref_dodge": 0.4648,
+     "arm_dodge": 0.5404,
+     "paired_diff": -0.0755
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 739,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1517,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9986,
+     "ref_dodge": 0.7497,
+     "arm_dodge": 0.82,
+     "paired_diff": -0.0704
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1479,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.868,
+     "paired_diff": -0.0261
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 788,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1624,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9975,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0368,
+     "paired_diff": -0.0203
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 762,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1567,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 7,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9935,
+     "ref_dodge": 0.1483,
+     "arm_dodge": 0.1942,
+     "paired_diff": -0.0459
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1502,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 5,
+     "n_arm_only": 0,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.434,
+     "paired_diff": -0.1265
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0579,
+    "cell_mean_ci95_pairboot": [
+     -0.0717,
+     -0.0441
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0711,
+     -0.0448
+    ],
+    "pooled": -0.0574,
+    "n_pairs": 5327,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 574,
+    "mcnemar_c_arm_only_dodge": 880,
+    "mcnemar_chi2_cc": 63.9787,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_hemi_gf_s5": {
+   "label": "⑥ − circuit_hemi_gf_s5",
+   "reference": "circuit_gf",
+   "arm": "circuit_hemi_gf_s5",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d376_hemi_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 808,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1643,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9963,
+     "ref_dodge": 0.1448,
+     "arm_dodge": 0.177,
+     "paired_diff": -0.0322
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 769,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1584,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 5,
+     "n_arm_only": 3,
+     "match_fraction_ref": 0.9961,
+     "ref_dodge": 0.4642,
+     "arm_dodge": 0.528,
+     "paired_diff": -0.0637
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 739,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1516,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9986,
+     "ref_dodge": 0.7497,
+     "arm_dodge": 0.8241,
+     "paired_diff": -0.0744
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 725,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1473,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 7,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9972,
+     "ref_dodge": 0.8414,
+     "arm_dodge": 0.8924,
+     "paired_diff": -0.051
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 787,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1623,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9962,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0343,
+     "paired_diff": -0.0178
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 762,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1569,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 7,
+     "n_arm_only": 3,
+     "match_fraction_ref": 0.9935,
+     "ref_dodge": 0.1496,
+     "arm_dodge": 0.1864,
+     "paired_diff": -0.0367
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1506,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 3,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.4082,
+     "paired_diff": -0.1007
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0538,
+    "cell_mean_ci95_pairboot": [
+     -0.0675,
+     -0.0396
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0692,
+     -0.0387
+    ],
+    "pooled": -0.0531,
+    "n_pairs": 5325,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 596,
+    "mcnemar_c_arm_only_dodge": 879,
+    "mcnemar_chi2_cc": 53.9146,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_keepw_gf_s1": {
+   "label": "⑥ − circuit_keepw_gf_s1",
+   "reference": "circuit_gf",
+   "arm": "circuit_keepw_gf_s1",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d388_keepw_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 810,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1650,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 4,
+     "match_fraction_ref": 0.9988,
+     "ref_dodge": 0.1444,
+     "arm_dodge": 0.0815,
+     "paired_diff": 0.063
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1601,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3031,
+     "paired_diff": 0.1606
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1531,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 12,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5324,
+     "paired_diff": 0.2162
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1494,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5887,
+     "paired_diff": 0.2531
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1627,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 2,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0089,
+     "paired_diff": 0.0076
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 767,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1579,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 6,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1486,
+     "arm_dodge": 0.1095,
+     "paired_diff": 0.0391
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1519,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 12,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2082,
+     "paired_diff": 0.0993
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1198,
+    "cell_mean_ci95_pairboot": [
+     0.1059,
+     0.1336
+    ],
+    "cell_mean_ci95_envboot": [
+     0.1049,
+     0.1348
+    ],
+    "pooled": 0.1176,
+    "n_pairs": 5341,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1035,
+    "mcnemar_c_arm_only_dodge": 407,
+    "mcnemar_chi2_cc": 272.6276,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_keepw_gf_s2": {
+   "label": "⑥ − circuit_keepw_gf_s2",
+   "reference": "circuit_gf",
+   "arm": "circuit_keepw_gf_s2",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d388_keepw_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 810,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1653,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 7,
+     "match_fraction_ref": 0.9988,
+     "ref_dodge": 0.1444,
+     "arm_dodge": 0.0753,
+     "paired_diff": 0.0691
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1601,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3031,
+     "paired_diff": 0.1606
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1540,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 21,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.4919,
+     "paired_diff": 0.2568
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1496,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 17,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5447,
+     "paired_diff": 0.2971
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1629,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 3,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0101,
+     "paired_diff": 0.0063
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 767,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1580,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 7,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1486,
+     "arm_dodge": 0.0952,
+     "paired_diff": 0.0535
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1520,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 13,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2136,
+     "paired_diff": 0.0939
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1339,
+    "cell_mean_ci95_pairboot": [
+     0.1204,
+     0.1474
+    ],
+    "cell_mean_ci95_envboot": [
+     0.1195,
+     0.1478
+    ],
+    "pooled": 0.1312,
+    "n_pairs": 5341,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1078,
+    "mcnemar_c_arm_only_dodge": 377,
+    "mcnemar_chi2_cc": 336.7698,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_keepw_gf_s3": {
+   "label": "⑥ − circuit_keepw_gf_s3",
+   "reference": "circuit_gf",
+   "arm": "circuit_keepw_gf_s3",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d388_keepw_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 811,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1654,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 7,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1443,
+     "arm_dodge": 0.0863,
+     "paired_diff": 0.058
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1600,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3044,
+     "paired_diff": 0.1593
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1535,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5176,
+     "paired_diff": 0.2311
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1497,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5832,
+     "paired_diff": 0.2586
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1629,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 3,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0127,
+     "paired_diff": 0.0038
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 766,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1579,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 7,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.1488,
+     "arm_dodge": 0.094,
+     "paired_diff": 0.0548
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1520,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 13,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.2585,
+     "paired_diff": 0.049
+    }
+   },
+   "stats": {
+    "cell_mean": 0.1164,
+    "cell_mean_ci95_pairboot": [
+     0.1034,
+     0.1295
+    ],
+    "cell_mean_ci95_envboot": [
+     0.1021,
+     0.1305
+    ],
+    "pooled": 0.1142,
+    "n_pairs": 5341,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1012,
+    "mcnemar_c_arm_only_dodge": 402,
+    "mcnemar_chi2_cc": 262.2921,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_keepw_gf_s4": {
+   "label": "⑥ − circuit_keepw_gf_s4",
+   "reference": "circuit_gf",
+   "arm": "circuit_keepw_gf_s4",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d388_keepw_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 811,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1651,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 5,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1443,
+     "arm_dodge": 0.1023,
+     "paired_diff": 0.0419
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 771,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1601,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 16,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.4643,
+     "arm_dodge": 0.3307,
+     "paired_diff": 0.1336
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1534,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5203,
+     "paired_diff": 0.2284
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1497,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 18,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5832,
+     "paired_diff": 0.2586
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1629,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 3,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0165,
+     "paired_diff": 0.0
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 765,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1577,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 6,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.149,
+     "arm_dodge": 0.1203,
+     "paired_diff": 0.0288
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1513,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 7,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.302,
+     "paired_diff": 0.0054
+    }
+   },
+   "stats": {
+    "cell_mean": 0.0995,
+    "cell_mean_ci95_pairboot": [
+     0.0856,
+     0.1133
+    ],
+    "cell_mean_ci95_envboot": [
+     0.085,
+     0.114
+    ],
+    "pooled": 0.0974,
+    "n_pairs": 5339,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 1003,
+    "mcnemar_c_arm_only_dodge": 483,
+    "mcnemar_chi2_cc": 181.2658,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "circuit_gf-circuit_keepw_gf_s5": {
+   "label": "⑥ − circuit_keepw_gf_s5",
+   "reference": "circuit_gf",
+   "arm": "circuit_keepw_gf_s5",
+   "reference_file": "f3_expC_records_{}.json",
+   "arm_file": "f3_d388_keepw_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 811,
+     "n_ref_episodes": 1647,
+     "n_arm_episodes": 1651,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 4,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1443,
+     "arm_dodge": 0.1208,
+     "paired_diff": 0.0234
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 772,
+     "n_ref_episodes": 1586,
+     "n_arm_episodes": 1601,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 15,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.4637,
+     "arm_dodge": 0.3407,
+     "paired_diff": 0.1231
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 740,
+     "n_ref_episodes": 1519,
+     "n_arm_episodes": 1535,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 16,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.7486,
+     "arm_dodge": 0.5378,
+     "paired_diff": 0.2108
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 727,
+     "n_ref_episodes": 1479,
+     "n_arm_episodes": 1496,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 17,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.8418,
+     "arm_dodge": 0.5818,
+     "paired_diff": 0.26
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 790,
+     "n_ref_episodes": 1626,
+     "n_arm_episodes": 1627,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 1,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0165,
+     "arm_dodge": 0.0228,
+     "paired_diff": -0.0063
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 765,
+     "n_ref_episodes": 1573,
+     "n_arm_episodes": 1572,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 4,
+     "n_arm_only": 3,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.149,
+     "arm_dodge": 0.1359,
+     "paired_diff": 0.0131
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1507,
+     "n_arm_episodes": 1514,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 8,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.3075,
+     "arm_dodge": 0.3143,
+     "paired_diff": -0.0068
+    }
+   },
+   "stats": {
+    "cell_mean": 0.0882,
+    "cell_mean_ci95_pairboot": [
+     0.0745,
+     0.102
+    ],
+    "cell_mean_ci95_envboot": [
+     0.0743,
+     0.1018
+    ],
+    "pooled": 0.086,
+    "n_pairs": 5340,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 980,
+    "mcnemar_c_arm_only_dodge": 521,
+    "mcnemar_chi2_cc": 139.7495,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "d378:circuit_gf-engineered": {
+   "label": "⑥ − ④ (d378)",
+   "reference": "circuit_gf",
+   "arm": "engineered",
+   "reference_file": "f3_d378_records_{}.json",
+   "arm_file": "f3_d378_records_{}.json",
+   "gate": {
+    "plan_mismatch": 0,
+    "missing_cells": []
+   },
+   "cells": {
+    "d4p4_off0p15": {
+     "n_matched_balls": 809,
+     "n_ref_episodes": 1680,
+     "n_arm_episodes": 1689,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 10,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.1075,
+     "arm_dodge": 0.0445,
+     "paired_diff": 0.063
+    },
+    "d5p4_off0p15": {
+     "n_matched_balls": 771,
+     "n_ref_episodes": 1602,
+     "n_arm_episodes": 1610,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 1,
+     "n_arm_only": 9,
+     "match_fraction_ref": 0.9987,
+     "ref_dodge": 0.3268,
+     "arm_dodge": 0.2451,
+     "paired_diff": 0.0817
+    },
+    "d6p4_off0p15": {
+     "n_matched_balls": 735,
+     "n_ref_episodes": 1542,
+     "n_arm_episodes": 1532,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 10,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9932,
+     "ref_dodge": 0.6027,
+     "arm_dodge": 0.7293,
+     "paired_diff": -0.1265
+    },
+    "d7p4_off0p15": {
+     "n_matched_balls": 716,
+     "n_ref_episodes": 1490,
+     "n_arm_episodes": 1477,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 13,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9958,
+     "ref_dodge": 0.7025,
+     "arm_dodge": 0.9092,
+     "paired_diff": -0.2067
+    },
+    "d5p4_off0p00": {
+     "n_matched_balls": 789,
+     "n_ref_episodes": 1631,
+     "n_arm_episodes": 1631,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 0,
+     "n_arm_only": 0,
+     "match_fraction_ref": 1.0,
+     "ref_dodge": 0.0101,
+     "arm_dodge": 0.0025,
+     "paired_diff": 0.0076
+    },
+    "d6p4_off0p00": {
+     "n_matched_balls": 757,
+     "n_ref_episodes": 1575,
+     "n_arm_episodes": 1574,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 2,
+     "n_arm_only": 1,
+     "match_fraction_ref": 0.9974,
+     "ref_dodge": 0.0925,
+     "arm_dodge": 0.0806,
+     "paired_diff": 0.0119
+    },
+    "d7p4_off0p00": {
+     "n_matched_balls": 728,
+     "n_ref_episodes": 1527,
+     "n_arm_episodes": 1508,
+     "n_plan_mismatch": 0,
+     "n_ref_only": 19,
+     "n_arm_only": 0,
+     "match_fraction_ref": 0.9891,
+     "ref_dodge": 0.1868,
+     "arm_dodge": 0.4409,
+     "paired_diff": -0.2541
+    }
+   },
+   "stats": {
+    "cell_mean": -0.0604,
+    "cell_mean_ci95_pairboot": [
+     -0.073,
+     -0.0477
+    ],
+    "cell_mean_ci95_envboot": [
+     -0.0733,
+     -0.0471
+    ],
+    "pooled": -0.056,
+    "n_pairs": 5305,
+    "cells": 7,
+    "mcnemar_b_ref_only_dodge": 480,
+    "mcnemar_c_arm_only_dodge": 777,
+    "mcnemar_chi2_cc": 69.7025,
+    "iters": 10000,
+    "seed": 20291101,
+    "method": "짝 부트스트랩 (칸 안에서 짝을 재표집) + 환경 군집 부트스트랩"
+   }
+  },
+  "expC:circuit_gf-circuit_pattern": {
+   "label": "⑥ − ② (expC)",
+   "status": "기록 없음",
+   "gate": {
+    "plan_mismatch": 7704,
+    "missing_cells": [],
+    "empty_cells": [
+     "d4p4_off0p15",
+     "d5p4_off0p15",
+     "d6p4_off0p15",
+     "d7p4_off0p15",
+     "d5p4_off0p00",
+     "d6p4_off0p00",
+     "d7p4_off0p00"
+    ]
+   }
+  },
+  "expC:circuit_gf-circuit_shuffled": {
+   "label": "⑥ − ③ (expC)",
+   "status": "기록 없음",
+   "gate": {
+    "plan_mismatch": 7661,
+    "missing_cells": [],
+    "empty_cells": [
+     "d4p4_off0p15",
+     "d5p4_off0p15",
+     "d6p4_off0p15",
+     "d7p4_off0p15",
+     "d5p4_off0p00",
+     "d6p4_off0p00",
+     "d7p4_off0p00"
+    ]
+   }
+  }
+ },
+ "_provenance": {
+  "source": "reports/p0/paired_reanalysis.json",
+  "script": "scripts/p0_paired_reanalysis.py",
+  "run_id": "p0_paired_reanalysis",
+  "generating_commit_inferred": "32c438c87da6",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "d78f8dffd48f50b23fa9725248fd3e02e3e2634f6356eea338de68f36be49e2b",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

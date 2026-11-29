@@ -1,0 +1,32 @@
+{
+ "_provenance": {
+  "source": "results/f4/f4_g1sym_cpu_d443.json · results/f4/f4_d444_cpu.json · results/f4/f4_d445_rewire.json",
+  "script": "scripts/d445 (반올림 값 모음 - 논문 번호표용)",
+  "run_id": "d445_paper_numbers",
+  "generating_commit_inferred": "03e4aa0d",
+  "collected_at_commit": "03e4aa0d",
+  "collected_at": "2026-11-23T13:25:58+00:00"
+ },
+ "note": "[확실] 논문 개정(D445 B)의 새 숫자. 원 결과 파일의 값을 적힌 자리수로 반올림했다. 상관 두 값은 docs/d444_paper_audit.md(판독 5개씩)",
+ "values": {
+  "decoder_g0_weight_right_gf": -0.0048,
+  "decoder_g0_weight_left_gf": 0.2844,
+  "dev_corr_gf_columns": 0.79,
+  "g0_laterality": 0.97,
+  "bootstrap_laterality_median": 0.56,
+  "e1_g0_lead_left": 0.44,
+  "e1_g0_lead_right": 0.34,
+  "e1_g1sym_lead_left": 0.42,
+  "e1_g1sym_lead_right": 0.45,
+  "capture_lead_diff_orig_keepw": -0.028,
+  "capture_lead_diff_orig_shuffled": -0.016,
+  "capture_lead_diff_a1b_keepw": 0.02,
+  "capture_lead_diff_a1b_shuffled": 0.02,
+  "capture_lead_diff_a2_keepw": 0.032,
+  "capture_lead_diff_a2_shuffled": 0.044,
+  "env15_null_fa": 0.079,
+  "other_null_fa": 0.023,
+  "laterality_corr_keepw": 0.9,
+  "laterality_corr_shuffled": -0.74
+ }
+}

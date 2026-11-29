@@ -1,0 +1,607 @@
+{
+ "stage": "f3_d388_tables",
+ "registered": "D388",
+ "reading": "main",
+ "cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "per_cell": {
+  "circuit_gf": {
+   "d4p4_off0p15": {
+    "n_ball": 811,
+    "avoid": 0.1443,
+    "avoid_ci95": [
+     0.1218,
+     0.1701
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 772,
+    "avoid": 0.4637,
+    "avoid_ci95": [
+     0.4288,
+     0.499
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 740,
+    "avoid": 0.7486,
+    "avoid_ci95": [
+     0.7162,
+     0.7786
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 727,
+    "avoid": 0.8418,
+    "avoid_ci95": [
+     0.8135,
+     0.8665
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 790,
+    "avoid": 0.0165,
+    "avoid_ci95": [
+     0.0096,
+     0.0279
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1486,
+    "avoid_ci95": [
+     0.1252,
+     0.1756
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 735,
+    "avoid": 0.3075,
+    "avoid_ci95": [
+     0.2752,
+     0.3418
+    ]
+   }
+  },
+  "circuit_keepw_gf_s1": {
+   "d4p4_off0p15": {
+    "n_ball": 812,
+    "avoid": 0.0813,
+    "avoid_ci95": [
+     0.0644,
+     0.1021
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.3055,
+    "avoid_ci95": [
+     0.2742,
+     0.3388
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 747,
+    "avoid": 0.5328,
+    "avoid_ci95": [
+     0.4969,
+     0.5683
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.588,
+    "avoid_ci95": [
+     0.552,
+     0.6231
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 792,
+    "avoid": 0.0088,
+    "avoid_ci95": [
+     0.0043,
+     0.0181
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 769,
+    "avoid": 0.1092,
+    "avoid_ci95": [
+     0.0891,
+     0.1333
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 743,
+    "avoid": 0.2073,
+    "avoid_ci95": [
+     0.1797,
+     0.2379
+    ]
+   }
+  },
+  "circuit_keepw_gf_s2": {
+   "d4p4_off0p15": {
+    "n_ball": 814,
+    "avoid": 0.0749,
+    "avoid_ci95": [
+     0.0588,
+     0.0951
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.3055,
+    "avoid_ci95": [
+     0.2742,
+     0.3388
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 751,
+    "avoid": 0.49,
+    "avoid_ci95": [
+     0.4544,
+     0.5257
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.543,
+    "avoid_ci95": [
+     0.5068,
+     0.5787
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 792,
+    "avoid": 0.0101,
+    "avoid_ci95": [
+     0.0051,
+     0.0198
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 770,
+    "avoid": 0.0961,
+    "avoid_ci95": [
+     0.0772,
+     0.119
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 743,
+    "avoid": 0.2113,
+    "avoid_ci95": [
+     0.1835,
+     0.2421
+    ]
+   }
+  },
+  "circuit_keepw_gf_s3": {
+   "d4p4_off0p15": {
+    "n_ball": 816,
+    "avoid": 0.0858,
+    "avoid_ci95": [
+     0.0685,
+     0.107
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 780,
+    "avoid": 0.3064,
+    "avoid_ci95": [
+     0.2751,
+     0.3396
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 749,
+    "avoid": 0.5167,
+    "avoid_ci95": [
+     0.4809,
+     0.5523
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.5812,
+    "avoid_ci95": [
+     0.5451,
+     0.6164
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 793,
+    "avoid": 0.0126,
+    "avoid_ci95": [
+     0.0069,
+     0.0231
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 768,
+    "avoid": 0.0938,
+    "avoid_ci95": [
+     0.0751,
+     0.1164
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 742,
+    "avoid": 0.2574,
+    "avoid_ci95": [
+     0.2273,
+     0.2901
+    ]
+   }
+  },
+  "circuit_keepw_gf_s4": {
+   "d4p4_off0p15": {
+    "n_ball": 814,
+    "avoid": 0.102,
+    "avoid_ci95": [
+     0.083,
+     0.1247
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.335,
+    "avoid_ci95": [
+     0.3028,
+     0.3689
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 749,
+    "avoid": 0.518,
+    "avoid_ci95": [
+     0.4822,
+     0.5536
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.5812,
+    "avoid_ci95": [
+     0.5451,
+     0.6164
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 792,
+    "avoid": 0.0164,
+    "avoid_ci95": [
+     0.0096,
+     0.0279
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1199,
+    "avoid_ci95": [
+     0.0988,
+     0.1449
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 739,
+    "avoid": 0.3031,
+    "avoid_ci95": [
+     0.2711,
+     0.3372
+    ]
+   }
+  },
+  "circuit_keepw_gf_s5": {
+   "d4p4_off0p15": {
+    "n_ball": 813,
+    "avoid": 0.1205,
+    "avoid_ci95": [
+     0.0999,
+     0.1447
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.3415,
+    "avoid_ci95": [
+     0.309,
+     0.3755
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 749,
+    "avoid": 0.5367,
+    "avoid_ci95": [
+     0.5009,
+     0.5721
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.5798,
+    "avoid_ci95": [
+     0.5438,
+     0.615
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 790,
+    "avoid": 0.0228,
+    "avoid_ci95": [
+     0.0145,
+     0.0357
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 766,
+    "avoid": 0.1358,
+    "avoid_ci95": [
+     0.1133,
+     0.1619
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 740,
+    "avoid": 0.3122,
+    "avoid_ci95": [
+     0.2798,
+     0.3464
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "circuit_keepw_gf_s1": {
+   "cell_mean": 0.1197,
+   "cell_mean_ci95": [
+    0.1053,
+    0.134
+   ],
+   "pooled": 0.1169,
+   "pooled_ci95": [
+    0.1027,
+    0.1311
+   ],
+   "n_a": 5342,
+   "n_b": 5375,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_keepw_gf_s2": {
+   "cell_mean": 0.1343,
+   "cell_mean_ci95": [
+    0.1196,
+    0.1488
+   ],
+   "pooled": 0.131,
+   "pooled_ci95": [
+    0.1164,
+    0.1453
+   ],
+   "n_a": 5342,
+   "n_b": 5382,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_keepw_gf_s3": {
+   "cell_mean": 0.1167,
+   "cell_mean_ci95": [
+    0.1019,
+    0.1314
+   ],
+   "pooled": 0.114,
+   "pooled_ci95": [
+    0.0994,
+    0.1286
+   ],
+   "n_a": 5342,
+   "n_b": 5381,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_keepw_gf_s4": {
+   "cell_mean": 0.0993,
+   "cell_mean_ci95": [
+    0.0841,
+    0.1146
+   ],
+   "pooled": 0.0965,
+   "pooled_ci95": [
+    0.0814,
+    0.1116
+   ],
+   "n_a": 5342,
+   "n_b": 5373,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_keepw_gf_s5": {
+   "cell_mean": 0.0888,
+   "cell_mean_ci95": [
+    0.0735,
+    0.1038
+   ],
+   "pooled": 0.0857,
+   "pooled_ci95": [
+    0.0705,
+    0.1007
+   ],
+   "n_a": 5342,
+   "n_b": 5370,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  }
+ },
+ "verdict_f": {
+  "branch": "(ㄱ)",
+  "reading": "좌우 분리 붕괴만으로 손실이 생긴다",
+  "classes": {
+   "circuit_keepw_gf_s1": "0 위",
+   "circuit_keepw_gf_s2": "0 위",
+   "circuit_keepw_gf_s3": "0 위",
+   "circuit_keepw_gf_s4": "0 위",
+   "circuit_keepw_gf_s5": "0 위"
+  }
+ },
+ "side_by_side": {
+  "s1": {
+   "keepw_cell_mean": 0.1197,
+   "keepw_ci95": [
+    0.1053,
+    0.134
+   ],
+   "keepw_class": "0 위",
+   "global_cell_mean": 0.1521,
+   "global_ci95": [
+    0.1379,
+    0.1667
+   ],
+   "share_of_global": 0.787
+  },
+  "s2": {
+   "keepw_cell_mean": 0.1343,
+   "keepw_ci95": [
+    0.1196,
+    0.1488
+   ],
+   "keepw_class": "0 위",
+   "global_cell_mean": 0.1164,
+   "global_ci95": [
+    0.1015,
+    0.131
+   ],
+   "share_of_global": 1.1538
+  },
+  "s3": {
+   "keepw_cell_mean": 0.1167,
+   "keepw_ci95": [
+    0.1019,
+    0.1314
+   ],
+   "keepw_class": "0 위",
+   "global_cell_mean": 0.2107,
+   "global_ci95": [
+    0.197,
+    0.2245
+   ],
+   "share_of_global": 0.5539
+  },
+  "s4": {
+   "keepw_cell_mean": 0.0993,
+   "keepw_ci95": [
+    0.0841,
+    0.1146
+   ],
+   "keepw_class": "0 위",
+   "global_cell_mean": 0.1074,
+   "global_ci95": [
+    0.0924,
+    0.1224
+   ],
+   "share_of_global": 0.9246
+  },
+  "s5": {
+   "keepw_cell_mean": 0.0888,
+   "keepw_ci95": [
+    0.0735,
+    0.1038
+   ],
+   "keepw_class": "0 위",
+   "global_cell_mean": 0.1026,
+   "global_ci95": [
+    0.0876,
+    0.1174
+   ],
+   "share_of_global": 0.8655
+  }
+ },
+ "capture_fa": {
+  "status": "쟀다",
+  "gf_false_alarm_rate": 0.043,
+  "threshold": 0.03,
+  "gaps": {
+   "circuit_keepw_gf_s1": 0.0078,
+   "circuit_keepw_gf_s2": 0.0221,
+   "circuit_keepw_gf_s3": 0.0117,
+   "circuit_keepw_gf_s4": 0.0312,
+   "circuit_keepw_gf_s5": 0.0286
+  },
+  "flagged": [
+   "circuit_keepw_gf_s4"
+  ],
+  "rule": "D292 (2): 캡처 실현 헛경보 차가 0.03을 넘으면 그 짝 판정에 `[불확실]`을 붙인다 - 표시만 하고 판정에서 빼지 않는다"
+ },
+ "input_sums": {
+  "intact": 1601.0,
+  "ratio": {
+   "circuit_keepw_gf_s1": 1.1699,
+   "circuit_keepw_gf_s2": 1.1886,
+   "circuit_keepw_gf_s3": 1.1874,
+   "circuit_keepw_gf_s4": 1.2142,
+   "circuit_keepw_gf_s5": 1.2167
+  }
+ },
+ "plan_start_alignment": {
+  "d4p4_off0p15": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d5p4_off0p15": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d6p4_off0p15": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d7p4_off0p15": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d4p4_off0p00": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d5p4_off0p00": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d6p4_off0p00": {
+   "n_aligned": 32,
+   "n_failed": 0
+  },
+  "d7p4_off0p00": {
+   "n_aligned": 32,
+   "n_failed": 0
+  }
+ },
+ "missing": [],
+ "note": "[확실] 이 섞기는 기존 전역 섞기와 **같은 이중 간선 교환**이고 `permute_weights=False`인 것만 다르다 - 좌우 분리는 깨지고 가중치는 자기 간선을 따라 움직인다(D387이 가른 두 축). 구간은 등록대로 독립 표본 부트스트랩이고(D314 · D327) 계획 번호는 ⑥에 맞췄다",
+ "_provenance": {
+  "source": "reports/f3_d388_tables.json",
+  "script": "scripts/d388_tables.py",
+  "run_id": "f3_d388_tables",
+  "generating_commit_inferred": "2691aeeaacaf",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4b54024651c8a89b96a36df36c8e43844e63774554d01dbeae1a671378f5884f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

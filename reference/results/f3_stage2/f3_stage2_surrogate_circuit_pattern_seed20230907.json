@@ -1,0 +1,1052 @@
+{
+ "stage": "f3_train",
+ "curve": [
+  {
+   "iteration": 20,
+   "epsilon_side": 0.3,
+   "train_reward_mean": 0.0736,
+   "eval_reward_mean": 0.0442,
+   "avoid_rate": 0.1442,
+   "n_ball": 208,
+   "avoid_rate_bearing_plus": 0.1183,
+   "avoid_rate_bearing_minus": 0.1652,
+   "command_sum_mean": 7.266,
+   "action_std": [
+    0.5896
+   ],
+   "action_mean_abs": [
+    0.1629
+   ],
+   "symmetry_mirror_gap": 0.254,
+   "symmetry_discrete_kl": 1.4045,
+   "fraction_started_after_launch": 0.8917,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 40,
+   "epsilon_side": 0.2833,
+   "train_reward_mean": 0.0632,
+   "eval_reward_mean": 0.0579,
+   "avoid_rate": 0.1917,
+   "n_ball": 193,
+   "avoid_rate_bearing_plus": 0.1622,
+   "avoid_rate_bearing_minus": 0.2317,
+   "command_sum_mean": 6.169,
+   "action_std": [
+    0.4647
+   ],
+   "action_mean_abs": [
+    0.1691
+   ],
+   "symmetry_mirror_gap": 0.2275,
+   "symmetry_discrete_kl": 2.0698,
+   "fraction_started_after_launch": 0.9441,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 60,
+   "epsilon_side": 0.2667,
+   "train_reward_mean": 0.1011,
+   "eval_reward_mean": 0.0619,
+   "avoid_rate": 0.2,
+   "n_ball": 200,
+   "avoid_rate_bearing_plus": 0.1616,
+   "avoid_rate_bearing_minus": 0.2376,
+   "command_sum_mean": 7.459,
+   "action_std": [
+    0.459
+   ],
+   "action_mean_abs": [
+    0.1573
+   ],
+   "symmetry_mirror_gap": 0.2471,
+   "symmetry_discrete_kl": 2.5755,
+   "fraction_started_after_launch": 0.8831,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 80,
+   "epsilon_side": 0.25,
+   "train_reward_mean": 0.0786,
+   "eval_reward_mean": 0.0727,
+   "avoid_rate": 0.2217,
+   "n_ball": 203,
+   "avoid_rate_bearing_plus": 0.2,
+   "avoid_rate_bearing_minus": 0.2473,
+   "command_sum_mean": 6.582,
+   "action_std": [
+    0.4267
+   ],
+   "action_mean_abs": [
+    0.1349
+   ],
+   "symmetry_mirror_gap": 0.1946,
+   "symmetry_discrete_kl": 1.9415,
+   "fraction_started_after_launch": 0.9686,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 100,
+   "epsilon_side": 0.2333,
+   "train_reward_mean": 0.08,
+   "eval_reward_mean": 0.0555,
+   "avoid_rate": 0.1756,
+   "n_ball": 205,
+   "avoid_rate_bearing_plus": 0.163,
+   "avoid_rate_bearing_minus": 0.1858,
+   "command_sum_mean": 6.789,
+   "action_std": [
+    0.3047
+   ],
+   "action_mean_abs": [
+    0.1267
+   ],
+   "symmetry_mirror_gap": 0.1972,
+   "symmetry_discrete_kl": 2.561,
+   "fraction_started_after_launch": 0.9187,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 120,
+   "epsilon_side": 0.2167,
+   "train_reward_mean": 0.1026,
+   "eval_reward_mean": 0.0531,
+   "avoid_rate": 0.1643,
+   "n_ball": 207,
+   "avoid_rate_bearing_plus": 0.1682,
+   "avoid_rate_bearing_minus": 0.16,
+   "command_sum_mean": 6.439,
+   "action_std": [
+    0.3667
+   ],
+   "action_mean_abs": [
+    0.1405
+   ],
+   "symmetry_mirror_gap": 0.222,
+   "symmetry_discrete_kl": 2.6814,
+   "fraction_started_after_launch": 0.9236,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 140,
+   "epsilon_side": 0.2,
+   "train_reward_mean": 0.1132,
+   "eval_reward_mean": 0.0467,
+   "avoid_rate": 0.159,
+   "n_ball": 195,
+   "avoid_rate_bearing_plus": 0.1146,
+   "avoid_rate_bearing_minus": 0.2041,
+   "command_sum_mean": 5.892,
+   "action_std": [
+    0.402
+   ],
+   "action_mean_abs": [
+    0.1286
+   ],
+   "symmetry_mirror_gap": 0.1634,
+   "symmetry_discrete_kl": 2.0774,
+   "fraction_started_after_launch": 0.9539,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 160,
+   "epsilon_side": 0.1833,
+   "train_reward_mean": 0.1238,
+   "eval_reward_mean": 0.0569,
+   "avoid_rate": 0.177,
+   "n_ball": 209,
+   "avoid_rate_bearing_plus": 0.1828,
+   "avoid_rate_bearing_minus": 0.1724,
+   "command_sum_mean": 7.691,
+   "action_std": [
+    0.418
+   ],
+   "action_mean_abs": [
+    0.1302
+   ],
+   "symmetry_mirror_gap": 0.1968,
+   "symmetry_discrete_kl": 2.0068,
+   "fraction_started_after_launch": 0.7455,
+   "vy_sign_flips_mean": 0.031
+  },
+  {
+   "iteration": 180,
+   "epsilon_side": 0.1667,
+   "train_reward_mean": 0.0779,
+   "eval_reward_mean": 0.0449,
+   "avoid_rate": 0.1558,
+   "n_ball": 199,
+   "avoid_rate_bearing_plus": 0.1635,
+   "avoid_rate_bearing_minus": 0.1474,
+   "command_sum_mean": 6.922,
+   "action_std": [
+    0.449
+   ],
+   "action_mean_abs": [
+    0.1387
+   ],
+   "symmetry_mirror_gap": 0.223,
+   "symmetry_discrete_kl": 2.1652,
+   "fraction_started_after_launch": 0.816,
+   "vy_sign_flips_mean": 0.019
+  },
+  {
+   "iteration": 200,
+   "epsilon_side": 0.15,
+   "train_reward_mean": 0.1153,
+   "eval_reward_mean": 0.0416,
+   "avoid_rate": 0.1401,
+   "n_ball": 207,
+   "avoid_rate_bearing_plus": 0.0792,
+   "avoid_rate_bearing_minus": 0.1981,
+   "command_sum_mean": 6.925,
+   "action_std": [
+    0.3683
+   ],
+   "action_mean_abs": [
+    0.15
+   ],
+   "symmetry_mirror_gap": 0.2564,
+   "symmetry_discrete_kl": 3.1223,
+   "fraction_started_after_launch": 0.7764,
+   "vy_sign_flips_mean": 0.01
+  },
+  {
+   "iteration": 220,
+   "epsilon_side": 0.1333,
+   "train_reward_mean": 0.1237,
+   "eval_reward_mean": 0.0534,
+   "avoid_rate": 0.185,
+   "n_ball": 200,
+   "avoid_rate_bearing_plus": 0.1481,
+   "avoid_rate_bearing_minus": 0.2283,
+   "command_sum_mean": 8.09,
+   "action_std": [
+    0.3773
+   ],
+   "action_mean_abs": [
+    0.1311
+   ],
+   "symmetry_mirror_gap": 0.1965,
+   "symmetry_discrete_kl": 2.1807,
+   "fraction_started_after_launch": 0.8647,
+   "vy_sign_flips_mean": 0.008
+  },
+  {
+   "iteration": 240,
+   "epsilon_side": 0.1167,
+   "train_reward_mean": 0.1198,
+   "eval_reward_mean": 0.068,
+   "avoid_rate": 0.2263,
+   "n_ball": 190,
+   "avoid_rate_bearing_plus": 0.1954,
+   "avoid_rate_bearing_minus": 0.2524,
+   "command_sum_mean": 6.575,
+   "action_std": [
+    0.3364
+   ],
+   "action_mean_abs": [
+    0.1132
+   ],
+   "symmetry_mirror_gap": 0.1568,
+   "symmetry_discrete_kl": 2.1618,
+   "fraction_started_after_launch": 0.9,
+   "vy_sign_flips_mean": 0.004
+  },
+  {
+   "iteration": 260,
+   "epsilon_side": 0.1,
+   "train_reward_mean": 0.1285,
+   "eval_reward_mean": 0.0342,
+   "avoid_rate": 0.1276,
+   "n_ball": 196,
+   "avoid_rate_bearing_plus": 0.1122,
+   "avoid_rate_bearing_minus": 0.1429,
+   "command_sum_mean": 6.686,
+   "action_std": [
+    0.4377
+   ],
+   "action_mean_abs": [
+    0.1259
+   ],
+   "symmetry_mirror_gap": 0.1964,
+   "symmetry_discrete_kl": 2.4595,
+   "fraction_started_after_launch": 0.9161,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 280,
+   "epsilon_side": 0.0833,
+   "train_reward_mean": 0.1142,
+   "eval_reward_mean": 0.0529,
+   "avoid_rate": 0.1683,
+   "n_ball": 202,
+   "avoid_rate_bearing_plus": 0.1552,
+   "avoid_rate_bearing_minus": 0.186,
+   "command_sum_mean": 6.621,
+   "action_std": [
+    0.4356
+   ],
+   "action_mean_abs": [
+    0.1582
+   ],
+   "symmetry_mirror_gap": 0.2274,
+   "symmetry_discrete_kl": 2.4798,
+   "fraction_started_after_launch": 0.9216,
+   "vy_sign_flips_mean": 0.002
+  },
+  {
+   "iteration": 300,
+   "epsilon_side": 0.0667,
+   "train_reward_mean": 0.0909,
+   "eval_reward_mean": 0.0574,
+   "avoid_rate": 0.1915,
+   "n_ball": 188,
+   "avoid_rate_bearing_plus": 0.1546,
+   "avoid_rate_bearing_minus": 0.2308,
+   "command_sum_mean": 6.202,
+   "action_std": [
+    0.4139
+   ],
+   "action_mean_abs": [
+    0.1618
+   ],
+   "symmetry_mirror_gap": 0.2559,
+   "symmetry_discrete_kl": 2.9208,
+   "fraction_started_after_launch": 0.9371,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 320,
+   "epsilon_side": 0.05,
+   "train_reward_mean": 0.147,
+   "eval_reward_mean": 0.0602,
+   "avoid_rate": 0.2086,
+   "n_ball": 187,
+   "avoid_rate_bearing_plus": 0.2556,
+   "avoid_rate_bearing_minus": 0.1649,
+   "command_sum_mean": 6.577,
+   "action_std": [
+    0.4733
+   ],
+   "action_mean_abs": [
+    0.1575
+   ],
+   "symmetry_mirror_gap": 0.2345,
+   "symmetry_discrete_kl": 2.8867,
+   "fraction_started_after_launch": 0.911,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 340,
+   "epsilon_side": 0.0333,
+   "train_reward_mean": 0.1409,
+   "eval_reward_mean": 0.0624,
+   "avoid_rate": 0.194,
+   "n_ball": 201,
+   "avoid_rate_bearing_plus": 0.2043,
+   "avoid_rate_bearing_minus": 0.1852,
+   "command_sum_mean": 6.313,
+   "action_std": [
+    0.4217
+   ],
+   "action_mean_abs": [
+    0.1523
+   ],
+   "symmetry_mirror_gap": 0.2392,
+   "symmetry_discrete_kl": 2.5047,
+   "fraction_started_after_launch": 0.929,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 360,
+   "epsilon_side": 0.0167,
+   "train_reward_mean": 0.1159,
+   "eval_reward_mean": 0.0541,
+   "avoid_rate": 0.1765,
+   "n_ball": 204,
+   "avoid_rate_bearing_plus": 0.1584,
+   "avoid_rate_bearing_minus": 0.1942,
+   "command_sum_mean": 6.213,
+   "action_std": [
+    0.5599
+   ],
+   "action_mean_abs": [
+    0.148
+   ],
+   "symmetry_mirror_gap": 0.2124,
+   "symmetry_discrete_kl": 2.0246,
+   "fraction_started_after_launch": 0.9437,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 380,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1693,
+   "eval_reward_mean": 0.0481,
+   "avoid_rate": 0.1701,
+   "n_ball": 194,
+   "avoid_rate_bearing_plus": 0.1818,
+   "avoid_rate_bearing_minus": 0.1579,
+   "command_sum_mean": 6.027,
+   "action_std": [
+    0.4805
+   ],
+   "action_mean_abs": [
+    0.2037
+   ],
+   "symmetry_mirror_gap": 0.2842,
+   "symmetry_discrete_kl": 2.3404,
+   "fraction_started_after_launch": 0.9474,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 400,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1094,
+   "eval_reward_mean": 0.0624,
+   "avoid_rate": 0.1893,
+   "n_ball": 206,
+   "avoid_rate_bearing_plus": 0.1416,
+   "avoid_rate_bearing_minus": 0.2473,
+   "command_sum_mean": 6.579,
+   "action_std": [
+    0.5678
+   ],
+   "action_mean_abs": [
+    0.1242
+   ],
+   "symmetry_mirror_gap": 0.1499,
+   "symmetry_discrete_kl": 0.8815,
+   "fraction_started_after_launch": 0.949,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 420,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1293,
+   "eval_reward_mean": 0.0652,
+   "avoid_rate": 0.2143,
+   "n_ball": 196,
+   "avoid_rate_bearing_plus": 0.1845,
+   "avoid_rate_bearing_minus": 0.2473,
+   "command_sum_mean": 5.79,
+   "action_std": [
+    0.463
+   ],
+   "action_mean_abs": [
+    0.2321
+   ],
+   "symmetry_mirror_gap": 0.43,
+   "symmetry_discrete_kl": 3.5603,
+   "fraction_started_after_launch": 0.9463,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 440,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1339,
+   "eval_reward_mean": 0.051,
+   "avoid_rate": 0.1667,
+   "n_ball": 204,
+   "avoid_rate_bearing_plus": 0.1028,
+   "avoid_rate_bearing_minus": 0.2371,
+   "command_sum_mean": 6.499,
+   "action_std": [
+    0.526
+   ],
+   "action_mean_abs": [
+    0.18
+   ],
+   "symmetry_mirror_gap": 0.2728,
+   "symmetry_discrete_kl": 2.058,
+   "fraction_started_after_launch": 0.8221,
+   "vy_sign_flips_mean": 0.017
+  },
+  {
+   "iteration": 460,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1089,
+   "eval_reward_mean": 0.0639,
+   "avoid_rate": 0.1961,
+   "n_ball": 204,
+   "avoid_rate_bearing_plus": 0.1923,
+   "avoid_rate_bearing_minus": 0.2,
+   "command_sum_mean": 6.126,
+   "action_std": [
+    0.5751
+   ],
+   "action_mean_abs": [
+    0.1706
+   ],
+   "symmetry_mirror_gap": 0.2736,
+   "symmetry_discrete_kl": 2.5278,
+   "fraction_started_after_launch": 0.9419,
+   "vy_sign_flips_mean": 0.002
+  },
+  {
+   "iteration": 480,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1032,
+   "eval_reward_mean": 0.0666,
+   "avoid_rate": 0.2121,
+   "n_ball": 198,
+   "avoid_rate_bearing_plus": 0.125,
+   "avoid_rate_bearing_minus": 0.2818,
+   "command_sum_mean": 6.164,
+   "action_std": [
+    0.4302
+   ],
+   "action_mean_abs": [
+    0.193
+   ],
+   "symmetry_mirror_gap": 0.2976,
+   "symmetry_discrete_kl": 2.3055,
+   "fraction_started_after_launch": 0.9548,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 500,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1181,
+   "eval_reward_mean": 0.0463,
+   "avoid_rate": 0.1641,
+   "n_ball": 195,
+   "avoid_rate_bearing_plus": 0.0935,
+   "avoid_rate_bearing_minus": 0.25,
+   "command_sum_mean": 6.356,
+   "action_std": [
+    0.4196
+   ],
+   "action_mean_abs": [
+    0.1705
+   ],
+   "symmetry_mirror_gap": 0.2691,
+   "symmetry_discrete_kl": 2.6146,
+   "fraction_started_after_launch": 0.9272,
+   "vy_sign_flips_mean": 0.0
+  },
+  {
+   "iteration": 520,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1127,
+   "eval_reward_mean": 0.0502,
+   "avoid_rate": 0.1642,
+   "n_ball": 201,
+   "avoid_rate_bearing_plus": 0.1429,
+   "avoid_rate_bearing_minus": 0.191,
+   "command_sum_mean": 6.93,
+   "action_std": [
+    0.4459
+   ],
+   "action_mean_abs": [
+    0.1611
+   ],
+   "symmetry_mirror_gap": 0.2689,
+   "symmetry_discrete_kl": 2.4643,
+   "fraction_started_after_launch": 0.8896,
+   "vy_sign_flips_mean": 0.002
+  },
+  {
+   "iteration": 540,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1665,
+   "eval_reward_mean": 0.0465,
+   "avoid_rate": 0.1642,
+   "n_ball": 201,
+   "avoid_rate_bearing_plus": 0.1485,
+   "avoid_rate_bearing_minus": 0.18,
+   "command_sum_mean": 7.358,
+   "action_std": [
+    0.4454
+   ],
+   "action_mean_abs": [
+    0.1762
+   ],
+   "symmetry_mirror_gap": 0.2586,
+   "symmetry_discrete_kl": 2.1099,
+   "fraction_started_after_launch": 0.7531,
+   "vy_sign_flips_mean": 0.028
+  },
+  {
+   "iteration": 560,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1431,
+   "eval_reward_mean": 0.0516,
+   "avoid_rate": 0.1667,
+   "n_ball": 198,
+   "avoid_rate_bearing_plus": 0.1531,
+   "avoid_rate_bearing_minus": 0.18,
+   "command_sum_mean": 6.116,
+   "action_std": [
+    0.5822
+   ],
+   "action_mean_abs": [
+    0.2161
+   ],
+   "symmetry_mirror_gap": 0.2649,
+   "symmetry_discrete_kl": 1.9586,
+   "fraction_started_after_launch": 0.9128,
+   "vy_sign_flips_mean": 0.006
+  },
+  {
+   "iteration": 580,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1131,
+   "eval_reward_mean": 0.0617,
+   "avoid_rate": 0.2031,
+   "n_ball": 192,
+   "avoid_rate_bearing_plus": 0.1782,
+   "avoid_rate_bearing_minus": 0.2308,
+   "command_sum_mean": 6.562,
+   "action_std": [
+    0.5083
+   ],
+   "action_mean_abs": [
+    0.1674
+   ],
+   "symmetry_mirror_gap": 0.2188,
+   "symmetry_discrete_kl": 2.0296,
+   "fraction_started_after_launch": 0.9116,
+   "vy_sign_flips_mean": 0.002
+  },
+  {
+   "iteration": 600,
+   "epsilon_side": 0.0,
+   "train_reward_mean": 0.1411,
+   "eval_reward_mean": 0.0507,
+   "avoid_rate": 0.1762,
+   "n_ball": 193,
+   "avoid_rate_bearing_plus": 0.13,
+   "avoid_rate_bearing_minus": 0.2258,
+   "command_sum_mean": 5.921,
+   "action_std": [
+    0.5445
+   ],
+   "action_mean_abs": [
+    0.1266
+   ],
+   "symmetry_mirror_gap": 0.1776,
+   "symmetry_discrete_kl": 1.5843,
+   "fraction_started_after_launch": 0.9396,
+   "vy_sign_flips_mean": 0.0
+  }
+ ],
+ "imitation": {
+  "n_samples": 163840,
+  "share_moving_target": 0.103,
+  "fit_steps": 600,
+  "final_mse": 1e-06,
+  "discrete_agreement": 1.0,
+  "avoid_rate_after_imitation": 0.1932,
+  "command_sum_after_imitation": 6.843,
+  "action_std_after_imitation": [
+   0.3
+  ],
+  "action_mean_spread_after_imitation": [
+   0.2558
+  ]
+ },
+ "validation": [
+  {
+   "label": "0",
+   "reward": 0.0686,
+   "ci_plus": [
+    0.1438,
+    0.2518
+   ],
+   "ci_minus": [
+    0.1631,
+    0.2745
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.0215,
+   "n_ball": 483,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_0.pt",
+   "note": "모방만 한 정책 (RL 미세조정 전)"
+  },
+  {
+   "label": "100",
+   "reward": 0.0579,
+   "ci_plus": [
+    0.1188,
+    0.2187
+   ],
+   "ci_minus": [
+    0.1544,
+    0.2672
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.0424,
+   "n_ball": 491,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_100.pt"
+  },
+  {
+   "label": "200",
+   "reward": 0.0603,
+   "ci_plus": [
+    0.104,
+    0.2003
+   ],
+   "ci_minus": [
+    0.1424,
+    0.2478
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.044,
+   "n_ball": 494,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_200.pt"
+  },
+  {
+   "label": "300",
+   "reward": 0.0641,
+   "ci_plus": [
+    0.1129,
+    0.2165
+   ],
+   "ci_minus": [
+    0.2031,
+    0.3234
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.1008,
+   "n_ball": 474,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_300.pt"
+  },
+  {
+   "label": "400",
+   "reward": 0.0589,
+   "ci_plus": [
+    0.1352,
+    0.2411
+   ],
+   "ci_minus": [
+    0.1364,
+    0.245
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.0023,
+   "n_ball": 480,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_400.pt"
+  },
+  {
+   "label": "500",
+   "reward": 0.0729,
+   "ci_plus": [
+    0.131,
+    0.2396
+   ],
+   "ci_minus": [
+    0.2246,
+    0.3479
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.1033,
+   "n_ball": 476,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_500.pt"
+  },
+  {
+   "label": "600",
+   "reward": 0.0566,
+   "ci_plus": [
+    0.0917,
+    0.1889
+   ],
+   "ci_minus": [
+    0.161,
+    0.2697
+   ],
+   "avoid_rate": null,
+   "balanced": true,
+   "gap": 0.0773,
+   "n_ball": 483,
+   "above_floor": true,
+   "qualifies": true,
+   "checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_600.pt"
+  }
+ ],
+ "checkpoint_selection": {
+  "what": "체크포인트",
+  "n_candidates": 7,
+  "balanced": [
+   "0",
+   "100",
+   "200",
+   "300",
+   "400",
+   "500",
+   "600"
+  ],
+  "above_floor": [
+   "0",
+   "100",
+   "200",
+   "300",
+   "400",
+   "500",
+   "600"
+  ],
+  "qualified": [
+   "0",
+   "100",
+   "200",
+   "300",
+   "400",
+   "500",
+   "600"
+  ],
+  "rule": "1) 방위 ± 구간 겹침 1b) 방위 ± 각각의 구간 하한 > 0.0045 (⑤b 하한 관문 상한, D184) 2) 검증 평균 보상 최대 3) 같으면 먼저 나온 것",
+  "floor_ceiling": 0.0045,
+  "legacy_rule": false,
+  "validation_seed_offset": 10000,
+  "chosen": "500",
+  "chosen_index": 5,
+  "reward": 0.0729,
+  "ci_plus": [
+   0.131,
+   0.2396
+  ],
+  "ci_minus": [
+   0.2246,
+   0.3479
+  ],
+  "reason": "균형 + 퇴화 제외를 통과한 것 중 검증 보상이 가장 높다",
+  "loaded": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2/valid_500.pt"
+ },
+ "selected_iteration": "500",
+ "rl_contribution": {
+  "selected_iteration": "500",
+  "validation_reward_imitation": 0.0686,
+  "validation_reward_selected": 0.0729,
+  "validation_reward_delta": 0.0043,
+  "validation_avoid_imitation": null,
+  "validation_avoid_selected": null,
+  "validation_avoid_delta": null,
+  "paired": "같은 검증 에피소드(고정 흐름)에서 재서 쌍으로 비교한다",
+  "note": "기여가 0에 가까우면 그대로 적는다 (D180)"
+ },
+ "resume": null,
+ "signal": "surrogate_circuit_pattern",
+ "seed": 20230907,
+ "iterations": 600,
+ "steps_per_env": 160,
+ "num_envs": 256,
+ "episode_steps": 160,
+ "speed_m_s": 10.0,
+ "distance_m": 6.0,
+ "coupling": "coincide",
+ "aim_lateral": true,
+ "train_minutes": 96.77,
+ "eval": {
+  "n_episodes": 2300,
+  "n_ball": 1075,
+  "n_null": 1225,
+  "avoid_rate": 0.1944,
+  "hit_rate": 0.8056,
+  "fall_rate": 0.0,
+  "command_sum_mean": 8.357,
+  "command_sum_mean_null": 0.377,
+  "reward_mean": 0.0742,
+  "reward_mean_ball": 0.1595,
+  "reward_mean_null": -0.0008,
+  "behaviour": {
+   "vy_sign_flips_mean": 0.0,
+   "vy_abs_before_launch_mean": 0.022,
+   "vy_abs_after_launch_mean": 0.456,
+   "first_move_rel_launch_steps_median": 13.0,
+   "n_never_moved_ball": 239,
+   "n_ball": 1075,
+   "fraction_started_after_launch": 0.9127
+  },
+  "bearing_sides": {
+   "n_ball": 1075,
+   "frontal_deg": 5.0,
+   "plus": {
+    "n": 430,
+    "avoid_rate": 0.1651,
+    "ci95": [
+     0.133,
+     0.2031
+    ]
+   },
+   "minus": {
+    "n": 452,
+    "avoid_rate": 0.2633,
+    "ci95": [
+     0.2248,
+     0.3057
+    ]
+   },
+   "frontal": {
+    "n": 193,
+    "avoid_rate": 0.0984,
+    "ci95": [
+     0.0639,
+     0.1486
+    ]
+   },
+   "balanced": false,
+   "gap": 0.0982
+  }
+ },
+ "upper_policy_hidden": [
+  128,
+  128
+ ],
+ "log_dir": "./runs/f3_surrogate_circuit_pattern_seed20230907_stage2",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20230907,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 256,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "coupling": "coincide",
+   "limit_coupling": "independent",
+   "lead_window_s": 0.3,
+   "aim_noise_sigma_m": 0.05,
+   "zigzag_period_s": 0.4,
+   "frontal_bearing_deg": 5.0,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 42,
+   "base_obs_dim": 15,
+   "signal_history_s": 0.2,
+   "signal_history_steps": 10,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103",
+    "D120",
+    "D131"
+   ]
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+  "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+  "surrogate": {
+   "detector": "circuit_pattern",
+   "records": "reports/f3_closed_loop_records.json",
+   "false_alarm_rate": {
+    "still": 0.034653465346534656,
+    "slow": 0.0,
+    "fast": 0.0
+   },
+   "hazard": {
+    "still": 0.0007834293774415801,
+    "slow": 0.0,
+    "fast": 0.0
+   },
+   "n_ball_clips": {
+    "still": 577,
+    "slow": 0,
+    "fast": 0
+   },
+   "rule": "클립 묶음 표집 (D164)"
+  },
+  "symmetry": {
+   "weight": 0.01,
+   "form": "mse",
+   "data_augmentation": false,
+   "mirror_imitation": "on"
+  },
+  "obs_normalization": true,
+  "init_std": 0.3,
+  "entropy_coef": 0.002,
+  "reward_timing": "per_step",
+  "action_mode": "discrete3",
+  "shaping": "on",
+  "action_hold": 1,
+  "resume": null,
+  "imitate": "on",
+  "epsilon_side_start": 0.3,
+  "epsilon_side_decay_fraction": 0.6
+ },
+ "runtime_s": 5848.240344638005,
+ "note": "[확실] 하위 제어기 동결(D84), 상위층만 학습. 평가는 학습한 정책을 결정적으로 돌린 결과다. test 분할과 무관하다",
+ "_trimmed": {
+  "episodes": 2300
+ },
+ "_provenance": {
+  "source": "reports/f3_stage2_surrogate_circuit_pattern_seed20230907.json",
+  "script": "scripts/f3_train.py",
+  "run_id": "f3_surrogate_circuit_pattern_seed20230907_it600",
+  "generating_commit_inferred": "cccdc28e264b",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "1e858ea5d9f2a5149a4a265076f235fb85572d84545f8af951ccc83d55a15ff2",
+  "trimmed_keys": [
+   "episodes"
+  ],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,753 @@
+{
+ "stage": "f3_expC_table",
+ "prefix": "main",
+ "registered": "D311 · D314",
+ "cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d4p4_off0p00",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "judged_cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "rows": [
+  {
+   "cell": "d4p4_off0p15",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 811,
+   "avoid": 0.1443,
+   "avoid_ci95": [
+    0.1218,
+    0.1701
+   ],
+   "closed_loop_null_alarm": 0.0012,
+   "n_null": 836,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p15",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 808,
+   "avoid": 0.0433,
+   "avoid_ci95": [
+    0.0313,
+    0.0596
+   ],
+   "closed_loop_null_alarm": 0.0156,
+   "n_null": 900,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p15",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 819,
+   "avoid": 0.0684,
+   "avoid_ci95": [
+    0.053,
+    0.0878
+   ],
+   "closed_loop_null_alarm": 0.0158,
+   "n_null": 885,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p15",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 812,
+   "avoid": 0.0209,
+   "avoid_ci95": [
+    0.0131,
+    0.0333
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 885,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315)",
+   "defect_note": "[불확실] 재측정 전 판정에 쓰지 않는다",
+   "usable": false
+  },
+  {
+   "cell": "d4p4_off0p15",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 829,
+   "avoid": 0.0277,
+   "avoid_ci95": [
+    0.0186,
+    0.0413
+   ],
+   "closed_loop_null_alarm": 0.324,
+   "n_null": 818,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d5p4_off0p15",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 772,
+   "avoid": 0.4637,
+   "avoid_ci95": [
+    0.4288,
+    0.499
+   ],
+   "closed_loop_null_alarm": 0.0074,
+   "n_null": 814,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p15",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 777,
+   "avoid": 0.2033,
+   "avoid_ci95": [
+    0.1765,
+    0.2331
+   ],
+   "closed_loop_null_alarm": 0.0203,
+   "n_null": 836,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p15",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 785,
+   "avoid": 0.2535,
+   "avoid_ci95": [
+    0.2243,
+    0.2851
+   ],
+   "closed_loop_null_alarm": 0.0092,
+   "n_null": 869,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p15",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 782,
+   "avoid": 0.1496,
+   "avoid_ci95": [
+    0.1263,
+    0.1763
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 834,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315)",
+   "defect_note": "[불확실] 재측정 전 판정에 쓰지 않는다",
+   "usable": false
+  },
+  {
+   "cell": "d5p4_off0p15",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 796,
+   "avoid": 0.0628,
+   "avoid_ci95": [
+    0.048,
+    0.0819
+   ],
+   "closed_loop_null_alarm": 0.3841,
+   "n_null": 807,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d6p4_off0p15",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 740,
+   "avoid": 0.7486,
+   "avoid_ci95": [
+    0.7162,
+    0.7786
+   ],
+   "closed_loop_null_alarm": 0.0051,
+   "n_null": 779,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p15",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 750,
+   "avoid": 0.3707,
+   "avoid_ci95": [
+    0.3368,
+    0.4058
+   ],
+   "closed_loop_null_alarm": 0.0186,
+   "n_null": 807,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p15",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 749,
+   "avoid": 0.4112,
+   "avoid_ci95": [
+    0.3765,
+    0.4468
+   ],
+   "closed_loop_null_alarm": 0.0072,
+   "n_null": 830,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p15",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 745,
+   "avoid": 0.4255,
+   "avoid_ci95": [
+    0.3905,
+    0.4613
+   ],
+   "closed_loop_null_alarm": 0.0025,
+   "n_null": 809,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315)",
+   "defect_note": "[불확실] 재측정 전 판정에 쓰지 않는다",
+   "usable": false
+  },
+  {
+   "cell": "d6p4_off0p15",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 774,
+   "avoid": 0.1382,
+   "avoid_ci95": [
+    0.1157,
+    0.1644
+   ],
+   "closed_loop_null_alarm": 0.4568,
+   "n_null": 799,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d7p4_off0p15",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 727,
+   "avoid": 0.8418,
+   "avoid_ci95": [
+    0.8135,
+    0.8665
+   ],
+   "closed_loop_null_alarm": 0.0027,
+   "n_null": 752,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p15",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 728,
+   "avoid": 0.4519,
+   "avoid_ci95": [
+    0.4161,
+    0.4882
+   ],
+   "closed_loop_null_alarm": 0.0335,
+   "n_null": 775,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p15",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 723,
+   "avoid": 0.5533,
+   "avoid_ci95": [
+    0.5168,
+    0.5891
+   ],
+   "closed_loop_null_alarm": 0.005,
+   "n_null": 806,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p15",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 724,
+   "avoid": 0.5221,
+   "avoid_ci95": [
+    0.4857,
+    0.5583
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 788,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315)",
+   "defect_note": "[불확실] 재측정 전 판정에 쓰지 않는다",
+   "usable": false
+  },
+  {
+   "cell": "d7p4_off0p15",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 746,
+   "avoid": 0.1542,
+   "avoid_ci95": [
+    0.13,
+    0.1818
+   ],
+   "closed_loop_null_alarm": 0.5165,
+   "n_null": 788,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d4p4_off0p00",
+   "floor": true,
+   "detector": "circuit_gf",
+   "n_ball": 276,
+   "avoid": 0.0,
+   "avoid_ci95": [
+    0.0,
+    0.0137
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 310,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p00",
+   "floor": true,
+   "detector": "circuit_pattern",
+   "n_ball": 268,
+   "avoid": 0.0,
+   "avoid_ci95": [
+    0.0,
+    0.0141
+   ],
+   "closed_loop_null_alarm": 0.0231,
+   "n_null": 346,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p00",
+   "floor": true,
+   "detector": "circuit_shuffled",
+   "n_ball": 277,
+   "avoid": 0.0,
+   "avoid_ci95": [
+    0.0,
+    0.0137
+   ],
+   "closed_loop_null_alarm": 0.0065,
+   "n_null": 308,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p00",
+   "floor": true,
+   "detector": "engineered",
+   "n_ball": 279,
+   "avoid": 0.0,
+   "avoid_ci95": [
+    0.0,
+    0.0136
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 287,
+   "capture_fa": 0.0,
+   "defect": null,
+   "defect_note": "방향 결함 무관 (중앙 조준, D317)",
+   "usable": true
+  },
+  {
+   "cell": "d4p4_off0p00",
+   "floor": true,
+   "detector": "ttc_integrator",
+   "n_ball": 283,
+   "avoid": 0.0071,
+   "avoid_ci95": [
+    0.0019,
+    0.0254
+   ],
+   "closed_loop_null_alarm": 0.4054,
+   "n_null": 296,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d5p4_off0p00",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 790,
+   "avoid": 0.0165,
+   "avoid_ci95": [
+    0.0096,
+    0.0279
+   ],
+   "closed_loop_null_alarm": 0.0048,
+   "n_null": 836,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p00",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 787,
+   "avoid": 0.0178,
+   "avoid_ci95": [
+    0.0106,
+    0.0296
+   ],
+   "closed_loop_null_alarm": 0.0211,
+   "n_null": 854,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p00",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 790,
+   "avoid": 0.0089,
+   "avoid_ci95": [
+    0.0043,
+    0.0182
+   ],
+   "closed_loop_null_alarm": 0.0046,
+   "n_null": 875,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p00",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 788,
+   "avoid": 0.0013,
+   "avoid_ci95": [
+    0.0002,
+    0.0072
+   ],
+   "closed_loop_null_alarm": 0.0,
+   "n_null": 846,
+   "capture_fa": 0.0,
+   "defect": null,
+   "defect_note": "방향 결함 무관 (중앙 조준, D317)",
+   "usable": true
+  },
+  {
+   "cell": "d5p4_off0p00",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 801,
+   "avoid": 0.0112,
+   "avoid_ci95": [
+    0.0059,
+    0.0212
+   ],
+   "closed_loop_null_alarm": 0.3955,
+   "n_null": 799,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d6p4_off0p00",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 767,
+   "avoid": 0.1486,
+   "avoid_ci95": [
+    0.1252,
+    0.1756
+   ],
+   "closed_loop_null_alarm": 0.0012,
+   "n_null": 806,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p00",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 757,
+   "avoid": 0.0925,
+   "avoid_ci95": [
+    0.0738,
+    0.1152
+   ],
+   "closed_loop_null_alarm": 0.0244,
+   "n_null": 821,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p00",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 762,
+   "avoid": 0.0801,
+   "avoid_ci95": [
+    0.0628,
+    0.1015
+   ],
+   "closed_loop_null_alarm": 0.0082,
+   "n_null": 852,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p00",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 760,
+   "avoid": 0.0737,
+   "avoid_ci95": [
+    0.0572,
+    0.0945
+   ],
+   "closed_loop_null_alarm": 0.0024,
+   "n_null": 818,
+   "capture_fa": 0.0,
+   "defect": null,
+   "defect_note": "방향 결함 무관 (중앙 조준, D317)",
+   "usable": true
+  },
+  {
+   "cell": "d6p4_off0p00",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 779,
+   "avoid": 0.0347,
+   "avoid_ci95": [
+    0.0239,
+    0.05
+   ],
+   "closed_loop_null_alarm": 0.4734,
+   "n_null": 790,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  },
+  {
+   "cell": "d7p4_off0p00",
+   "floor": false,
+   "detector": "circuit_gf",
+   "n_ball": 735,
+   "avoid": 0.3075,
+   "avoid_ci95": [
+    0.2752,
+    0.3418
+   ],
+   "closed_loop_null_alarm": 0.0052,
+   "n_null": 772,
+   "capture_fa": 0.043,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p00",
+   "floor": false,
+   "detector": "circuit_pattern",
+   "n_ball": 739,
+   "avoid": 0.2192,
+   "avoid_ci95": [
+    0.1909,
+    0.2505
+   ],
+   "closed_loop_null_alarm": 0.0305,
+   "n_null": 786,
+   "capture_fa": 0.0352,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p00",
+   "floor": false,
+   "detector": "circuit_shuffled",
+   "n_ball": 733,
+   "avoid": 0.2524,
+   "avoid_ci95": [
+    0.2223,
+    0.2851
+   ],
+   "closed_loop_null_alarm": 0.0061,
+   "n_null": 814,
+   "capture_fa": 0.0521,
+   "defect": null,
+   "defect_note": null,
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p00",
+   "floor": false,
+   "detector": "engineered",
+   "n_ball": 727,
+   "avoid": 0.4223,
+   "avoid_ci95": [
+    0.3869,
+    0.4585
+   ],
+   "closed_loop_null_alarm": 0.0013,
+   "n_null": 790,
+   "capture_fa": 0.0,
+   "defect": null,
+   "defect_note": "방향 결함 무관 (중앙 조준, D317)",
+   "usable": true
+  },
+  {
+   "cell": "d7p4_off0p00",
+   "floor": false,
+   "detector": "ttc_integrator",
+   "n_ball": 753,
+   "avoid": 0.1062,
+   "avoid_ci95": [
+    0.0862,
+    0.1303
+   ],
+   "closed_loop_null_alarm": 0.5259,
+   "n_null": 793,
+   "capture_fa": 0.0,
+   "defect": "방위 누적합 미초기화 결함(D315) + 온라인/오프라인 적분기 불일치(D315)",
+   "defect_note": "[불확실] 중앙 칸 포함 무효 - 판정에 쓰지 않는다 (D315·D317)",
+   "usable": false
+  }
+ ],
+ "h2_pattern_minus_shuffled": {
+  "cell_mean": -0.0327,
+  "cell_mean_ci95": [
+   -0.047,
+   -0.0183
+  ],
+  "pooled": -0.0312,
+  "pooled_ci95": [
+   -0.0452,
+   -0.017
+  ],
+  "n_a": 5346,
+  "n_b": 5361,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+ },
+ "gf_minus_shuffled": {
+  "cell_mean": 0.1491,
+  "cell_mean_ci95": [
+   0.1341,
+   0.1637
+  ],
+  "pooled": 0.1464,
+  "pooled_ci95": [
+   0.1317,
+   0.1608
+  ],
+  "n_a": 5342,
+  "n_b": 5361,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+ },
+ "capture_fa_gap_pattern_shuffled": 0.0169,
+ "note": "[확실] 짝이 깨져 독립 표본 구간이다 (D314). 회피 = 맞지 않음. 바닥 칸은 표에 싣고 판정에서 뺐다 (규칙 5)",
+ "_provenance": {
+  "source": "reports/f3_expC_table_main.json",
+  "script": "scripts/f3_expC_table.py",
+  "run_id": "f3_expC_table",
+  "generating_commit_inferred": "0fd534bc7c19",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "be8491ca1048806eb7dd53096caf9fd86a83639906dc9a6db58e2a6f5dc58c23",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

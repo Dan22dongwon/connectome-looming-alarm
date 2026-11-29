@@ -1,0 +1,456 @@
+{
+ "stage": "f4_pilot2_registration",
+ "registered": "D412",
+ "frozen_at": "새 데이터 수집 **전**",
+ "directive": "사용자 지시서 2026-11-19 'F4 후속 연구 지시'",
+ "base_commit": "b16a1fe",
+ "margin": {
+  "relative": 1.1,
+  "note": "[확실] 1.10은 사용자가 2026-11-19에 **지금** 고른 탐색 단계의 기준이다. 과거 실험에 소급하여 사전등록된 기준으로 취급하지 않는다. D408·D409의 판정과 D235~D247의 수용 기준은 바뀌지 않는다",
+  "absolute_gates": [
+   "S1",
+   "S2",
+   "S3",
+   "D1",
+   "D3",
+   "J1b",
+   "J2",
+   "F1",
+   "F2",
+   "T3a",
+   "T3b"
+  ],
+  "relative_gates": [
+   "S4",
+   "D2",
+   "T1",
+   "T2",
+   "J1"
+  ],
+  "physical_limits_not_relaxed": true
+ },
+ "t3_absolute": {
+  "share_max": 0.05,
+  "longest_run_ms_max": 500.0,
+  "why": "기준선 포화율 0 → 비가 무한대. 절대 기준으로 가른다"
+ },
+ "primary_endpoint": {
+  "quantity": "hand_target_excess_max_rad",
+  "threshold": 0.1,
+  "baseline_v5": 4.7855,
+  "f4_main": 10.8408,
+  "note": "값은 D411 실측이다"
+ },
+ "scope": {
+  "arms": [
+   {
+    "arm": "P0",
+    "terms": [],
+    "why": "phase 3 그대로 다시 - 파일럿 규모에서의 기준선",
+    "reward_changes": []
+   },
+   {
+    "arm": "P1",
+    "terms": [
+     "A1"
+    ],
+    "why": "확인된 원인만 고친다. 회피에 손해가 **없어야** 한다는 예측의 시험",
+    "reward_changes": [
+     {
+      "id": "A1",
+      "name": "joint_target_outside_limits",
+      "weight": -0.5,
+      "gate": null,
+      "replaces": null,
+      "measures": "목표각"
+     }
+    ]
+   },
+   {
+    "arm": "P2",
+    "terms": [
+     "A1",
+     "D"
+    ],
+    "why": "과주행을 막고 회피를 시간 가중으로. 회피 시간이 줄어드는가",
+    "reward_changes": [
+     {
+      "id": "A1",
+      "name": "joint_target_outside_limits",
+      "weight": -0.5,
+      "gate": null,
+      "replaces": null,
+      "measures": "목표각"
+     },
+     {
+      "id": "D",
+      "name": "dodge_reach_time_shaped",
+      "weight": 2.0,
+      "gate": "dodging",
+      "replaces": "dodge_reach",
+      "measures": "0.22 m 도달 시각"
+     }
+    ]
+   },
+   {
+    "arm": "P3",
+    "terms": [
+     "A1",
+     "A2",
+     "D"
+    ],
+    "why": "A2와 D의 맞섬 크기. 발목 포화를 누르면 회피가 얼마나 느려지는가",
+    "reward_changes": [
+     {
+      "id": "A1",
+      "name": "joint_target_outside_limits",
+      "weight": -0.5,
+      "gate": null,
+      "replaces": null,
+      "measures": "목표각"
+     },
+     {
+      "id": "A2",
+      "name": "balance_torque_margin",
+      "weight": -0.2,
+      "gate": null,
+      "replaces": null,
+      "measures": "상한 대비 토크 비율 (균형 관절만)"
+     },
+     {
+      "id": "D",
+      "name": "dodge_reach_time_shaped",
+      "weight": 2.0,
+      "gate": "dodging",
+      "replaces": "dodge_reach",
+      "measures": "0.22 m 도달 시각"
+     }
+    ]
+   },
+   {
+    "arm": "P4",
+    "terms": [
+     "A1",
+     "B",
+     "D"
+    ],
+    "why": "목표 급변을 누르면서 회피를 빠르게. 첫 2 cm가 늦어지는가",
+    "reward_changes": [
+     {
+      "id": "A1",
+      "name": "joint_target_outside_limits",
+      "weight": -0.5,
+      "gate": null,
+      "replaces": null,
+      "measures": "목표각"
+     },
+     {
+      "id": "B",
+      "name": "leg_target_rate_excess",
+      "weight": -0.3,
+      "gate": null,
+      "replaces": null,
+      "measures": "다리 관절 목표각의 스텝 간 변화 (허용량 초과분)"
+     },
+     {
+      "id": "D",
+      "name": "dodge_reach_time_shaped",
+      "weight": 2.0,
+      "gate": "dodging",
+      "replaces": "dodge_reach",
+      "measures": "0.22 m 도달 시각"
+     }
+    ]
+   },
+   {
+    "arm": "P5",
+    "terms": [
+     "A1",
+     "C",
+     "E"
+    ],
+    "why": "복귀와 반전만. 정지·회피를 건드리지 않고 두 약점을 고칠 수 있는가",
+    "reward_changes": [
+     {
+      "id": "A1",
+      "name": "joint_target_outside_limits",
+      "weight": -0.5,
+      "gate": null,
+      "replaces": null,
+      "measures": "목표각"
+     },
+     {
+      "id": "C",
+      "name": "recover_settle",
+      "weight": 1.0,
+      "gate": "recovering",
+      "replaces": null,
+      "measures": "명령 해제 뒤 정지 네 조건 도달 시각"
+     },
+     {
+      "id": "E",
+      "name": "reversal_reach_time_shaped",
+      "weight": 1.0,
+      "gate": "dodging",
+      "replaces": null,
+      "measures": "명령 **부호가 바뀐 뒤** 0.22 m 도달 시각"
+     }
+    ]
+   }
+  ],
+  "num_envs": 1024,
+  "iterations": 1000,
+  "seeds_per_arm": 1,
+  "train_seed": 20271101,
+  "start_checkpoint": "./runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+  "start_checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+  "obs_dim": 310,
+  "action_dim": 37,
+  "action_scale": 0.5,
+  "note": "[확실] 여섯 조건이 **같은** 출발 체크포인트·환경 설정·학습 예산을 쓴다. P0는 기존 수치를 복사하는 것이 아니라 같은 예산의 추가 학습 효과를 통제하는 조건이다 (§5)"
+ },
+ "evaluation": {
+  "validation_seed": 20261119,
+  "final_seed": 20271119,
+  "instrument_seed": 20271119,
+  "rule": "검증 시드로 후보를 고정한 뒤 최종 평가 시드는 **한 번만** 쓴다. 등록 계측기도 평가 시드로 돌려 학습 시드와의 겹침을 없앤다 (§6)",
+  "compare": [
+   "hand_target_excess_max_rad",
+   "joint_saturated_share",
+   "joint_longest_saturated_run_ms",
+   "foot_travel_mean",
+   "foot_travel_median",
+   "foot_travel_p95",
+   "runaway_share",
+   "both_feet_contact",
+   "standstill_reached_rate",
+   "clear_0p22_s",
+   "clear_0p37_s",
+   "first_move_2cm_s",
+   "reversal_clear_0p22_s",
+   "recovery_to_standstill_s",
+   "recovery_fail_rate",
+   "fall_rate"
+  ]
+ },
+ "gates": [
+  {
+   "id": "S1",
+   "phase": "stand",
+   "quantity": "knee_abs_max_rad",
+   "basis": "등록기준",
+   "why": "D247 ⑥을 **정지 구간에만** 적용한다. 원래 그 뜻이었다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "S2",
+   "phase": "stand",
+   "quantity": "root_z_min_m",
+   "basis": "등록기준",
+   "why": "D247 ⑥의 몸통 높이. 정지 구간에만 적용한다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "S3",
+   "phase": "stand",
+   "quantity": "both_feet_airborne_count",
+   "basis": "등록기준",
+   "why": "등록 기준 ③ 그대로. 정지 명령에서 두 발을 동시에 떼지 않는다. 값은 **등록된 계측기**(`f1_controller_eval`)의 30 s 창 표본 수를 읽는다 - `f4_stand_dodge`의 `airborne_longest_ms`는 다른 양이다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "S4",
+   "phase": "stand",
+   "quantity": "runaway_share",
+   "basis": "기준선대비",
+   "why": "서지 못하고 계속 걷는 환경의 비율. 평균이 꼬리에 잡히는 것을 대신한다. v5(4/256)보다 늘지 않아야 한다",
+   "margin": 1.1,
+   "absolute": false
+  },
+  {
+   "id": "D1",
+   "phase": "dodge",
+   "quantity": "knee_abs_max_rad",
+   "basis": "물리한계",
+   "why": "회피 중 무릎은 굽혀야 한다 - 정지 한계(0.6)를 걸면 아무 정책도 통과하지 못한다. 자산의 관절 위치 한계의 90 %를 쓴다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "D2",
+   "phase": "dodge",
+   "quantity": "root_z_min_m",
+   "basis": "기준선대비",
+   "why": "회피 중 몸통은 낮아진다. 절대값 0.70 대신 v5보다 5 % 이상 낮아지지 않는 것을 본다",
+   "margin": 1.1,
+   "absolute": false
+  },
+  {
+   "id": "D3",
+   "phase": "dodge",
+   "quantity": "tilt_max_deg",
+   "basis": "등록기준",
+   "why": "넘어짐 기준 그대로. 이 관문은 어떤 정책도 걸리지 않았다 - 참고용이다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "T1",
+   "phase": "any",
+   "quantity": "ankle_saturated_share",
+   "basis": "기준선대비",
+   "why": "발목(상한 20 N·m)은 **균형에 실제로 쓰이는** 포화다. v5 대비로 본다",
+   "margin": 1.1,
+   "absolute": false
+  },
+  {
+   "id": "T2",
+   "phase": "any",
+   "quantity": "balance_saturated_share",
+   "basis": "기준선대비",
+   "why": "발목·다리·허리를 합친 포화. 손가락은 **빼고** 센다",
+   "margin": 1.1,
+   "absolute": false
+  },
+  {
+   "id": "T3",
+   "phase": "any",
+   "quantity": "finger_saturated_share",
+   "basis": "기준선대비",
+   "why": "손가락 포화는 균형과 무관하지만 액추에이터를 상한에 붙여 둔다. v5는 0.0이므로 이 관문은 **가른다**. 별 묶음으로 따로 보고한다",
+   "margin": 1.0,
+   "absolute": false
+  },
+  {
+   "id": "J1",
+   "phase": "dodge",
+   "quantity": "balance_soft_limit_out_share",
+   "basis": "기준선대비",
+   "why": "**균형 관절**(발목·다리·허리)이 연한 위치 한계 밖에 있던 스텝 비율. 손 관절을 세면 어떤 정책에서도 1.0이 되어 가르지 못한다 - 손 관절 여섯은 기본 자세나 상시 구동으로 이미 밖이다 (D410 측정). 발목이 회피 중 8~14 % · 반전 중 24~26 %로 이 양의 거의 전부다",
+   "margin": 1.1,
+   "absolute": false
+  },
+  {
+   "id": "J1b",
+   "phase": "stand",
+   "quantity": "balance_soft_limit_out_share",
+   "basis": "물리한계",
+   "why": "정지 중에는 균형 관절이 연한 한계 안에 있어야 한다. 측정값은 모든 정책에서 0.0000~0.0001이므로 상한을 0.0005로 둔다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "H1",
+   "phase": "any",
+   "quantity": "hand_soft_limit_out_share",
+   "basis": "기준선대비",
+   "why": "손 관절은 **참고용**이다. 자산의 기본 자세가 이미 연한 한계 밖인 관절이 넷 있어 v5도 1.0이고, 그러므로 가르지 못한다. 가리지 않고 적되 선정에는 쓰지 않는다",
+   "margin": 1.0,
+   "absolute": false
+  },
+  {
+   "id": "J2",
+   "phase": "any",
+   "quantity": "hard_limit_out_share",
+   "basis": "물리한계",
+   "why": "단단한 관절 위치 한계는 어떤 상태에서도 넘지 않는다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "F1",
+   "phase": "any",
+   "quantity": "fall_rate",
+   "basis": "등록기준",
+   "why": "등록 기준 ④ 그대로",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "F2",
+   "phase": "recover",
+   "quantity": "recovery_fail_rate",
+   "basis": "등록기준",
+   "why": "회피 뒤 정지로 돌아오지 못한 비율. 기준 ④와 같은 상한을 쓴다",
+   "margin": null,
+   "absolute": true
+  },
+  {
+   "id": "T3a",
+   "phase": "any",
+   "quantity": "finger_saturated_share",
+   "basis": "절대",
+   "threshold": 0.05,
+   "absolute": true,
+   "why": "기준선이 0이라 비가 무한대가 되므로 **절대** 기준을 쓴다 (지시서 §4)"
+  },
+  {
+   "id": "T3b",
+   "phase": "any",
+   "quantity": "finger_longest_saturated_run_ms",
+   "basis": "절대",
+   "threshold": 500.0,
+   "absolute": true,
+   "why": "포화 **지속시간**의 절대 기준. 손 관절은 11,680 ms 연속이었다"
+  },
+  {
+   "id": "A1m",
+   "phase": "any",
+   "quantity": "hand_target_excess_max_rad",
+   "basis": "절대",
+   "threshold": 0.1,
+   "absolute": true,
+   "why": "A1이 겨누는 **주 지표**. 넘지 못해도 파일럿 실패를 뜻하지는 않고, §7의 여섯을 함께 본다"
+  }
+ ],
+ "judgement_rules": [
+  "목표 초과량 감소만으로 성공으로 판정하지 않는다",
+  "회피 시간 개선이 토크 포화나 관절 부담 증가로 얻어졌다면 안전성과 성능을 **갈라** 적는다",
+  "6조건 × 1시드로 일반적 성능 우월성을 확정하지 않는다",
+  "A1 저울 −0.5가 적절하다는 것은 검증되지 않았다 - 성공이 보장된 값처럼 다루지 않는다",
+  "마진에 따라 달라지는 판정은 **두 값 모두** 적는다"
+ ],
+ "stop_conditions": [
+  "A1의 한계 초과 벌점이 실제로 켜졌는가 (학습 로그의 항별 값이 0이 아닌가)",
+  "손 관절의 비정상 목표각이 줄었는가 (주 지표: 초과량 최대 rad)",
+  "정지 능력을 지켰는가 (발 이동 평균·중앙값·p95 + 폭주 비율)",
+  "회피 성능이 퇴화하지 않았는가 (0.22 m·0.37 m·첫 2 cm)",
+  "동적 관절·액추에이터 안전 기준을 만족했는가 (D1·J1·J1b·T1·T2·T3)",
+  "방향 전환과 복귀가 유지 또는 개선됐는가 (반전 시간·복귀 시간·실패율)"
+ ],
+ "out_of_scope": [
+  "4,096환경 × 5,000반복 본학습 - 승인되지 않았다",
+  "실물 Unitree G1으로의 정책 전송·실행 - 금지",
+  "D403 논문과 기존 체크포인트 변경 - 금지",
+  "GF 연속 신호를 관측에 넣는 학습 - 별도 승인 대상",
+  "검증되지 않은 실물 허용 토크로 Sim-to-Real 안전성을 주장하는 것 - 하지 않는다"
+ ],
+ "cost_estimate": {
+  "training_h": 0.5756,
+  "evaluation_h": 0.5,
+  "note": "D407 실측 1024환경 × 300반복 = 103.6 s에서 계산했다"
+ },
+ "reward_weights_frozen": {
+  "A1": -0.5,
+  "A2": -0.2,
+  "B": -0.3,
+  "C": 1.0,
+  "D": 2.0,
+  "E": 1.0
+ },
+ "reporting_rule": "학습 도중 보상 가중치를 바꾸지 않는다. 바꾸려면 이 실험을 끝내고 새 실험 ID로 제안한다. 발 이동은 평균·중앙값·p95를 따로 적고 폭주 비율을 함께 적는다. 차는 시드 간 흩어짐과 견주어 적는다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot2_registration.json",
+  "script": "scripts/f4_pilot2_*.py",
+  "run_id": "f4_pilot2_registration",
+  "generating_commit_inferred": "b16a1fe644e6",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "48f0d5b7470149bf4e3cc57d44667be8142e74fbf2f93c5ddcf6d780ebd761d8",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

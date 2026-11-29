@@ -1,0 +1,195 @@
+{
+ "stage": "f3_camera_manual",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 16,
+  "episode_length_s": 20.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1_minimal.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "camera": {
+   "prim_path": "{ENV_REGEX_NS}/HeadCam",
+   "mount": "매 정책 스텝 수동 포즈 (머리 링크 자세 ⊗ 고정 보정)",
+   "offset_pos_head_frame": [
+    0.08,
+    0.0,
+    0.05
+   ],
+   "resolution": [
+    160,
+    120
+   ]
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt"
+ },
+ "rows": [
+  {
+   "correction_deg": 8.2,
+   "intrinsics": {
+    "fx": 120.0,
+    "fy": 120.0,
+    "cx": 80.0,
+    "cy": 60.0
+   },
+   "intrinsics_match": true,
+   "optical_axis_elevation_deg": {
+    "mean": 0.4,
+    "std": 0.526,
+    "min": -0.45,
+    "max": 1.19
+   },
+   "horizon_row_px": {
+    "mean": 60.8,
+    "cy": 60.0,
+    "frame_height": 120
+   },
+   "ball_in_frame_along_flight": {
+    "+0deg": {
+     "t0": {
+      "u_mean": 81.1,
+      "v_mean": 57.6,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t25": {
+      "u_mean": 81.5,
+      "v_mean": 50.4,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t50": {
+      "u_mean": 82.0,
+      "v_mean": 41.8,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t75": {
+      "u_mean": 82.9,
+      "v_mean": 27.5,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t90": {
+      "u_mean": 85.3,
+      "v_mean": -7.1,
+      "inside": "0/16",
+      "inside_fraction": 0.0
+     }
+    },
+    "+25deg": {
+     "t0": {
+      "u_mean": 24.1,
+      "v_mean": 54.3,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t25": {
+      "u_mean": 24.1,
+      "v_mean": 46.4,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t50": {
+      "u_mean": 23.7,
+      "v_mean": 36.9,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t75": {
+      "u_mean": 21.7,
+      "v_mean": 20.6,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t90": {
+      "u_mean": 13.3,
+      "v_mean": -19.7,
+      "inside": "0/16",
+      "inside_fraction": 0.0
+     }
+    },
+    "-25deg": {
+     "t0": {
+      "u_mean": 138.6,
+      "v_mean": 60.2,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t25": {
+      "u_mean": 139.4,
+      "v_mean": 52.2,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t50": {
+      "u_mean": 140.9,
+      "v_mean": 42.7,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t75": {
+      "u_mean": 145.0,
+      "v_mean": 26.7,
+      "inside": "16/16",
+      "inside_fraction": 1.0
+     },
+     "t90": {
+      "u_mean": 159.2,
+      "v_mean": -12.9,
+      "inside": "0/16",
+      "inside_fraction": 0.0
+     }
+    }
+   },
+   "head_vs_root_yaw_deg": {
+    "mean": 5.32,
+    "max": 9.04
+   },
+   "tracking": {
+    "head_moved_m": 0.627,
+    "camera_moved_m": 0.6245,
+    "follows_head": true
+   },
+   "body_tilt_deg": {
+    "mean": 4.33
+   }
+  }
+ ],
+ "runtime_s": 18.91801688398118,
+ "note": "카메라를 링크에 붙이지 않고 매 정책 스텝 포즈를 써 넣는다 (D96)",
+ "_provenance": {
+  "source": "reports/f3_camera_manual.json",
+  "script": "scripts/f3_camera_manual.py",
+  "run_id": "f3_camera_manual",
+  "generating_commit_inferred": "b7a1681685e0",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4e5e2f0a2b0dec8a46715de60db54032fed8fb503d684e7e3747a138c97f32e2",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

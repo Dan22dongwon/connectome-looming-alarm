@@ -1,0 +1,24 @@
+name: CPU evidence checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.15'
+      - run: python -m pip install -r requirements-analysis.txt
+      - run: python scripts/doctor.py
+      - run: python scripts/verify.py
+      - run: python scripts/reproduce.py all --out output/ci-reproduction.json
+      - run: python scripts/verify_raw.py --out output/ci-raw.json
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/build_site.py
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.19.0'
+      - run: npm ci --ignore-scripts
+      - run: npm run test:web

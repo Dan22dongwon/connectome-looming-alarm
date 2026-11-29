@@ -1,0 +1,201 @@
+{
+ "stage": "f1_settle_length",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 256,
+  "episode_length_s": 6.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.00125,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "checkpoint": "./runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+  "checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+  "label": "v5",
+  "registered": "D254 (정지 정의·L 규칙) · D255 (수치 승인) · D256 (우발 계획)",
+  "thresholds": {
+   "window_s": 0.5,
+   "foot_travel_m": 0.015,
+   "base_speed_m_s": 0.03,
+   "head_ang_vel_rms_rad_s": 0.148,
+   "settle_limit_s": 2.0,
+   "contact_tol_n": 1.0
+  },
+  "watch_s": 6.0,
+  "sensors": {
+   "feet": [
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ],
+   "contact_tol_n": 1.0
+  },
+  "physics_step_s": 0.00125,
+  "sample_step_s": 0.02,
+  "sample_note": "[확실] 판정 표본은 **정책 주기**로 뽑는다 - D255의 머리 각속도 기준이 카메라 한 프레임(0.02 s)에서 유도된 값이다. 다만 **동시 공중은 물리 스텝마다 세어** 표본에 그 구간의 누적 수로 담는다 - 짧은 들림을 놓치지 않는다"
+ },
+ "note": "[확실] 공·감지기·학습 없음. 명령은 끝까지 0이다. 정지가 되지 않은 환경은 분모에 남기고 0으로 메우지 않는다 (규칙 5)",
+ "first_standing_s": {
+  "n_envs": 256,
+  "n_reached": 256,
+  "median_s": 0.98,
+  "p95_s": 1.76,
+  "max_s": 3.3200000000000003,
+  "min_s": 0.58,
+  "n_never": 0
+ },
+ "share_all_four": 0.8960173233695652,
+ "share_per_condition": {
+  "feet_airborne_zero": 0.9805819746376812,
+  "foot_travel": 0.9732082201086957,
+  "base_speed": 0.8976024682971014,
+  "head_rate": 0.9495301177536232
+ },
+ "window_quantities": {
+  "foot_travel_max_m": {
+   "median": 0.00042351086188743636,
+   "p90": 0.0007800099843579042,
+   "min": 0.00010491868550012987,
+   "max": 1.1687441903667657
+  },
+  "base_speed_mean_m_s": {
+   "median": 0.0028545140940696,
+   "p90": 0.030668333098292352,
+   "min": 1.7890365961648057e-05,
+   "max": 1.3839680576324462
+  },
+  "head_rate_rms": {
+   "median": 0.0023870818115684714,
+   "p90": 0.07473263668023034,
+   "min": 9.3371799614004e-05,
+   "max": 2.8928964252705067
+  },
+  "feet_airborne_max": {
+   "median": 0.0,
+   "p90": 0.0,
+   "min": 0.0,
+   "max": 16.0
+  }
+ },
+ "airborne_bursts_ms": {
+  "n": 311,
+  "median": 30.0,
+  "p90": 66.25,
+  "max": 108.75
+ },
+ "drop_conditions": {
+  "−feet_airborne_zero": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.58
+  },
+  "−foot_travel": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.58
+  },
+  "−base_speed": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.7000000000000001,
+   "p95_s": 1.1,
+   "max_s": 3.3000000000000003,
+   "min_s": 0.56
+  },
+  "−head_rate": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.54
+  },
+  "−feet_airborne_zero + foot_travel": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.58
+  },
+  "−feet_airborne_zero + base_speed": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.7000000000000001,
+   "p95_s": 1.1,
+   "max_s": 3.3000000000000003,
+   "min_s": 0.56
+  },
+  "−feet_airborne_zero + head_rate": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.52
+  },
+  "−foot_travel + base_speed": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.7000000000000001,
+   "p95_s": 1.1,
+   "max_s": 3.3000000000000003,
+   "min_s": 0.56
+  },
+  "−foot_travel + head_rate": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.98,
+   "p95_s": 1.76,
+   "max_s": 3.3200000000000003,
+   "min_s": 0.54
+  },
+  "−base_speed + head_rate": {
+   "n_envs": 256,
+   "n_reached": 256,
+   "median_s": 0.58,
+   "p95_s": 0.9400000000000001,
+   "max_s": 2.36,
+   "min_s": 0.54
+  }
+ },
+ "runtime_s": 19.2,
+ "_provenance": {
+  "source": "reports/f1_settle_length_v5.json",
+  "script": "scripts/f1_settle_length.py",
+  "run_id": "f1_settle_length",
+  "generating_commit_inferred": "c74dd457076c",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "2794390614c66f24e2108cb9f28ef51f0268744e2ac7f593f39973c59a3fbf3f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

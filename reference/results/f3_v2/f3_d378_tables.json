@@ -1,0 +1,348 @@
+{
+ "stage": "f3_d378_tables",
+ "registered": "D378 · D379",
+ "status": "탐색 (사후 등록이 아니라 사전 등록된 단방향 민감도 시험)",
+ "threshold_change": {
+  "stage": "f3_d378_threshold",
+  "registered": "D378 · D379",
+  "rule": "[확실] 보정 캡처에서 실현 FA <= 0.03이 되는 **가장 낮은 ⑥ 임계** + 확정 프레임 2. ④는 임계·설정 그대로 둔다 (④는 바닥 임계에서도 캡처 헛경보가 0.000이라 맞출 수 없다)",
+  "fa_target": 0.03,
+  "min_alarm_rate": 0.5,
+  "circuit_gf": {
+   "threshold_before": 0.210976,
+   "false_alarm_before": 0.043,
+   "alarm_rate_before": 0.9635,
+   "lead_fraction_ge_needed_before": 0.3257,
+   "threshold_after": 0.233244,
+   "false_alarm_after": 0.0221,
+   "alarm_rate_after": 0.8828,
+   "lead_fraction_ge_needed_after": 0.2257,
+   "min_frames": 2
+  },
+  "engineered": {
+   "threshold": 0.208895,
+   "false_alarm_rate": 0.0,
+   "changed": false
+  },
+  "gap_before": 0.043,
+  "gap_after": 0.0221,
+  "proceed": true,
+  "stop_reason": null
+ },
+ "cells": {
+  "d4p4_off0p15": {
+   "circuit_gf": {
+    "n_ball": 809,
+    "avoid": 0.1075,
+    "avoid_ci95": [
+     0.088,
+     0.1308
+    ]
+   },
+   "engineered": {
+    "n_ball": 814,
+    "avoid": 0.0442,
+    "avoid_ci95": [
+     0.0321,
+     0.0606
+    ]
+   },
+   "gf_minus_eng": 0.0633
+  },
+  "d5p4_off0p15": {
+   "circuit_gf": {
+    "n_ball": 772,
+    "avoid": 0.3264,
+    "avoid_ci95": [
+     0.2943,
+     0.3603
+    ]
+   },
+   "engineered": {
+    "n_ball": 775,
+    "avoid": 0.2452,
+    "avoid_ci95": [
+     0.2162,
+     0.2767
+    ]
+   },
+   "gf_minus_eng": 0.0812
+  },
+  "d6p4_off0p15": {
+   "circuit_gf": {
+    "n_ball": 740,
+    "avoid": 0.6027,
+    "avoid_ci95": [
+     0.567,
+     0.6373
+    ]
+   },
+   "engineered": {
+    "n_ball": 735,
+    "avoid": 0.7293,
+    "avoid_ci95": [
+     0.696,
+     0.7601
+    ]
+   },
+   "gf_minus_eng": -0.1266
+  },
+  "d7p4_off0p15": {
+   "circuit_gf": {
+    "n_ball": 719,
+    "avoid": 0.7024,
+    "avoid_ci95": [
+     0.6679,
+     0.7346
+    ]
+   },
+   "engineered": {
+    "n_ball": 716,
+    "avoid": 0.9092,
+    "avoid_ci95": [
+     0.8859,
+     0.9281
+    ]
+   },
+   "gf_minus_eng": -0.2068
+  },
+  "d4p4_off0p00": {
+   "circuit_gf": {
+    "n_ball": 277,
+    "avoid": 0.0,
+    "avoid_ci95": [
+     0.0,
+     0.0137
+    ]
+   },
+   "engineered": {
+    "n_ball": 277,
+    "avoid": 0.0,
+    "avoid_ci95": [
+     0.0,
+     0.0137
+    ]
+   },
+   "gf_minus_eng": 0.0
+  },
+  "d5p4_off0p00": {
+   "circuit_gf": {
+    "n_ball": 789,
+    "avoid": 0.0101,
+    "avoid_ci95": [
+     0.0051,
+     0.0199
+    ]
+   },
+   "engineered": {
+    "n_ball": 789,
+    "avoid": 0.0025,
+    "avoid_ci95": [
+     0.0007,
+     0.0092
+    ]
+   },
+   "gf_minus_eng": 0.0076
+  },
+  "d6p4_off0p00": {
+   "circuit_gf": {
+    "n_ball": 759,
+    "avoid": 0.0935,
+    "avoid_ci95": [
+     0.0748,
+     0.1164
+    ]
+   },
+   "engineered": {
+    "n_ball": 758,
+    "avoid": 0.0805,
+    "avoid_ci95": [
+     0.0632,
+     0.102
+    ]
+   },
+   "gf_minus_eng": 0.013
+  },
+  "d7p4_off0p00": {
+   "circuit_gf": {
+    "n_ball": 736,
+    "avoid": 0.1889,
+    "avoid_ci95": [
+     0.1622,
+     0.2187
+    ]
+   },
+   "engineered": {
+    "n_ball": 728,
+    "avoid": 0.4409,
+    "avoid_ci95": [
+     0.4053,
+     0.4772
+    ]
+   },
+   "gf_minus_eng": -0.252
+  }
+ },
+ "null_alarm": {
+  "d4p4_off0p15": {
+   "circuit_gf": {
+    "null_alarm": 0.008,
+    "n_null": 871
+   },
+   "engineered": {
+    "null_alarm": 0.0034,
+    "n_null": 875
+   }
+  },
+  "d5p4_off0p15": {
+   "circuit_gf": {
+    "null_alarm": 0.0,
+    "n_null": 830
+   },
+   "engineered": {
+    "null_alarm": 0.0012,
+    "n_null": 835
+   }
+  },
+  "d6p4_off0p15": {
+   "circuit_gf": {
+    "null_alarm": 0.0025,
+    "n_null": 802
+   },
+   "engineered": {
+    "null_alarm": 0.0025,
+    "n_null": 797
+   }
+  },
+  "d7p4_off0p15": {
+   "circuit_gf": {
+    "null_alarm": 0.0026,
+    "n_null": 771
+   },
+   "engineered": {
+    "null_alarm": 0.0,
+    "n_null": 761
+   }
+  },
+  "d4p4_off0p00": {
+   "circuit_gf": {
+    "null_alarm": 0.0,
+    "n_null": 278
+   },
+   "engineered": {
+    "null_alarm": 0.0,
+    "n_null": 279
+   }
+  },
+  "d5p4_off0p00": {
+   "circuit_gf": {
+    "null_alarm": 0.0012,
+    "n_null": 842
+   },
+   "engineered": {
+    "null_alarm": 0.0036,
+    "n_null": 842
+   }
+  },
+  "d6p4_off0p00": {
+   "circuit_gf": {
+    "null_alarm": 0.0012,
+    "n_null": 816
+   },
+   "engineered": {
+    "null_alarm": 0.0012,
+    "n_null": 816
+   }
+  },
+  "d7p4_off0p00": {
+   "circuit_gf": {
+    "null_alarm": 0.0,
+    "n_null": 791
+   },
+   "engineered": {
+    "null_alarm": 0.0,
+    "n_null": 780
+   }
+  }
+ },
+ "judged_cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "pair_gf_minus_eng": {
+  "cell_mean": -0.06,
+  "cell_mean_ci95": [
+   -0.0739,
+   -0.0461
+  ],
+  "pooled": -0.0549,
+  "pooled_ci95": [
+   -0.0686,
+   -0.0411
+  ],
+  "n_a": 5324,
+  "n_b": 5315,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+ },
+ "by_cell": {
+  "d4p4_off0p15": 0.0633,
+  "d5p4_off0p15": 0.0812,
+  "d6p4_off0p15": -0.1266,
+  "d7p4_off0p15": -0.2068,
+  "d5p4_off0p00": 0.0076,
+  "d6p4_off0p00": 0.013,
+  "d7p4_off0p00": -0.252
+ },
+ "distance_flip": {
+  "near_all_positive": true,
+  "far_all_negative": true,
+  "survived": true,
+  "reading": "[탐색] ⑥에 가장 불리한 맞춤에서도 가까운 칸은 ⑥이, 7.4 m는 ④가 앞선다 - 거리 의존이 남았다"
+ },
+ "registered_reference": {
+  "d4p4_off0p15": {
+   "diff": 0.1036
+  },
+  "d5p4_off0p15": {
+   "diff": 0.1799
+  },
+  "d6p4_off0p15": {
+   "diff": 0.0177
+  },
+  "d7p4_off0p15": {
+   "diff": -0.0758
+  },
+  "d4p4_off0p00": {
+   "diff": 0.0
+  },
+  "d5p4_off0p00": {
+   "diff": 0.0165
+  },
+  "d6p4_off0p00": {
+   "diff": 0.0719
+  },
+  "d7p4_off0p00": {
+   "diff": -0.1264
+  }
+ },
+ "missing": [],
+ "note": "[확실] ⑥의 임계만 FA <= 0.03으로 바꿨고 ④는 그대로다(D378). 기존 D331 판정은 **바꾸지 않는다** - 이 표는 나란히 둔다. 구간은 등록대로 독립 표본 부트스트랩이다(D314). 없는 칸은 빼고 적는다(규칙 5)",
+ "_provenance": {
+  "source": "reports/f3_d378_tables.json",
+  "script": "scripts/d378_table.py",
+  "run_id": "f3_d378_tables",
+  "generating_commit_inferred": "c07fd2c6b479",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "07df169581def29add17da503d54599a6e482097b508040930fee0e18dee648e",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

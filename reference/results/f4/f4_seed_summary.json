@@ -1,0 +1,968 @@
+{
+ "stage": "f4_seed_summary",
+ "registered": "D408 (본학습 조건·선택·보고 규칙)",
+ "final_seed": 20271231,
+ "baseline_label": "v5_final20271231",
+ "baseline_present": true,
+ "seeds": [
+  20271101,
+  20240312,
+  20250615
+ ],
+ "chosen": {
+  "20271101": null,
+  "20240312": null,
+  "20250615": null
+ },
+ "n_seeds_reported": 0,
+ "rows": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.07,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_contact_keep_rate",
+   "unit": "비율",
+   "lower_is_better": false,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.0,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "mean": {
+     "baseline_v5": 0.03460951312263205,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    },
+    "median": {
+     "baseline_v5": 0.024415881372988224,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    },
+    "p95": {
+     "baseline_v5": 0.0338627602905035,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "base_speed_m_s",
+   "unit": "m/s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.00037393019596735635,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "head_rate_rms_rad_s",
+   "unit": "rad/s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0012922022134857804,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "초기 이동",
+   "metric": "first_command_to_2cm_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0925,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.38875,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.51,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.118125,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "airborne_longest_ms",
+   "unit": "ms",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 126.875,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.77,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "false_alarm_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 2.2696768045425415,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "coast_after_release_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.5743149518966675,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "command_step_gap_legs_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.7467871606349945,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "torque_abs_max_nm",
+   "unit": "N·m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 236.9494857788086,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "knee_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.3398171067237854,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "ankle_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.4684913903474808,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "root_z_min_m",
+   "unit": "m",
+   "lower_is_better": false,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.6712757050991058,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "tilt_max_deg",
+   "unit": "°",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 12.843763828277588,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "soft_limit_violation_share",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.0,
+     "per_seed": {
+      "20271101": null,
+      "20240312": null,
+      "20250615": null
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 0,
+      "n_missing": 3,
+      "mean": null,
+      "variance": null,
+      "sd": null,
+      "min": null,
+      "max": null,
+      "values": [
+       null,
+       null,
+       null
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "견줄 수 없다 (한쪽 값이 없다)"
+    }
+   }
+  }
+ ],
+ "failure_rates": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": null,
+    "20240312": null,
+    "20250615": null
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 0,
+    "n_missing": 3,
+    "mean": null,
+    "variance": null,
+    "sd": null,
+    "min": null,
+    "max": null,
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": null,
+    "20240312": null,
+    "20250615": null
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 0,
+    "n_missing": 3,
+    "mean": null,
+    "variance": null,
+    "sd": null,
+    "min": null,
+    "max": null,
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": null,
+    "20240312": null,
+    "20250615": null
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 0,
+    "n_missing": 3,
+    "mean": null,
+    "variance": null,
+    "sd": null,
+    "min": null,
+    "max": null,
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": null,
+    "20240312": null,
+    "20250615": null
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 0,
+    "n_missing": 3,
+    "mean": null,
+    "variance": null,
+    "sd": null,
+    "min": null,
+    "max": null,
+    "values": [
+     null,
+     null,
+     null
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  }
+ ],
+ "safety": {
+  "per_seed_posture_problems": {
+   "20271101": null,
+   "20240312": null,
+   "20250615": null
+  },
+  "baseline_posture_problems": [
+   "무릎 1.5676 rad > 한계 0.6",
+   "몸통 높이 0.6333 m < 한계 0.7"
+  ],
+  "rule": "[확실] 기존 v5보다 위험한 동작이 늘면 **정지 성능이 좋아져도 최종 성공으로 적지 않는다** (지시서 §6)"
+ },
+ "registered_verdict": null,
+ "training_cost": {
+  "per_seed": {
+   "20271101": {
+    "runtime_s": 2602.5,
+    "runtime_h": 0.7229,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "3633a77729ac2a7edf71546da7b2111cc7db51bc2ed3651ed403009cff3483fd"
+   },
+   "20240312": {
+    "runtime_s": 2603.4,
+    "runtime_h": 0.7232,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "77282dc41a126e4aab0e85b7b8f719b5def9879af6deab46d57eeadf1c7d7cf7"
+   },
+   "20250615": {
+    "runtime_s": 2598.5,
+    "runtime_h": 0.7218,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "89a957575254e3980ba4790051f829f79b3d2a5ef37a63f7bfa9316ea1c6d12c"
+   }
+  },
+  "total_s": 7804.4,
+  "total_h": 2.1679,
+  "estimate": {
+   "lower_bound_s": 2549.5,
+   "upper_bound_s": 2549.5,
+   "lower_bound_h": 0.708,
+   "upper_bound_h": 0.708,
+   "reference": {
+    "seconds": 2549.5,
+    "num_envs": 4096,
+    "iterations": 5000,
+    "source": "runs/f1_v5_seed20250615/train.json"
+   },
+   "note": "[추정] 하한은 환경 수에 선형 비례, 상한은 반복당 시간이 그대로일 때. 환경을 줄이면 GPU 점유가 낮아 실제는 둘 사이다"
+  }
+ },
+ "reporting_rule": "[확실] 발 이동은 **평균·중앙값·p95를 따로** 적는다. 회피시간 0.00182 s 차이를 유의한 개선으로 단정하지 않는다. 가장 좋은 시드 하나로 전체 성공을 주장하지 않는다 (지시서 §4·§5)",
+ "note": "[확실] 기준선은 **같은 평가 시드에서 다시 잰 v5**다. 발 이동은 평균·중앙값·p95를 따로 적었다. 작은 차는 시드 사이 흩어짐과 견주어 '구분되지 않는다'까지만 적는다",
+ "_provenance": {
+  "source": "reports/f4/f4_seed_summary.json",
+  "script": "scripts/f4_seed_summary.py",
+  "run_id": "f4_seed_summary",
+  "generating_commit_inferred": "47d1d327c73e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "25f283cc2bfbf3e1a0a28a5d685bdedb28177e81b8fcad9673d22496e56d1c02",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

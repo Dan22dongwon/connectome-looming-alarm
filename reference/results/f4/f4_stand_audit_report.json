@@ -1,0 +1,795 @@
+{
+ "stage": "f4_stand_audit_report",
+ "registered": "D424 (초기 STAND 미끄러짐 원인 분석)",
+ "source": {
+  "audit": "reports/f4_stand_audit_R0clip_val20261119.json",
+  "baseline": "reports/f4_stand_dodge_R0clip_val20261119.json"
+ },
+ "setup": {
+  "label": "stand_audit_R0clip_val20261119",
+  "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+  "seed": 20261119,
+  "num_envs": 512,
+  "obs_dim": 310,
+  "action_dim": 37,
+  "hand_clip": "on",
+  "hand_clip_cfg": {
+   "left_five_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_four_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_one_joint": [
+    -0.9999998807907104,
+    1.1999999284744263
+   ],
+   "left_six_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_three_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_two_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "left_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ],
+   "right_five_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_four_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_one_joint": [
+    -1.1999999284744263,
+    0.9999998807907104
+   ],
+   "right_six_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_three_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_two_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "right_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ]
+  }
+ },
+ "contact_sensor": {
+  "sensor": "ContactSensorCfg(robot bodies vs ground)",
+  "field": "force_matrix_w",
+  "touch_rule": "‖force‖ 최대값 > 1.0 N",
+  "normal_rule": "force_matrix_w 의 z 성분 합",
+  "threshold_n": 1.0,
+  "sample_interval_s": 0.00125,
+  "history_length": 1
+ },
+ "contact_point_model": "[추정] 접촉점을 발 링크 원점 **바로 아래**(r = (0,0,−h))로 잡고 v_c = v_원점 + ω × r 로 구름을 뺐다. 발바닥이 평평히 닿아 있을 때 맞고, 발끝·발꿈치로만 서면 지레팔의 수평 성분이 빠진다 - 그래서 발 원점 높이와 법선력을 같이 적는다",
+ "window_s": 30.0,
+ "n_envs": 512,
+ "invariance": {
+  "registered_rule": "[확실] 계측은 텐서를 **읽기만** 하고 시뮬레이션·정책·난수에 손대지 않으므로 위 여섯 값은 **비트까지 같아야 한다**. 다르면 계측이 상태를 건드린 것이므로 결과를 쓰지 않고 배선을 고친다",
+  "registered_premise_wrong": "[확실] 등록한 '비트까지 같아야 한다'는 **전제가 틀렸다** - 이 시뮬레이터는 같은 설정을 두 번 돌려도 비트까지 같지 않다(GPU 접촉 솔버의 누적 순서). 결과를 버리지 않고 **대조 실행으로** 가린다",
+  "vs_baseline": [
+   {
+    "key": "foot_travel_m",
+    "identical": false,
+    "max_abs_diff": 0.01838281750679016,
+    "median_abs_diff": 4.152301698923111e-06,
+    "n_differing": 494,
+    "n": 512
+   },
+   {
+    "key": "both_contact_share",
+    "identical": false,
+    "max_abs_diff": 0.004124999046325684,
+    "median_abs_diff": 0.0,
+    "n_differing": 1,
+    "n": 512
+   },
+   {
+    "key": "base_speed_mean",
+    "identical": false,
+    "max_abs_diff": 0.0011331578890482583,
+    "median_abs_diff": 8.566677570344069e-08,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "head_rate_rms",
+    "identical": false,
+    "max_abs_diff": 0.00755345533629979,
+    "median_abs_diff": 2.2256257076994253e-07,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "airborne_both_count",
+    "identical": false,
+    "new": 176,
+    "old": 161
+   },
+   {
+    "key": "measured_steps",
+    "identical": true,
+    "new": 24000,
+    "old": 24000
+   }
+  ],
+  "instrument_effect": [
+   {
+    "key": "foot_travel_m",
+    "identical": false,
+    "max_abs_diff": 0.20771878957748413,
+    "median_abs_diff": 4.2477622628211975e-06,
+    "n_differing": 502,
+    "n": 512
+   },
+   {
+    "key": "both_contact_share",
+    "identical": false,
+    "max_abs_diff": 0.006333291530609131,
+    "median_abs_diff": 0.0,
+    "n_differing": 1,
+    "n": 512
+   },
+   {
+    "key": "base_speed_mean",
+    "identical": false,
+    "max_abs_diff": 0.009153872172037761,
+    "median_abs_diff": 1.0211765766143896e-07,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "head_rate_rms",
+    "identical": false,
+    "max_abs_diff": 0.062204041912747546,
+    "median_abs_diff": 2.2898386726883627e-07,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "airborne_both_count",
+    "identical": false,
+    "new": 176,
+    "old": 279
+   },
+   {
+    "key": "measured_steps",
+    "identical": true,
+    "new": 24000,
+    "old": 24000
+   }
+  ],
+  "run_to_run_floor": [
+   {
+    "key": "foot_travel_m",
+    "identical": false,
+    "max_abs_diff": 0.2261016070842743,
+    "median_abs_diff": 3.9120204746723175e-06,
+    "n_differing": 505,
+    "n": 512
+   },
+   {
+    "key": "both_contact_share",
+    "identical": false,
+    "max_abs_diff": 0.010458290576934814,
+    "median_abs_diff": 0.0,
+    "n_differing": 1,
+    "n": 512
+   },
+   {
+    "key": "base_speed_mean",
+    "identical": false,
+    "max_abs_diff": 0.010079366048177083,
+    "median_abs_diff": 1.0703007380168886e-07,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "head_rate_rms",
+    "identical": false,
+    "max_abs_diff": 0.0668834811250598,
+    "median_abs_diff": 2.460959870195453e-07,
+    "n_differing": 512,
+    "n": 512
+   },
+   {
+    "key": "airborne_both_count",
+    "identical": false,
+    "new": 279,
+    "old": 161
+   },
+   {
+    "key": "measured_steps",
+    "identical": true,
+    "new": 24000,
+    "old": 24000
+   }
+  ],
+  "per_key_verdict": [
+   {
+    "key": "foot_travel_m",
+    "instrument_median": 4.2477622628211975e-06,
+    "floor_median": 3.9120204746723175e-06,
+    "ratio": 1.0858,
+    "within_floor": true
+   },
+   {
+    "key": "both_contact_share",
+    "instrument_median": 0.0,
+    "floor_median": 0.0,
+    "ratio": null,
+    "within_floor": true
+   },
+   {
+    "key": "base_speed_mean",
+    "instrument_median": 1.0211765766143896e-07,
+    "floor_median": 1.0703007380168886e-07,
+    "ratio": 0.9541,
+    "within_floor": true
+   },
+   {
+    "key": "head_rate_rms",
+    "instrument_median": 2.2898386726883627e-07,
+    "floor_median": 2.460959870195453e-07,
+    "ratio": 0.9305,
+    "within_floor": true
+   },
+   {
+    "key": "airborne_both_count",
+    "within_floor": null,
+    "why": "비교할 분포가 없다"
+   },
+   {
+    "key": "measured_steps",
+    "within_floor": null,
+    "why": "비교할 분포가 없다"
+   }
+  ],
+  "attributable_to_instrumentation": false,
+  "verdict": "계측 탓이 **아니다** - 계측 ON/OFF의 차가 계측이 같은 두 실행의 차와 같은 자리다"
+ },
+ "separated_report": {
+  "n_envs": 512,
+  "both_contact_kept_envs": 511,
+  "both_contact_share": {
+   "median": 1.0,
+   "p95": 1.0,
+   "max": 1.0,
+   "n_missing": 0,
+   "n": 512
+  },
+  "lift_free_envs": 511,
+  "lift_free_share": 0.998047,
+  "total_lifts": 48,
+  "contact_point_slip_m": {
+   "median": 0.01656289,
+   "p95": 0.0213203,
+   "max": 0.04700374,
+   "n_missing": 0,
+   "n": 512
+  },
+  "foot_origin_max_displacement_m": {
+   "median": 0.01925971,
+   "p95": 0.02992279,
+   "max": 0.50972587,
+   "n_missing": 0,
+   "n": 512
+  },
+  "base_speed_m_s": {
+   "median": 0.00027315,
+   "p95": 0.0008616,
+   "max": 0.01255395,
+   "n_missing": 0,
+   "n": 512
+  },
+  "base_ang_vel_rms_rad_s": {
+   "median": 0.00065878,
+   "p95": 0.00186749,
+   "max": 0.10469572,
+   "n_missing": 0,
+   "n": 512
+  },
+  "note": "[확실] `contact_point_slip_m`과 `foot_origin_max_displacement_m`은 **다른 양**이다 - 전자는 접촉 중 바닥 위를 실제로 미끄러진 경로, 후자는 링크 원점이 창 시작점에서 벗어난 최대 거리(발이 구르기만 해도 커진다)"
+ },
+ "m1": {
+  "lift_free_envs": 511,
+  "lifted_envs": [
+   11
+  ],
+  "lifts_per_env": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 48.0,
+   "min": 0.0,
+   "n_missing": 0,
+   "n": 512
+  },
+  "per_foot_contact_share_min": {
+   "median": 1.0,
+   "p95": 1.0,
+   "max": 1.0,
+   "min": 0.96975,
+   "n_missing": 0,
+   "n": 512
+  },
+  "lift_longest_ms": {
+   "median": 0.0,
+   "p95": 0.0,
+   "max": 413.75,
+   "min": 0.0,
+   "n_missing": 0,
+   "n": 512
+  },
+  "lift_detail": [
+   {
+    "env": 11,
+    "lift_count": [
+     16,
+     32
+    ],
+    "lift_steps": [
+     232,
+     726
+    ],
+    "lift_longest_ms": [
+     93.75,
+     413.75
+    ],
+    "contact_share": [
+     0.990333,
+     0.96975
+    ]
+   }
+  ]
+ },
+ "m2": {
+  "contact_slip_path_m": {
+   "median": 0.016558958,
+   "p95": 0.021320304,
+   "max": 0.047003739,
+   "min": 0.003255581,
+   "n_missing": 0,
+   "n": 512
+  },
+  "foot_origin_path_m": {
+   "median": 0.016555536,
+   "p95": 0.021320513,
+   "max": 0.068016678,
+   "min": 0.003257208,
+   "n_missing": 0,
+   "n": 512
+  },
+  "rolling_path_m": {
+   "median": 7.7857e-05,
+   "p95": 0.000218495,
+   "max": 0.059799805,
+   "min": 7.64e-05,
+   "n_missing": 0,
+   "n": 512
+  },
+  "foot_origin_max_disp_m": {
+   "median": 0.019213948,
+   "p95": 0.029922787,
+   "max": 0.509725869,
+   "min": 0.003191877,
+   "n_missing": 0,
+   "n": 512
+  },
+  "slip_share": {
+   "median": 1.000198,
+   "p95": 1.000324,
+   "max": 1.000858,
+   "min": 0.691062,
+   "n_missing": 0,
+   "n": 512
+  },
+  "direction_coherence": {
+   "median": 0.9999515,
+   "p95": 0.999998,
+   "max": 1.0,
+   "min": 0.63227,
+   "n_missing": 0,
+   "n": 512
+  },
+  "slip_speed_max_m_s": {
+   "median": 0.000610584,
+   "p95": 0.0013718,
+   "max": 2.22584486,
+   "min": 0.000191969,
+   "n_missing": 0,
+   "n": 512
+  },
+  "normal_force_mean_n": {
+   "median": 315.668869792,
+   "p95": 330.6185625,
+   "max": 331.743979167,
+   "min": 303.836520833,
+   "n_missing": 0,
+   "n": 512
+  },
+  "normal_force_min_n": {
+   "median": 151.476051331,
+   "p95": 160.282669067,
+   "max": 163.6640625,
+   "min": 0.0,
+   "n_missing": 0,
+   "n": 512
+  },
+  "foot_height_mean_m": {
+   "median": 0.034409587,
+   "p95": 0.034417882,
+   "max": 0.035460899,
+   "min": 0.034409337,
+   "n_missing": 0,
+   "n": 512
+  },
+  "slip_rate_mm_s": {
+   "median": 0.551965274,
+   "p95": 0.710676797,
+   "max": 1.566791286,
+   "min": 0.108519375,
+   "n_missing": 0,
+   "n": 512
+  },
+  "origin_drift_rate_mm_s": {
+   "median": 0.640464947,
+   "p95": 0.997426237,
+   "max": 16.99086229,
+   "min": 0.106395905,
+   "n_missing": 0,
+   "n": 512
+  }
+ },
+ "m3": [
+  {
+   "group": "ankle",
+   "n_joints": 4,
+   "vel_rms_rad_s": {
+    "median": 0.001221523,
+    "p95": 0.0028184,
+    "max": 0.558173283,
+    "min": 0.000339179,
+    "n_missing": 0,
+    "n": 512
+   },
+   "oscillation_hz": {
+    "median": 71.6917,
+    "p95": 150.5333,
+    "max": 182.8333,
+    "min": 0.0,
+    "n_missing": 0,
+    "n": 512
+   },
+   "pos_range_rad": {
+    "median": 0.033039222,
+    "p95": 0.057526071,
+    "max": 0.460551545,
+    "min": 0.00582622,
+    "n_missing": 0,
+    "n": 512
+   }
+  },
+  {
+   "group": "knee",
+   "n_joints": 2,
+   "vel_rms_rad_s": {
+    "median": 0.000266484,
+    "p95": 0.000797307,
+    "max": 0.817296688,
+    "min": 0.000164185,
+    "n_missing": 0,
+    "n": 512
+   },
+   "oscillation_hz": {
+    "median": 132.55,
+    "p95": 166.2833,
+    "max": 183.8833,
+    "min": 21.1333,
+    "n_missing": 0,
+    "n": 512
+   },
+   "pos_range_rad": {
+    "median": 0.003550693,
+    "p95": 0.01024732,
+    "max": 0.756569713,
+    "min": 0.00039497,
+    "n_missing": 0,
+    "n": 512
+   }
+  },
+  {
+   "group": "hip",
+   "n_joints": 6,
+   "vel_rms_rad_s": {
+    "median": 0.001273577,
+    "p95": 0.003091534,
+    "max": 0.291045388,
+    "min": 0.00033834,
+    "n_missing": 0,
+    "n": 512
+   },
+   "oscillation_hz": {
+    "median": 96.35835,
+    "p95": 144.1833,
+    "max": 180.1,
+    "min": 1.5833,
+    "n_missing": 0,
+    "n": 512
+   },
+   "pos_range_rad": {
+    "median": 0.031938105,
+    "p95": 0.053754061,
+    "max": 0.424565896,
+    "min": 0.009274229,
+    "n_missing": 0,
+    "n": 512
+   }
+  }
+ ],
+ "m4": {
+  "path_m": {
+   "median": 0.008172237,
+   "p95": 0.025822435,
+   "max": 0.37352547,
+   "min": 0.001596768,
+   "n_missing": 0,
+   "n": 512
+  },
+  "net_disp_m": {
+   "median": 0.002056837,
+   "p95": 0.013855095,
+   "max": 0.259829879,
+   "min": 0.0,
+   "n_missing": 0,
+   "n": 512
+  },
+  "ang_vel_rms_rad_s": {
+   "median": 0.000658076,
+   "p95": 0.001867491,
+   "max": 0.104695717,
+   "min": 0.000122389,
+   "n_missing": 0,
+   "n": 512
+  },
+  "ang_vel_max_rad_s": {
+   "median": 0.001897799,
+   "p95": 0.007832201,
+   "max": 1.292821884,
+   "min": 0.000254326,
+   "n_missing": 0,
+   "n": 512
+  },
+  "tilt_mean_deg": {
+   "median": 3.135267578,
+   "p95": 3.802716797,
+   "max": 4.38280957,
+   "min": 1.999786296,
+   "n_missing": 0,
+   "n": 512
+  },
+  "coherence": {
+   "median": 0.72626,
+   "p95": 0.993503,
+   "max": 0.999261,
+   "min": 0.073253,
+   "n_missing": 0,
+   "n": 512
+  }
+ },
+ "correlations": [
+  {
+   "quantity": "foot_origin_path_m",
+   "spearman": 0.999999,
+   "n": 512
+  },
+  {
+   "quantity": "foot_origin_max_disp_m",
+   "spearman": 0.931826,
+   "n": 512
+  },
+  {
+   "quantity": "base_path_m",
+   "spearman": 0.906274,
+   "n": 512
+  },
+  {
+   "quantity": "ankle_vel_rms",
+   "spearman": 0.890191,
+   "n": 512
+  },
+  {
+   "quantity": "hip_vel_rms",
+   "spearman": 0.794821,
+   "n": 512
+  },
+  {
+   "quantity": "base_net_disp_m",
+   "spearman": 0.64118,
+   "n": 512
+  },
+  {
+   "quantity": "knee_vel_rms",
+   "spearman": 0.604307,
+   "n": 512
+  },
+  {
+   "quantity": "base_ang_rms",
+   "spearman": 0.213585,
+   "n": 512
+  },
+  {
+   "quantity": "rolling_path_m",
+   "spearman": 0.188597,
+   "n": 512
+  }
+ ],
+ "cause": {
+  "geometry": {
+   "n": 512,
+   "n_measured": 512,
+   "angle_median_deg": 179.848,
+   "angle_p5_deg": 179.143,
+   "angle_p95_deg": 179.989,
+   "parallel_share_median": 0.012987,
+   "left_net_m_median": 0.01635014,
+   "right_net_m_median": 0.01636329,
+   "verdict": "**보폭 변화** - 두 발이 서로 반대로 미끄러진다",
+   "note": "[모름] 벌어지는지 모이는지의 **부호**는 가릴 수 없다 - 발의 위치를 적지 않고 변위만 적었다. 다음 계측에서 발 xy를 창 시작점과 함께 적으면 한 줄로 갈린다"
+  },
+  "rolling_share_median": 0.004703,
+  "decay": {
+   "11": {
+    "segment_means_mm_s": [
+     19.83742,
+     0.30649,
+     0.2976,
+     0.28758,
+     0.2772,
+     0.26709
+    ],
+    "segment_s": 5.0,
+    "monotone_decay": true,
+    "first_mm_s": 19.83742,
+    "last_mm_s": 0.26709,
+    "decay_ratio": 0.013464,
+    "time_constant_s": 5.8,
+    "window_s": 30.0,
+    "verdict": "**과도응답이고 창 안에서 거의 끝난다** (시간상수 5.8 s)"
+   },
+   "0": {
+    "segment_means_mm_s": [
+     0.59402,
+     0.57322,
+     0.55408,
+     0.53545,
+     0.51739,
+     0.49969
+    ],
+    "segment_s": 5.0,
+    "monotone_decay": true,
+    "first_mm_s": 0.59402,
+    "last_mm_s": 0.49969,
+    "decay_ratio": 0.841206,
+    "time_constant_s": 144.58,
+    "window_s": 30.0,
+    "verdict": "**끝나지 않은 과도응답** - 단조 감쇠하고 시간상수 144.58 s가 창 30.0 s보다 길다 `[추정]`"
+   }
+  },
+  "lift_onset": {
+   "11": {
+    "n_policy_steps_broken": 48,
+    "n_policy_steps": 1500,
+    "first_broken_t_s": 0.0,
+    "last_broken_t_s": 1.02,
+    "state_at_window_start": {
+     "contact": [
+      true,
+      false
+     ],
+     "normal_force_n": [
+      311.198,
+      0.0
+     ],
+     "base_speed_mm_s": 109.648,
+     "tilt_deg": 5.3613,
+     "slip_mm_s": [
+      6.7555,
+      0.0
+     ]
+    },
+    "state_at_window_end": {
+     "contact": [
+      true,
+      true
+     ],
+     "base_speed_mm_s": 0.054,
+     "tilt_deg": 2.6357,
+     "slip_mm_s": [
+      0.2609,
+      0.2644
+     ]
+    }
+   },
+   "0": {
+    "n_policy_steps_broken": 0,
+    "n_policy_steps": 1500,
+    "first_broken_t_s": null,
+    "last_broken_t_s": null,
+    "state_at_window_start": {
+     "contact": [
+      true,
+      true
+     ],
+     "normal_force_n": [
+      164.001,
+      158.742
+     ],
+     "base_speed_mm_s": 3.59,
+     "tilt_deg": 3.7787,
+     "slip_mm_s": [
+      0.5819,
+      0.6102
+     ]
+    },
+    "state_at_window_end": {
+     "contact": [
+      true,
+      true
+     ],
+     "base_speed_mm_s": 0.172,
+     "tilt_deg": 3.2997,
+     "slip_mm_s": [
+      0.4703,
+      0.4915
+     ]
+    }
+   }
+  },
+  "why_the_feet_move": "[확실] 양발이 내내 닿아 있는데 발이 움직이는 까닭은 **구름이 아니라 실제 미끄러짐**이다 - 구름 경로가 원점 경로의 0.47 %뿐이다. 두 발은 사잇각 179.848°로 **서로 반대**로, 거의 같은 크기로 미끄러지므로 몸 전체의 표류가 아니라 **보폭이 변하는 것**이다. 두 발이 마찰로 묶인 닫힌 사슬에서 엉덩이·발목 롤 각이 천천히 바뀌면 발은 밀려날 수밖에 없다 `[추정]` - 미끄러짐과 발목 각속도 RMS의 순위 상관이 0.89, 엉덩이가 0.79다",
+  "transient_not_defect": "[확실] 미끄러짐 속도는 창 안에서 **단조 감쇠**한다. 곧 정상 상태의 결함이 아니라 **끝나지 않은 초기 과도응답**이다 - 기울기도 함께 펴진다. 3 s 안정화가 모자랐다는 뜻이다 `[추정]`"
+ },
+ "window_caveat": {
+  "window_a_s": 0.5,
+  "window_b_s": 30.0,
+  "threshold_m": 0.015,
+  "allowed_rate_a_mm_s": 30.0,
+  "allowed_rate_b_mm_s": 0.5,
+  "ratio": 60.0,
+  "note": "[확실] 같은 변위 문턱 0.015 m이라도 창이 0.5 s면 30.0 mm/s를, 30.0 s면 0.50 mm/s를 허용한다 - **60배** 차이다. 동일한 물리 기준으로 다루지 않는다"
+ },
+ "traces_available": [
+  "0",
+  "11"
+ ],
+ "_provenance": {
+  "source": "reports/f4/f4_stand_audit_report.json",
+  "script": "scripts/f4_stand_audit_report.py",
+  "run_id": "f4_stand_audit_report",
+  "generating_commit_inferred": "34587420431f",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4fceb6d0bb8084e229a9a250c17e12f7599787fd3d4fba495ad4f2b7f9ea1b33",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

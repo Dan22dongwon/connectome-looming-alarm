@@ -1,0 +1,53 @@
+{
+ "figure": "fig15_engineered_frames",
+ "caption": "같은 공을 ⑥ GF 단독과 ④ η 함수 감지기가 받은 장면 - 5.4 m(환경 1 · 계획 0)와 7.4 m(환경 0 · 계획 2). 컷 시각은 각 장면의 타임라인 기록에서 나온다",
+ "note": "선택 규칙은 D370(프레임 보기 전 등록) - 결과가 다른 짝의 (환경, 계획) 첫 번째, 없으면 첫 짝. 5.4 m: 결과가 다른 짝의 (환경, 계획) 첫 번째 / 7.4 m: 결과가 다른 짝이 없어 **첫 짝**(결과가 같다). 같은 공 짝 셈 5.4 m [⑥피함·④맞음 11 · ⑥맞음·④피함 4 · 둘 다 피함 7 · 둘 다 맞음 15], 7.4 m [2 · 4 · 30 · 1]. **예시이며 통계가 아니다** - ⑥ 대 ④는 전 칸 `[불확실]`이다. 프레임을 꺼낸 영상: media/08_second_study/02_near_5p4m/circuit_gf_hit_bearing_minus_1.mp4 md5 8639cd97c60d · media/08_second_study/02_near_5p4m/engineered_avoid_bearing_minus_1.mp4 md5 aaf4f19beb91 · media/08_second_study/03_far_7p4m/circuit_gf_avoid_bearing_minus_2.mp4 md5 34af235765bf · media/08_second_study/03_far_7p4m/engineered_avoid_bearing_minus_2.mp4 md5 1a6016d0af4c",
+ "inputs": [
+  {
+   "path": "results/f3_v2/f3_d370_engineered_pairs.json",
+   "run_id": "fig15_engineered_pairs",
+   "script": "scripts/d370_engineered_pairs.py",
+   "generating_commit_inferred": "9121526098dd",
+   "sha256": "da1ac5a497c16aeb4a6cd64a11bf7a90ee74cff85a51214559ebe88d807cf670",
+   "source_sha256_12": "48c97a4ddb18"
+  },
+  {
+   "path": "results/f3_v2_frames/circuit_gf_hit_bearing_minus_1_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "171c97c0f352def96f42a9b0141da268a41eecfc7749fdbe5a4a9719f6938773",
+   "source_sha256_12": "4ffb96663e9c"
+  },
+  {
+   "path": "results/f3_v2_frames/engineered_avoid_bearing_minus_1_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "7d39cb6b129253dea5b200f9524878c8421bbbc444cc4263897216d0d402ea06",
+   "source_sha256_12": "7898de4419c9"
+  },
+  {
+   "path": "results/f3_v2_frames/circuit_gf_avoid_bearing_minus_2_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "e10ae5e2e4b2fe244f23983cb8fc6f6d355b795acaeeb4314055b72d11974620",
+   "source_sha256_12": "220c722fb362"
+  },
+  {
+   "path": "results/f3_v2_frames/engineered_avoid_bearing_minus_2_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "9bc700f13b262568530a0a16548edaac84de8a7b090604aefd71d5080f1cb7e9",
+   "source_sha256_12": "427a179a9b64"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig15*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:12+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

@@ -1,0 +1,205 @@
+{
+ "stage": "f3_reward_scale",
+ "best_avoid": {
+  "10": {
+   "speed_m_s": 10.0,
+   "bearing_deg": 25.0,
+   "action": "A",
+   "lead_s": 0.6,
+   "n_hit": 30,
+   "n_envs": 64,
+   "n_without": 64,
+   "n_with": 64,
+   "hit_without": 64,
+   "hit_with": 30,
+   "avoid_without": 0.0,
+   "avoid_with": 0.53125,
+   "ci95_avoid_without": [
+    0.0,
+    0.057
+   ],
+   "ci95_avoid_with": [
+    0.411,
+    0.648
+   ],
+   "gain": 0.53125,
+   "overlap": false,
+   "passed": true
+  },
+  "15": {
+   "speed_m_s": 15.0,
+   "bearing_deg": -25.0,
+   "action": "C",
+   "lead_s": 0.4,
+   "n_hit": 60,
+   "n_envs": 64,
+   "n_without": 64,
+   "n_with": 64,
+   "hit_without": 64,
+   "hit_with": 60,
+   "avoid_without": 0.0,
+   "avoid_with": 0.0625,
+   "ci95_avoid_without": [
+    0.0,
+    0.057
+   ],
+   "ci95_avoid_with": [
+    0.025,
+    0.15
+   ],
+   "gain": 0.0625,
+   "overlap": true,
+   "passed": false
+  },
+  "5": {
+   "speed_m_s": 5.0,
+   "bearing_deg": 25.0,
+   "action": "A",
+   "lead_s": 0.4,
+   "n_hit": 2,
+   "n_envs": 64,
+   "n_without": 64,
+   "n_with": 64,
+   "hit_without": 64,
+   "hit_with": 2,
+   "avoid_without": 0.0,
+   "avoid_with": 0.96875,
+   "ci95_avoid_without": [
+    0.0,
+    0.057
+   ],
+   "ci95_avoid_with": [
+    0.893,
+    0.991
+   ],
+   "gain": 0.96875,
+   "overlap": false,
+   "passed": true
+  }
+ },
+ "movement_costs": [
+  {
+   "coeff": 0.0005,
+   "cost_5": 0.05,
+   "cost_10": 0.04,
+   "cost_15": 0.03175
+  },
+  {
+   "coeff": 0.001,
+   "cost_5": 0.1,
+   "cost_10": 0.08,
+   "cost_15": 0.0635
+  },
+  {
+   "coeff": 0.002,
+   "cost_5": 0.2,
+   "cost_10": 0.16,
+   "cost_15": 0.127
+  },
+  {
+   "coeff": 0.005,
+   "cost_5": 0.5,
+   "cost_10": 0.4,
+   "cost_15": 0.3175
+  },
+  {
+   "coeff": 0.02,
+   "cost_5": 2.0,
+   "cost_10": 1.6,
+   "cost_15": 1.27
+  }
+ ],
+ "break_even_coeff_10ms": 0.006640625,
+ "recommended_coeff": 0.002,
+ "expected_returns": [
+  {
+   "null_ratio": 0.2,
+   "false_alarm_rate": 0.0,
+   "with_ball": 0.37124999999999997,
+   "null": -0.0,
+   "total": 0.297,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.2,
+   "false_alarm_rate": 0.2,
+   "with_ball": 0.37124999999999997,
+   "null": -0.032,
+   "total": 0.29059999999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.2,
+   "false_alarm_rate": 0.5,
+   "with_ball": 0.37124999999999997,
+   "null": -0.08,
+   "total": 0.28099999999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.3,
+   "false_alarm_rate": 0.0,
+   "with_ball": 0.37124999999999997,
+   "null": -0.0,
+   "total": 0.25987499999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.3,
+   "false_alarm_rate": 0.2,
+   "with_ball": 0.37124999999999997,
+   "null": -0.032,
+   "total": 0.25027499999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.3,
+   "false_alarm_rate": 0.5,
+   "with_ball": 0.37124999999999997,
+   "null": -0.08,
+   "total": 0.23587499999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.5,
+   "false_alarm_rate": 0.0,
+   "with_ball": 0.37124999999999997,
+   "null": -0.0,
+   "total": 0.18562499999999998,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.5,
+   "false_alarm_rate": 0.2,
+   "with_ball": 0.37124999999999997,
+   "null": -0.032,
+   "total": 0.16962499999999997,
+   "movement_cost": 0.16
+  },
+  {
+   "null_ratio": 0.5,
+   "false_alarm_rate": 0.5,
+   "with_ball": 0.37124999999999997,
+   "null": -0.08,
+   "total": 0.14562499999999998,
+   "movement_cost": 0.16
+  }
+ ],
+ "move_seconds": {
+  "5": 2.0,
+  "10": 1.6,
+  "15": 1.27
+ },
+ "policy_hz": 50.0,
+ "_provenance": {
+  "source": "reports/f3_reward_scale.json",
+  "script": "scripts/f3_reward_scale.py",
+  "run_id": "f3_reward_scale",
+  "generating_commit_inferred": "6576d6e83f61",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4ac5e8b41cfb066b741c33c8970c1a4a37252912c2f0f4fe8074d7a2f3c61700",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

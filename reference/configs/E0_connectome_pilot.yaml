@@ -1,0 +1,104 @@
+# E0 연결체 파일럿 설정
+#
+# 1) 아래 "원문" 블록은 기술문서 11장(실행 순서와 설정 초안)의 YAML 그대로다.
+#    키 이름·순서·값을 바꾸지 않는다. TBD는 확인 전 실행을 막는 필수값이다.
+# 2) "extensions" 블록은 원문 11장에 없는 항목이며 구현에 필요한 최소 집합이다.
+#    전부 [추정]이고, 원문이 갱신되면 원문 쪽으로 옮긴다.
+#
+# TBD 게이트는 실험별로 필요한 섹션만 검사한다
+# (src/manifest.py: EXPERIMENT_REQUIRED_SECTIONS):
+#   E0        -> connectome, encoder, neural
+#   E1 이상   -> connectome, encoder, neural, control
+# 그 밖의 섹션에 남은 TBD는 실행을 막지 않고 deferred_tbd로 기록된다.
+
+# ===== 기술문서 11장 원문 =====
+experiment: E0_connectome_pilot
+status: design_only
+seed: 101
+connectome:
+  release: FAFB_783
+  annotation_tag: v3.2.0        # [확실] flyconnectome/flywire_annotations 릴리스 태그 (2026-09-29 수신)
+  graph_hash: baa5837548c9181965a6fa15c0b8af1288e67a21920108627f801ead7db03d6d   # [확실] 추출 산출물 해시
+  neuron_ids_file: data/derived/v0.2.0/neuron_ids.csv                               # [확실] 316개 (LC4 104 / LPLC2 210 / DNp01 2)
+encoder:
+  input: robot_rgb
+  ego_mode: NONE
+  future_access: false
+neural:
+  model: LIF_reference_then_adapt
+  dt_ms: 0.1
+  input_mapping_version: e0_feature_rate_v1   # [추정] 아래 extensions.input_mapping 참조. 문헌 적합 계수 아님
+control:
+  robot_model: TBD
+  controller_hash: TBD
+  action_mode: PREPARE_ONLY
+simulation:
+  physics_dt_ms: 1.0
+  camera_hz: 60
+  injected_latency_ms: 20
+split:
+  group_key: scenario_family
+  test_locked: true
+
+# ===== 원문에 없는 확장 [추정] =====
+extensions:
+  spec_reference: "implementation_spec.md ch.11 - 위 블록이 원문, 이 블록은 원문 밖"
+  note: "[추정] 구현에 필요한 키만 둔다. 생리 파라미터는 여기에 쓰지 않는다 (기술문서 4장: 원본 코드값 사용)."
+
+  # 실행 분할. 원문 split 섹션은 그룹 키와 잠금만 정의하므로 실제 분할 이름은 여기에 둔다.
+  splits: [dev, val, test]
+  default_split: dev
+
+  # 원문 1장 provenance: license
+  dataset_license: "CC-BY-4.0 (Zenodo 10676866 연결 데이터); 주석 저장소 라이선스 [모름]"
+
+  # ===== Step 5 인코더 (기술문서 3장) =====
+  # [추정] 전부 공학적 기본값이다. 단순 배경의 대비 물체를 분할·추적하는
+  # 첫 구현이며, 복잡한 배경 성능은 별도로 측정한다.
+  encoder_settings:
+    blur_px: 3                  # speckle(σ=0.03) 평활
+    contrast_threshold: 0.15    # two_tone 단차 0.1보다 크게 둔다
+    min_area_px: 4.0
+    rate_window_frames: 3       # 인과 차분 창 (현재 포함 과거 N프레임)
+    plane_fit_iterations: 3
+    plane_fit_trim: 2.0
+
+  # ===== Step 6 입력 규칙 (기술문서 4장 "입력 규칙") =====
+  # 원문 요구: 입력률은 음수가 될 수 없고 범위·포화·기저 발화·공간 매핑을 설정에 적는다.
+  # [모름] LC4·LPLC2의 문헌 반응식 계수는 확정하지 않았다. 아래는 계수가 아니라
+  # 단조·포화 변환이며 버전 문자열로 고정한다.
+  input_mapping:
+    version: e0_feature_rate_v1
+    baseline_hz: 2.0            # 기저 발화
+    max_rate_hz: 150.0          # 포화 상한 (업스트림 r_poi와 같은 자리)
+    use_confidence: true        # 인코더 신뢰도를 이득으로 곱한다
+    hemisphere_gate_floor: 0.25   # 공간 매핑: 반대쪽 반구도 꺼지지 않는다
+    hemisphere_gate_scale_rad: 0.17
+    # [모름] 반구 안의 수용야 위치는 현재 주석으로 확정 불가 -> 좌/우 수준까지만 매핑
+    cell_types:
+      LPLC2: {feature: expansion_rate_rad_s, half_saturation: 1.5, rectify: true}
+      LC4:   {feature: angular_speed_rad_s,  half_saturation: 1.0, rectify: true}
+    readout_cell_types: [DNp01]   # 외부 입력 없음 (출력)
+
+  # ===== Step 6 판독 (기술문서 4장 의사코드 readout) =====
+  readout:
+    window_ms: 20.0       # [추정] 미끄럼 창
+    on_spikes: 2          # [추정] 창 안 발화 수가 이 이상이면 경보 on
+    off_spikes: 1         # [추정] 이 아래로 내려가면 off (히스테리시스)
+    refractory_ms: 100.0  # [추정] 재발동 금지 구간
+
+  paths:
+    data_raw: data/raw
+    data_derived: data/derived
+    stimuli_root: stimuli
+    extraction_config: configs/graph_extraction.yaml
+
+  circuit:
+    # 기술문서 4장: 주 제거 실험에는 개입 방식 하나를 사전 고정한다.
+    intervention: OUTPUT_BLOCK
+    dt_compare_ms: 0.05        # 기술문서 6장: 신경 스텝 0.1 ms를 0.05 ms와 비교
+    unknown_sign_policy: zero  # 부호 미확정 간선은 0으로 두고 개수를 보고
+
+  reproduction:
+    upstream_repo: third_party/Drosophila_brain_model
+    reference_env: .venv-repro   # python 3.10 / brian2 2.5.1 / numpy 1.24

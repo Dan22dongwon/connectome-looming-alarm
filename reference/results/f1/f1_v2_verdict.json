@@ -1,0 +1,356 @@
+{
+ "stage": "f1_v2_verdict",
+ "criteria_source": "docs/decisions.md D235 (기준 ①~⑤) · D236 ② · D239 · D241",
+ "baseline": {
+  "clear_s": 0.43330078125,
+  "head_shake_rms": 1.0671337287280418,
+  "deployed_command": null,
+  "source": "reports/f1_controller_eval_v1.json"
+ },
+ "rows": [
+  {
+   "label": "v2_seed20271101",
+   "exploratory": false,
+   "measurements": {
+    "clear_time_s": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.5743212890625,
+     "n_cleared": 256,
+     "ci95": [
+      0.572333984375,
+      0.57626953125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_2.0_left",
+     "command": 2.0
+    },
+    "clear_time_same_command_1p0": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.692412109375,
+     "n_cleared": 256,
+     "ci95": [
+      0.6897998046875,
+      0.6950000000000001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_1.0_left",
+     "command": 1.0
+    },
+    "deployed_command": 2.0,
+    "pass_distance_m": 0.248,
+    "standing": {
+     "both_feet_airborne_count": 2749536,
+     "foot_travel_m": 1.1484339237213135,
+     "foot_travel_max_env_m": 1.3437652587890625,
+     "head_shake_rms": 0.8415623313770486,
+     "window_s": 30.0,
+     "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+     "head_shake_rms_v1": 1.0671337287280418
+    },
+    "dodge_falls": {
+     "burst_start": 0.0,
+     "burst_stop": 0.0039,
+     "reversal": 0.0156
+    },
+    "max_lateral_vy": 2.20398063659668,
+    "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+    "t05_terminations": {
+     "0.005": 0,
+     "0.00125": 0
+    }
+   },
+   "verdict": {
+    "criteria": {
+     "① T05": true,
+     "② 비우는 시간": false,
+     "③ 정지 모드": false,
+     "④ 회피 중 균형": false
+    },
+    "passed": false,
+    "baseline_clear_s": 0.43330078125,
+    "target_met": false,
+    "target_clear_s": 0.35,
+    "max_lateral_vy": 2.20398063659668,
+    "thresholds": {
+     "foot_travel_m": 0.05,
+     "dodge_fall_rate": 0.01
+    },
+    "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)"
+   },
+   "baseline_clear_s": 0.43330078125,
+   "baseline_source": "reports/f1_controller_eval_v1.json",
+   "deployed_command": 2.0
+  },
+  {
+   "label": "v2_seed20240312",
+   "exploratory": false,
+   "measurements": {
+    "clear_time_s": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.42782226562500003,
+     "n_cleared": 256,
+     "ci95": [
+      0.42337890625,
+      0.432265625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_2.0_left",
+     "command": 2.0
+    },
+    "clear_time_same_command_1p0": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.499033203125,
+     "n_cleared": 256,
+     "ci95": [
+      0.4960107421875,
+      0.5020117187500001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_1.0_left",
+     "command": 1.0
+    },
+    "deployed_command": 2.0,
+    "pass_distance_m": 0.248,
+    "standing": {
+     "both_feet_airborne_count": 1031832,
+     "foot_travel_m": 0.8425347805023193,
+     "foot_travel_max_env_m": 1.5774288177490234,
+     "head_shake_rms": 0.8562956693401459,
+     "window_s": 30.0,
+     "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+     "head_shake_rms_v1": 1.0671337287280418
+    },
+    "dodge_falls": {
+     "burst_start": 0.0,
+     "burst_stop": 0.0,
+     "reversal": 0.0
+    },
+    "max_lateral_vy": 2.4034825134277344,
+    "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+    "t05_terminations": {
+     "0.005": 0,
+     "0.00125": 0
+    }
+   },
+   "verdict": {
+    "criteria": {
+     "① T05": true,
+     "② 비우는 시간": true,
+     "③ 정지 모드": false,
+     "④ 회피 중 균형": true
+    },
+    "passed": false,
+    "baseline_clear_s": 0.43330078125,
+    "target_met": false,
+    "target_clear_s": 0.35,
+    "max_lateral_vy": 2.4034825134277344,
+    "thresholds": {
+     "foot_travel_m": 0.05,
+     "dodge_fall_rate": 0.01
+    },
+    "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)"
+   },
+   "baseline_clear_s": 0.43330078125,
+   "baseline_source": "reports/f1_controller_eval_v1.json",
+   "deployed_command": 2.0
+  },
+  {
+   "label": "v2_seed20250615",
+   "exploratory": false,
+   "measurements": {
+    "clear_time_s": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.467763671875,
+     "n_cleared": 256,
+     "ci95": [
+      0.46259765625,
+      0.4730615234375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_2.0_left",
+     "command": 2.0
+    },
+    "clear_time_same_command_1p0": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.55533203125,
+     "n_cleared": 256,
+     "ci95": [
+      0.55125,
+      0.559716796875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null,
+     "stage": "sweep_1.0_left",
+     "command": 1.0
+    },
+    "deployed_command": 2.0,
+    "pass_distance_m": 0.248,
+    "standing": {
+     "both_feet_airborne_count": 983093,
+     "foot_travel_m": 1.0709902048110962,
+     "foot_travel_max_env_m": 1.605004906654358,
+     "head_shake_rms": 0.8711822191140334,
+     "window_s": 30.0,
+     "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+     "head_shake_rms_v1": 1.0671337287280418
+    },
+    "dodge_falls": {
+     "burst_start": 0.0,
+     "burst_stop": 0.2031,
+     "reversal": 0.918
+    },
+    "max_lateral_vy": 2.321782760620117,
+    "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+    "t05_terminations": {
+     "0.005": 0,
+     "0.00125": 0
+    }
+   },
+   "verdict": {
+    "criteria": {
+     "① T05": true,
+     "② 비우는 시간": false,
+     "③ 정지 모드": false,
+     "④ 회피 중 균형": false
+    },
+    "passed": false,
+    "baseline_clear_s": 0.43330078125,
+    "target_met": false,
+    "target_clear_s": 0.35,
+    "max_lateral_vy": 2.321782760620117,
+    "thresholds": {
+     "foot_travel_m": 0.05,
+     "dodge_fall_rate": 0.01
+    },
+    "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)"
+   },
+   "baseline_clear_s": 0.43330078125,
+   "baseline_source": "reports/f1_controller_eval_v1.json",
+   "deployed_command": 2.0
+  },
+  {
+   "label": "v2_seed20271101_explore",
+   "exploratory": true,
+   "measurements": {
+    "clear_time_s": {
+     "mean": null,
+     "ci95": null,
+     "usable_for_verdict": false,
+     "reason": "명령 3.0의 정지 출발 줄(sweep_3.0_left)이 없다 - 재지 않았다"
+    },
+    "clear_time_same_command_1p0": {
+     "n_envs": 256,
+     "n_missing": 253,
+     "mean": 1.2083333333333333,
+     "n_cleared": 3,
+     "ci95": [
+      0.59125,
+      1.97625
+     ],
+     "usable_for_verdict": false,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": "253개 환경이 거리를 넘지 못했다 - 판정에 쓰지 않는다",
+     "stage": "sweep_1.0_left",
+     "command": 1.0
+    },
+    "deployed_command": 3.0,
+    "pass_distance_m": 0.248,
+    "standing": {
+     "both_feet_airborne_count": 263344,
+     "foot_travel_m": 1.8061763048171997,
+     "foot_travel_max_env_m": 5.870472431182861,
+     "head_shake_rms": 0.6151501310284964,
+     "window_s": 30.0,
+     "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+     "head_shake_rms_v1": 1.0671337287280418
+    },
+    "dodge_falls": {
+     "burst_start": 0.0039,
+     "burst_stop": 0.0039,
+     "reversal": 0.0234
+    },
+    "max_lateral_vy": 0.04216378450393676,
+    "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+    "t05_terminations": {
+     "0.005": 1,
+     "0.00125": 2
+    }
+   },
+   "verdict": {
+    "criteria": {
+     "① T05": false,
+     "② 비우는 시간": null,
+     "③ 정지 모드": false,
+     "④ 회피 중 균형": false
+    },
+    "passed": false,
+    "baseline_clear_s": 0.43330078125,
+    "target_met": null,
+    "target_clear_s": 0.35,
+    "max_lateral_vy": 0.04216378450393676,
+    "thresholds": {
+     "foot_travel_m": 0.05,
+     "dodge_fall_rate": 0.01
+    },
+    "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)"
+   },
+   "baseline_clear_s": 0.43330078125,
+   "baseline_source": "reports/f1_controller_eval_v1.json",
+   "deployed_command": 3.0
+  }
+ ],
+ "choice": {
+  "chosen_seed": null,
+  "reported_seeds": [
+   "v2_seed20271101",
+   "v2_seed20240312",
+   "v2_seed20250615",
+   "v2_seed20271101_explore"
+  ],
+  "fallback_to_v1": true,
+  "note": "합격한 시드가 없으면 기준을 낮추지 않고 v1을 쓴다 (D235)"
+ },
+ "note": "[확실] 하나도 통과하지 못하면 기준을 낮추지 않고 v1을 쓴다 (D235). 탐색 시드(±3.0)는 값은 적지만 선택 대상이 아니다 (D236 ①)",
+ "_provenance": {
+  "source": "reports/f1_v2_verdict.json",
+  "script": "scripts/f1_v2_check.py",
+  "run_id": "f1_v2_verdict",
+  "generating_commit_inferred": "cb5f5ed998c7",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "9ef41a19e37364265b325659d952f66ec41e32fcdd582c9f58cb31194eade090",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

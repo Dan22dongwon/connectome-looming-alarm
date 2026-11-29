@@ -1,0 +1,325 @@
+{
+ "stage": "f4_pilot3_summary",
+ "registered": "D416 (R0~R5 단계적 파일럿 - 자료 수집 **전에** 고정했다)",
+ "seed": 20261119,
+ "arms": [
+  "R0",
+  "R1"
+ ],
+ "baseline": "R0",
+ "table": [
+  {
+   "what": "손 자르기 뒤 목표 초과량",
+   "metric": "hand_post_clip_excess_max_rad",
+   "unit": "rad",
+   "by_arm": {
+    "R0": 7.88705969,
+    "R1": 2.03e-06
+   }
+  },
+  {
+   "what": "손 자르기 **전** 목표 초과량",
+   "metric": "hand_pre_clip_excess_max_rad",
+   "unit": "rad",
+   "by_arm": {
+    "R0": 7.88706,
+    "R1": 7.76537
+   }
+  },
+  {
+   "what": "손 자르기 발생 비율",
+   "metric": "hand_clip_step_share_max",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 0.99993
+   }
+  },
+  {
+   "what": "손 연속 자르기 최장",
+   "metric": "hand_clip_longest_run_ms",
+   "unit": "ms",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 13300.0
+   }
+  },
+  {
+   "what": "손 토크 최대",
+   "metric": "hand_torque_abs_max_nm",
+   "unit": "N·m",
+   "by_arm": {
+    "R0": 300.0,
+    "R1": 73.7866
+   }
+  },
+  {
+   "what": "손 토크 포화 비율",
+   "metric": "hand_saturated_step_share",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.04616,
+    "R1": 0.0
+   }
+  },
+  {
+   "what": "손 실제각 이탈 최대",
+   "metric": "hand_actual_abs_deviation_max_rad",
+   "unit": "rad",
+   "by_arm": {
+    "R0": 1.02145,
+    "R1": 1.17831
+   }
+  },
+  {
+   "what": "손 |raw action| 최대",
+   "metric": "hand_raw_action_abs_max",
+   "unit": "-",
+   "by_arm": {
+    "R0": 15.77412,
+    "R1": 15.53074
+   }
+  },
+  {
+   "what": "손 raw action 표준편차",
+   "metric": "hand_raw_action_std_mean",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.56244,
+    "R1": 0.61862
+   }
+  },
+  {
+   "what": "비유한 행동 비율",
+   "metric": "hand_non_finite_action_share",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 0.0
+   }
+  },
+  {
+   "what": "발목 포화 비율",
+   "metric": "ankle_saturated_step_share",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.01857,
+    "R1": 0.02231
+   }
+  },
+  {
+   "what": "발목 자르기 전 초과량",
+   "metric": "ankle_pre_clip_excess_max_rad",
+   "unit": "rad",
+   "by_arm": {
+    "R0": 5.88582,
+    "R1": 5.56384
+   }
+  },
+  {
+   "what": "발목 토크 최대",
+   "metric": "ankle_torque_abs_max_nm",
+   "unit": "N·m",
+   "by_arm": {
+    "R0": 20.0,
+    "R1": 20.0
+   }
+  },
+  {
+   "what": "폭주 비율",
+   "metric": "runaway_share",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 0.009765625
+   }
+  },
+  {
+   "what": "정지 발 경로 중앙값",
+   "metric": "foot_travel_median_m",
+   "unit": "m",
+   "by_arm": {
+    "R0": 0.01931737642735243,
+    "R1": 0.029584404081106186
+   }
+  },
+  {
+   "what": "정지 발 경로 p95",
+   "metric": "foot_travel_p95_m",
+   "unit": "m",
+   "by_arm": {
+    "R0": 0.03028705306351185,
+    "R1": 0.04636733550578355
+   }
+  },
+  {
+   "what": "정지 발 경로 평균",
+   "metric": "foot_travel_mean_m",
+   "unit": "m",
+   "by_arm": {
+    "R0": 0.01934902538323513,
+    "R1": 0.03769820395245915
+   }
+  },
+  {
+   "what": "정지 도달 실패율",
+   "metric": "standstill_reached_fail_rate",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 0.0
+   }
+  },
+  {
+   "what": "첫 2 cm",
+   "metric": "first_command_to_2cm_s_median",
+   "unit": "s",
+   "by_arm": {
+    "R0": 0.09,
+    "R1": 0.08875
+   }
+  },
+  {
+   "what": "0.22 m 회피",
+   "metric": "clear_0p22_s_median",
+   "unit": "s",
+   "by_arm": {
+    "R0": 0.38375000000000004,
+    "R1": 0.37812500000000004
+   }
+  },
+  {
+   "what": "0.37 m 회피",
+   "metric": "clear_0p37_s_median",
+   "unit": "s",
+   "by_arm": {
+    "R0": 0.5075000000000001,
+    "R1": 0.49812500000000004
+   }
+  },
+  {
+   "what": "방향 전환 0.22 m",
+   "metric": "reversal_clear_0p22_s_median",
+   "unit": "s",
+   "by_arm": {
+    "R0": 0.9575,
+    "R1": 0.98375
+   }
+  },
+  {
+   "what": "정지 복귀",
+   "metric": "recovery_to_standstill_s_median",
+   "unit": "s",
+   "by_arm": {
+    "R0": 1.42,
+    "R1": 1.7
+   }
+  },
+  {
+   "what": "복귀 실패율",
+   "metric": "recovery_fail_rate",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0,
+    "R1": 0.0
+   }
+  },
+  {
+   "what": "낙상률",
+   "metric": "fall_rate",
+   "unit": "-",
+   "by_arm": {
+    "R0": 0.0009765625,
+    "R1": 0.0
+   }
+  },
+  {
+   "what": "다리 목표 급변",
+   "metric": "command_step_gap_legs_rad",
+   "unit": "rad",
+   "by_arm": {
+    "R0": 0.7228370308876038,
+    "R1": 0.7644727826118469
+   }
+  },
+  {
+   "what": "동시 공중 횟수",
+   "metric": "airborne_both_count",
+   "unit": "회",
+   "by_arm": {
+    "R0": 27,
+    "R1": 1246
+   }
+  }
+ ],
+ "action_modes": {
+  "R0": {
+   "det": {
+    "observation_corruption": false,
+    "hand_pre_clip_excess_max_rad": 7.88706,
+    "hand_post_clip_excess_max_rad": 7.88705969,
+    "hand_raw_action_abs_max": 15.77412,
+    "hand_raw_action_std_mean": 0.56244,
+    "hand_saturated_step_share": 0.04616,
+    "hand_clip_step_share_max": 0.0,
+    "ankle_saturated_step_share": 0.01857,
+    "delivery_ok": true
+   },
+   "stoch": {
+    "observation_corruption": true,
+    "hand_pre_clip_excess_max_rad": 11.81523,
+    "hand_post_clip_excess_max_rad": 11.81522751,
+    "hand_raw_action_abs_max": 23.63046,
+    "hand_raw_action_std_mean": 2.07448,
+    "hand_saturated_step_share": 0.18091,
+    "hand_clip_step_share_max": 0.0,
+    "ankle_saturated_step_share": 0.0534,
+    "delivery_ok": true
+   }
+  },
+  "R1": {
+   "det": {
+    "observation_corruption": false,
+    "hand_pre_clip_excess_max_rad": 7.76537,
+    "hand_post_clip_excess_max_rad": 2.03e-06,
+    "hand_raw_action_abs_max": 15.53074,
+    "hand_raw_action_std_mean": 0.61862,
+    "hand_saturated_step_share": 0.0,
+    "hand_clip_step_share_max": 0.99993,
+    "ankle_saturated_step_share": 0.02231,
+    "delivery_ok": true
+   },
+   "stoch": {
+    "observation_corruption": true,
+    "hand_pre_clip_excess_max_rad": 12.51215,
+    "hand_post_clip_excess_max_rad": 2.03e-06,
+    "hand_raw_action_abs_max": 25.02431,
+    "hand_raw_action_std_mean": 2.06556,
+    "hand_saturated_step_share": 0.0,
+    "hand_clip_step_share_max": 0.99975,
+    "ankle_saturated_step_share": 0.08407,
+    "delivery_ok": true
+   }
+  }
+ },
+ "action_mode_note": "[확실] `det`는 관측 잡음 꺼짐 + 평균 행동(등록 판정의 동작점)이고 `stoch`는 관측 잡음 켜짐 + 표집 행동(학습과 같은 동작점)이다. 두 동작점의 차이를 함께 적는다 (D416 §5)",
+ "candidate": null,
+ "candidate_discriminating": null,
+ "two_readings_note": "[확실] 등록대로 읽으면 **필수 관문 전부**를 통과해야 후보가 된다(`candidate`). 등록의 G8a `why`는 기준선이 떨어지는 관문을 '진전관문으로 적고 선정에 쓰지 않는다'고 적어 두었으므로, **기준선도 떨어지는 관문을 뺀** 읽기도 함께 적는다(`candidate_discriminating`). 이 구분은 **R0의 측정을 보고 R1의 측정을 보기 전에** 보탰다 - R0의 낙상률이 0이 아니어서 G8a가 가르지 못할 것이 미리 보였기 때문이고, 그 사실을 숨기지 않는다. 등록 관문과 문턱은 하나도 바꾸지 않았다",
+ "stage2_needed": true,
+ "failure_kind": "배선 결함 (G1) - 남은 GPU 실행을 멈춘다",
+ "forbidden_claims": "[확실] 자르기 뒤 목표각 초과량이 0인 것은 **구성상 당연한 결과**이므로 PPO 학습 성능 향상으로 주장하지 않는다 (지시서 §5). 손가락 명령 정상화는 G1·G2로, 학습 효과는 G3~G8로 **따로** 읽는다",
+ "final_seed_unused": true,
+ "final_seed_note": "[확실] 최종 평가 시드 20271119는 쓰지 않았다. 이 보고의 모든 수치는 검증 시드 20261119다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3_summary.json",
+  "script": "scripts/f4_pilot3_verdict.py",
+  "run_id": "f4_pilot3_summary",
+  "generating_commit_inferred": "04adb3aa267e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "fc7f4d95134272805b2af24147a629ef7deca79043c0a7f8b42feabf9355cf13",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

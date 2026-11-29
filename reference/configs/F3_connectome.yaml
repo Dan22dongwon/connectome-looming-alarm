@@ -1,0 +1,174 @@
+# F-3 연결체 설정 - **DN 그래프 v0.3.0** (D114·D115)
+#
+# E0_connectome_pilot.yaml과 다른 점은 **연결체 그래프 버전 하나**다. 인코더·신경
+# 파라미터·입력 규칙·판독 격자는 E0에서 동결한 값을 그대로 쓴다(바꾸면 비교가
+# 깨진다). E0·val 결과는 v0.2.0 설정으로 보존한다 - 이 파일은 그 파일을 대체하지
+# 않는다.
+#
+# 그래프: LC4·LPLC2 → 하강 뉴런(DN). 출력 집합은 목록이 아니라 규칙으로 뽑았고
+# (`configs/graph_extraction_dn.yaml`), 추출 결과는 **DN 31세포 / 17유형 ·
+# 간선 1,160 · 시냅스 11,962**이다. DN이 받는 전체 시냅스 중 그래프에 있는 비율은
+# **0.073**이므로 92.7 %는 그래프 밖 입력이다(한계, `graph_manifest.json`의
+# `retained_input_fraction_outputs`).
+
+# ===== 기술문서 11장 원문 =====
+experiment: F3_dn_graph
+status: design_only
+seed: 101
+connectome:
+  release: FAFB_783
+  annotation_tag: v3.2.0        # [확실] flyconnectome/flywire_annotations 릴리스 태그 (2026-09-29 수신)
+  graph_hash: b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd   # [확실] v0.3.0 추출 산출물 해시
+  neuron_ids_file: data/derived/v0.3.0/neuron_ids.csv                               # [확실] 345개 (LC4 104 / LPLC2 210 / DN 31)
+encoder:
+  input: robot_rgb
+  ego_mode: NONE
+  future_access: false
+neural:
+  model: LIF_reference_then_adapt
+  dt_ms: 0.1
+  input_mapping_version: e0_feature_rate_v1   # [추정] 아래 extensions.input_mapping 참조. 문헌 적합 계수 아님
+control:
+  # [확실] 모든 값이 이미 측정·확정된 것이다 (D125). 출처는 각 줄의 D번호.
+  robot_model: "Unitree G1 (g1.usd, 44 바디 / 37 관절)"   # [확실] T04 (docs/p1_results.md 1절)
+  controller_hash: "sha256:91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531"   # [확실] D84 체크포인트 model_4999.pt
+  action_mode: DODGE_VELOCITY_COMMAND   # [확실] D58(버티기 → 피하기)·D90(상위층은 (vx, vy, yaw))
+simulation:
+  physics_dt_ms: 1.0
+  camera_hz: 60
+  injected_latency_ms: 20
+split:
+  group_key: scenario_family
+  test_locked: true
+
+# ===== 원문에 없는 확장 [추정] =====
+extensions:
+  spec_reference: "implementation_spec.md ch.11 - 위 블록이 원문, 이 블록은 원문 밖"
+  note: "[추정] 구현에 필요한 키만 둔다. 생리 파라미터는 여기에 쓰지 않는다 (기술문서 4장: 원본 코드값 사용)."
+
+  # 실행 분할. 원문 split 섹션은 그룹 키와 잠금만 정의하므로 실제 분할 이름은 여기에 둔다.
+  splits: [dev, val, test]
+  default_split: dev
+
+  # 원문 1장 provenance: license
+  dataset_license: "CC-BY-4.0 (Zenodo 10676866 연결 데이터); 주석 저장소 라이선스 [모름]"
+
+  # ===== F-3 제어 (D125) =====
+  # 원문 11장 control 섹션에는 키가 셋뿐이므로 나머지는 여기에 둔다. 전부 측정·확정된
+  # 값이고 추정이 아니다. **원문 블록의 값 중 F-3에서 대체된 것**을 아래에 명시한다.
+  control_detail:
+    low_level_policy: frozen            # [확실] D84 - 학습 중에도 하위 제어기는 고정
+    low_level_task: Isaac-Velocity-Rough-G1   # [확실] D43·D79
+    # [확실] D84 체크포인트. 이 머신의 절대 경로이고 해시는 control.controller_hash에 있다.
+    # 과제 기본 체크포인트(`p1_env_check.POLICIES`)는 **재학습 전** 것이므로 쓰지 않는다.
+    low_level_checkpoint: "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt"
+    # [확실] 위 체크포인트가 **어느 제어기인지** 적는다 (2차에서 둘을 나란히 돌린다)
+    low_level_controller: v1
+    low_level_checkpoints:
+      v1: "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt"
+      # [확실] D253 - 2차 주 제어기. 학습 범위는 ±2.0, 평지 학습 (D249)
+      v5: "./runs/f1_v5_seed20250615/rsl_rl/model_4999.pt"
+    # [확실] 제어기별 해시 - 어느 제어기로 돌렸는지 실행 때 대조한다 (D125의 뜻을 유지).
+    # `control.controller_hash`는 1차(v1) 값 그대로 두어 1차 재현을 깨지 않는다.
+    controller_hashes:
+      v1: "sha256:91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531"
+      v5: "sha256:5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573"
+    # ===== 회피 명령 (최고 횡속도 명령) =====
+    # [확실] 1차는 `scripts/f3_env.py`에 1.0이 박혀 있었다 - 제어기를 바꿔도 명령이
+    # 따라오지 않는 자리였다. 값은 **제어기별**로 여기서만 정한다.
+    dodge_command_m_s:
+      v1: 1.0                           # [확실] D79·D84 학습 범위 ±1.0 · 급전환 넘어짐 0.0
+      v5: 2.0                           # [확실] D260 - 0.37 m에서 1.0보다 0.0762 s 빠르고 급전환 넘어짐 0.0
+    # ===== 카메라 피치 보정 (제어기별, D87 · D281) =====
+    # [확실] 규칙은 D87 그대로다: **정지 자세의 머리 피치를 보정으로 상쇄**한다.
+    # 값은 캡처와 같은 마운트(`f3_camera_manual`, D96·D100)로 쓸어 정한다.
+    # v1 = +8.2° (D87) · v5 = **−3.4°** (D281: 세 기준이 −3.33 ~ −3.42°로 모인다)
+    camera_pitch_correction_deg:
+      v1: 8.2
+      v5: -3.4
+    # ===== 캡처 묶음이 찍힌 제어기 기하 (D402 - 실행 전 대조) =====
+    # [확실] 근거는 그 묶음을 만든 스크립트의 `--controller` 깃발이다. 확인할 수 없는
+    # 묶음은 **여기에 적지 않는다** - `scripts/run_preflight.py`가 "출처 미확인"으로
+    # 멈춘다(규칙 2). 합친 묶음은 manifest의 출처 클립에서 따라간다.
+    capture_controllers:
+      f3_capture_v1c: v1        # [확실] scripts/d283_first_recapture.sh --controller v1
+      f3_capture_v5_d4p4: v5    # [확실] scripts/d273_recalibrate.sh --controller v5
+      f3_capture_v5_d5p4: v5
+      f3_capture_v5_d6p4: v5
+      f3_capture_v5_d7p4: v5
+      f3_capture_v5c_d4p4: v5   # [확실] scripts/d281_recapture.sh --controller v5
+      f3_capture_v5c_d5p4: v5
+      f3_capture_v5c_d6p0: v5
+      f3_capture_v5c_d6p4: v5
+      f3_capture_v5c_d7p4: v5
+
+    # ===== 2차 발사 시점 (D262 · D263) =====
+    # [확실] L = v5의 첫 정지 시각 95 분위 1.76 s를 0.1초 단위로 올림 (D261 · D262).
+    # 발사 시각은 t ~ U[L, L+2.0]이고 로봇 상태와 무관하다 (D263).
+    # 1차는 settle 1.0 · window 1.0이었다 - `f3_logic`의 상수는 그대로 두고 2차만 이 값을 쓴다.
+    settle_length_s: 1.8
+    launch_window_s: 2.0
+    policy_rate_hz: 50                  # [확실] D54·D90 (상위층 결정 주기 0.02 s)
+    physics_dt_s: 0.00125               # [확실] D102 (접촉 판정에 필요한 스텝)
+    command_ranges:                     # [확실] D79 재학습 범위 = D84 채택 범위
+      lin_vel_x_m_s: [0.0, 1.0]
+      lin_vel_y_m_s: [-1.0, 1.0]
+      yaw_rate_rad_s: [-1.0, 1.0]
+    realised_lateral_m_s: [-0.954, 0.966]   # [확실] D84 실측 (명령 ±1.0에 대한 실현값)
+    lateral_clear_s: 0.43               # [확실] D84 - 0.248 m를 비우는 시간
+    # 원문 11장 블록의 값은 기술문서 그대로 두었다. F-3의 실제 값은 다르다:
+    supersedes_original_block:
+      simulation.physics_dt_ms: "1.0 → 1.25 (D102)"
+      simulation.camera_hz: "60 → 50 (D50·D54, 시뮬레이터 상한)"
+      control.action_mode: "PREPARE_ONLY → DODGE_VELOCITY_COMMAND (D58)"
+
+  # ===== Step 5 인코더 (기술문서 3장) =====
+  # [추정] 전부 공학적 기본값이다. 단순 배경의 대비 물체를 분할·추적하는
+  # 첫 구현이며, 복잡한 배경 성능은 별도로 측정한다.
+  encoder_settings:
+    blur_px: 3                  # speckle(σ=0.03) 평활
+    contrast_threshold: 0.15    # two_tone 단차 0.1보다 크게 둔다
+    min_area_px: 4.0
+    rate_window_frames: 3       # 인과 차분 창 (현재 포함 과거 N프레임)
+    plane_fit_iterations: 3
+    plane_fit_trim: 2.0
+
+  # ===== Step 6 입력 규칙 (기술문서 4장 "입력 규칙") =====
+  # 원문 요구: 입력률은 음수가 될 수 없고 범위·포화·기저 발화·공간 매핑을 설정에 적는다.
+  # [모름] LC4·LPLC2의 문헌 반응식 계수는 확정하지 않았다. 아래는 계수가 아니라
+  # 단조·포화 변환이며 버전 문자열로 고정한다.
+  input_mapping:
+    version: e0_feature_rate_v1
+    baseline_hz: 2.0            # 기저 발화
+    max_rate_hz: 150.0          # 포화 상한 (업스트림 r_poi와 같은 자리)
+    use_confidence: true        # 인코더 신뢰도를 이득으로 곱한다
+    hemisphere_gate_floor: 0.25   # 공간 매핑: 반대쪽 반구도 꺼지지 않는다
+    hemisphere_gate_scale_rad: 0.17
+    # [모름] 반구 안의 수용야 위치는 현재 주석으로 확정 불가 -> 좌/우 수준까지만 매핑
+    cell_types:
+      LPLC2: {feature: expansion_rate_rad_s, half_saturation: 1.5, rectify: true}
+      LC4:   {feature: angular_speed_rad_s,  half_saturation: 1.0, rectify: true}
+    readout_cell_types: [DNp01]   # 외부 입력 없음 (출력)
+
+  # ===== Step 6 판독 (기술문서 4장 의사코드 readout) =====
+  readout:
+    window_ms: 20.0       # [추정] 미끄럼 창
+    on_spikes: 2          # [추정] 창 안 발화 수가 이 이상이면 경보 on
+    off_spikes: 1         # [추정] 이 아래로 내려가면 off (히스테리시스)
+    refractory_ms: 100.0  # [추정] 재발동 금지 구간
+
+  paths:
+    data_raw: data/raw
+    data_derived: data/derived
+    stimuli_root: stimuli
+    extraction_config: configs/graph_extraction.yaml
+
+  circuit:
+    # 기술문서 4장: 주 제거 실험에는 개입 방식 하나를 사전 고정한다.
+    intervention: OUTPUT_BLOCK
+    dt_compare_ms: 0.05        # 기술문서 6장: 신경 스텝 0.1 ms를 0.05 ms와 비교
+    unknown_sign_policy: zero  # 부호 미확정 간선은 0으로 두고 개수를 보고
+
+  reproduction:
+    upstream_repo: third_party/Drosophila_brain_model
+    reference_env: .venv-repro   # python 3.10 / brian2 2.5.1 / numpy 1.24

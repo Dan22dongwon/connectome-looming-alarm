@@ -1,0 +1,92 @@
+{
+ "_provenance": {
+  "source": "reports/d452/design_audit.json",
+  "script": "scripts/d452_design_audit.py",
+  "run_id": "d452_design",
+  "generating_commit_inferred": "14b5135e",
+  "collected_at_commit": "14b5135e",
+  "collected_at": "2026-11-23T19:48:11+00:00"
+ },
+ "design_audit": {
+  "problems": [],
+  "pairs": 96,
+  "conditions": 192,
+  "mirror_identity": {
+   "abs_bearing_equal": true,
+   "launch_steps_equal": true,
+   "abs_aim_equal": true,
+   "strata_counts_left_right": [
+    [
+     30,
+     30,
+     36
+    ],
+    [
+     30,
+     30,
+     36
+    ]
+   ]
+  },
+  "run_globals_same_both_sides": {
+   "distance_m": 6.0,
+   "speed_m_s": 10.0,
+   "ball_radius_m": 0.12,
+   "episode_s": 6.0,
+   "init_pose": "pose1 (모든 환경 같은 관절 값)",
+   "note": "실행 전역값이라 좌우가 정의상 같다"
+  },
+  "bearing_abs_quantiles": [
+   5.042,
+   9.568,
+   14.519,
+   21.696,
+   25.88
+  ],
+  "launch_s_quantiles": [
+   1.0,
+   1.24,
+   1.5
+  ],
+  "asymmetries_in_setup": {
+   "torso_joint_yaw_deg": -2.9455436526521375,
+   "hip_yaw_left_right_rad": [
+    0.034400493,
+    0.002677298
+   ],
+   "hip_roll_left_right_rad": [
+    0.10552723,
+    -0.133343264
+   ],
+   "ankle_roll_left_right_rad": [
+    -0.081440918,
+    0.103531472
+   ],
+   "root_roll_deg": 0.6088005272115535,
+   "camera_offset_y_m": 0.0,
+   "parked_ball_local": "(50, 50, 0.12) - 거리 70.7 m, 카메라 원거리 절단 60 m 밖",
+   "note": "[확실] 공 궤적은 발사 순간 머리 방향 기준으로 거울 대칭이지만, 몸(pose1)은 대칭이 아니다 - 머리가 골반보다 약 −2.95° 돌아 있고 엉덩이 · 발목 roll이 좌우 다르다. 이 비대칭은 세 감지기에 같으므로 '감지기 × 방향' 상호작용은 감지기 차이에서만 생기지만, 몸 비대칭과 감지기 경보 시각의 상호작용(예: 한쪽 회피가 더 어려워 늦은 경보가 그쪽에서 더 손해)은 상호작용에 섞일 수 있다"
+  },
+  "exchangeability": "짝 안 좌우 라벨 교환(D_m 부호 뒤집기)만 쓴다 - 짝을 깨는 전체 순열은 쓰지 않는다. 귀무 '짝 안에서 δ(왼) · δ(오) 교환가능'은 거울 궤적 · 같은 전역 조건 · 같은 계획을 세 감지기에 주는 설계로 뒷받침된다. 공통 몸 비대칭은 δ(감지기 차)에서 상쇄된다. 평균만 같은 약한 귀무에는 스튜던트화 통계량으로 점근 유효성을 확보한다",
+  "power_96_pairs_holm_first_step": {
+   "H1": {
+    "as_D450": 1.0,
+    "half": 0.8654,
+    "quarter": 0.2753
+   },
+   "H2": {
+    "as_D450": 1.0,
+    "half": 0.976,
+    "quarter": 0.4291
+   }
+  },
+  "gpu_estimate_s": {
+   "per_block": 174,
+   "blocks": 6,
+   "startup_gates": 100,
+   "total": 1144,
+   "total_h": 0.31777777777777777,
+   "cap_h": 0.4
+  }
+ }
+}

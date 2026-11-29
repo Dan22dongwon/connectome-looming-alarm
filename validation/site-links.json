@@ -1,0 +1,49 @@
+{
+  "confidence": "[\ud655\uc2e4]",
+  "status": "PASS",
+  "existing_artifact_paths_checked": 2775,
+  "errors": [],
+  "http": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": "1375"
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "bytes": "26864"
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "bytes": "7415"
+    },
+    {
+      "path": "experiments/manifest.json",
+      "status": 200,
+      "bytes": "2793033"
+    },
+    {
+      "path": "data/d450_episodes.csv",
+      "status": 200,
+      "bytes": "141570"
+    },
+    {
+      "path": "media/featured.mp4",
+      "status": 200,
+      "bytes": "175561"
+    },
+    {
+      "path": "figures/d450-avoid.svg",
+      "status": 200,
+      "bytes": "32875"
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": "6839"
+    }
+  ],
+  "scope": "Manifest-linked existing files and representative HTTP responses; DOM tests cover rendered-link construction. Not browser rendering."
+}

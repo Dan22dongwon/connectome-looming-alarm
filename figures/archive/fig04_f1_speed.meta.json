@@ -1,0 +1,21 @@
+{
+ "figure": "fig04_f1_speed",
+ "caption": "F-1: 정답 신호(발사 전 0.4 s)로 동작을 미리 시작했을 때의 회피율. 10 m/s에서는 횡걸음만 듣고 전진은 전혀 피하지 못한다",
+ "note": "조준은 머리 기준 (D103·D106)",
+ "inputs": [
+  {
+   "path": "results/f1/f1_dir_headframe.json",
+   "run_id": "f1",
+   "script": "scripts/f1_dodge.py",
+   "generating_commit_inferred": "e7b0dfb4d9d4",
+   "sha256": "a20e7cf2e27d7d0f5a701d6b6ea5efde11950731c07312d16cfa95266b546b1f",
+   "source_sha256_12": "2153b14fc209"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig04*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:01+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

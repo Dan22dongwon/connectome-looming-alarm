@@ -1,0 +1,35 @@
+# Isaac Sim / Isaac Lab 환경 기록 (기술문서 1장 environment.simulator)
+#
+# 이 venv에는 Isaac이 설치돼 있지 않다(별도 conda 환경 `isaac_env`). 그래서 값을 여기에
+# 적고, 각 값이 **어떻게 확인됐는지**를 verified_by에 남긴다 (CLAUDE.md 규칙 2).
+# 2026-10-18 기록. 설치를 바꾸면 이 파일과 docs/step8_env.md를 함께 고친다.
+
+name: isaac_sim
+isaac_sim: 6.1.0.0
+conda_env: isaac_env
+python: "3.12"
+
+isaac_lab:
+  version: "32.0.0"          # isaaclab 패키지 버전 (source 설치)
+  branch: develop
+  commit: 9f95f70efba082d2ccc7d94d3e58f68bd0126e99
+  commit_date: "2026-09-30T04:25:53+08:00"
+  tag: unknown               # [불확실] 로컬이 grafted(shallow) 클론이라 태그를 확인할 수 없다
+  shallow_clone: true
+
+path: <LOCAL_HOME>/isaacsim/IsaacLab
+torch: 2.12.0+cu130
+torchvision: 0.27.0+cu130
+warp_lang: 1.17.0
+mujoco_warp: 3.12.0
+
+gpu: NVIDIA GeForce RTX 5090
+gpu_memory: 32607 MiB
+driver: 580.159.04
+
+verified_by:
+  isaac_sim: "isaac_env의 pip list: isaacsim 6.1.0.0 (isaacsim-app/core 등 동일 버전)"
+  isaac_lab: "git -C <LOCAL_HOME>/isaacsim/IsaacLab log -1 → 9f95f70, develop, 2026-09-30; git describe --tags → 태그 없음(grafted)"
+  torch: "isaac_env의 pip list: torch 2.12.0+cu130"
+  gpu: "nvidia-smi --query-gpu=name,memory.total,driver_version"
+  path: "pip list의 isaaclab source 경로"

@@ -1,0 +1,789 @@
+{
+ "stage": "f4_runaway_audit",
+ "registered": "D414 (파일럿 2차 사후 감사 - 분석 전용, 학습 없다)",
+ "seed": 20261119,
+ "threshold_m": 0.1,
+ "baseline": "P0",
+ "n_envs": 256,
+ "union_runaway_envs": [
+  0,
+  2,
+  4,
+  8,
+  15,
+  27,
+  30,
+  35,
+  36,
+  40,
+  43,
+  50,
+  55,
+  58,
+  69,
+  76,
+  84,
+  86,
+  88,
+  91,
+  98,
+  102,
+  107,
+  128,
+  132,
+  135,
+  137,
+  144,
+  145,
+  160,
+  165,
+  172,
+  174,
+  175,
+  182,
+  190,
+  196,
+  197,
+  206,
+  214,
+  218,
+  235,
+  243,
+  250,
+  253
+ ],
+ "n_union": 45,
+ "multiplicity": {
+  "1": 24,
+  "2": 8,
+  "3": 7,
+  "4": 5,
+  "5": 1
+ },
+ "always_runaway": [
+  84
+ ],
+ "overlaps": {
+  "P1&P2": {
+   "observed": 4,
+   "expected_if_independent": 0.625,
+   "size_a": 8,
+   "size_b": 20
+  },
+  "P1&P3": {
+   "observed": 3,
+   "expected_if_independent": 0.719,
+   "size_a": 8,
+   "size_b": 23
+  },
+  "P1&P4": {
+   "observed": 3,
+   "expected_if_independent": 0.75,
+   "size_a": 8,
+   "size_b": 24
+  },
+  "P1&P5": {
+   "observed": 2,
+   "expected_if_independent": 0.344,
+   "size_a": 8,
+   "size_b": 11
+  },
+  "P2&P3": {
+   "observed": 13,
+   "expected_if_independent": 1.797,
+   "size_a": 20,
+   "size_b": 23
+  },
+  "P2&P4": {
+   "observed": 13,
+   "expected_if_independent": 1.875,
+   "size_a": 20,
+   "size_b": 24
+  },
+  "P2&P5": {
+   "observed": 9,
+   "expected_if_independent": 0.859,
+   "size_a": 20,
+   "size_b": 11
+  },
+  "P3&P4": {
+   "observed": 10,
+   "expected_if_independent": 2.156,
+   "size_a": 23,
+   "size_b": 24
+  },
+  "P3&P5": {
+   "observed": 5,
+   "expected_if_independent": 0.988,
+   "size_a": 23,
+   "size_b": 11
+  },
+  "P4&P5": {
+   "observed": 7,
+   "expected_if_independent": 1.031,
+   "size_a": 24,
+   "size_b": 11
+  }
+ },
+ "predisposition_in_baseline": [
+  {
+   "field": "foot_travel_m",
+   "rank_sum_z": -2.86,
+   "runaway_prone_median": 0.02768,
+   "other_median": 0.031023
+  },
+  {
+   "field": "head_rate_rms",
+   "rank_sum_z": 4.946,
+   "runaway_prone_median": 0.001604,
+   "other_median": 0.000766
+  },
+  {
+   "field": "base_speed_mean",
+   "rank_sum_z": 0.085,
+   "runaway_prone_median": 0.000255,
+   "other_median": 0.000303
+  },
+  {
+   "field": "both_contact_share",
+   "rank_sum_z": -1.07,
+   "runaway_prone_median": 1.0,
+   "other_median": 1.0
+  },
+  {
+   "field": "airborne_longest_ms",
+   "rank_sum_z": 0.143,
+   "runaway_prone_median": 36.25,
+   "other_median": 32.5
+  },
+  {
+   "field": "last_lateral_m",
+   "rank_sum_z": -1.07,
+   "runaway_prone_median": 0.0,
+   "other_median": 0.0
+  },
+  {
+   "field": "safety.torque_abs_max_nm",
+   "rank_sum_z": -1.07,
+   "runaway_prone_median": 300.0,
+   "other_median": 300.0
+  },
+  {
+   "field": "safety.torque_abs_mean_nm",
+   "rank_sum_z": -1.07,
+   "runaway_prone_median": 300.0,
+   "other_median": 300.0
+  },
+  {
+   "field": "safety.knee_abs_max_rad",
+   "rank_sum_z": 3.398,
+   "runaway_prone_median": 0.43008,
+   "other_median": 0.422917
+  },
+  {
+   "field": "safety.ankle_abs_max_rad",
+   "rank_sum_z": 6.046,
+   "runaway_prone_median": 0.26126,
+   "other_median": 0.238302
+  },
+  {
+   "field": "safety.root_z_min_m",
+   "rank_sum_z": -4.248,
+   "runaway_prone_median": 0.717718,
+   "other_median": 0.719225
+  },
+  {
+   "field": "safety.tilt_max_deg",
+   "rank_sum_z": 1.598,
+   "runaway_prone_median": 3.250464,
+   "other_median": 3.177737
+  },
+  {
+   "field": "safety.soft_limit_violation_share",
+   "rank_sum_z": -1.07,
+   "runaway_prone_median": 1.0,
+   "other_median": 1.0
+  }
+ ],
+ "per_arm": {
+  "P0": {
+   "runaway_envs": [],
+   "n_runaway": 0,
+   "n_envs": 256,
+   "fell_among_runaway": 0,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": null,
+   "settle_foot_travel_median_other": 0.064895,
+   "standstill_fail_rate": 0.0,
+   "standstill_n_fail": 0,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.0,
+    "mean": 0.030452,
+    "median": 0.030285,
+    "tail_median": null,
+    "body_median": 0.030285,
+    "tail_contribution_to_mean": 0.0,
+    "body_contribution_to_mean": 0.030452
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": null,
+     "other_median": 0.030285
+    },
+    "head_rate_rms": {
+     "runaway_median": null,
+     "other_median": 0.000841
+    },
+    "base_speed_mean": {
+     "runaway_median": null,
+     "other_median": 0.000298
+    },
+    "both_contact_share": {
+     "runaway_median": null,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": null,
+     "other_median": 33.75
+    },
+    "last_lateral_m": {
+     "runaway_median": null,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": null,
+     "other_median": 300.0
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": null,
+     "other_median": 300.0
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": null,
+     "other_median": 0.424059
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": null,
+     "other_median": 0.241238
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": null,
+     "other_median": 0.718884
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": null,
+     "other_median": 3.182323
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": null,
+     "other_median": 1.0
+    }
+   }
+  },
+  "P1": {
+   "runaway_envs": [
+    58,
+    84,
+    174,
+    182,
+    190,
+    243,
+    250,
+    253
+   ],
+   "n_runaway": 8,
+   "n_envs": 256,
+   "fell_among_runaway": 0,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": 0.068872,
+   "settle_foot_travel_median_other": 0.058044,
+   "standstill_fail_rate": 0.007812,
+   "standstill_n_fail": 2,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.03125,
+    "mean": 0.080097,
+    "median": 0.035223,
+    "tail_median": 0.858034,
+    "body_median": 0.035155,
+    "tail_contribution_to_mean": 0.046995,
+    "body_contribution_to_mean": 0.033102
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": 0.858034,
+     "other_median": 0.035155
+    },
+    "head_rate_rms": {
+     "runaway_median": 0.275394,
+     "other_median": 0.000725
+    },
+    "base_speed_mean": {
+     "runaway_median": 0.027654,
+     "other_median": 0.000169
+    },
+    "both_contact_share": {
+     "runaway_median": 0.941917,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": 33.75,
+     "other_median": 30.0
+    },
+    "last_lateral_m": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": 95.773647,
+     "other_median": 19.860369
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": 16.915792,
+     "other_median": 15.842531
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": 0.986042,
+     "other_median": 0.395818
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": 0.469143,
+     "other_median": 0.179719
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": 0.702396,
+     "other_median": 0.720167
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": 13.584131,
+     "other_median": 2.425071
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    }
+   }
+  },
+  "P2": {
+   "runaway_envs": [
+    0,
+    4,
+    8,
+    15,
+    27,
+    35,
+    43,
+    55,
+    69,
+    84,
+    88,
+    128,
+    132,
+    135,
+    145,
+    165,
+    174,
+    190,
+    197,
+    253
+   ],
+   "n_runaway": 20,
+   "n_envs": 256,
+   "fell_among_runaway": 0,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": 0.061066,
+   "settle_foot_travel_median_other": 0.064216,
+   "standstill_fail_rate": 0.039062,
+   "standstill_n_fail": 10,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.078125,
+    "mean": 0.269024,
+    "median": 0.040699,
+    "tail_median": 4.403962,
+    "body_median": 0.039678,
+    "tail_contribution_to_mean": 0.231919,
+    "body_contribution_to_mean": 0.037105
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": 4.403962,
+     "other_median": 0.039678
+    },
+    "head_rate_rms": {
+     "runaway_median": 0.755262,
+     "other_median": 0.001265
+    },
+    "base_speed_mean": {
+     "runaway_median": 0.151928,
+     "other_median": 0.000445
+    },
+    "both_contact_share": {
+     "runaway_median": 0.521979,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": 38.125,
+     "other_median": 30.625
+    },
+    "last_lateral_m": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": 86.657623,
+     "other_median": 21.790239
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": 38.844944,
+     "other_median": 17.15501
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": 0.770843,
+     "other_median": 0.431389
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": 0.322103,
+     "other_median": 0.196726
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": 0.702797,
+     "other_median": 0.717123
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": 14.702635,
+     "other_median": 4.244719
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    }
+   }
+  },
+  "P3": {
+   "runaway_envs": [
+    0,
+    2,
+    8,
+    30,
+    36,
+    40,
+    43,
+    55,
+    69,
+    76,
+    84,
+    88,
+    91,
+    128,
+    135,
+    144,
+    145,
+    172,
+    190,
+    196,
+    197,
+    206,
+    253
+   ],
+   "n_runaway": 23,
+   "n_envs": 256,
+   "fell_among_runaway": 1,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": 0.062354,
+   "settle_foot_travel_median_other": 0.058187,
+   "standstill_fail_rate": 0.042969,
+   "standstill_n_fail": 11,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.089844,
+    "mean": 0.363383,
+    "median": 0.039839,
+    "tail_median": 3.733827,
+    "body_median": 0.039198,
+    "tail_contribution_to_mean": 0.327878,
+    "body_contribution_to_mean": 0.035505
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": 3.733827,
+     "other_median": 0.039198
+    },
+    "head_rate_rms": {
+     "runaway_median": 0.581758,
+     "other_median": 0.001069
+    },
+    "base_speed_mean": {
+     "runaway_median": 0.127511,
+     "other_median": 0.000498
+    },
+    "both_contact_share": {
+     "runaway_median": 0.479333,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": 47.5,
+     "other_median": 30.0
+    },
+    "last_lateral_m": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": 69.082451,
+     "other_median": 21.856714
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": 38.57625,
+     "other_median": 17.495992
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": 0.58761,
+     "other_median": 0.423145
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": 0.299109,
+     "other_median": 0.184781
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": 0.703503,
+     "other_median": 0.718437
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": 11.555308,
+     "other_median": 3.777506
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    }
+   }
+  },
+  "P4": {
+   "runaway_envs": [
+    0,
+    4,
+    8,
+    27,
+    35,
+    36,
+    40,
+    43,
+    50,
+    69,
+    84,
+    86,
+    98,
+    102,
+    107,
+    132,
+    137,
+    145,
+    174,
+    175,
+    190,
+    197,
+    214,
+    235
+   ],
+   "n_runaway": 24,
+   "n_envs": 256,
+   "fell_among_runaway": 0,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": 0.046272,
+   "settle_foot_travel_median_other": 0.062661,
+   "standstill_fail_rate": 0.042969,
+   "standstill_n_fail": 11,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.09375,
+    "mean": 0.399332,
+    "median": 0.041127,
+    "tail_median": 4.729507,
+    "body_median": 0.040344,
+    "tail_contribution_to_mean": 0.362825,
+    "body_contribution_to_mean": 0.036506
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": 4.729507,
+     "other_median": 0.040344
+    },
+    "head_rate_rms": {
+     "runaway_median": 0.754217,
+     "other_median": 0.001092
+    },
+    "base_speed_mean": {
+     "runaway_median": 0.161755,
+     "other_median": 0.00066
+    },
+    "both_contact_share": {
+     "runaway_median": 0.455125,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": 31.875,
+     "other_median": 32.5
+    },
+    "last_lateral_m": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": 75.886692,
+     "other_median": 21.264288
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": 38.737228,
+     "other_median": 16.899837
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": 0.679776,
+     "other_median": 0.424343
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": 0.311141,
+     "other_median": 0.202042
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": 0.704003,
+     "other_median": 0.71808
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": 11.377339,
+     "other_median": 1.192225
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    }
+   }
+  },
+  "P5": {
+   "runaway_envs": [
+    0,
+    4,
+    35,
+    43,
+    84,
+    128,
+    145,
+    160,
+    165,
+    174,
+    218
+   ],
+   "n_runaway": 11,
+   "n_envs": 256,
+   "fell_among_runaway": 0,
+   "fell_among_other": 0,
+   "crossed_2cm_among_runaway": 0,
+   "crossed_22cm_among_runaway": 0,
+   "settle_foot_travel_median_runaway": 0.052169,
+   "settle_foot_travel_median_other": 0.062739,
+   "standstill_fail_rate": 0.019531,
+   "standstill_n_fail": 5,
+   "mean_decomposition": {
+    "n": 256,
+    "runaway_share": 0.042969,
+    "mean": 0.107497,
+    "median": 0.040754,
+    "tail_median": 0.669125,
+    "body_median": 0.03977,
+    "tail_contribution_to_mean": 0.069374,
+    "body_contribution_to_mean": 0.038123
+   },
+   "profile": {
+    "foot_travel_m": {
+     "runaway_median": 0.669125,
+     "other_median": 0.03977
+    },
+    "head_rate_rms": {
+     "runaway_median": 0.267571,
+     "other_median": 0.001091
+    },
+    "base_speed_mean": {
+     "runaway_median": 0.02001,
+     "other_median": 0.000391
+    },
+    "both_contact_share": {
+     "runaway_median": 0.972792,
+     "other_median": 1.0
+    },
+    "airborne_longest_ms": {
+     "runaway_median": 48.75,
+     "other_median": 30.0
+    },
+    "last_lateral_m": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    },
+    "safety.torque_abs_max_nm": {
+     "runaway_median": 109.356346,
+     "other_median": 22.105143
+    },
+    "safety.torque_abs_mean_nm": {
+     "runaway_median": 15.52257,
+     "other_median": 18.030892
+    },
+    "safety.knee_abs_max_rad": {
+     "runaway_median": 1.050821,
+     "other_median": 0.413162
+    },
+    "safety.ankle_abs_max_rad": {
+     "runaway_median": 0.456131,
+     "other_median": 0.190193
+    },
+    "safety.root_z_min_m": {
+     "runaway_median": 0.695525,
+     "other_median": 0.718987
+    },
+    "safety.tilt_max_deg": {
+     "runaway_median": 16.987421,
+     "other_median": 2.937516
+    },
+    "safety.soft_limit_violation_share": {
+     "runaway_median": 0.0,
+     "other_median": 0.0
+    }
+   }
+  }
+ },
+ "onset": {
+  "settle_window_s": 3.0,
+  "verdict": "3 s 안정 창의 스칼라로는 폭주 환경과 정상 환경이 **갈리지 않는다** - 발 이동 중앙값과 양발 접촉 비율이 겹친다. 다만 정지 도달 실패 수(2·10·11·11·5)가 폭주 수의 절반쯤이므로, **절반은 정지에 한 번 이른 뒤 잃고 절반은 끝까지 이르지 못한다**. 뒤쪽은 안정 창 안에서 시작했을 수 있는데 3 s 창의 스칼라가 초기 정착 이동(모두 ~0.06 m)에 묻혀 가리지 못한다",
+  "exact_time": "[모름] 계기가 환경별 시계열을 스칼라로 줄여 저장하지 않는다",
+  "net_displacement": "폭주 86건(8+20+23+24+11) 가운데 **하나도** 순 변위 2 cm를 넘지 않았다 - 제자리 행진이고 어디로 가는 것이 아니다"
+ },
+ "randomisation": {
+  "add_base_mass": "몸통 질량 ×[0.8, 1.25] 로그균일, mode='startup' - 환경마다 **실행 내내 고정**이고 시드가 같으면 조건 사이에 같다",
+  "base_com": "G1 설정에서 None (껐다)",
+  "reset_base": "위치 x·y ±0.5 m · yaw ±π · 속도 x·y·z ±0.5 m/s · 각속도 ±0.5 rad/s",
+  "reset_robot_joints": "G1은 position_range (1.0, 1.0) - 관절 초기각은 **무작위가 아니다**",
+  "recorded": false,
+  "note": "[모름] 환경별 질량·초기 속도 값은 어느 보고에도 남지 않았다. 그래서 '무게가 더 실린 환경'은 세 대리 지표(낮은 높이·큰 발목각·큰 머리 요동)가 한 방향을 가리킨다는 `[추정]`이다"
+ },
+ "note": "[확실] 같은 평가 시드 · 같은 환경 수이므로 색인은 조건 사이에서 같은 초기 상태를 뜻한다. 통계는 1시드 안의 환경 간 비교이고 시드 간 일반화를 뜻하지 않는다",
+ "_provenance": {
+  "source": "reports/f4/f4_runaway_audit.json",
+  "script": "scripts/f4_runaway_audit.py",
+  "run_id": "f4_runaway_audit",
+  "generating_commit_inferred": "c2295f4bab21",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "97b6d59e5b5d89ba72808c82563c3e8d502c9cd2e594334260eacf8340087ac1",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

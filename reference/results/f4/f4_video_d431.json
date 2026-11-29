@@ -1,0 +1,170 @@
+{
+ "_provenance": {
+  "source": "reports/video_d431/f4_video_d431_P.json",
+  "script": "scripts/f4_stand_dodge_eval.py · scripts/d431_compose_video.py",
+  "run_id": "f4_video_d431",
+  "generating_commit_inferred": "900e7178",
+  "collected_at_commit": "900e7178",
+  "collected_at": "2026-11-23T04:16:26+00:00",
+  "source_sha256": "eee82ea076221caa014cdccda67698289ac8697d70a1fb0a140bb02e6ce9e6e3",
+  "trimmed_keys": [
+   "rows",
+   "setup(일부)",
+   "sds"
+  ],
+  "note": "[확실] 영상 제작용 실행의 기록 - 연구 원시 결과가 아니다. 원본은 reports/video_d431/(git 제외)"
+ },
+ "registered": "D431 (docs/decisions.md, 커밋 900e7178)",
+ "kind": "[확실] D430 P와 같은 조건으로 새로 실행한 시뮬레이션 - 저장 궤적의 재생이 아니다. GPU 물리가 실행마다 미세하게 달라 512환경 값이 D430과 비트 단위로 같지 않다",
+ "conditions": {
+  "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+  "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+  "seed": 20261119,
+  "num_envs": 512,
+  "video_env": 366,
+  "init_pose": "reports/f4/f4_init_pose_single_reset.json",
+  "init_pose_mode": "single_reset",
+  "reset_kick": "off",
+  "hand_clip": "on",
+  "max_vy_m_s": 2.0,
+  "schedule_s": {
+   "STAND": [
+    0,
+    3.0
+   ],
+   "DODGE": [
+    3.0,
+    4.5
+   ],
+   "STAND_after": [
+    4.5,
+    34.5
+   ]
+  },
+  "episode_length_s": 39.5,
+  "gf": "없음 - 명령은 시간표",
+  "training": "없음"
+ },
+ "render": {
+  "env": 366,
+  "fps": 50,
+  "size": [
+   960,
+   720
+  ],
+  "renderer": "Newton GL 래스터라이저 (헤드리스) - 시뮬레이션 상태를 그대로 그린다",
+  "geometry": "[확실] 물리 충돌 형상 (색은 형상마다 임의) - Newton 모델에 시각 메시가 없다. 매끈한 외형이 아니라 바닥과 실제로 닿는 형상이다",
+  "purpose": "[확실] D431 영상 제작용 실행 - 연구 원시 결과가 아니다. D430 수치·원시 결과를 바꾸지 않는다"
+ },
+ "gpu": {
+  "wall_s": 219.72,
+  "gpu_h": 0.061,
+  "estimate_h": 0.07
+ },
+ "reproduction_vs_d430": {
+  "left": {
+   "first_0.02_m_max_abs_diff_s": 0.0012500000000000011,
+   "0.02_median_video_run_s": 0.08,
+   "0.02_median_d430_s": 0.08,
+   "first_0.22_m_max_abs_diff_s": 0.0012500000000000289,
+   "0.22_median_video_run_s": 0.365,
+   "0.22_median_d430_s": 0.365,
+   "first_0.37_m_max_abs_diff_s": 0.0037499999999999756,
+   "0.37_median_video_run_s": 0.485,
+   "0.37_median_d430_s": 0.485,
+   "recovery_max_abs_diff_s": 0.31999999999999984,
+   "recovery_median_video_run_s": 1.32,
+   "recovery_median_d430_s": 1.32,
+   "lateral_at_release_max_abs_diff_m": 0.009894371032714844,
+   "identical_all_envs": false,
+   "fell_video_run": 0,
+   "mid_episode_resets_video_run": 0,
+   "env366": {
+    "0.22_s": 0.365,
+    "0.22_s_d430": 0.365,
+    "recovery_s": 1.32,
+    "recovery_s_d430": 1.34,
+    "lateral_at_release_m": 2.29277,
+    "lateral_end_m": 2.76416,
+    "extra_after_release_m": 0.4714,
+    "pre_contact_loss_frames": 0,
+    "post_release_last_contact_loss_t_s": 4.9,
+    "lift_events_after_release_LR": [
+     3,
+     3
+    ],
+    "contact_loss_frames_after_5_0s": 0
+   }
+  },
+  "right": {
+   "first_0.02_m_max_abs_diff_s": 0.0012500000000000011,
+   "0.02_median_video_run_s": 0.08375,
+   "0.02_median_d430_s": 0.08375,
+   "first_0.22_m_max_abs_diff_s": 0.0012500000000000289,
+   "0.22_median_video_run_s": 0.37125,
+   "0.22_median_d430_s": 0.37125,
+   "first_0.37_m_max_abs_diff_s": 0.0012500000000000289,
+   "0.37_median_video_run_s": 0.48375,
+   "0.37_median_d430_s": 0.48375,
+   "recovery_max_abs_diff_s": 0.2200000000000002,
+   "recovery_median_video_run_s": 1.52,
+   "recovery_median_d430_s": 1.52,
+   "lateral_at_release_max_abs_diff_m": 0.016484975814819336,
+   "identical_all_envs": false,
+   "fell_video_run": 0,
+   "mid_episode_resets_video_run": 0,
+   "env366": {
+    "0.22_s": 0.37125,
+    "0.22_s_d430": 0.37125,
+    "recovery_s": 1.48,
+    "recovery_s_d430": 1.5,
+    "lateral_at_release_m": -2.29708,
+    "lateral_end_m": -2.84288,
+    "extra_after_release_m": -0.5458,
+    "pre_contact_loss_frames": 0,
+    "post_release_last_contact_loss_t_s": 5.0,
+    "lift_events_after_release_LR": [
+     12,
+     5
+    ],
+    "contact_loss_frames_after_5_0s": 0
+   }
+  }
+ },
+ "videos_robot_videos": {
+  "g1_stand_dodge_comparison.mp4": {
+   "sha256": "1d5400efd5cec231e5f74191ef29c0a478048523eed26203691b9d4aa56acc3e",
+   "bytes": 1690102
+  },
+  "g1_stand_dodge_comparison_summary.mp4": {
+   "sha256": "df79ccfbd8a45886a7d68a2b163b35119cabff1bf8d8163cbb1dbfaa79085d98",
+   "bytes": 1355856
+  },
+  "g1_stand_dodge_left.mp4": {
+   "sha256": "ccac96373049efd604ea59dd8bf8cb25e42eb6794a2ff3133f1a1e81e0afc1ca",
+   "bytes": 1649579
+  },
+  "g1_stand_dodge_left_summary.mp4": {
+   "sha256": "0edc6db8b9dcc3ebb8f2f2b268d7be848d4f8f3a911f9206efed9cf9ab307320",
+   "bytes": 1314807
+  },
+  "g1_stand_dodge_right.mp4": {
+   "sha256": "fb3ca4504b7623e46b47c61e401bdcfe4f6cea5f2193fed041a5466eff1873b4",
+   "bytes": 1695835
+  },
+  "g1_stand_dodge_right_summary.mp4": {
+   "sha256": "31a8456cdb6482c4acb69e9b8bbde33d87fc83ce9a1ccbff8605e25e2c67d920",
+   "bytes": 1378771
+  }
+ },
+ "raw_render_sha256": {
+  "raw_left_front.mp4": "48950a08562700a559cee8c7ce3e9fb1f6698c9250ad65b6ab5f99422a603822",
+  "raw_left_oblique.mp4": "f12decdfb815cc24b63c8731ba041c16c8cd646c3ca2bdcb251e10c57ff5af96",
+  "raw_right_front.mp4": "2debd8d65faec8b236dd66cb8795c0412e510d22d681238f455abb5771aa9b05",
+  "raw_right_oblique.mp4": "4b08b1f856f877367c9fe187f1d5be84e77e048241db4314b1d52ff3d3a9f367"
+ },
+ "trace_sha256": {
+  "trace_left.json": "51651941b9be11ad7b34af43c466f9d0dca2c644d4796e7be268a65b7fdd6907",
+  "trace_right.json": "81a5d3de90260450c972deb5a0d88065a5472c45bf27428bbce12448301d208b"
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "stage": "f3_eval_time",
+ "graph_version": "v0.3.0",
+ "source": "results/f3_design/f3_circuit_cost.json",
+ "measured": {
+  "encode_ms_per_frame": 0.3489,
+  "circuit_ms_per_frame": 4.918,
+  "frames_per_clip": 45
+ },
+ "projection": {
+  "episode_steps": 160,
+  "episodes_per_input": 5760,
+  "seeds": 5,
+  "conditions": 9,
+  "episodes_per_cell": 128
+ },
+ "camera_inputs": 4,
+ "circuit_inputs": 3,
+ "no_camera_inputs": [
+  "oracle",
+  "constant"
+ ],
+ "per_input": [
+  {
+   "signal": "circuit_pattern",
+   "label": "② DN 집단 패턴",
+   "uses_circuit": true,
+   "ms_per_frame": 5.2669,
+   "episode_s": 0.8427,
+   "episodes": 5760,
+   "hours": 1.348
+  },
+  {
+   "signal": "circuit_gf",
+   "label": "⑥ GF 단독",
+   "uses_circuit": true,
+   "ms_per_frame": 5.2669,
+   "episode_s": 0.8427,
+   "episodes": 5760,
+   "hours": 1.348
+  },
+  {
+   "signal": "circuit_shuffled",
+   "label": "③ 섞은 회로",
+   "uses_circuit": true,
+   "ms_per_frame": 5.2669,
+   "episode_s": 0.8427,
+   "episodes": 5760,
+   "hours": 1.348
+  },
+  {
+   "signal": "engineered",
+   "label": "④ 공학식",
+   "uses_circuit": false,
+   "ms_per_frame": 0.3489,
+   "episode_s": 0.0558,
+   "episodes": 5760,
+   "hours": 0.089
+  }
+ ],
+ "closed_loop_hours_camera_4": 4.133,
+ "closed_loop_hours_circuit_3": 4.044,
+ "superseded": {
+  "value_hours": 3.78,
+  "why": "회로 입력 3종만 셌고 인코더 비용을 빼놓았다 (D118)"
+ },
+ "note": "[추정] 직렬 1환경 기준 환산. 물리·렌더 시간은 포함하지 않는다",
+ "recorded_at": "2026-10-21T13:29:18+00:00",
+ "_provenance": {
+  "source": "reports/f3_eval_time.json",
+  "script": "scripts/f3_eval_time.py",
+  "run_id": "f3_eval_time",
+  "generating_commit_inferred": "2e3473ac70bf",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "88463f21588df5378ef235b847941aefe0782911bf9f14413f2bbca1be7e6b77",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

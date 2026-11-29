@@ -1,0 +1,143 @@
+# ch.2 graph extraction - human-authored settings
+#
+# The required-column table of ch.2 is not in hand yet, so `schema.required.*`
+# below is a DRAFT: src/connectome/extract.py reads the lists from here rather
+# than hard-coding them, so replacing them with the table from the doc needs no
+# code change.
+#
+# `extended.candidates` is curated by hand on purpose. The extractor never adds
+# a cell type on its own - whatever is not listed here does not enter the
+# extended graph.
+#
+# Values that still read "TBD" block extraction (src/manifest.py TBD gate).
+
+schema_version: 0.2.0
+doc_reference: "implementation_spec.md ch.2 (필수 열 표 적용)"
+
+input:
+  # provenance of the release, written into every neurons.parquet row
+  dataset: FlyWire                                      # [확실]
+  release: FAFB_783                                     # [확실] Zenodo 10676866, version 783.0
+  annotation_source: "flyconnectome/flywire_annotations v3.2.0"   # [확실] 2026-09-29 릴리스
+  # files under data/raw; .csv/.tsv/.parquet/.feather are all accepted
+  neurons_file: flywire_annotations_v3.2.0/Supplemental_file1_neuron_annotations.tsv
+  edges_file: flywire_783/proofread_connections_783.feather
+  # source column name -> canonical name used downstream.
+  # Fill in the names your release actually uses, e.g. FlyWire codex exports
+  # root_id / cell_type / side / top_nt, hemibrain uses bodyId / type / ...
+  columns:
+    neurons:
+      neuron_id: root_id      # [확실] TSV 열 확인
+      cell_type: cell_type
+      side: side
+      nt_type: top_nt         # predicted neurotransmitter
+      nt_confidence: top_nt_conf
+    edges:
+      # [확실] feather 스키마 확인: 행은 (pre, post, neuropil) 단위이므로
+      # 같은 뉴런 쌍이 여러 행에 나뉘어 있고, 중복 쌍 집계 규칙(sum)이 이를 합친다.
+      pre_id: pre_pt_root_id
+      post_id: post_pt_root_id
+      synapse_count: syn_count
+  side_values:                # source value -> canonical left/right/center
+    # [확실] v3.2.0 분포: left 69,956 / right 69,088 / center 174 / na 30
+    left: [left, L]
+    right: [right, R]
+    center: [center, middle, M]
+
+targets:
+  seed_cell_types: [LC4, LPLC2]
+  # [확실] 주석 파일에서 확인: cell_type "DNp01", hemibrain_type "Giant Fiber",
+  # 2개 (left 1 / right 1), super_class descending.
+  output_cell_types: [DNp01]
+  output_label: GF
+
+extended:
+  # Only these cell types may join the direct graph, each with its literature
+  # basis. role: input | inhibitory | modulatory
+  #
+  # [확실] 비어 있음 = 사람이 제출한 문헌 근거 후보가 아직 없다. 이 경우
+  # extended 그래프는 direct와 동일하다. 코드가 후보를 자동으로 늘리지 않는다.
+  # 추가할 때의 형식:
+  #   - cell_type: <주석 파일의 cell_type>
+  #     role: input | inhibitory | modulatory
+  #     reference: <저자, 연도, 제목>
+  #     doi: <DOI>
+  #     note: <포함 사유>
+  candidates: []
+
+thresholds: [1, 3, 5, 10]     # synapse-count sensitivity sweep
+primary_threshold: 5          # the graph written to neurons/edges.parquet
+
+aggregation:
+  merge_duplicate_pairs: sum  # sum | max | first - how repeated (pre,post) rows combine
+  # [확실] false = extended 그래프에 문헌 근거 없는 집합 내부 간선을 넣지 않는다
+  # (기술문서 2장: 확장은 문헌에 근거한 입력·억제 경로로 제한). 후보 목록이
+  # 비어 있으면 extended == direct 가 된다. true 로 두면 집합 내부 간선이
+  # inclusion_reason="within_included_nodes" 로 표시되어 함께 들어간다.
+  include_intra_set_edges: false
+  drop_self_connections: true # still counted and reported in fidelity.csv
+  strict_dangling_edges: false  # false: drop edges with unknown endpoints and report
+
+sign:
+  # sign comes from the predicted neurotransmitter; every neuron gets a
+  # sign_basis string recording which rule fired.
+  rule_id: nt_map_v2
+  # [확실] 키는 주석 파일 top_nt의 실제 값이다 (v3.2.0 분포: acetylcholine
+  # 86,193 / glutamate 24,875 / gaba 19,171 / dopamine 5,909 / serotonin
+  # 2,282 / octopamine 216 / 결측 602).
+  mapping:
+    acetylcholine: excitatory
+    gaba: inhibitory
+    glutamate: unknown        # [불확실] 초파리에서 흥분성·억제성(GluCl) 모두 가능
+    dopamine: unknown
+    serotonin: unknown
+    octopamine: unknown
+  min_confidence: null        # e.g. 0.5 - below it the sign becomes unknown
+  default: unknown
+
+output:
+  # outputs are versioned: files land in <dir>/<version>/
+  dir: data/derived
+  version: v0.2.0
+  neuron_ids: neuron_ids.csv   # 확인된 ID 목록 (ch.11 neuron_ids_file 이 가리킴)
+  removed_nodes: removed_nodes.csv   # 간선이 남지 않은 노드와 사유
+  neurons: neurons.parquet
+  edges: edges.parquet
+  fidelity: fidelity.csv                    # ch.2 표: component/evidence_level/source/assumed_value/uncertainty
+  threshold_sensitivity: threshold_sensitivity.csv   # 임계값 민감도 (원문 표 밖, [추정])
+  manifest: graph_manifest.json
+
+# fidelity.csv rows that cannot be derived from the data - known limitations.
+# evidence_level uses the document marking: [확실]/[추정]/[불확실]/[모름]
+fidelity_notes:
+  # 뉴런 수의 문헌 대조 상태 (사람이 적는 항목)
+  - component: neuron_count:DNp01
+    evidence_level: "[확실]"
+    source: "https://doi.org/10.1016/j.cub.2019.01.079 (Ache et al. 2019, GF escape pathway); 주석 https://github.com/flyconnectome/flywire_annotations (v3.2.0)"
+    assumed_value: "2 (left 1 / right 1)"
+    uncertainty: "문헌과 일치 (사용자 확인 2026-10-18). cell_type DNp01, hemibrain_type \"Giant Fiber\""
+  - component: neuron_count:LPLC2
+    evidence_level: "[불확실]"
+    source: "문헌값 반구당 108 (사용자 제공 2026-10-18, 원문 대조 미완); 데이터 https://github.com/flyconnectome/flywire_annotations (v3.2.0), https://doi.org/10.5281/zenodo.10676866"
+    assumed_value: "210 (left 108 / right 102)"
+    uncertainty: "좌 108은 문헌값과 같고 우 102는 6개 적다. 어느 쪽이 맞는지 미확인. status=outlier_bio 1개 포함"
+  - component: neuron_count:LC4
+    evidence_level: "[모름]"
+    source: "데이터 https://github.com/flyconnectome/flywire_annotations (v3.2.0); 문헌 대조 대상 https://doi.org/10.1038/nature24626 (Klapoetke et al. 2017)"
+    assumed_value: "104 (left 54 / right 50)"
+    uncertainty: "문헌 대조 미완. 반구당 기대값을 확인하지 못했다"
+  - component: gap_junction
+    evidence_level: "[확실]"
+    source: "research_design.md ch.2; Augustin et al. 2019 (10.1016/j.cub.2019.01.079 참조 [19])"
+    assumed_value: not_modelled
+    uncertainty: "전기적 결합 미반영. GF 지연 재현 한계 (design ch.2, ch.7)"
+  - component: neurotransmitter_sign
+    evidence_level: "[불확실]"
+    source: "implementation_spec.md ch.2 (부호는 전달물질 예측, 수용체 맥락 한계)"
+    assumed_value: from_prediction
+    uncertainty: "수용체 맥락 미반영. 미확인 연결은 unknown으로 두고 가중치 0"
+  - component: cell_physiology
+    evidence_level: "[확실]"
+    source: "implementation_spec.md ch.4 (원본 코드값)"
+    assumed_value: upstream_code_values
+    uncertainty: "세포별 실측값 아님"

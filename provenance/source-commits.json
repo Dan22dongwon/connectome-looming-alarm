@@ -1,0 +1,1148 @@
+[
+  {
+    "recorded_ref": "0be230f68321",
+    "commit": "0be230f6832171ce7c63828f97820386b012aecc",
+    "committer_date": "2026-10-18T16:56:42+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f9dffec",
+    "commit": "f9dffec274363139a398fd816e973e2748b2e053",
+    "committer_date": "2026-11-20T02:05:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "8da71c39ea62",
+    "commit": "8da71c39ea620a7c8d868f4cf56f1e44de8e2f3d",
+    "committer_date": "2026-10-18T14:24:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f9dffec27436",
+    "commit": "f9dffec274363139a398fd816e973e2748b2e053",
+    "committer_date": "2026-11-20T02:05:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3e82fea2f475",
+    "commit": "3e82fea2f475320442f7b15ceffca6523a6500d5",
+    "committer_date": "2026-10-18T15:37:20+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "0785a9a9d888",
+    "commit": "0785a9a9d8881129d709471a6a63be82ccd97df5",
+    "committer_date": "2026-10-18T21:16:38+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d6c4179a4fe7",
+    "commit": "d6c4179a4fe735c69ab97b2cd73a463cc9fce102",
+    "committer_date": "2026-10-19T09:44:21+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ecd21847d70e",
+    "commit": "ecd21847d70e18a7f50fdd8edbe24e114dbb938a",
+    "committer_date": "2026-10-28T12:47:23+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "86932a63c5f8",
+    "commit": "86932a63c5f865259f275d6ad7bcb5e61456f6f7",
+    "committer_date": "2026-10-28T13:44:59+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cb5f5ed998c7",
+    "commit": "cb5f5ed998c72bc475707e4314ed7cbbc5a8ae53",
+    "committer_date": "2026-10-28T14:24:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "b399fc46f194",
+    "commit": "b399fc46f1944dd9a0fd93426927c91cd3d43e86",
+    "committer_date": "2026-10-28T22:58:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3d96e0d760ba",
+    "commit": "3d96e0d760ba53d7fb87690c95dc715557e29c10",
+    "committer_date": "2026-10-20T19:58:49+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "e7b0dfb4d9d4",
+    "commit": "e7b0dfb4d9d4436750296c494de4c10b3e5c80e6",
+    "committer_date": "2026-10-20T19:18:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "9367f11b5275",
+    "commit": "9367f11b5275c130101ee7ba4e9d894c1f9bb8f1",
+    "committer_date": "2026-10-28T22:51:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "24a5fd2428b4",
+    "commit": "24a5fd2428b422639849b56a0c5c96e1e3112a1b",
+    "committer_date": "2026-10-20T07:55:20+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "9c2f15db491f",
+    "commit": "9c2f15db491f4dd5d3f44556be28a6c4368f2f93",
+    "committer_date": "2026-11-02T06:59:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c74dd457076c",
+    "commit": "c74dd457076c578fb973ec872f2455cebcf5cb4c",
+    "committer_date": "2026-11-02T07:07:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "0155eafd91b6",
+    "commit": "0155eafd91b6bfcfe896a7e83899e9cf1b470cc2",
+    "committer_date": "2026-10-28T16:49:55+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "72864cdfb2f4",
+    "commit": "72864cdfb2f45ef3306234addd084118e2a30d4b",
+    "committer_date": "2026-10-28T19:26:21+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "174b6780da99",
+    "commit": "174b6780da99f3f7ec0d1f8bf9b353cf6f0c8aef",
+    "committer_date": "2026-10-28T23:14:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "65544dd05541",
+    "commit": "65544dd0554175b02e99529608de6c79cc5dfbb2",
+    "committer_date": "2026-10-20T13:47:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "784a1618ea37",
+    "commit": "784a1618ea37de071399565bb044fa8d70f8d4b3",
+    "committer_date": "2026-11-02T06:49:04+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "444354f836e2",
+    "commit": "444354f836e2a4e0717ef14b77e5c31fc0b1000c",
+    "committer_date": "2026-10-20T07:00:13+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "789267315f67",
+    "commit": "789267315f6721ddfb3450ef86e5e726608a6567",
+    "committer_date": "2026-10-20T20:56:56+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "fea69e1e9beb",
+    "commit": "fea69e1e9beb15d429c3f27d64b9453d8386d960",
+    "committer_date": "2026-10-25T23:49:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5ef25a5ed664",
+    "commit": "5ef25a5ed664bef69462ed258422a30304b942ff",
+    "committer_date": "2026-10-20T15:50:16+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "b7a1681685e0",
+    "commit": "b7a1681685e06c7399434b5f91ac48bf69b542a1",
+    "committer_date": "2026-10-20T16:51:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "40fd8148d5be",
+    "commit": "40fd8148d5be0199e2e7df54550462891205f1f0",
+    "committer_date": "2026-10-20T20:15:55+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2e3473ac70bf",
+    "commit": "2e3473ac70bff669409b75779d0d559dc871ba47",
+    "committer_date": "2026-10-21T21:37:28+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7b27d7327f6f",
+    "commit": "7b27d7327f6fec1398e7e007ce6a0bfa07641516",
+    "committer_date": "2026-10-21T01:07:01+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "6576d6e83f61",
+    "commit": "6576d6e83f61ef05a50a4f4202f13c5f1925afbb",
+    "committer_date": "2026-10-20T15:26:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "75de9b03a3dc",
+    "commit": "75de9b03a3dc92a9e14886320255c56f9fdc1d8d",
+    "committer_date": "2026-10-21T01:41:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "bb99c75e1781",
+    "commit": "bb99c75e1781f655fd25eb58aa35fa4b1940b690",
+    "committer_date": "2026-10-22T00:52:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "8d227b52f222",
+    "commit": "8d227b52f2222b41e9d103ad17a9637f4bb13386",
+    "committer_date": "2026-10-19T19:42:31+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "14a6ca925e27",
+    "commit": "14a6ca925e2753bd89b9864cd7e661641ba3fa25",
+    "committer_date": "2026-10-22T02:11:38+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5a6cbf9fb5bf",
+    "commit": "5a6cbf9fb5bf6ff711d4b43ea0c4345793321f70",
+    "committer_date": "2026-10-22T02:38:46+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "46d720dff4f4",
+    "commit": "46d720dff4f4274a4d5d93deff4214d8a309d1df",
+    "committer_date": "2026-11-02T11:33:16+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ca8655e39d03",
+    "commit": "ca8655e39d03bebde4bfd973a4650ab495906cd6",
+    "committer_date": "2026-10-20T20:29:23+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "02693e78d9f4",
+    "commit": "02693e78d9f482f12d327f88ec8f76de1477e4b9",
+    "committer_date": "2026-10-22T05:34:47+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7efbe501e083",
+    "commit": "7efbe501e083ef778dc9b39c313ad7a9b2359ba5",
+    "committer_date": "2026-10-20T23:37:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3d0c4c8100a7",
+    "commit": "3d0c4c8100a7a7a73576a37dce37c3b896972a0a",
+    "committer_date": "2026-10-21T13:46:52+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "8f53dd70b824",
+    "commit": "8f53dd70b824e3aa0df9fc9993b5807162484e0e",
+    "committer_date": "2026-10-21T08:28:56+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "8fbdb7794ca2",
+    "commit": "8fbdb7794ca2d8365c97f4be0447601a111b4bf7",
+    "committer_date": "2026-10-21T15:14:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "74f513c93356",
+    "commit": "74f513c93356d3e5008ff9680509a910a17b70f6",
+    "committer_date": "2026-10-21T17:10:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "6304f5af4a34",
+    "commit": "6304f5af4a34e14ae4794a2d6895059adea15b7c",
+    "committer_date": "2026-10-21T20:48:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "24fdfbb839a4",
+    "commit": "24fdfbb839a43fb78faa8dc742211aa5eac2fcc3",
+    "committer_date": "2026-10-25T23:02:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d43693d5b298",
+    "commit": "d43693d5b2981264d24d281c35381564b638fa0f",
+    "committer_date": "2026-10-25T23:31:13+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f69482f34435",
+    "commit": "f69482f344359ed68a4273f3bbb5db72ba82a5ba",
+    "committer_date": "2026-10-27T19:19:13+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "0824b16e4104",
+    "commit": "0824b16e41041150f961ddbfd3975ae3937b54c9",
+    "committer_date": "2026-10-27T00:00:02+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "96e3788c1295",
+    "commit": "96e3788c1295c89840be80e1e6bc29844825a841",
+    "committer_date": "2026-10-23T02:30:32+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "50e6a58cba72",
+    "commit": "50e6a58cba72f2c9077dfb62505898bae5021842",
+    "committer_date": "2026-10-22T01:54:09+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3453df7e52aa",
+    "commit": "3453df7e52aa38057a16a13105078f960466d570",
+    "committer_date": "2026-10-27T07:39:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2685f3eaa8d4",
+    "commit": "2685f3eaa8d4a677f368c4ac6ed97f6e871b941d",
+    "committer_date": "2026-10-22T06:13:07+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3f65501f6758",
+    "commit": "3f65501f6758cb667ee5fbfdae61a8f7c501073b",
+    "committer_date": "2026-11-02T14:13:32+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3731c454b682",
+    "commit": "3731c454b682fd50821476c5520d515ad3446565",
+    "committer_date": "2026-11-02T15:35:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "23265a613d9b",
+    "commit": "23265a613d9bf3a94feef8e79f4d96cb4a62a64d",
+    "committer_date": "2026-11-02T08:53:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2283ace2e662",
+    "commit": "2283ace2e66238b03da7f0cbfe192f200df2e92c",
+    "committer_date": "2026-11-02T14:39:42+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ef604fcc7216",
+    "commit": "ef604fcc721624325b6db6c516ee2c2183a7ac2d",
+    "committer_date": "2026-11-09T09:49:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "61cd9f5cadad",
+    "commit": "61cd9f5cadadf634fda4fd1973a6945eb4e2667a",
+    "committer_date": "2026-10-23T01:41:43+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "92481615cdb4",
+    "commit": "92481615cdb4b2b081daf9190dfd99c6ffcaa6e3",
+    "committer_date": "2026-10-21T06:13:16+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "15be50a08e12",
+    "commit": "15be50a08e1251f283b3afc56ede2a184011f007",
+    "committer_date": "2026-10-26T23:06:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f83944fb75a9",
+    "commit": "f83944fb75a968d9a59767ed9687d0ebb17516e6",
+    "committer_date": "2026-10-27T07:51:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7d8fe059d5ca",
+    "commit": "7d8fe059d5ca72c92d9d6ff558d7c4a42046a2e9",
+    "committer_date": "2026-10-27T16:55:12+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ce8696524189",
+    "commit": "ce86965241892b39d88912ceb7e2decd19d8ddb6",
+    "committer_date": "2026-10-27T20:03:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "1dc272412e33",
+    "commit": "1dc272412e339d9a9edf0db5c7439e26a635cdec",
+    "committer_date": "2026-10-26T20:53:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3a960ff86d89",
+    "commit": "3a960ff86d890a2d7acc5b6e826a4e2bd8d8d875",
+    "committer_date": "2026-10-28T06:57:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "b3fc5cf5e732",
+    "commit": "b3fc5cf5e732482db67f3d80c00faa58b875be2b",
+    "committer_date": "2026-10-27T22:10:11+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "bff9f1f1cf66",
+    "commit": "bff9f1f1cf66ba92dd63fc10af7b6396131f70f8",
+    "committer_date": "2026-10-28T10:29:21+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "15d9c35058d4",
+    "commit": "15d9c35058d43ef129efc82e0aa0efd7a3432260",
+    "committer_date": "2026-10-26T16:37:26+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "1848790dc7bc",
+    "commit": "1848790dc7bcc30c16392945ec6c2e768152d895",
+    "committer_date": "2026-10-22T21:38:37+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "e05d8ca884cd",
+    "commit": "e05d8ca884cdaf8f252ee17ea9e37af92d997d4a",
+    "committer_date": "2026-10-23T02:34:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cccdc28e264b",
+    "commit": "cccdc28e264b2ec073a0f9c64a330bac612ca3e7",
+    "committer_date": "2026-10-23T16:43:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "db5052ac6d43",
+    "commit": "db5052ac6d434e2602514f05a539d8b704e03928",
+    "committer_date": "2026-10-22T15:34:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c5783a6054f7",
+    "commit": "c5783a6054f75bc1d6d80679f6b870af5d7f7db4",
+    "committer_date": "2026-10-22T11:24:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3fe7bb00244f",
+    "commit": "3fe7bb00244fde04a8efd3cbd5f980ae0768b3bb",
+    "committer_date": "2026-10-22T15:07:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c07fd2c6b479",
+    "commit": "c07fd2c6b47995b8a2ad47ae67fc173c13af582d",
+    "committer_date": "2026-11-10T08:37:43+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c4d69ab2ee45",
+    "commit": "c4d69ab2ee45b3966a1b96a01e19adc9a41e55ec",
+    "committer_date": "2026-11-04T00:59:01+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "dce9d4bd7ea2",
+    "commit": "dce9d4bd7ea22305bc19c9f8afaa9114816a40e2",
+    "committer_date": "2026-11-05T20:12:28+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "a6861772f372",
+    "commit": "a6861772f37256c91ba72af6304b1da54f71f364",
+    "committer_date": "2026-11-05T11:30:23+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "22d819dae33e",
+    "commit": "22d819dae33e1ae81871bc0d76f8e131c5f502aa",
+    "committer_date": "2026-11-05T11:26:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "e0e9c4ae477f",
+    "commit": "e0e9c4ae477f0f0e6cb40239c23fa4076bb9bdcf",
+    "committer_date": "2026-11-05T23:35:02+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2362cee0112b",
+    "commit": "2362cee0112bea85d0a3d9aa521107637bad69f2",
+    "committer_date": "2026-11-09T21:45:03+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "639d2e719e88",
+    "commit": "639d2e719e88d4f5d82541b61d5aa4083fd17739",
+    "committer_date": "2026-11-09T11:24:07+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "9121526098dd",
+    "commit": "9121526098dd0c305ea3a579ea49d45c06525766",
+    "committer_date": "2026-11-09T22:14:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7a2e3b1fb976",
+    "commit": "7a2e3b1fb976272cee91bef15b4b651c54520731",
+    "committer_date": "2026-11-10T21:26:07+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2691aeeaacaf",
+    "commit": "2691aeeaacaf792251335b03da16e6b7e2a83e2f",
+    "committer_date": "2026-11-11T16:20:38+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5238b5b10178",
+    "commit": "5238b5b10178ff26a96c6e02bb8f90af3e7642bc",
+    "committer_date": "2026-11-03T07:40:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "36781de936c9",
+    "commit": "36781de936c951e2abafa868707a05163938f5bb",
+    "committer_date": "2026-11-02T21:07:49+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d749779e8a09",
+    "commit": "d749779e8a09065d07b55c3b66a3aa71ed4c0775",
+    "committer_date": "2026-11-03T07:47:42+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "23e2d0d28c42",
+    "commit": "23e2d0d28c427f5972afa69987f0de44383aaa30",
+    "committer_date": "2026-11-03T10:00:07+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "876bbbb8c008",
+    "commit": "876bbbb8c008e811b00a86efaada422f4383c337",
+    "committer_date": "2026-11-04T07:29:09+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "8e5a007bb29c",
+    "commit": "8e5a007bb29cd7f98ac57865d76ee1f56485acd7",
+    "committer_date": "2026-11-04T05:03:46+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "0fd534bc7c19",
+    "commit": "0fd534bc7c19f256a0cd87461f7edae086693cb7",
+    "committer_date": "2026-11-03T20:08:55+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5cb7101537bb",
+    "commit": "5cb7101537bbfe61785fd8133978b3ce08341000",
+    "committer_date": "2026-11-03T20:36:42+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "62c82ddaf337",
+    "commit": "62c82ddaf33717a36f73ceb8166ebf80065facbd",
+    "committer_date": "2026-11-04T07:52:02+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "47d1d327c73e",
+    "commit": "47d1d327c73e3dd739aca418c8fc93c643dc072e",
+    "committer_date": "2026-11-18T19:54:23+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "a7c429031edb",
+    "commit": "a7c429031edb6e6560d1191b49151d50e671f3c0",
+    "committer_date": "2026-11-19T10:48:03+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "057c39861a20",
+    "commit": "057c39861a2008364d0bd48ff6b8d24f971a8a37",
+    "committer_date": "2026-11-19T05:58:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "374b07baf438",
+    "commit": "374b07baf438714e0a7ad294f6a93c7cc7209359",
+    "committer_date": "2026-11-19T07:18:31+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d44904388fd7",
+    "commit": "d44904388fd7fac0a062702db5fed368a672da44",
+    "committer_date": "2026-11-19T07:07:03+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d467020dc738",
+    "commit": "d467020dc738024189665eab399b08b1c1417000",
+    "committer_date": "2026-11-19T16:16:20+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "0a71369fe714",
+    "commit": "0a71369fe714d4f783c438ff8a41dafcc2032d0e",
+    "committer_date": "2026-11-19T12:05:02+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "78f34d63ee92",
+    "commit": "78f34d63ee92da90af0cacfb2c500fbd578b3c0a",
+    "committer_date": "2026-11-19T16:05:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "04adb3aa267e",
+    "commit": "04adb3aa267eeecbb403b6c3a8436b1d80d116cb",
+    "committer_date": "2026-11-19T12:12:24+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ba26a629",
+    "commit": "ba26a629f830d5691052729cae89d4dd5b35a4c3",
+    "committer_date": "2026-11-23T20:27:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "9f648af0",
+    "commit": "9f648af075cf9ed1f272b36572101845825df08f",
+    "committer_date": "2026-11-23T21:35:58+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f84c602f",
+    "commit": "f84c602fde4ce277854027570623d548f2766d71",
+    "committer_date": "2026-11-23T22:31:13+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "03e4aa0d",
+    "commit": "03e4aa0d933758291c58d3c14ffb7d150388bdb1",
+    "committer_date": "2026-11-23T22:01:24+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "4450d1b4",
+    "commit": "4450d1b44af551c7857d37e407348ee11d3feb94",
+    "committer_date": "2026-11-23T23:13:19+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5ed7230a",
+    "commit": "5ed7230afd2446940684b53afb90b215e4f66526",
+    "committer_date": "2026-11-24T00:13:20+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5e5c0346",
+    "commit": "5e5c0346a9ade0cfef985fa7257a1430b3628d31",
+    "committer_date": "2026-11-24T00:26:38+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ee699c4a",
+    "commit": "ee699c4a58750ca3b36e070eab06b0393e7a850c",
+    "committer_date": "2026-11-24T01:22:54+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "a2ac5330",
+    "commit": "a2ac533068bac7a370b42d9a83f090a5d923ec9c",
+    "committer_date": "2026-11-24T01:31:32+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cb110d41",
+    "commit": "cb110d418f091be425b7d155ea7e8dfe782d59ae",
+    "committer_date": "2026-11-24T02:28:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "4b00e057",
+    "commit": "4b00e0576abb0d75b8aada13ed4691b3b1fb9624",
+    "committer_date": "2026-11-24T02:21:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "a41bfb9b",
+    "commit": "a41bfb9ba0f55e55a6258fc43e8022ba0f133d47",
+    "committer_date": "2026-11-24T01:50:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "bb4a4afa",
+    "commit": "bb4a4afa421bcade427c1066404b17358b7ddd41",
+    "committer_date": "2026-11-24T03:24:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "633e258c",
+    "commit": "633e258ccae620f08e21e9f2d3e398390b906a01",
+    "committer_date": "2026-11-24T04:49:29+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "14b5135e",
+    "commit": "14b5135ede21cbc8b9d26f68316f066cf7524167",
+    "committer_date": "2026-11-24T04:09:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "938fdb01",
+    "commit": "938fdb01c5c5743f3c4718246e57c03f93b32e44",
+    "committer_date": "2026-11-24T05:11:00+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "b127f3f0",
+    "commit": "b127f3f0d2141e55d84f58e2f6e6a22b47ae25c4",
+    "committer_date": "2026-11-24T08:01:51+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cc8d02b6",
+    "commit": "cc8d02b6b5b9d836e3eb13c4f084d6ab0d31e8a4",
+    "committer_date": "2026-11-23T19:17:53+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "244266b3b035",
+    "commit": "244266b3b035936388031271c275576eb449e30e",
+    "committer_date": "2026-11-20T02:51:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ad81f4f",
+    "commit": "ad81f4f89e86a1885ca87bcc9a72090cafc118e0",
+    "committer_date": "2026-11-20T03:01:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "87064aac2892",
+    "commit": "87064aac2892705bfb995c302823e481010e9799",
+    "committer_date": "2026-11-23T10:26:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "87064aa",
+    "commit": "87064aac2892705bfb995c302823e481010e9799",
+    "committer_date": "2026-11-23T10:26:35+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "30c3b8812f80",
+    "commit": "30c3b8812f807c3bf04b615d3545f539a97c61b0",
+    "committer_date": "2026-11-23T10:34:25+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "30c3b88",
+    "commit": "30c3b8812f807c3bf04b615d3545f539a97c61b0",
+    "committer_date": "2026-11-23T10:34:25+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3b88228dc760",
+    "commit": "3b88228dc760c56caded0fcec8f1d1ee51c8925b",
+    "committer_date": "2026-11-23T10:45:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3b88228",
+    "commit": "3b88228dc760c56caded0fcec8f1d1ee51c8925b",
+    "committer_date": "2026-11-23T10:45:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d77074863bb3",
+    "commit": "d77074863bb335535abd97a927822b9a379797ac",
+    "committer_date": "2026-11-23T07:19:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d770748",
+    "commit": "d77074863bb335535abd97a927822b9a379797ac",
+    "committer_date": "2026-11-23T07:19:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "916d8c5ace32",
+    "commit": "916d8c5ace32b0f7d8beda154d1ba7ad332e6399",
+    "committer_date": "2026-11-23T05:28:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "916d8c5",
+    "commit": "916d8c5ace32b0f7d8beda154d1ba7ad332e6399",
+    "committer_date": "2026-11-23T05:28:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ad81f4f89e86",
+    "commit": "ad81f4f89e86a1885ca87bcc9a72090cafc118e0",
+    "committer_date": "2026-11-20T03:01:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "72e8654b",
+    "commit": "72e8654b36158258b85e82c882e88b797d61ce0d",
+    "committer_date": "2026-11-23T15:59:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2ecc3d42d3a4",
+    "commit": "2ecc3d42d3a4e335900b0364e8ef448136bbdc39",
+    "committer_date": "2026-11-23T13:57:03+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "2ecc3d42",
+    "commit": "2ecc3d42d3a4e335900b0364e8ef448136bbdc39",
+    "committer_date": "2026-11-23T13:57:03+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "fdcab3f0",
+    "commit": "fdcab3f0724aa2b99cccf546efa05a9ff366c6d1",
+    "committer_date": "2026-11-23T20:50:25+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "65f44231",
+    "commit": "65f442317d97446d625bb9928eddf196b23e726b",
+    "committer_date": "2026-11-23T21:18:31+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "6727858a15fc",
+    "commit": "6727858a15fc65f232064886f74cbe2c2ff2c319",
+    "committer_date": "2026-11-19T08:12:43+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "6ced9dbc",
+    "commit": "6ced9dbc755d5de323d104022136215d426e545f",
+    "committer_date": "2026-11-23T20:01:27+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "41e87b7d3281",
+    "commit": "41e87b7d328198597471609f0ef40dd6e10c0494",
+    "committer_date": "2026-11-23T16:06:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "41e87b7d",
+    "commit": "41e87b7d328198597471609f0ef40dd6e10c0494",
+    "committer_date": "2026-11-23T16:06:14+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c3fab3a8",
+    "commit": "c3fab3a82703d567a1dbebbede692a92b2b531d3",
+    "committer_date": "2026-11-23T19:26:25+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "54eadf76757b",
+    "commit": "54eadf76757b8d85eb9959406107bfc05e56a815",
+    "committer_date": "2026-11-23T02:32:10+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "54eadf7",
+    "commit": "54eadf76757b8d85eb9959406107bfc05e56a815",
+    "committer_date": "2026-11-23T02:32:10+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "eee34e6754bb",
+    "commit": "eee34e6754bb0b56f61f4690e2484d1a38c40f4c",
+    "committer_date": "2026-11-20T02:21:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cfbb7fb0e009",
+    "commit": "cfbb7fb0e009c982079f5313076d75e0e000a9fa",
+    "committer_date": "2026-11-19T12:21:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "177aa89b75a3",
+    "commit": "177aa89b75a3aad5e472decb515630afd2d922b1",
+    "committer_date": "2026-11-18T19:21:22+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "08f52497bfeb",
+    "commit": "08f52497bfebac34bbc322a781c15a546a3492a5",
+    "committer_date": "2026-11-23T15:01:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "08f52497",
+    "commit": "08f52497bfebac34bbc322a781c15a546a3492a5",
+    "committer_date": "2026-11-23T15:01:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "b16a1fe644e6",
+    "commit": "b16a1fe644e60f86eb06183154de3529903fc6df",
+    "committer_date": "2026-11-19T06:23:32+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "472de4a93c92",
+    "commit": "472de4a93c92d342df2034230e5b3f07afb9fd5f",
+    "committer_date": "2026-11-19T07:00:30+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c075f61c3d9c",
+    "commit": "c075f61c3d9cdb7fcd2950c34d8db715fe64a5d6",
+    "committer_date": "2026-11-19T11:53:38+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "072c675d5367",
+    "commit": "072c675d5367fc254a8b1e632df5882c0f6d5aa7",
+    "committer_date": "2026-11-19T13:31:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "44451c3280cd",
+    "commit": "44451c3280cdb4e1ef624e88fe1f56f964be67f7",
+    "committer_date": "2026-11-19T13:16:20+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7f9ab9bcb340",
+    "commit": "7f9ab9bcb34073ee94f2336a24f5d045646a476d",
+    "committer_date": "2026-11-18T07:49:52+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c2295f4bab21",
+    "commit": "c2295f4bab21278d125bed257b8a8bd2fe4a0470",
+    "committer_date": "2026-11-19T10:46:45+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "87ad4f85b507",
+    "commit": "87ad4f85b507b3f0020d5f7b411b8ad316aad300",
+    "committer_date": "2026-11-23T11:17:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "87ad4f85",
+    "commit": "87ad4f85b507b3f0020d5f7b411b8ad316aad300",
+    "committer_date": "2026-11-23T11:17:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "abf5187db314",
+    "commit": "abf5187db3145ff8be15b3a00f7c55b38f39c603",
+    "committer_date": "2026-11-23T10:50:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "abf5187",
+    "commit": "abf5187db3145ff8be15b3a00f7c55b38f39c603",
+    "committer_date": "2026-11-23T10:50:44+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "34587420431f",
+    "commit": "34587420431f521ecfdfdff685e2a77b103dc8d9",
+    "committer_date": "2026-11-19T21:49:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "e6907230f094",
+    "commit": "e6907230f094643b99de66b7c73be9967e266d9a",
+    "committer_date": "2026-11-19T21:13:05+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "95be2c2d3a65",
+    "commit": "95be2c2d3a656f73a07a4c052a7e14c4ba82bc55",
+    "committer_date": "2026-11-19T16:03:15+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "cf8d8c23e652",
+    "commit": "cf8d8c23e652ad09450bc8e92533a53745e3e377",
+    "committer_date": "2026-11-20T01:56:57+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "eaa6ee863c9d",
+    "commit": "eaa6ee863c9d4a44e383edd348d7a48f3fe9384b",
+    "committer_date": "2026-11-19T22:05:39+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "7fe0a3e46085",
+    "commit": "7fe0a3e46085d0516f8551940e91808173dd21f4",
+    "committer_date": "2026-11-19T17:51:25+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "900e7178",
+    "commit": "900e71780d379d5e96981b6a49e56e0f5915699b",
+    "committer_date": "2026-11-23T13:02:58+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "011942bf",
+    "commit": "011942bfd4eca28d2818c1708063550e6402b78e",
+    "committer_date": "2026-11-23T14:40:32+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "46d32faaf987",
+    "commit": "46d32faaf98727c33d774e5a4b7e3bdb3d8a7352",
+    "committer_date": "2026-11-17T15:05:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "dfa8635bcc74",
+    "commit": "dfa8635bcc749a62b3d14d131100cb8f85beb853",
+    "committer_date": "2026-11-17T23:49:00+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3f47e4369806",
+    "commit": "3f47e4369806714adbaa09dd20bbbae021b92151",
+    "committer_date": "2026-11-25T06:57:10+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "3f47e43",
+    "commit": "3f47e4369806714adbaa09dd20bbbae021b92151",
+    "committer_date": "2026-11-25T06:57:10+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "619e1cf98601",
+    "commit": "619e1cf98601b70d8474d169dd56318edcd490f0",
+    "committer_date": "2026-11-25T07:25:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "619e1cf",
+    "commit": "619e1cf98601b70d8474d169dd56318edcd490f0",
+    "committer_date": "2026-11-25T07:25:33+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d5ce0a3e2494",
+    "commit": "d5ce0a3e24944f983487d45aa347f6cd0b1892f8",
+    "committer_date": "2026-11-25T13:14:04+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "d5ce0a3",
+    "commit": "d5ce0a3e24944f983487d45aa347f6cd0b1892f8",
+    "committer_date": "2026-11-25T13:14:04+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "982bd6e1301d",
+    "commit": "982bd6e1301d211f1caa442c1cfb5e7fcb1d70cc",
+    "committer_date": "2026-11-26T05:40:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "982bd6e",
+    "commit": "982bd6e1301d211f1caa442c1cfb5e7fcb1d70cc",
+    "committer_date": "2026-11-26T05:40:48+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5052eda347f9",
+    "commit": "5052eda347f9abaca9a2b2e56ed966f117b54cd0",
+    "committer_date": "2026-11-26T06:13:28+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "5052eda3",
+    "commit": "5052eda347f9abaca9a2b2e56ed966f117b54cd0",
+    "committer_date": "2026-11-26T06:13:28+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "a87a33b1d33c",
+    "commit": "a87a33b1d33c3de7970a11c3c849b63e13f315e8",
+    "committer_date": "2026-11-26T11:55:18+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "32c438c87da6",
+    "commit": "32c438c87da666293c7b4ab03effaf096e584fbf",
+    "committer_date": "2026-11-12T08:18:50+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "134b9cb70ee5",
+    "commit": "134b9cb70ee5897719f19410c71ca8d7b44ba098",
+    "committer_date": "2026-11-16T23:09:16+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "f482f89e097d",
+    "commit": "f482f89e097d5eee04bdc30e4fce9a8cf729f657",
+    "committer_date": "2026-11-17T00:06:11+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "ac0d968d91b9",
+    "commit": "ac0d968d91b9713e56f81c3dc04786f8d0e052da",
+    "committer_date": "2026-11-17T21:32:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "c406038f1845",
+    "commit": "c406038f1845afc54629d7178725329877cc0820",
+    "committer_date": "2026-11-16T23:31:52+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "aa1f5456907c",
+    "commit": "aa1f5456907cce402b9f5ea644bf812c933e446c",
+    "committer_date": "2026-11-17T18:35:34+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  },
+  {
+    "recorded_ref": "9d281add25d4",
+    "commit": "9d281add25d4f0947cae3a1db6f88dd88eac89fa",
+    "committer_date": "2026-11-16T22:53:04+09:00",
+    "verification": "resolved in local frozen source history; not independently public timestamped"
+  }
+]

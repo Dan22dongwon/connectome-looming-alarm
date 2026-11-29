@@ -1,0 +1,4598 @@
+{
+ "stage": "f3_spec_table",
+ "registered": "D200 + D201 + D202",
+ "run_to_run": {
+  "n_repeated": 7,
+  "repeats": [
+   {
+    "readout": "circuit_dn_DNg40",
+    "first": 0.0925,
+    "second": 0.0923,
+    "abs_diff": 0.0002
+   },
+   {
+    "readout": "circuit_dn_DNp01",
+    "first": 0.5883,
+    "second": 0.5724,
+    "abs_diff": 0.0159
+   },
+   {
+    "readout": "circuit_dn_DNp02",
+    "first": 0.3549,
+    "second": 0.3601,
+    "abs_diff": 0.0052
+   },
+   {
+    "readout": "circuit_dn_DNp04",
+    "first": 0.4068,
+    "second": 0.3962,
+    "abs_diff": 0.0106
+   },
+   {
+    "readout": "circuit_dn_DNp05",
+    "first": 0.3419,
+    "second": 0.3483,
+    "abs_diff": 0.0064
+   },
+   {
+    "readout": "circuit_dn_DNp06",
+    "first": 0.1744,
+    "second": 0.205,
+    "abs_diff": 0.0306
+   },
+   {
+    "readout": "circuit_gf",
+    "first": 0.543,
+    "second": 0.5727,
+    "abs_diff": 0.0297
+   }
+  ],
+  "max_abs_diff": 0.0306,
+  "median_abs_diff": 0.0106,
+  "spread_used": 0.0306,
+  "rule": "같은 판독·같은 시드를 두 번 돌린 **최대 |차|**를 실행 간 퍼짐으로 쓴다 (D202). 폐루프는 결정적이지 않다 - 감지기가 에피소드 길이를 바꾸면 뒤의 공 뽑기가 달라진다",
+  "source": "./runs/f3_spec/no_pair_keys"
+ },
+ "n_readouts": 22,
+ "n_measured": 19,
+ "n_missing": 3,
+ "per_readout": [
+  {
+   "readout": "circuit_gf",
+   "question": "등록",
+   "label": "⑥ GF 단독 (DNp01 2세포)",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.935
+   },
+   "capture": {
+    "threshold": 0.191896,
+    "alarm_rate": 0.9848,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.6769,
+   "capture_direction": 0.963,
+   "avoid_rate": 0.5727,
+   "ci95": [
+    0.5436,
+    0.6013
+   ],
+   "n_ball": 1128,
+   "n_null": 1211,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0033,
+   "command_sum_mean": 12.912,
+   "command_sum_mean_null": 0.078,
+   "side_flips_mean": 0.136,
+   "axes": {
+    "n_episodes": 2339,
+    "n_ball": 1128,
+    "n_null": 1211,
+    "avoid_rate": 0.5727,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9832,
+    "lead_median_s": 0.42,
+    "lead_share_at_or_above": 0.4782,
+    "n_lead_defined": 1102,
+    "false_alarm_rate_per_episode": 0.0033,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1211,
+      "n_alarmed": 4,
+      "false_alarm_rate": 0.0033
+     }
+    },
+    "direction_correct_share": 0.9071,
+    "side_flips_mean_ball": 0.281,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 110.82
+   },
+   "status": "측정"
+  },
+  {
+   "readout": "circuit_dn_DNg40",
+   "question": "Q1",
+   "label": "Q1 DNg40 2세포",
+   "cell_type": "DNg40",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7875,
+    "dev_cv_direction": 0.845
+   },
+   "capture": {
+    "threshold": 0.198787,
+    "alarm_rate": 0.9242,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.0164,
+   "capture_direction": 0.7963,
+   "avoid_rate": 0.0923,
+   "ci95": [
+    0.0771,
+    0.1102
+   ],
+   "n_ball": 1181,
+   "n_null": 1218,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0,
+   "command_sum_mean": 6.424,
+   "command_sum_mean_null": 0.0,
+   "side_flips_mean": 0.17,
+   "axes": {
+    "n_episodes": 2399,
+    "n_ball": 1181,
+    "n_null": 1218,
+    "avoid_rate": 0.0923,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9018,
+    "lead_median_s": 0.28,
+    "lead_share_at_or_above": 0.0056,
+    "n_lead_defined": 1065,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1218,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.6122,
+    "side_flips_mean_ball": 0.3446,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 105.77
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 27,
+    "n_null_pairs": 621,
+    "n_mismatched": 1628,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 12.28
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 63,
+    "n_unmatched_b": 123,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 27,
+    "n_mismatched": 1628,
+    "point": 0.5417,
+    "ci95": [
+     0.2917,
+     0.75
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.0923,
+    "point": 0.4804,
+    "ci95": [
+     0.4416,
+     0.5177
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp01",
+   "question": "Q1",
+   "label": "Q1 DNp01 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": true,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.935
+   },
+   "capture": {
+    "threshold": 0.191896,
+    "alarm_rate": 0.9848,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.6769,
+   "capture_direction": 0.963,
+   "avoid_rate": 0.5724,
+   "ci95": [
+    0.5437,
+    0.6007
+   ],
+   "n_ball": 1153,
+   "n_null": 1126,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0027,
+   "command_sum_mean": 13.437,
+   "command_sum_mean_null": 0.067,
+   "side_flips_mean": 0.125,
+   "axes": {
+    "n_episodes": 2279,
+    "n_ball": 1153,
+    "n_null": 1126,
+    "avoid_rate": 0.5724,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9801,
+    "lead_median_s": 0.42,
+    "lead_share_at_or_above": 0.4737,
+    "n_lead_defined": 1121,
+    "false_alarm_rate_per_episode": 0.0027,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1126,
+      "n_alarmed": 3,
+      "false_alarm_rate": 0.0027
+     }
+    },
+    "direction_correct_share": 0.9044,
+    "side_flips_mean_ball": 0.2463,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 110.34
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 40,
+    "n_null_pairs": 603,
+    "n_mismatched": 1583,
+    "mismatch_examples": [
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     },
+     {
+      "key": [
+       3,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -29.14
+      }
+     },
+     {
+      "key": [
+       21,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -25.57
+      }
+     },
+     {
+      "key": [
+       29,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -9.98
+      }
+     },
+     {
+      "key": [
+       26,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -25.11
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 113,
+    "n_unmatched_b": 53,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 40,
+    "n_mismatched": 1583,
+    "point": -0.0417,
+    "ci95": [
+     -0.1905,
+     0.1071
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.5724,
+    "point": 0.0003,
+    "ci95": [
+     -0.0386,
+     0.037
+    ],
+    "excludes_zero": false,
+    "n_envs_same_direction": 18,
+    "direction_phrase": "18/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": false,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp02",
+   "question": "Q1",
+   "label": "Q1 DNp02 2세포",
+   "cell_type": "DNp02",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.875
+   },
+   "capture": {
+    "threshold": 0.217143,
+    "alarm_rate": 0.6515,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.7907,
+   "capture_direction": 0.9815,
+   "avoid_rate": 0.3601,
+   "ci95": [
+    0.3331,
+    0.388
+   ],
+   "n_ball": 1172,
+   "n_null": 1138,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.007,
+   "command_sum_mean": 7.765,
+   "command_sum_mean_null": 0.166,
+   "side_flips_mean": 0.01,
+   "axes": {
+    "n_episodes": 2310,
+    "n_ball": 1172,
+    "n_null": 1138,
+    "avoid_rate": 0.3601,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.5145,
+    "lead_median_s": 0.48,
+    "lead_share_at_or_above": 0.813,
+    "n_lead_defined": 599,
+    "false_alarm_rate_per_episode": 0.007,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1138,
+      "n_alarmed": 8,
+      "false_alarm_rate": 0.007
+     }
+    },
+    "direction_correct_share": 0.9337,
+    "side_flips_mean_ball": 0.0188,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 108.41
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 28,
+    "n_null_pairs": 575,
+    "n_mismatched": 1622,
+    "mismatch_examples": [
+     {
+      "key": [
+       15,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 7.86
+      }
+     },
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -8.23
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 15.05
+      }
+     },
+     {
+      "key": [
+       17,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 27.5
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 114,
+    "n_unmatched_b": 85,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 28,
+    "n_mismatched": 1622,
+    "point": 0.1458,
+    "ci95": [
+     -0.0417,
+     0.3333
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3601,
+    "point": 0.2126,
+    "ci95": [
+     0.1767,
+     0.2488
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 30,
+    "direction_phrase": "30/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp04",
+   "question": "Q1",
+   "label": "Q1 DNp04 2세포",
+   "cell_type": "DNp04",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.885
+   },
+   "capture": {
+    "threshold": 0.223641,
+    "alarm_rate": 0.8788,
+    "false_alarm_rate": 0.0897
+   },
+   "capture_lead_ge_needed": 0.5862,
+   "capture_direction": 0.963,
+   "avoid_rate": 0.3962,
+   "ci95": [
+    0.3685,
+    0.4246
+   ],
+   "n_ball": 1161,
+   "n_null": 1159,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0664,
+   "command_sum_mean": 14.544,
+   "command_sum_mean_null": 0.984,
+   "side_flips_mean": 0.124,
+   "axes": {
+    "n_episodes": 2320,
+    "n_ball": 1161,
+    "n_null": 1159,
+    "avoid_rate": 0.3962,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.8217,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.5141,
+    "n_lead_defined": 778,
+    "false_alarm_rate_per_episode": 0.0664,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1159,
+      "n_alarmed": 77,
+      "false_alarm_rate": 0.0664
+     }
+    },
+    "direction_correct_share": 0.6981,
+    "side_flips_mean_ball": 0.2472,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 108.96
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 26,
+    "n_null_pairs": 581,
+    "n_mismatched": 1621,
+    "mismatch_examples": [
+     {
+      "key": [
+       30,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 7.86
+      }
+     },
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -8.23
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 15.05
+      }
+     },
+     {
+      "key": [
+       17,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 27.5
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 111,
+    "n_unmatched_b": 92,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 26,
+    "n_mismatched": 1621,
+    "point": 0.1875,
+    "ci95": [
+     -0.0417,
+     0.4167
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3962,
+    "point": 0.1765,
+    "ci95": [
+     0.1411,
+     0.2106
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp05",
+   "question": "Q1",
+   "label": "Q1 DNp05 2세포",
+   "cell_type": "DNp05",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.825
+   },
+   "capture": {
+    "threshold": 0.216536,
+    "alarm_rate": 0.6667,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.7273,
+   "capture_direction": 0.963,
+   "avoid_rate": 0.3483,
+   "ci95": [
+    0.3214,
+    0.3762
+   ],
+   "n_ball": 1157,
+   "n_null": 1183,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0076,
+   "command_sum_mean": 7.951,
+   "command_sum_mean_null": 0.169,
+   "side_flips_mean": 0.013,
+   "axes": {
+    "n_episodes": 2340,
+    "n_ball": 1157,
+    "n_null": 1183,
+    "avoid_rate": 0.3483,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.5583,
+    "lead_median_s": 0.46,
+    "lead_share_at_or_above": 0.7179,
+    "n_lead_defined": 638,
+    "false_alarm_rate_per_episode": 0.0076,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1183,
+      "n_alarmed": 9,
+      "false_alarm_rate": 0.0076
+     }
+    },
+    "direction_correct_share": 0.8963,
+    "side_flips_mean_ball": 0.0259,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 108.31
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 32,
+    "n_null_pairs": 601,
+    "n_mismatched": 1612,
+    "mismatch_examples": [
+     {
+      "key": [
+       28,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -9.97
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 7.91
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 30.17
+      }
+     },
+     {
+      "key": [
+       17,
+       4
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -7.84
+      }
+     },
+     {
+      "key": [
+       28,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -26.36
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 94,
+    "n_unmatched_b": 95,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 32,
+    "n_mismatched": 1612,
+    "point": 0.2679,
+    "ci95": [
+     0.1071,
+     0.4464
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3483,
+    "point": 0.2244,
+    "ci95": [
+     0.1863,
+     0.2619
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp06",
+   "question": "Q1",
+   "label": "Q1 DNp06 2세포",
+   "cell_type": "DNp06",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7866,
+    "dev_cv_direction": 0.85
+   },
+   "capture": {
+    "threshold": 0.194899,
+    "alarm_rate": 0.9545,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.0317,
+   "capture_direction": 0.9074,
+   "avoid_rate": 0.205,
+   "ci95": [
+    0.1827,
+    0.2293
+   ],
+   "n_ball": 1151,
+   "n_null": 1263,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0008,
+   "command_sum_mean": 8.104,
+   "command_sum_mean_null": 0.014,
+   "side_flips_mean": 0.154,
+   "axes": {
+    "n_episodes": 2414,
+    "n_ball": 1151,
+    "n_null": 1263,
+    "avoid_rate": 0.205,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9366,
+    "lead_median_s": 0.32,
+    "lead_share_at_or_above": 0.0056,
+    "n_lead_defined": 1077,
+    "false_alarm_rate_per_episode": 0.0008,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1263,
+      "n_alarmed": 1,
+      "false_alarm_rate": 0.0008
+     }
+    },
+    "direction_correct_share": 0.7792,
+    "side_flips_mean_ball": 0.3232,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.44
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 28,
+    "n_null_pairs": 618,
+    "n_mismatched": 1617,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 23.1
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 76,
+    "n_unmatched_b": 151,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 28,
+    "n_mismatched": 1617,
+    "point": 0.52,
+    "ci95": [
+     0.28,
+     0.74
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.205,
+    "point": 0.3677,
+    "ci95": [
+     0.3282,
+     0.4073
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp09",
+   "question": "Q1",
+   "label": "Q1 DNp09 2세포",
+   "cell_type": "DNp09",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "direction_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "dev_cv_alarm": null,
+    "dev_cv_direction": null
+   },
+   "capture": {
+    "threshold": null,
+    "alarm_rate": null,
+    "false_alarm_rate": null
+   },
+   "capture_lead_ge_needed": null,
+   "capture_direction": null,
+   "avoid_rate": null,
+   "ci95": null,
+   "vs_gf": null,
+   "status": "적합 불가 - 특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다"
+  },
+  {
+   "readout": "circuit_dn_DNp103",
+   "question": "Q1",
+   "label": "Q1 DNp103 2세포",
+   "cell_type": "DNp103",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7899,
+    "dev_cv_direction": 0.865
+   },
+   "capture": {
+    "threshold": 0.223231,
+    "alarm_rate": 0.9545,
+    "false_alarm_rate": 0.0385
+   },
+   "capture_lead_ge_needed": 0.254,
+   "capture_direction": 0.8889,
+   "avoid_rate": 0.2152,
+   "ci95": [
+    0.1926,
+    0.2397
+   ],
+   "n_ball": 1171,
+   "n_null": 1215,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0016,
+   "command_sum_mean": 9.01,
+   "command_sum_mean_null": 0.019,
+   "side_flips_mean": 0.151,
+   "axes": {
+    "n_episodes": 2386,
+    "n_ball": 1171,
+    "n_null": 1215,
+    "avoid_rate": 0.2152,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9402,
+    "lead_median_s": 0.34,
+    "lead_share_at_or_above": 0.0347,
+    "n_lead_defined": 1094,
+    "false_alarm_rate_per_episode": 0.0016,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1215,
+      "n_alarmed": 2,
+      "false_alarm_rate": 0.0016
+     }
+    },
+    "direction_correct_share": 0.7384,
+    "side_flips_mean_ball": 0.3083,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.7
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 26,
+    "n_null_pairs": 619,
+    "n_mismatched": 1628,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 66,
+    "n_unmatched_b": 113,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 26,
+    "n_mismatched": 1628,
+    "point": 0.2292,
+    "ci95": [
+     -0.0208,
+     0.4792
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.2152,
+    "point": 0.3575,
+    "ci95": [
+     0.3125,
+     0.4011
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp11",
+   "question": "Q1",
+   "label": "Q1 DNp11 2세포",
+   "cell_type": "DNp11",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.775,
+    "dev_cv_direction": 0.76
+   },
+   "capture": {
+    "threshold": 0.214098,
+    "alarm_rate": 0.697,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.8696,
+   "capture_direction": 0.9259,
+   "avoid_rate": 0.4198,
+   "ci95": [
+    0.3916,
+    0.4485
+   ],
+   "n_ball": 1153,
+   "n_null": 1173,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0085,
+   "command_sum_mean": 9.368,
+   "command_sum_mean_null": 0.199,
+   "side_flips_mean": 0.042,
+   "axes": {
+    "n_episodes": 2326,
+    "n_ball": 1153,
+    "n_null": 1173,
+    "avoid_rate": 0.4198,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.6062,
+    "lead_median_s": 0.48,
+    "lead_share_at_or_above": 0.8686,
+    "n_lead_defined": 685,
+    "false_alarm_rate_per_episode": 0.0085,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1173,
+      "n_alarmed": 10,
+      "false_alarm_rate": 0.0085
+     }
+    },
+    "direction_correct_share": 0.8541,
+    "side_flips_mean_ball": 0.085,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 109.54
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 27,
+    "n_null_pairs": 595,
+    "n_mismatched": 1603,
+    "mismatch_examples": [
+     {
+      "key": [
+       30,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 7.86
+      }
+     },
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -8.23
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 15.05
+      }
+     },
+     {
+      "key": [
+       17,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 27.5
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 114,
+    "n_unmatched_b": 101,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 27,
+    "n_mismatched": 1603,
+    "point": 0.0833,
+    "ci95": [
+     -0.1667,
+     0.3333
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.4198,
+    "point": 0.1529,
+    "ci95": [
+     0.1133,
+     0.1915
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 28,
+    "direction_phrase": "28/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp35",
+   "question": "Q1",
+   "label": "Q1 DNp35 2세포",
+   "cell_type": "DNp35",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7819,
+    "dev_cv_direction": 0.84
+   },
+   "capture": {
+    "threshold": 0.193393,
+    "alarm_rate": 0.9848,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.3231,
+   "capture_direction": 0.9074,
+   "avoid_rate": 0.3239,
+   "ci95": [
+    0.2977,
+    0.3513
+   ],
+   "n_ball": 1170,
+   "n_null": 1168,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0034,
+   "command_sum_mean": 10.32,
+   "command_sum_mean_null": 0.071,
+   "side_flips_mean": 0.099,
+   "axes": {
+    "n_episodes": 2338,
+    "n_ball": 1170,
+    "n_null": 1168,
+    "avoid_rate": 0.3239,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9462,
+    "lead_median_s": 0.36,
+    "lead_share_at_or_above": 0.2056,
+    "n_lead_defined": 1104,
+    "false_alarm_rate_per_episode": 0.0034,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1168,
+      "n_alarmed": 4,
+      "false_alarm_rate": 0.0034
+     }
+    },
+    "direction_correct_share": 0.7624,
+    "side_flips_mean_ball": 0.1983,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.79
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 30,
+    "n_null_pairs": 608,
+    "n_mismatched": 1609,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       28,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -9.97
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 92,
+    "n_unmatched_b": 91,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 30,
+    "n_mismatched": 1609,
+    "point": 0.2692,
+    "ci95": [
+     0.0577,
+     0.4808
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3239,
+    "point": 0.2488,
+    "ci95": [
+     0.2026,
+     0.2915
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNp55",
+   "question": "Q1",
+   "label": "Q1 DNp55 2세포",
+   "cell_type": "DNp55",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "direction_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "dev_cv_alarm": null,
+    "dev_cv_direction": null
+   },
+   "capture": {
+    "threshold": null,
+    "alarm_rate": null,
+    "false_alarm_rate": null
+   },
+   "capture_lead_ge_needed": null,
+   "capture_direction": null,
+   "avoid_rate": null,
+   "ci95": null,
+   "vs_gf": null,
+   "status": "적합 불가 - 특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다"
+  },
+  {
+   "readout": "circuit_dn_DNp71",
+   "question": "Q1",
+   "label": "Q1 DNp71 2세포",
+   "cell_type": "DNp71",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7767,
+    "dev_cv_direction": 0.76
+   },
+   "capture": {
+    "threshold": 0.223495,
+    "alarm_rate": 0.0,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": null,
+   "capture_direction": 0.7222,
+   "avoid_rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0033
+   ],
+   "n_ball": 1175,
+   "n_null": 1265,
+   "qualifies": false,
+   "false_alarm_rate_per_episode": 0.0,
+   "command_sum_mean": 0.006,
+   "command_sum_mean_null": 0.0,
+   "side_flips_mean": 0.0,
+   "axes": {
+    "n_episodes": 2440,
+    "n_ball": 1175,
+    "n_null": 1265,
+    "avoid_rate": 0.0,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.0026,
+    "lead_median_s": 0.1,
+    "lead_share_at_or_above": 0.0,
+    "n_lead_defined": 3,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1265,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 1.0,
+    "side_flips_mean_ball": 0.0,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 104.88
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 28,
+    "n_null_pairs": 633,
+    "n_mismatched": 1629,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 49,
+    "n_unmatched_b": 150,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 28,
+    "n_mismatched": 1629,
+    "point": 0.625,
+    "ci95": [
+     0.4167,
+     0.7917
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.0,
+    "point": 0.5727,
+    "ci95": [
+     0.537,
+     0.608
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNpe025",
+   "question": "Q1",
+   "label": "Q1 DNpe025 2세포",
+   "cell_type": "DNpe025",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7798,
+    "dev_cv_direction": 0.795
+   },
+   "capture": {
+    "threshold": 0.220203,
+    "alarm_rate": 0.1061,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.0,
+   "capture_direction": 0.7037,
+   "avoid_rate": 0.005,
+   "ci95": [
+    0.0023,
+    0.0109
+   ],
+   "n_ball": 1194,
+   "n_null": 1186,
+   "qualifies": false,
+   "false_alarm_rate_per_episode": 0.0,
+   "command_sum_mean": 0.452,
+   "command_sum_mean_null": 0.0,
+   "side_flips_mean": 0.0,
+   "axes": {
+    "n_episodes": 2380,
+    "n_ball": 1194,
+    "n_null": 1186,
+    "avoid_rate": 0.005,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.1642,
+    "lead_median_s": 0.1,
+    "lead_share_at_or_above": 0.0,
+    "n_lead_defined": 196,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1186,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.9541,
+    "side_flips_mean_ball": 0.0,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 105.35
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 26,
+    "n_null_pairs": 607,
+    "n_mismatched": 1636,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.54
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.17
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 14.39
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 12.28
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 70,
+    "n_unmatched_b": 111,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 26,
+    "n_mismatched": 1636,
+    "point": 0.625,
+    "ci95": [
+     0.4167,
+     0.7917
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.005,
+    "point": 0.5677,
+    "ci95": [
+     0.5321,
+     0.6027
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_dn_DNpe056",
+   "question": "Q1",
+   "label": "Q1 DNpe056 2세포",
+   "cell_type": "DNpe056",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "direction_status": "특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다",
+    "dev_cv_alarm": null,
+    "dev_cv_direction": null
+   },
+   "capture": {
+    "threshold": null,
+    "alarm_rate": null,
+    "false_alarm_rate": null
+   },
+   "capture_lead_ge_needed": null,
+   "capture_direction": null,
+   "avoid_rate": null,
+   "ci95": null,
+   "vs_gf": null,
+   "status": "적합 불가 - 특징이 모두 상수다 (창 안 발화가 없거나 늘 같다) - 이 유형은 판독할 수 없다"
+  },
+  {
+   "readout": "circuit_shuffled_gf",
+   "question": "Q2",
+   "label": "Q2 섞은 회로의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7765,
+    "dev_cv_direction": 0.695
+   },
+   "capture": {
+    "threshold": 0.190784,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.1154
+   },
+   "capture_lead_ge_needed": 0.7879,
+   "capture_direction": 0.7222,
+   "avoid_rate": 0.3422,
+   "ci95": [
+    0.3155,
+    0.37
+   ],
+   "n_ball": 1163,
+   "n_null": 1185,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0017,
+   "command_sum_mean": 12.282,
+   "command_sum_mean_null": 0.022,
+   "side_flips_mean": 0.0,
+   "axes": {
+    "n_episodes": 2348,
+    "n_ball": 1163,
+    "n_null": 1185,
+    "avoid_rate": 0.3422,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9948,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.5683,
+    "n_lead_defined": 1149,
+    "false_alarm_rate_per_episode": 0.0017,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1185,
+      "n_alarmed": 2,
+      "false_alarm_rate": 0.0017
+     }
+    },
+    "direction_correct_share": 0.5056,
+    "side_flips_mean_ball": 0.0,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 108.13
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 32,
+    "n_null_pairs": 616,
+    "n_mismatched": 1603,
+    "mismatch_examples": [
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -3.41
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.65
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.59
+      }
+     },
+     {
+      "key": [
+       22,
+       4
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -14.46
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 88,
+    "n_unmatched_b": 97,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 32,
+    "n_mismatched": 1603,
+    "point": 0.2321,
+    "ci95": [
+     0.0714,
+     0.4107
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3422,
+    "point": 0.2305,
+    "ci95": [
+     0.1918,
+     0.2682
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_pattern_hemi2",
+   "question": "Q3",
+   "label": "Q3 DN 31세포를 좌·우 반구 합 2차원으로",
+   "cell_type": null,
+   "n_cells": 31,
+   "n_features": 2,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7754,
+    "dev_cv_direction": 0.915
+   },
+   "capture": {
+    "threshold": 0.192187,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0513
+   },
+   "capture_lead_ge_needed": 0.8636,
+   "capture_direction": 0.9815,
+   "avoid_rate": 0.646,
+   "ci95": [
+    0.6176,
+    0.6733
+   ],
+   "n_ball": 1127,
+   "n_null": 1199,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0292,
+   "command_sum_mean": 15.749,
+   "command_sum_mean_null": 0.43,
+   "side_flips_mean": 0.123,
+   "axes": {
+    "n_episodes": 2326,
+    "n_ball": 1127,
+    "n_null": 1199,
+    "avoid_rate": 0.646,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9947,
+    "lead_median_s": 0.46,
+    "lead_share_at_or_above": 0.7272,
+    "n_lead_defined": 1030,
+    "false_alarm_rate_per_episode": 0.0292,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1199,
+      "n_alarmed": 35,
+      "false_alarm_rate": 0.0292
+     }
+    },
+    "direction_correct_share": 0.7761,
+    "side_flips_mean_ball": 0.2547,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 110.92
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 26,
+    "n_null_pairs": 626,
+    "n_mismatched": 1580,
+    "mismatch_examples": [
+     {
+      "key": [
+       15,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 7.86
+      }
+     },
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -8.23
+      }
+     },
+     {
+      "key": [
+       10,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 15.05
+      }
+     },
+     {
+      "key": [
+       17,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -6.66
+      }
+     },
+     {
+      "key": [
+       22,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 27.5
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 107,
+    "n_unmatched_b": 94,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 26,
+    "n_mismatched": 1580,
+    "point": -0.0625,
+    "ci95": [
+     -0.25,
+     0.125
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.646,
+    "point": -0.0733,
+    "ci95": [
+     -0.1133,
+     -0.0337
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 24,
+    "direction_phrase": "24/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A < B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_shuffled_gf_s1",
+   "question": "Q2",
+   "label": "Q2 섞은 회로(시드 1)의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": 1,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7759,
+    "dev_cv_direction": 0.735
+   },
+   "capture": {
+    "threshold": 0.201275,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.1282
+   },
+   "capture_lead_ge_needed": 0.6515,
+   "capture_direction": 0.8704,
+   "avoid_rate": 0.2981,
+   "ci95": [
+    0.2725,
+    0.325
+   ],
+   "n_ball": 1164,
+   "n_null": 1221,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0827,
+   "command_sum_mean": 16.658,
+   "command_sum_mean_null": 1.332,
+   "side_flips_mean": 0.585,
+   "axes": {
+    "n_episodes": 2385,
+    "n_ball": 1164,
+    "n_null": 1221,
+    "avoid_rate": 0.2981,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.994,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.5828,
+    "n_lead_defined": 942,
+    "false_alarm_rate_per_episode": 0.0827,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1221,
+      "n_alarmed": 101,
+      "false_alarm_rate": 0.0827
+     }
+    },
+    "direction_correct_share": 0.4624,
+    "side_flips_mean_ball": 1.1959,
+    "side_flips_mean_null": 0.0025,
+    "episode_steps_mean_ball": 107.27
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 25,
+    "n_null_pairs": 622,
+    "n_mismatched": 1630,
+    "mismatch_examples": [
+     {
+      "key": [
+       1,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -17.54
+      }
+     },
+     {
+      "key": [
+       17,
+       3
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 27.5
+      }
+     },
+     {
+      "key": [
+       23,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -23.23
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 23.1
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -9.97
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 62,
+    "n_unmatched_b": 108,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 25,
+    "n_mismatched": 1630,
+    "point": 0.3333,
+    "ci95": [
+     0.0833,
+     0.5833
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.2981,
+    "point": 0.2746,
+    "ci95": [
+     0.2342,
+     0.3151
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_shuffled_gf_s2",
+   "question": "Q2",
+   "label": "Q2 섞은 회로(시드 2)의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": 2,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7765,
+    "dev_cv_direction": 0.695
+   },
+   "capture": {
+    "threshold": 0.18832,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.7576,
+   "capture_direction": 0.7222,
+   "avoid_rate": 0.327,
+   "ci95": [
+    0.3005,
+    0.3546
+   ],
+   "n_ball": 1153,
+   "n_null": 1207,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.005,
+   "command_sum_mean": 11.986,
+   "command_sum_mean_null": 0.128,
+   "side_flips_mean": 0.0,
+   "axes": {
+    "n_episodes": 2360,
+    "n_ball": 1153,
+    "n_null": 1207,
+    "avoid_rate": 0.327,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9939,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.5486,
+    "n_lead_defined": 1141,
+    "false_alarm_rate_per_episode": 0.005,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1207,
+      "n_alarmed": 6,
+      "false_alarm_rate": 0.005
+     }
+    },
+    "direction_correct_share": 0.514,
+    "side_flips_mean_ball": 0.0,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 108.38
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 33,
+    "n_null_pairs": 607,
+    "n_mismatched": 1619,
+    "mismatch_examples": [
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -3.41
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.65
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.59
+      }
+     },
+     {
+      "key": [
+       22,
+       4
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -14.46
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 80,
+    "n_unmatched_b": 101,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 33,
+    "n_mismatched": 1619,
+    "point": 0.2414,
+    "ci95": [
+     0.069,
+     0.431
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.327,
+    "point": 0.2457,
+    "ci95": [
+     0.2096,
+     0.282
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_shuffled_gf_s3",
+   "question": "Q2",
+   "label": "Q2 섞은 회로(시드 3)의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": 3,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.776,
+    "dev_cv_direction": 0.695
+   },
+   "capture": {
+    "threshold": 0.239215,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0256
+   },
+   "capture_lead_ge_needed": 0.4242,
+   "capture_direction": 0.7222,
+   "avoid_rate": 0.2837,
+   "ci95": [
+    0.2584,
+    0.3105
+   ],
+   "n_ball": 1149,
+   "n_null": 1257,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0016,
+   "command_sum_mean": 10.044,
+   "command_sum_mean_null": 0.029,
+   "side_flips_mean": 0.001,
+   "axes": {
+    "n_episodes": 2406,
+    "n_ball": 1149,
+    "n_null": 1257,
+    "avoid_rate": 0.2837,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9626,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.2725,
+    "n_lead_defined": 1101,
+    "false_alarm_rate_per_episode": 0.0016,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1257,
+      "n_alarmed": 2,
+      "false_alarm_rate": 0.0016
+     }
+    },
+    "direction_correct_share": 0.557,
+    "side_flips_mean_ball": 0.0017,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.43
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 32,
+    "n_null_pairs": 621,
+    "n_mismatched": 1618,
+    "mismatch_examples": [
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -3.41
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.65
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.59
+      }
+     },
+     {
+      "key": [
+       17,
+       4
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -7.84
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 68,
+    "n_unmatched_b": 135,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 32,
+    "n_mismatched": 1618,
+    "point": 0.2202,
+    "ci95": [
+     0.0714,
+     0.381
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.2837,
+    "point": 0.289,
+    "ci95": [
+     0.2448,
+     0.3331
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_shuffled_gf_s4",
+   "question": "Q2",
+   "label": "Q2 섞은 회로(시드 4)의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": 4,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7753,
+    "dev_cv_direction": 0.69
+   },
+   "capture": {
+    "threshold": 0.18788,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.1282
+   },
+   "capture_lead_ge_needed": 0.8636,
+   "capture_direction": 0.7222,
+   "avoid_rate": 0.3541,
+   "ci95": [
+    0.327,
+    0.382
+   ],
+   "n_ball": 1158,
+   "n_null": 1218,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.1002,
+   "command_sum_mean": 18.278,
+   "command_sum_mean_null": 1.549,
+   "side_flips_mean": 0.019,
+   "axes": {
+    "n_episodes": 2376,
+    "n_ball": 1158,
+    "n_null": 1218,
+    "avoid_rate": 0.3541,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9974,
+    "lead_median_s": 0.46,
+    "lead_share_at_or_above": 0.8079,
+    "n_lead_defined": 911,
+    "false_alarm_rate_per_episode": 0.1002,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1218,
+      "n_alarmed": 122,
+      "false_alarm_rate": 0.1002
+     }
+    },
+    "direction_correct_share": 0.3991,
+    "side_flips_mean_ball": 0.038,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.62
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 32,
+    "n_null_pairs": 615,
+    "n_mismatched": 1628,
+    "mismatch_examples": [
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -3.41
+      }
+     },
+     {
+      "key": [
+       28,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -1.13
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 22.46
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 1.31
+      }
+     },
+     {
+      "key": [
+       2,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -1.78
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 64,
+    "n_unmatched_b": 101,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 32,
+    "n_mismatched": 1628,
+    "point": 0.375,
+    "ci95": [
+     0.1964,
+     0.5536
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3541,
+    "point": 0.2186,
+    "ci95": [
+     0.1726,
+     0.2641
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_shuffled_gf_s5",
+   "question": "Q2",
+   "label": "Q2 섞은 회로(시드 5)의 DNp01 자리 2세포",
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "n_features": 2,
+   "graph": "shuffled",
+   "shuffle_seed": 5,
+   "same_cells_as_gf": false,
+   "fit": {
+    "alarm_status": "적합",
+    "direction_status": "적합",
+    "dev_cv_alarm": 0.7752,
+    "dev_cv_direction": 0.695
+   },
+   "capture": {
+    "threshold": 0.185877,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0
+   },
+   "capture_lead_ge_needed": 0.697,
+   "capture_direction": 0.7407,
+   "avoid_rate": 0.3688,
+   "ci95": [
+    0.3417,
+    0.3968
+   ],
+   "n_ball": 1174,
+   "n_null": 1156,
+   "qualifies": true,
+   "false_alarm_rate_per_episode": 0.0069,
+   "command_sum_mean": 12.797,
+   "command_sum_mean_null": 0.162,
+   "side_flips_mean": 0.031,
+   "axes": {
+    "n_episodes": 2330,
+    "n_ball": 1174,
+    "n_null": 1156,
+    "avoid_rate": 0.3688,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9932,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.6238,
+    "n_lead_defined": 1159,
+    "false_alarm_rate_per_episode": 0.0069,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 1156,
+      "n_alarmed": 8,
+      "false_alarm_rate": 0.0069
+     }
+    },
+    "direction_correct_share": 0.5274,
+    "side_flips_mean_ball": 0.0613,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.94
+   },
+   "status": "측정",
+   "pairing": {
+    "n_pairs": 31,
+    "n_null_pairs": 594,
+    "n_mismatched": 1627,
+    "mismatch_examples": [
+     {
+      "key": [
+       31,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -3.41
+      }
+     },
+     {
+      "key": [
+       18,
+       1
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 9.89
+      }
+     },
+     {
+      "key": [
+       30,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": 4.65
+      }
+     },
+     {
+      "key": [
+       21,
+       2
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -15.59
+      }
+     },
+     {
+      "key": [
+       22,
+       4
+      ],
+      "a": {
+       "has_ball": false,
+       "bearing_deg": 0.0
+      },
+      "b": {
+       "has_ball": true,
+       "bearing_deg": -14.46
+      }
+     }
+    ],
+    "n_missing_outcome": 0,
+    "n_unmatched_a": 87,
+    "n_unmatched_b": 78,
+    "n_without_key_a": 0,
+    "n_without_key_b": 0,
+    "rule": "같은 시드·같은 환경·같은 에피소드 번호 = 같은 공. `has_ball`·`bearing_deg`로 확인하고 맞지 않으면 뺀다"
+   },
+   "episode_paired_failed": {
+    "mark": "[탐색]",
+    "why": "감지기가 에피소드 길이를 바꾸므로 같은 칸에 다른 공이 온다 - 등록된 짝 통계는 쓸 수 없다 (D202)",
+    "n_ball_pairs_kept": 31,
+    "n_mismatched": 1627,
+    "point": 0.2321,
+    "ci95": [
+     0.0714,
+     0.4107
+    ]
+   },
+   "vs_gf": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.5727,
+    "rate_b": 0.3688,
+    "point": 0.2039,
+    "ci95": [
+     0.1619,
+     0.2452
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  }
+ ],
+ "ranking": [
+  {
+   "rank": 1,
+   "readout": "circuit_pattern_hemi2",
+   "question": "Q3",
+   "avoid_rate": 0.646,
+   "ci95": [
+    0.6176,
+    0.6733
+   ],
+   "vs_gf": -0.0733
+  },
+  {
+   "rank": 2,
+   "readout": "circuit_gf",
+   "question": "등록",
+   "avoid_rate": 0.5727,
+   "ci95": [
+    0.5436,
+    0.6013
+   ],
+   "vs_gf": null
+  },
+  {
+   "rank": 3,
+   "readout": "circuit_dn_DNp01",
+   "question": "Q1",
+   "avoid_rate": 0.5724,
+   "ci95": [
+    0.5437,
+    0.6007
+   ],
+   "vs_gf": 0.0003
+  },
+  {
+   "rank": 4,
+   "readout": "circuit_dn_DNp11",
+   "question": "Q1",
+   "avoid_rate": 0.4198,
+   "ci95": [
+    0.3916,
+    0.4485
+   ],
+   "vs_gf": 0.1529
+  },
+  {
+   "rank": 5,
+   "readout": "circuit_dn_DNp04",
+   "question": "Q1",
+   "avoid_rate": 0.3962,
+   "ci95": [
+    0.3685,
+    0.4246
+   ],
+   "vs_gf": 0.1765
+  },
+  {
+   "rank": 6,
+   "readout": "circuit_shuffled_gf_s5",
+   "question": "Q2",
+   "avoid_rate": 0.3688,
+   "ci95": [
+    0.3417,
+    0.3968
+   ],
+   "vs_gf": 0.2039
+  },
+  {
+   "rank": 7,
+   "readout": "circuit_dn_DNp02",
+   "question": "Q1",
+   "avoid_rate": 0.3601,
+   "ci95": [
+    0.3331,
+    0.388
+   ],
+   "vs_gf": 0.2126
+  },
+  {
+   "rank": 8,
+   "readout": "circuit_shuffled_gf_s4",
+   "question": "Q2",
+   "avoid_rate": 0.3541,
+   "ci95": [
+    0.327,
+    0.382
+   ],
+   "vs_gf": 0.2186
+  },
+  {
+   "rank": 9,
+   "readout": "circuit_dn_DNp05",
+   "question": "Q1",
+   "avoid_rate": 0.3483,
+   "ci95": [
+    0.3214,
+    0.3762
+   ],
+   "vs_gf": 0.2244
+  },
+  {
+   "rank": 10,
+   "readout": "circuit_shuffled_gf",
+   "question": "Q2",
+   "avoid_rate": 0.3422,
+   "ci95": [
+    0.3155,
+    0.37
+   ],
+   "vs_gf": 0.2305
+  },
+  {
+   "rank": 11,
+   "readout": "circuit_shuffled_gf_s2",
+   "question": "Q2",
+   "avoid_rate": 0.327,
+   "ci95": [
+    0.3005,
+    0.3546
+   ],
+   "vs_gf": 0.2457
+  },
+  {
+   "rank": 12,
+   "readout": "circuit_dn_DNp35",
+   "question": "Q1",
+   "avoid_rate": 0.3239,
+   "ci95": [
+    0.2977,
+    0.3513
+   ],
+   "vs_gf": 0.2488
+  },
+  {
+   "rank": 13,
+   "readout": "circuit_shuffled_gf_s1",
+   "question": "Q2",
+   "avoid_rate": 0.2981,
+   "ci95": [
+    0.2725,
+    0.325
+   ],
+   "vs_gf": 0.2746
+  },
+  {
+   "rank": 14,
+   "readout": "circuit_shuffled_gf_s3",
+   "question": "Q2",
+   "avoid_rate": 0.2837,
+   "ci95": [
+    0.2584,
+    0.3105
+   ],
+   "vs_gf": 0.289
+  },
+  {
+   "rank": 15,
+   "readout": "circuit_dn_DNp103",
+   "question": "Q1",
+   "avoid_rate": 0.2152,
+   "ci95": [
+    0.1926,
+    0.2397
+   ],
+   "vs_gf": 0.3575
+  },
+  {
+   "rank": 16,
+   "readout": "circuit_dn_DNp06",
+   "question": "Q1",
+   "avoid_rate": 0.205,
+   "ci95": [
+    0.1827,
+    0.2293
+   ],
+   "vs_gf": 0.3677
+  },
+  {
+   "rank": 17,
+   "readout": "circuit_dn_DNg40",
+   "question": "Q1",
+   "avoid_rate": 0.0923,
+   "ci95": [
+    0.0771,
+    0.1102
+   ],
+   "vs_gf": 0.4804
+  },
+  {
+   "rank": 18,
+   "readout": "circuit_dn_DNpe025",
+   "question": "Q1",
+   "avoid_rate": 0.005,
+   "ci95": [
+    0.0023,
+    0.0109
+   ],
+   "vs_gf": 0.5677
+  },
+  {
+   "rank": 19,
+   "readout": "circuit_dn_DNp71",
+   "question": "Q1",
+   "avoid_rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0033
+   ],
+   "vs_gf": 0.5727
+  }
+ ],
+ "verdict": {
+  "registered": "D200 (실행 전 커밋) + D201 (결과 보기 전 수정)",
+  "gf_specific": {
+   "criterion": "⑥이 Q1의 다른 유형 전부보다 높고(짝 차이 구간 0 미포함) Q2의 **섞기 실현 전부**보다도 높다 (D201)",
+   "n_q1_others": 13,
+   "n_beaten": 10,
+   "not_beaten": [],
+   "no_value": [
+    "circuit_dn_DNp09",
+    "circuit_dn_DNp55",
+    "circuit_dn_DNpe056"
+   ],
+   "q2_beaten": true,
+   "holds": null
+  },
+  "narrow_readout": {
+   "criterion": "좁은 판독(Q1의 다른 유형 + Q3) 중 **유효한 것의 과반**이 ⑥ 구간과 겹친다 (분모 = 값이 있는 판독, D201)",
+   "n_narrow_valid": 11,
+   "majority_needed": 6,
+   "n_narrow_all": 14,
+   "n_overlapping": 0,
+   "overlapping": [],
+   "n_without_value": 3,
+   "exploratory_d200": {
+    "mark": "[탐색]",
+    "criterion": "D200 등록 기준 - 분모 = 좁은 판독 전부",
+    "n_narrow": 14,
+    "majority_needed": 8,
+    "n_overlapping": 0,
+    "holds": false
+   },
+   "n_paired_includes_zero": 0,
+   "holds": false
+  },
+  "wiring_makes_gf": {
+   "criterion": "⑥이 Q2의 **섞기 실현 전부**보다 높다 (각 짝 차이 구간 0 미포함) - 실현 목록은 등록된 섞기 시드다 (D201)",
+   "n_realisations": 6,
+   "realisations": [
+    {
+     "readout": "circuit_shuffled_gf",
+     "shuffle_seed": null,
+     "avoid_rate": 0.3422,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.3422,
+      "point": 0.2305,
+      "ci95": [
+       0.1918,
+       0.2682
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 31,
+      "direction_phrase": "31/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    },
+    {
+     "readout": "circuit_shuffled_gf_s1",
+     "shuffle_seed": 1,
+     "avoid_rate": 0.2981,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.2981,
+      "point": 0.2746,
+      "ci95": [
+       0.2342,
+       0.3151
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 32,
+      "direction_phrase": "32/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    },
+    {
+     "readout": "circuit_shuffled_gf_s2",
+     "shuffle_seed": 2,
+     "avoid_rate": 0.327,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.327,
+      "point": 0.2457,
+      "ci95": [
+       0.2096,
+       0.282
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 32,
+      "direction_phrase": "32/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    },
+    {
+     "readout": "circuit_shuffled_gf_s3",
+     "shuffle_seed": 3,
+     "avoid_rate": 0.2837,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.2837,
+      "point": 0.289,
+      "ci95": [
+       0.2448,
+       0.3331
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 32,
+      "direction_phrase": "32/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    },
+    {
+     "readout": "circuit_shuffled_gf_s4",
+     "shuffle_seed": 4,
+     "avoid_rate": 0.3541,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.3541,
+      "point": 0.2186,
+      "ci95": [
+       0.1726,
+       0.2641
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 31,
+      "direction_phrase": "31/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    },
+    {
+     "readout": "circuit_shuffled_gf_s5",
+     "shuffle_seed": 5,
+     "avoid_rate": 0.3688,
+     "vs_gf": {
+      "n_envs": 32,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+      "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+      "n_envs_only_a": 0,
+      "n_envs_only_b": 0,
+      "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+      "rate_a": 0.5727,
+      "rate_b": 0.3688,
+      "point": 0.2039,
+      "ci95": [
+       0.1619,
+       0.2452
+      ],
+      "excludes_zero": true,
+      "n_envs_same_direction": 32,
+      "direction_phrase": "32/32 환경 같은 방향",
+      "run_to_run_spread": 0.0306,
+      "separable": true,
+      "order_claimable": true,
+      "direction": "A > B",
+      "n_without_outcome": 0
+     },
+     "beaten": true
+    }
+   ],
+   "not_beaten": [],
+   "no_value": [],
+   "holds": true,
+   "exploratory_single": {
+    "mark": "[탐색]",
+    "criterion": "실현 한 개(circuit_shuffled_gf, ③과 같은 섞기 실현)만 본다",
+    "vs_gf": {
+     "n_envs": 32,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+     "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+     "n_envs_only_a": 0,
+     "n_envs_only_b": 0,
+     "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+     "rate_a": 0.5727,
+     "rate_b": 0.3422,
+     "point": 0.2305,
+     "ci95": [
+      0.1918,
+      0.2682
+     ],
+     "excludes_zero": true,
+     "n_envs_same_direction": 31,
+     "direction_phrase": "31/32 환경 같은 방향",
+     "run_to_run_spread": 0.0306,
+     "separable": true,
+     "order_claimable": true,
+     "direction": "A > B",
+     "n_without_outcome": 0
+    },
+    "holds": true
+   },
+   "reason": null
+  },
+  "note": "세 판정은 서로 배타적이지 않다. 결과가 어느 쪽이든 그대로 보고한다 (D200)"
+ },
+ "multiplicity": {
+  "exploratory": true,
+  "marking": "[탐색]",
+  "alpha": 0.05,
+  "n_comparisons": 17,
+  "cluster": "환경",
+  "pairs": [
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNg40",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.4804,
+    "registered_ci95": [
+     0.4416,
+     0.5177
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.4437,
+     0.52
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.4267,
+     0.5381
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 1,
+     "threshold": 0.002941,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp02",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.2126,
+    "registered_ci95": [
+     0.1767,
+     0.2488
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1763,
+     0.2502
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.1583,
+     0.2709
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 2,
+     "threshold": 0.003125,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp04",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.1765,
+    "registered_ci95": [
+     0.1411,
+     0.2106
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1421,
+     0.2113
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.123,
+     0.2302
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 3,
+     "threshold": 0.003333,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp05",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.2244,
+    "registered_ci95": [
+     0.1863,
+     0.2619
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1872,
+     0.2631
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.17,
+     0.2798
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 4,
+     "threshold": 0.003571,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp06",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.3677,
+    "registered_ci95": [
+     0.3282,
+     0.4073
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.3283,
+     0.4085
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.309,
+     0.4267
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 5,
+     "threshold": 0.003846,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp103",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.3575,
+    "registered_ci95": [
+     0.3125,
+     0.4011
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.3133,
+     0.4034
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.2905,
+     0.4236
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 6,
+     "threshold": 0.004167,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp11",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.1529,
+    "registered_ci95": [
+     0.1133,
+     0.1915
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1171,
+     0.1958
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.0958,
+     0.2141
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 7,
+     "threshold": 0.004545,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp35",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.2488,
+    "registered_ci95": [
+     0.2026,
+     0.2915
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2054,
+     0.2941
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.181,
+     0.3141
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 8,
+     "threshold": 0.005,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNp71",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.5727,
+    "registered_ci95": [
+     0.537,
+     0.608
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.5385,
+     0.6109
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.5201,
+     0.6276
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 9,
+     "threshold": 0.005556,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_dn_DNpe025",
+    "question": "Q1",
+    "n_envs": 32,
+    "point": 0.5677,
+    "registered_ci95": [
+     0.5321,
+     0.6027
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.5334,
+     0.6052
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.5147,
+     0.6229
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 10,
+     "threshold": 0.00625,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.2305,
+    "registered_ci95": [
+     0.1918,
+     0.2682
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1932,
+     0.2691
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.1738,
+     0.2873
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 11,
+     "threshold": 0.007143,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_pattern_hemi2",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": -0.0733,
+    "registered_ci95": [
+     -0.1133,
+     -0.0337
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     -0.1133,
+     -0.033
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     -0.1339,
+     -0.0083
+    ],
+    "bootstrap_p": {
+     "p": 0.0012,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 9994,
+     "n_at_or_above_zero": 6,
+     "at_resolution_floor": false,
+     "note": null
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 17,
+     "threshold": 0.05,
+     "adjusted_p": 0.0012,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf_s1",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.2746,
+    "registered_ci95": [
+     0.2342,
+     0.3151
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2351,
+     0.3174
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.218,
+     0.3389
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 12,
+     "threshold": 0.008333,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf_s2",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.2457,
+    "registered_ci95": [
+     0.2096,
+     0.282
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2078,
+     0.282
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.1897,
+     0.3005
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 13,
+     "threshold": 0.01,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf_s3",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.289,
+    "registered_ci95": [
+     0.2448,
+     0.3331
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2468,
+     0.3353
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.2243,
+     0.3582
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 14,
+     "threshold": 0.0125,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf_s4",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.2186,
+    "registered_ci95": [
+     0.1726,
+     0.2641
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1739,
+     0.2675
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.1522,
+     0.291
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 15,
+     "threshold": 0.016667,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_gf",
+    "b": "circuit_shuffled_gf_s5",
+    "question": "Q2",
+    "n_envs": 32,
+    "point": 0.2039,
+    "registered_ci95": [
+     0.1619,
+     0.2452
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.1611,
+     0.2456
+    ],
+    "bonferroni_alpha": 0.002941,
+    "bonferroni_ci95": [
+     0.1403,
+     0.2674
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 16,
+     "threshold": 0.025,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   }
+  ],
+  "changed": [],
+  "registered": "D200의 등록 판정은 **보정 없는** 구간이고 그대로 남는다 - 보정은 병기이고 `[탐색]`이다",
+  "method": "Bonferroni 동시 구간 + Holm (부트스트랩 양측 p)",
+  "no_exact_test": "군집 32개에서는 부호뒤집기 2³² 배정을 다 셀 수 없다 - 정확 검정은 쓰지 않았다. 시드 5개 표의 최소 p 0.0625 한계(D198)는 이 표에 적용되지 않는다"
+ },
+ "readout_report": "./reports/f3_gf_readouts.json",
+ "spec_dir": "./reports/f3_spec",
+ "note": "[확실] 학습 없음 - 사람 규칙을 판독마다 그대로 돌렸다. 짝은 (환경 · 에피소드 번호)로 맞추고 같은 공인지 확인했다. 판독마다 한 번 돌았으므로 구간에 실행 간 분산은 없다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_spec_table.json",
+  "script": "scripts/f3_spec_table.py",
+  "run_id": "f3_spec_table",
+  "generating_commit_inferred": "15d9c35058d4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "57a1c28cf49c1d0179b350695384c4d2d1883f6ab82a6a8f292da10ca2abb0c8",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

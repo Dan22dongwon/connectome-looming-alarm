@@ -1,0 +1,29 @@
+{
+ "figure": "fig08_expC_distance",
+ "caption": "실험 C 주 판독(2차 · 제어기 v5 · 사람 규칙): 네 거리 × 두 조준의 회피율. 막대는 Wilson 95 %. ④·⑦은 D322의 고친 재측정이다",
+ "note": "⑥·②·③은 실험 C 표, **④·⑦은 D322 고친 재측정**에서 온다 - 결함 전 ④·⑦은 쓰지 않았다(D315·D321·D326 ①). 바닥 칸(4.4 m 중앙)은 두 감지기 모두 회피 0이라 판정 7칸에서 빠진다(D311) - 값은 지우지 않고 해칭으로 표시했다. ⑥ 대 ④ 비교에는 `[불확실]`이 붙는다(캡처 실현 헛경보 차 0.043 > 0.03, D292 (2))",
+ "inputs": [
+  {
+   "path": "results/f3_v2/f3_expC_table_main.json",
+   "run_id": "f3_expC_table",
+   "script": "scripts/f3_expC_table.py",
+   "generating_commit_inferred": "0fd534bc7c19",
+   "sha256": "6cded21b09b0912e0aec1d65fdfc2cca205f8042dfc0de75216e0afa443c968b",
+   "source_sha256_12": "be8491ca1048"
+  },
+  {
+   "path": "results/f3_v2/f3_d321_tables.json",
+   "run_id": "f3_d321_tables",
+   "script": "scripts/f3_d321_tables.py",
+   "generating_commit_inferred": "c4d69ab2ee45",
+   "sha256": "79ea321199c90f6903d644df44aa0b7438a32293e97539d54beb0da75a36b0cf",
+   "source_sha256_12": "67c25411de96"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig08*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:04+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

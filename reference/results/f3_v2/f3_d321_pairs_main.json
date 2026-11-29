@@ -1,0 +1,108 @@
+{
+ "circuit_gf-engineered": {
+  "cell_mean": 0.0268,
+  "cell_mean_ci95": [
+   0.013,
+   0.0409
+  ],
+  "pooled": 0.0303,
+  "pooled_ci95": [
+   0.0167,
+   0.0443
+  ],
+  "n_a": 5342,
+  "n_b": 5309,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)",
+  "capture_fa_gap": 0.043,
+  "flag_D292": true
+ },
+ "circuit_gf-ttc_integrator": {
+  "cell_mean": 0.1302,
+  "cell_mean_ci95": [
+   0.1164,
+   0.1439
+  ],
+  "pooled": 0.1309,
+  "pooled_ci95": [
+   0.1172,
+   0.1444
+  ],
+  "n_a": 5342,
+  "n_b": 5334,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)",
+  "capture_fa_gap": 0.03,
+  "flag_D292": false
+ },
+ "circuit_pattern-engineered": {
+  "cell_mean": -0.155,
+  "cell_mean_ci95": [
+   -0.169,
+   -0.1412
+  ],
+  "pooled": -0.1473,
+  "pooled_ci95": [
+   -0.1611,
+   -0.1338
+  ],
+  "n_a": 5346,
+  "n_b": 5309,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)",
+  "capture_fa_gap": 0.0352,
+  "flag_D292": true
+ },
+ "circuit_pattern-ttc_integrator": {
+  "cell_mean": -0.0516,
+  "cell_mean_ci95": [
+   -0.065,
+   -0.038
+  ],
+  "pooled": -0.0467,
+  "pooled_ci95": [
+   -0.06,
+   -0.0334
+  ],
+  "n_a": 5346,
+  "n_b": 5334,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)",
+  "capture_fa_gap": 0.0222,
+  "flag_D292": false
+ },
+ "engineered-ttc_integrator": {
+  "cell_mean": 0.1034,
+  "cell_mean_ci95": [
+   0.0903,
+   0.1168
+  ],
+  "pooled": 0.1006,
+  "pooled_ci95": [
+   0.0878,
+   0.1137
+  ],
+  "n_a": 5309,
+  "n_b": 5334,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)",
+  "capture_fa_gap": 0.013,
+  "flag_D292": false
+ },
+ "_provenance": {
+  "source": "reports/f3_d321_pairs_main.json",
+  "script": "scripts/f3_d321_tables.py",
+  "run_id": "f3_d321_pairs_main",
+  "generating_commit_inferred": "c4d69ab2ee45",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "794f85e66d04d25934d58a1dd434d4beb983241621ecba79504b270dcd843cc4",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

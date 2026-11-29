@@ -1,0 +1,119 @@
+{
+ "stage": "d463_d450_intervals",
+ "note": "[확실] 새 측정이 아니다. 에피소드 표에서 2 × 2를 다시 세어 A · B · C를 계산하고 기존 결과 파일과 맞는지 본 것이다. 기존 파일은 바꾸지 않았다",
+ "definitions": {
+  "A_mcnemar_exact_p": "등록 판정에 쓴 정확 McNemar 양측 p",
+  "B_conditional_cp": "불일치 쌍 수 m = b + c를 **관측값에 고정**하고 θ = c/m의 Clopper–Pearson 구간을 (m/n)(2θ − 1)로 옮긴 **조건부** 구간. 모집단 위험차의 무조건부 구간이 아니다",
+  "C_newcombe10": "짝 위험차의 Newcombe 방법 10 구간(보조). 무조건부 위험차를 겨냥하지만 **환경 · 블록 군집 의존성은 보정하지 않는다**"
+ },
+ "source_rows": {
+  "file": "dist/d456_review_package/data_key/d450_episodes.csv",
+  "ball_pairs": 256,
+  "blocks": 8
+ },
+ "rounding": "구간은 소수 5자리에서 반올림해 적는다",
+ "comparisons": {
+  "primary": {
+   "arms": [
+    "G0",
+    "TTC_d321"
+   ],
+   "direction": "TTC_d321 − G0",
+   "table": {
+    "both_avoid": 123,
+    "only_first_avoid": 55,
+    "only_second_avoid": 46,
+    "neither_avoid": 32
+   },
+   "diff": -0.03516,
+   "A_mcnemar_exact_p": 0.4261600154669939,
+   "B_conditional_cp_ci95": [
+    -0.11362,
+    0.04543
+   ],
+   "C_newcombe_ci95": [
+    -0.11168,
+    0.04195
+   ],
+   "matches_stored_result_file": {
+    "diff_2_minus_1": true,
+    "mcnemar_exact_p": true,
+    "theta_ci95_exact": true,
+    "diff_ci95_conditional_exact": true,
+    "newcombe_ci95_supplementary": true
+   }
+  },
+  "secondary": {
+   "arms": [
+    "G1sym",
+    "TTC_d321"
+   ],
+   "direction": "TTC_d321 − G1sym",
+   "table": {
+    "both_avoid": 160,
+    "only_first_avoid": 71,
+    "only_second_avoid": 9,
+    "neither_avoid": 16
+   },
+   "diff": -0.24219,
+   "A_mcnemar_exact_p": 4.3739781822391746e-13,
+   "B_conditional_cp_ci95": [
+    -0.27953,
+    -0.18572
+   ],
+   "C_newcombe_ci95": [
+    -0.30403,
+    -0.17935
+   ],
+   "matches_stored_result_file": {
+    "diff_2_minus_1": true,
+    "mcnemar_exact_p": true,
+    "theta_ci95_exact": true,
+    "diff_ci95_conditional_exact": true,
+    "newcombe_ci95_supplementary": true
+   }
+  },
+  "exploratory": {
+   "arms": [
+    "G0",
+    "G1sym"
+   ],
+   "direction": "G1sym − G0",
+   "table": {
+    "both_avoid": 164,
+    "only_first_avoid": 14,
+    "only_second_avoid": 67,
+    "neither_avoid": 11
+   },
+   "diff": 0.20703,
+   "A_mcnemar_exact_p": 1.8890284038209312e-09,
+   "B_conditional_cp_ci95": [
+    0.14367,
+    0.25449
+   ],
+   "C_newcombe_ci95": [
+    0.14175,
+    0.27116
+   ],
+   "matches_stored_result_file": {
+    "diff_2_minus_1": true,
+    "mcnemar_exact_p": true,
+    "theta_ci95_exact": true,
+    "diff_ci95_conditional_exact": true,
+    "newcombe_ci95_supplementary": true
+   }
+  }
+ },
+ "recomputation_matches_stored": true,
+ "mismatches": [],
+ "_provenance": {
+  "source": "dist/d456_review_package/data_key/d450_episodes.csv (원자료 에피소드 표) + scripts/f4_paired_stats.py",
+  "script": "scripts/d463_d450_intervals.py",
+  "run_id": "d463_intervals",
+  "generating_commit_inferred": "d5ce0a3e2494",
+  "collected_at_commit": "d5ce0a3",
+  "collected_at": "2026-11-25T20:34:51+00:00",
+  "trimmed_keys": [],
+  "note": "[확실] 기존 결과 파일(f4_d450_confirm.json)은 읽기만 했다"
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "stage": "d458_verification",
+ "registered": "D458 (기술 검증) · D459 (등록)",
+ "note": "[확실] 새 시뮬레이션·GPU·학습 없음. 기존 그래프 표·기존 폐루프 기록·D458 CPU 단위시험 산출만 읽어 모았다",
+ "equivalence_tests": {
+  "conditions": {
+   "expansion1.5_speed0.5_n64": {
+    "relabel_1": {
+     "max_abs_z": 0.64,
+     "z_GF_left": -0.42,
+     "z_GF_right": -0.64,
+     "n_envs": 64
+    },
+    "relabel_2": {
+     "max_abs_z": 1.23,
+     "z_GF_left": -1.23,
+     "z_GF_right": -0.35,
+     "n_envs": 64
+    },
+    "sumonly": {
+     "max_abs_z": 0.53,
+     "z_GF_left": 0.35,
+     "z_GF_right": 0.53,
+     "n_envs": 64
+    },
+    "hemi_s1": {
+     "max_abs_z": 35.43,
+     "z_GF_left": 35.43,
+     "z_GF_right": 30.36,
+     "n_envs": 64
+    }
+   },
+   "expansion0.08_speed0.03_n128": {
+    "relabel_1": {
+     "max_abs_z": 0.74,
+     "z_GF_left": 0.04,
+     "z_GF_right": 0.74,
+     "n_envs": 128
+    },
+    "relabel_2": {
+     "max_abs_z": 1.03,
+     "z_GF_left": -0.09,
+     "z_GF_right": 1.03,
+     "n_envs": 128
+    },
+    "sumonly": {
+     "max_abs_z": 1.45,
+     "z_GF_left": 0.09,
+     "z_GF_right": -1.45,
+     "n_envs": 128
+    },
+    "concentrate": {
+     "max_abs_z": 9.34,
+     "z_GF_left": 9.34,
+     "z_GF_right": 7.91,
+     "n_envs": 128
+    },
+    "hemi_s1": {
+     "max_abs_z": 23.77,
+     "z_GF_left": 18.4,
+     "z_GF_right": 23.77,
+     "n_envs": 128
+    }
+   },
+   "expansion0.25_speed0.08_n128": {
+    "relabel_1": {
+     "max_abs_z": 0.28,
+     "z_GF_left": 0.28,
+     "z_GF_right": -0.1,
+     "n_envs": 128
+    },
+    "relabel_2": {
+     "max_abs_z": 0.6,
+     "z_GF_left": -0.6,
+     "z_GF_right": -0.58,
+     "n_envs": 128
+    },
+    "sumonly": {
+     "max_abs_z": 0.79,
+     "z_GF_left": 0.78,
+     "z_GF_right": 0.79,
+     "n_envs": 128
+    },
+    "concentrate": {
+     "max_abs_z": 33.11,
+     "z_GF_left": -27.15,
+     "z_GF_right": -33.11,
+     "n_envs": 128
+    },
+    "hemi_s1": {
+     "max_abs_z": 32.04,
+     "z_GF_left": 28.11,
+     "z_GF_right": 32.04,
+     "n_envs": 128
+    }
+   }
+  },
+  "max_abs_z_over_conditions": {
+   "concentrate": 33.11,
+   "hemi_s1": 35.43,
+   "relabel": 1.23,
+   "sumonly": 1.45
+  }
+ },
+ "gf_input_statistics": {
+  "intact": {
+   "GF_left": {
+    "sum": 634,
+    "sumsq": 5816
+   },
+   "GF_right": {
+    "sum": 967,
+    "sumsq": 9291
+   }
+  },
+  "hemisphere_preserving_sum_GF_left": {
+   "min": 739,
+   "max": 834
+  },
+  "hemisphere_preserving_sum_GF_right": {
+   "min": 1005,
+   "max": 1148
+  },
+  "gfio_sum_preserved_exactly": true,
+  "presyn_cells_shared_by_both_GF": {
+   "intact": 0,
+   "min_crossing_family": 24,
+   "max_crossing_family": 26
+  },
+  "concentrate_sumsq_ratio": {
+   "min": 25.6,
+   "max": 44.2
+  },
+  "gf_input_edges": 188,
+  "gf_input_synapses": 1601,
+  "pre_cells_to_gf": 188,
+  "edges_pre_is_output": 0,
+  "edges_post_is_seed": 0
+ },
+ "gfio_realisation_link": {
+  "note": "[추정] 실현 5개 · 자유도 3 — 탐색적이다. 해독기도 팔마다 재적합되어 공선성이 있다",
+  "lc4_weight_share_GF_left": {
+   "1": 0.359621,
+   "2": 0.436909,
+   "3": 0.436909,
+   "4": 0.432177,
+   "5": 0.364353
+  },
+  "paired_cell_mean_diff": {
+   "1": 0.0813,
+   "2": 0.0069,
+   "3": 0.0064,
+   "4": 0.0156,
+   "5": 0.1029
+  },
+  "closed_loop_direction_accuracy": {
+   "1": 0.59,
+   "2": 0.7159,
+   "3": 0.736,
+   "4": 0.7177,
+   "5": 0.5929
+  },
+  "pearson_r_share_vs_paired_diff": -0.9778,
+  "pearson_r_share_vs_direction_accuracy": 0.9948
+ },
+ "decoder_asymmetry": {
+  "feature_order": [
+   "right",
+   "left"
+  ],
+  "standardised_weights": [
+   -0.0048065283085528465,
+   0.284430540443419
+  ],
+  "feature_std": [
+   2.337310445409962,
+   2.2053835909914157
+  ],
+  "raw_unit_weights": {
+   "right": -0.002056,
+   "left": 0.128971
+  },
+  "abs_ratio_left_over_right": 62.7
+ },
+ "closed_loop_falls": {
+  "n_record_files": 169,
+  "n_episode_rows": 579171,
+  "n_fell_true": 1,
+  "note": "[확실] 규칙 5 — 분모에 모든 에피소드를 남긴다"
+ },
+ "side_environment_overlap": {
+  "d450": {
+   "no_ball": {
+    "n_rows": 768,
+    "env_min": 0,
+    "env_max": 31,
+    "n_envs": 32
+   },
+   "left": {
+    "n_rows": 384,
+    "env_min": 0,
+    "env_max": 15,
+    "n_envs": 16
+   },
+   "right": {
+    "n_rows": 384,
+    "env_min": 16,
+    "env_max": 31,
+    "n_envs": 16
+   }
+  },
+  "d452": {
+   "left": {
+    "n_rows": 288,
+    "env_min": 0,
+    "env_max": 15,
+    "n_envs": 16
+   },
+   "right": {
+    "n_rows": 288,
+    "env_min": 16,
+    "env_max": 31,
+    "n_envs": 16
+   }
+  }
+ },
+ "_provenance": {
+  "source": "reports/d458/{d458_summary,gf_stats,d458_struct}.json · reports/f3_gf_readouts.json · reports/f3_*records_*.json · dist/d456_review_package/data_key/d45{0,2}_episodes.csv",
+  "script": "scripts/d459_register_d458_numbers.py",
+  "run_id": "d458_verification",
+  "generating_commit_inferred": "3f47e4369806",
+  "collected_at_commit": "3f47e43",
+  "collected_at": "2026-11-24T22:00:27+00:00",
+  "trimmed_keys": [],
+  "note": "[확실] 측정이 아니라 기존 기록의 재집계다 — 원자료는 바뀌지 않았다"
+ }
+}

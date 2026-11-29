@@ -1,0 +1,37 @@
+{
+ "figure": "fig05_detector",
+ "caption": "감지기 네 종의 경보 시점·유효 비율·방향 판독·헛경보. 자료: 재촬영 캡처 (일치 결합 · 선행 조준, D170). 같은 헛경보 기준에서 비교한 값이고 판정은 하지 않는다",
+ "note": "**이 그림은 개방 루프 클립이다** - 폐루프에서는 순위가 바뀐다(그림 ⑪, D173). **⑦ 단순 적분은 이 그림에 없다** `[확실]`: 1차 캡처 보고에 ⑦ 줄이 없고, 있던 2차 캡처의 ⑦은 D321 결함(오프라인 Poisson 실현 고정)이 닿아 D328에서 다시 냈다 - 고친 ⑦은 2차 실험 B(3.7.3)에 있다. 1차 캡처에 없는 값을 2차 값으로 메우지 않았다(규칙 6). ④의 확정 프레임 수는 D126에서 조정한 값이다(사후 조정, 경위는 docs/f3_dn_graph.md 8절). 자료가 바뀌면 ④의 유효 비율이 크게 달라진다(0.258 → 0.947, D170)",
+ "inputs": [
+  {
+   "path": "results/f3_detect/f3_detect_coincide.json",
+   "run_id": "f3_detect",
+   "script": "scripts/f3_detect.py",
+   "generating_commit_inferred": "14a6ca925e27",
+   "sha256": "88b9c2034ff6d8a8691f78e5924931e03fd3f7a9611d077eae9ffe90d1735e79",
+   "source_sha256_12": "02dffce8e170"
+  },
+  {
+   "path": "results/f3_detect/f3_decoders.json",
+   "run_id": "f3_fit_decoder",
+   "script": "scripts/f3_fit_decoder.py",
+   "generating_commit_inferred": "789267315f67",
+   "sha256": "1961bb865654a15a44af82c2c67c351d6d69bfbbefbaa8781eae3d567e4eb293",
+   "source_sha256_12": "86ae949b22f0"
+  },
+  {
+   "path": "results/f3_detect/f3_decoder_applied_coincide.json",
+   "run_id": "f3_decoder_applied",
+   "script": "scripts/f3_decoder_apply.py",
+   "generating_commit_inferred": "14a6ca925e27",
+   "sha256": "7341e4cc99796f903b4d5f9802bf0d7b28718d2e2602087c06776acaa99063e4",
+   "source_sha256_12": "0b10a324da48"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig05*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:02+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

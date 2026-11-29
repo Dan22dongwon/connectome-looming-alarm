@@ -1,0 +1,1293 @@
+{
+ "stage": "d331_cause_decomposition",
+ "status": "[탐색] 기록만 - 판정 규칙을 숫자를 본 뒤에 적었으므로 사전 등록이 아니고 합격·우월성 판단에 쓰지 않는다 (D233 (ㄹ))",
+ "body_limit_s": {
+  "오프셋 0.15": 0.58,
+  "중앙 조준": 0.54
+ },
+ "body_limit_source": "D308 피격 기준 몸 한계 - 0.58 s는 격자 끝이라 상한이다",
+ "cells": {
+  "d4p4_off0p15": {
+   "distance_m": 4.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 811,
+    "avoid": 0.1443,
+    "alarm_rate": 0.9433,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0567,
+      "n": 46,
+      "failure_share": 0.0567,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9383,
+      "n": 761,
+      "failure_share": 0.7941,
+      "hit_rate_given": 0.8463
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0049,
+      "n": 4,
+      "failure_share": 0.0049,
+      "hit_rate_given": 1.0
+     },
+     "검산": {
+      "n_ball": 811,
+      "hit_rate": 0.8557,
+      "sum_failure_share": 0.8557,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 761,
+     "median": 0.34,
+     "p25": 0.26,
+     "p75": 0.36
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9794,
+     "n_judged": 631,
+     "accuracy_all_alarmed": 0.9172,
+     "n_alarmed": 761,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 812,
+    "avoid": 0.0406,
+    "alarm_rate": 0.8793,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.1207,
+      "n": 98,
+      "failure_share": 0.1207,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.8781,
+      "n": 713,
+      "failure_share": 0.8374,
+      "hit_rate_given": 0.9537
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0012,
+      "n": 1,
+      "failure_share": 0.0012,
+      "hit_rate_given": 1.0
+     },
+     "검산": {
+      "n_ball": 812,
+      "hit_rate": 0.9594,
+      "sum_failure_share": 0.9594,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 713,
+     "median": 0.26,
+     "p25": 0.24,
+     "p75": 0.28
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9966,
+     "n_judged": 589,
+     "accuracy_all_alarmed": 0.9313,
+     "n_alarmed": 713,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d5p4_off0p15": {
+   "distance_m": 5.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 772,
+    "avoid": 0.4637,
+    "alarm_rate": 0.9585,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0415,
+      "n": 32,
+      "failure_share": 0.0415,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9482,
+      "n": 732,
+      "failure_share": 0.4858,
+      "hit_rate_given": 0.5123
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0104,
+      "n": 8,
+      "failure_share": 0.0091,
+      "hit_rate_given": 0.875
+     },
+     "검산": {
+      "n_ball": 772,
+      "hit_rate": 0.5363,
+      "sum_failure_share": 0.5363,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 732,
+     "median": 0.42,
+     "p25": 0.36,
+     "p75": 0.44
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9755,
+     "n_judged": 612,
+     "accuracy_all_alarmed": 0.9221,
+     "n_alarmed": 732,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 775,
+    "avoid": 0.2839,
+    "alarm_rate": 0.9445,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0555,
+      "n": 43,
+      "failure_share": 0.0555,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9445,
+      "n": 732,
+      "failure_share": 0.6606,
+      "hit_rate_given": 0.6995
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "검산": {
+      "n_ball": 775,
+      "hit_rate": 0.7161,
+      "sum_failure_share": 0.7161,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 732,
+     "median": 0.36,
+     "p25": 0.32,
+     "p75": 0.38
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9951,
+     "n_judged": 612,
+     "accuracy_all_alarmed": 0.9426,
+     "n_alarmed": 732,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d6p4_off0p15": {
+   "distance_m": 6.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 740,
+    "avoid": 0.7486,
+    "alarm_rate": 0.9649,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0351,
+      "n": 26,
+      "failure_share": 0.0351,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9459,
+      "n": 700,
+      "failure_share": 0.2108,
+      "hit_rate_given": 0.2229
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0189,
+      "n": 14,
+      "failure_share": 0.0054,
+      "hit_rate_given": 0.2857
+     },
+     "검산": {
+      "n_ball": 740,
+      "hit_rate": 0.2514,
+      "sum_failure_share": 0.2514,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 708,
+     "median": 0.48,
+     "p25": 0.44,
+     "p75": 0.52
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9746,
+     "n_judged": 591,
+     "accuracy_all_alarmed": 0.9124,
+     "n_alarmed": 708,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 736,
+    "avoid": 0.731,
+    "alarm_rate": 0.9592,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0408,
+      "n": 30,
+      "failure_share": 0.0408,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9538,
+      "n": 702,
+      "failure_share": 0.2283,
+      "hit_rate_given": 0.2393
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0054,
+      "n": 4,
+      "failure_share": 0.0,
+      "hit_rate_given": 0.0
+     },
+     "검산": {
+      "n_ball": 736,
+      "hit_rate": 0.269,
+      "sum_failure_share": 0.269,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 706,
+     "median": 0.46,
+     "p25": 0.44,
+     "p75": 0.5
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9832,
+     "n_judged": 594,
+     "accuracy_all_alarmed": 0.9278,
+     "n_alarmed": 706,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d7p4_off0p15": {
+   "distance_m": 7.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 727,
+    "avoid": 0.8418,
+    "alarm_rate": 0.9821,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0179,
+      "n": 13,
+      "failure_share": 0.0179,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.7084,
+      "n": 515,
+      "failure_share": 0.1348,
+      "hit_rate_given": 0.1903
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0083,
+      "n": 6,
+      "failure_share": 0.0028,
+      "hit_rate_given": 0.3333
+     },
+     "그 밖": {
+      "exposure": 0.2655,
+      "n": 193,
+      "failure_share": 0.0028,
+      "hit_rate_given": 0.0104
+     },
+     "검산": {
+      "n_ball": 727,
+      "hit_rate": 0.1582,
+      "sum_failure_share": 0.1582,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 713,
+     "median": 0.52,
+     "p25": 0.48,
+     "p75": 0.58
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9782,
+     "n_judged": 596,
+     "accuracy_all_alarmed": 0.9046,
+     "n_alarmed": 713,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 716,
+    "avoid": 0.9176,
+    "alarm_rate": 0.9693,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0307,
+      "n": 22,
+      "failure_share": 0.0307,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.5964,
+      "n": 427,
+      "failure_share": 0.0447,
+      "hit_rate_given": 0.0749
+     },
+     "방향 틀림": {
+      "exposure": 0.0028,
+      "n": 2,
+      "failure_share": 0.0014,
+      "hit_rate_given": 0.5
+     },
+     "정면 띠": {
+      "exposure": 0.0503,
+      "n": 36,
+      "failure_share": 0.0042,
+      "hit_rate_given": 0.0833
+     },
+     "그 밖": {
+      "exposure": 0.3198,
+      "n": 229,
+      "failure_share": 0.0014,
+      "hit_rate_given": 0.0044
+     },
+     "검산": {
+      "n_ball": 716,
+      "hit_rate": 0.0824,
+      "sum_failure_share": 0.0824,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.58,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 694,
+     "median": 0.56,
+     "p25": 0.52,
+     "p75": 0.58
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.988,
+     "n_judged": 585,
+     "accuracy_all_alarmed": 0.9308,
+     "n_alarmed": 694,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d4p4_off0p00": {
+   "distance_m": 4.4,
+   "aim": "중앙 조준",
+   "floor_cell": true,
+   "circuit_gf": {
+    "n_ball": 276,
+    "avoid": 0.0,
+    "alarm_rate": 0.9891,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0109,
+      "n": 3,
+      "failure_share": 0.0109,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9891,
+      "n": 273,
+      "failure_share": 0.9891,
+      "hit_rate_given": 1.0
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "검산": {
+      "n_ball": 276,
+      "hit_rate": 1.0,
+      "sum_failure_share": 1.0,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 273,
+     "median": 0.3,
+     "p25": 0.26,
+     "p75": 0.34
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9697,
+     "n_judged": 231,
+     "accuracy_all_alarmed": 0.9304,
+     "n_alarmed": 273,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 277,
+    "avoid": 0.0,
+    "alarm_rate": 0.9603,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0397,
+      "n": 11,
+      "failure_share": 0.0397,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9603,
+      "n": 266,
+      "failure_share": 0.9603,
+      "hit_rate_given": 1.0
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "검산": {
+      "n_ball": 277,
+      "hit_rate": 1.0,
+      "sum_failure_share": 1.0,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 266,
+     "median": 0.24,
+     "p25": 0.22,
+     "p75": 0.28
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9688,
+     "n_judged": 224,
+     "accuracy_all_alarmed": 0.9248,
+     "n_alarmed": 266,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d5p4_off0p00": {
+   "distance_m": 5.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 790,
+    "avoid": 0.0165,
+    "alarm_rate": 0.9873,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0127,
+      "n": 10,
+      "failure_share": 0.0127,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9823,
+      "n": 776,
+      "failure_share": 0.9658,
+      "hit_rate_given": 0.9832
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0051,
+      "n": 4,
+      "failure_share": 0.0051,
+      "hit_rate_given": 1.0
+     },
+     "검산": {
+      "n_ball": 790,
+      "hit_rate": 0.9835,
+      "sum_failure_share": 0.9835,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 776,
+     "median": 0.4,
+     "p25": 0.36,
+     "p75": 0.44
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9662,
+     "n_judged": 651,
+     "accuracy_all_alarmed": 0.9085,
+     "n_alarmed": 776,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 788,
+    "avoid": 0.0,
+    "alarm_rate": 0.9784,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0216,
+      "n": 17,
+      "failure_share": 0.0216,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9772,
+      "n": 770,
+      "failure_share": 0.9772,
+      "hit_rate_given": 1.0
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.0013,
+      "n": 1,
+      "failure_share": 0.0013,
+      "hit_rate_given": 1.0
+     },
+     "검산": {
+      "n_ball": 788,
+      "hit_rate": 1.0,
+      "sum_failure_share": 1.0,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 770,
+     "median": 0.36,
+     "p25": 0.32,
+     "p75": 0.38
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9738,
+     "n_judged": 648,
+     "accuracy_all_alarmed": 0.9286,
+     "n_alarmed": 770,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d6p4_off0p00": {
+   "distance_m": 6.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 767,
+    "avoid": 0.1486,
+    "alarm_rate": 0.9883,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0117,
+      "n": 9,
+      "failure_share": 0.0117,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.8318,
+      "n": 638,
+      "failure_share": 0.751,
+      "hit_rate_given": 0.9028
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.1565,
+      "n": 120,
+      "failure_share": 0.0887,
+      "hit_rate_given": 0.5667
+     },
+     "검산": {
+      "n_ball": 767,
+      "hit_rate": 0.8514,
+      "sum_failure_share": 0.8514,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 755,
+     "median": 0.48,
+     "p25": 0.44,
+     "p75": 0.52
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.962,
+     "n_judged": 631,
+     "accuracy_all_alarmed": 0.8993,
+     "n_alarmed": 755,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 756,
+    "avoid": 0.0767,
+    "alarm_rate": 0.9828,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0172,
+      "n": 13,
+      "failure_share": 0.0172,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.9458,
+      "n": 715,
+      "failure_share": 0.8823,
+      "hit_rate_given": 0.9329
+     },
+     "방향 틀림": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "정면 띠": {
+      "exposure": 0.0,
+      "n": 0,
+      "failure_share": 0.0,
+      "hit_rate_given": null
+     },
+     "그 밖": {
+      "exposure": 0.037,
+      "n": 28,
+      "failure_share": 0.0238,
+      "hit_rate_given": 0.6429
+     },
+     "검산": {
+      "n_ball": 756,
+      "hit_rate": 0.9233,
+      "sum_failure_share": 0.9233,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 743,
+     "median": 0.46,
+     "p25": 0.42,
+     "p75": 0.48
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9761,
+     "n_judged": 628,
+     "accuracy_all_alarmed": 0.926,
+     "n_alarmed": 743,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  },
+  "d7p4_off0p00": {
+   "distance_m": 7.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "circuit_gf": {
+    "n_ball": 735,
+    "avoid": 0.3075,
+    "alarm_rate": 0.9932,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0068,
+      "n": 5,
+      "failure_share": 0.0068,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.5429,
+      "n": 399,
+      "failure_share": 0.468,
+      "hit_rate_given": 0.8622
+     },
+     "방향 틀림": {
+      "exposure": 0.0136,
+      "n": 10,
+      "failure_share": 0.0095,
+      "hit_rate_given": 0.7
+     },
+     "정면 띠": {
+      "exposure": 0.0435,
+      "n": 32,
+      "failure_share": 0.0327,
+      "hit_rate_given": 0.75
+     },
+     "그 밖": {
+      "exposure": 0.3932,
+      "n": 289,
+      "failure_share": 0.1755,
+      "hit_rate_given": 0.4464
+     },
+     "검산": {
+      "n_ball": 735,
+      "hit_rate": 0.6925,
+      "sum_failure_share": 0.6925,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 726,
+     "median": 0.52,
+     "p25": 0.48,
+     "p75": 0.58
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9672,
+     "n_judged": 609,
+     "accuracy_all_alarmed": 0.9201,
+     "n_alarmed": 726,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   },
+   "engineered": {
+    "n_ball": 726,
+    "avoid": 0.4339,
+    "alarm_rate": 0.9959,
+    "failure": {
+     "경보 없음": {
+      "exposure": 0.0041,
+      "n": 3,
+      "failure_share": 0.0041,
+      "hit_rate_given": 1.0
+     },
+     "늦음": {
+      "exposure": 0.2769,
+      "n": 201,
+      "failure_share": 0.219,
+      "hit_rate_given": 0.791
+     },
+     "방향 틀림": {
+      "exposure": 0.0124,
+      "n": 9,
+      "failure_share": 0.0083,
+      "hit_rate_given": 0.6667
+     },
+     "정면 띠": {
+      "exposure": 0.1253,
+      "n": 91,
+      "failure_share": 0.0634,
+      "hit_rate_given": 0.5055
+     },
+     "그 밖": {
+      "exposure": 0.5813,
+      "n": 422,
+      "failure_share": 0.2713,
+      "hit_rate_given": 0.4668
+     },
+     "검산": {
+      "n_ball": 726,
+      "hit_rate": 0.5661,
+      "sum_failure_share": 0.5661,
+      "buckets_cover_every_hit": true,
+      "body_limit_s": 0.54,
+      "note": "[확실] 분해의 합 = 피격률 = 1 − 회피율이어야 한다"
+     }
+    },
+    "remaining_s": {
+     "n": 723,
+     "median": 0.56,
+     "p25": 0.52,
+     "p75": 0.58
+    },
+    "direction": {
+     "accuracy_outside_frontal": 0.9804,
+     "n_judged": 613,
+     "accuracy_all_alarmed": 0.9364,
+     "n_alarmed": 723,
+     "note": "[확실] 등록 자는 정면 띠 밖(|방위| ≥ 5°)이다"
+    }
+   }
+  }
+ },
+ "capture_level": {
+  "d4p4": {
+   "source": "f3_detect_v5c_d4p4.json",
+   "fa_ceiling": 0.2,
+   "operating_point_note": "[확실] 거리마다 따로 잡은 임계다 - 2차 폐루프의 합동 임계 FA ≤ 0.10(D310)과 같은 작동점이 아니다",
+   "detectors": {
+    "engineered": {
+     "min_frames": 1,
+     "alarm_rate": 0.7188,
+     "angular_size_at_alarm_deg_median": 2.999,
+     "frames_after_first_detection_median": 6.0,
+     "confirm_cost_frames_median": 0.0,
+     "remaining_s_median": 0.32,
+     "direction_accuracy": 1.0
+    },
+    "circuit_gf": {
+     "min_frames": 2,
+     "alarm_rate": 0.9948,
+     "angular_size_at_alarm_deg_median": 2.799,
+     "frames_after_first_detection_median": 3.0,
+     "confirm_cost_frames_median": 1.0,
+     "remaining_s_median": 0.34,
+     "direction_accuracy": 0.8802
+    }
+   }
+  },
+  "d5p4": {
+   "source": "f3_detect_v5c_d5p4.json",
+   "fa_ceiling": 0.2,
+   "operating_point_note": "[확실] 거리마다 따로 잡은 임계다 - 2차 폐루프의 합동 임계 FA ≤ 0.10(D310)과 같은 작동점이 아니다",
+   "detectors": {
+    "engineered": {
+     "min_frames": 1,
+     "alarm_rate": 0.849,
+     "angular_size_at_alarm_deg_median": 2.348,
+     "frames_after_first_detection_median": 5.0,
+     "confirm_cost_frames_median": 0.0,
+     "remaining_s_median": 0.4,
+     "direction_accuracy": 0.9858
+    },
+    "circuit_gf": {
+     "min_frames": 2,
+     "alarm_rate": 0.9896,
+     "angular_size_at_alarm_deg_median": 2.221,
+     "frames_after_first_detection_median": 3.0,
+     "confirm_cost_frames_median": 1.0,
+     "remaining_s_median": 0.42,
+     "direction_accuracy": 0.8373
+    }
+   }
+  },
+  "d6p4": {
+   "source": "f3_detect_v5c_d6p4.json",
+   "fa_ceiling": 0.2,
+   "operating_point_note": "[확실] 거리마다 따로 잡은 임계다 - 2차 폐루프의 합동 임계 FA ≤ 0.10(D310)과 같은 작동점이 아니다",
+   "detectors": {
+    "engineered": {
+     "min_frames": 1,
+     "alarm_rate": 0.9323,
+     "angular_size_at_alarm_deg_median": 1.866,
+     "frames_after_first_detection_median": 5.0,
+     "confirm_cost_frames_median": 0.0,
+     "remaining_s_median": 0.48,
+     "direction_accuracy": 0.9935
+    },
+    "circuit_gf": {
+     "min_frames": 2,
+     "alarm_rate": 0.9896,
+     "angular_size_at_alarm_deg_median": 1.866,
+     "frames_after_first_detection_median": 3.0,
+     "confirm_cost_frames_median": 1.0,
+     "remaining_s_median": 0.48,
+     "direction_accuracy": 0.8434
+    }
+   }
+  },
+  "d7p4": {
+   "source": "f3_detect_v5c_d7p4.json",
+   "fa_ceiling": 0.2,
+   "operating_point_note": "[확실] 거리마다 따로 잡은 임계다 - 2차 폐루프의 합동 임계 FA ≤ 0.10(D310)과 같은 작동점이 아니다",
+   "detectors": {
+    "engineered": {
+     "min_frames": 1,
+     "alarm_rate": 0.9635,
+     "angular_size_at_alarm_deg_median": 1.524,
+     "frames_after_first_detection_median": 4.0,
+     "confirm_cost_frames_median": 0.0,
+     "remaining_s_median": 0.54,
+     "direction_accuracy": 0.9876
+    },
+    "circuit_gf": {
+     "min_frames": 2,
+     "alarm_rate": 0.9844,
+     "angular_size_at_alarm_deg_median": 1.616,
+     "frames_after_first_detection_median": 4.0,
+     "confirm_cost_frames_median": 1.0,
+     "remaining_s_median": 0.52,
+     "direction_accuracy": 0.8061
+    }
+   }
+  }
+ },
+ "derivation_check": {
+  "rows": [
+   {
+    "cell": "d4p4",
+    "detector": "engineered",
+    "remaining_s_median": 0.32,
+    "derived_deg": 4.295,
+    "measured_deg": 2.999,
+    "ratio": 1.432
+   },
+   {
+    "cell": "d4p4",
+    "detector": "circuit_gf",
+    "remaining_s_median": 0.34,
+    "derived_deg": 4.043,
+    "measured_deg": 2.799,
+    "ratio": 1.444
+   },
+   {
+    "cell": "d5p4",
+    "detector": "engineered",
+    "remaining_s_median": 0.4,
+    "derived_deg": 3.437,
+    "measured_deg": 2.348,
+    "ratio": 1.464
+   },
+   {
+    "cell": "d5p4",
+    "detector": "circuit_gf",
+    "remaining_s_median": 0.42,
+    "derived_deg": 3.273,
+    "measured_deg": 2.221,
+    "ratio": 1.474
+   },
+   {
+    "cell": "d6p4",
+    "detector": "engineered",
+    "remaining_s_median": 0.48,
+    "derived_deg": 2.864,
+    "measured_deg": 1.866,
+    "ratio": 1.535
+   },
+   {
+    "cell": "d6p4",
+    "detector": "circuit_gf",
+    "remaining_s_median": 0.48,
+    "derived_deg": 2.864,
+    "measured_deg": 1.866,
+    "ratio": 1.535
+   },
+   {
+    "cell": "d7p4",
+    "detector": "engineered",
+    "remaining_s_median": 0.54,
+    "derived_deg": 2.546,
+    "measured_deg": 1.524,
+    "ratio": 1.671
+   },
+   {
+    "cell": "d7p4",
+    "detector": "circuit_gf",
+    "remaining_s_median": 0.52,
+    "derived_deg": 2.644,
+    "measured_deg": 1.616,
+    "ratio": 1.636
+   }
+  ],
+  "ratio_span": [
+   1.432,
+   1.671
+  ],
+  "verdict": "쓰지 않는다 - 유도값이 측정값보다 크고 비가 거리마다 다르다",
+  "note": "[확실] 유도는 '거리 = 10 m/s × 남은 시간 · 각크기 = 2·atan(R/거리)'이고 R = 0.12 m다. 로봇의 이동과 공의 포물선, 인코더가 재는 덩어리 크기가 빠져 있다"
+ },
+ "not_measured": {
+  "closed_loop_angular_size_at_alarm": "[확실] 폐루프 기록에 각크기 필드가 없다 - 경보 순간의 각크기는 캡처 수준 값으로만 적는다. 폐루프에서 재려면 경보 순간의 `angular_size_rad`를 기록에 더해 8칸을 다시 돌려야 한다(GPU)",
+  "closed_loop_first_detection_to_alarm": "[확실] 폐루프 기록에 최초 검출 시각이 없다 - 검출 → 경보 프레임 수는 캡처 수준 값으로만 적는다(④ 4~6 · ⑥ 3~4 프레임). 같은 이유로 폐루프 분포는 **못 쟀다**"
+ },
+ "hypotheses": {
+  "가": {
+   "claim": "가까운 칸에서 ④가 지는 것은 확인 대기로 늦거나 놓쳐서다",
+   "rule": "(가-1) 놓침·늦음 몫이 ④ > ⑥ (바닥 칸 제외) · (가-2) ④의 확인 프레임·확정 비용 > ⑥ · (가-3) 보탬: ④의 최초 검출 → 경보 프레임 수 > ⑥ (판정 밖)",
+   "near_cells": [
+    {
+     "cell": "d4p4_off0p15",
+     "distance_m": 4.4,
+     "aim": "오프셋 0.15",
+     "floor_cell": false,
+     "miss_late_share_gf": 0.8508,
+     "miss_late_share_eng": 0.9581,
+     "eng_worse": true,
+     "avoid_gf": 0.1443,
+     "avoid_eng": 0.0406
+    },
+    {
+     "cell": "d5p4_off0p15",
+     "distance_m": 5.4,
+     "aim": "오프셋 0.15",
+     "floor_cell": false,
+     "miss_late_share_gf": 0.5273,
+     "miss_late_share_eng": 0.7161,
+     "eng_worse": true,
+     "avoid_gf": 0.4637,
+     "avoid_eng": 0.2839
+    },
+    {
+     "cell": "d5p4_off0p00",
+     "distance_m": 5.4,
+     "aim": "중앙 조준",
+     "floor_cell": false,
+     "miss_late_share_gf": 0.9785,
+     "miss_late_share_eng": 0.9988,
+     "eng_worse": true,
+     "avoid_gf": 0.0165,
+     "avoid_eng": 0.0
+    }
+   ],
+   "floor_cells_excluded": [
+    {
+     "cell": "d4p4_off0p00",
+     "distance_m": 4.4,
+     "aim": "중앙 조준",
+     "floor_cell": true,
+     "miss_late_share_gf": 1.0,
+     "miss_late_share_eng": 1.0,
+     "eng_worse": false,
+     "avoid_gf": 0.0,
+     "avoid_eng": 0.0
+    }
+   ],
+   "mechanism_capture": [
+    {
+     "cell": "d4p4",
+     "min_frames_gf": 2,
+     "min_frames_eng": 1,
+     "confirm_cost_gf": 1.0,
+     "confirm_cost_eng": 0.0,
+     "frames_after_first_gf": 3.0,
+     "frames_after_first_eng": 6.0,
+     "alarm_rate_gf": 0.9948,
+     "alarm_rate_eng": 0.7188
+    },
+    {
+     "cell": "d5p4",
+     "min_frames_gf": 2,
+     "min_frames_eng": 1,
+     "confirm_cost_gf": 1.0,
+     "confirm_cost_eng": 0.0,
+     "frames_after_first_gf": 3.0,
+     "frames_after_first_eng": 5.0,
+     "alarm_rate_gf": 0.9896,
+     "alarm_rate_eng": 0.849
+    }
+   ],
+   "ga1_miss_or_late_worse_for_eng": true,
+   "ga1_including_floor_cell": false,
+   "ga2_confirm_wait_bigger_for_eng": false,
+   "ga3_first_detection_delay_bigger_for_eng": true,
+   "verdict": "불명",
+   "mark": "[탐색]"
+  },
+  "나": {
+   "claim": "먼 칸에서 ⑥이 지는 것은 공이 작을 때 반응이 늦어서다 (경보 각크기가 ④보다 크다)",
+   "rule": "(나-1) 7.4 m 캡처 경보 각크기 ⑥ > ④ · (나-2) 7.4 m 폐루프에서 ⑥의 남은 시간이 더 작고 늦음 몫이 더 크다",
+   "capture_angular_size_deg": {
+    "circuit_gf": 1.616,
+    "engineered": 1.524,
+    "margin_gf_minus_eng": 0.092,
+    "margin_note": "[확실] 차가 작다 - 중앙값 하나씩의 비교이고 구간을 내지 않았다",
+    "source": "f3_detect_v5c_d7p4.json"
+   },
+   "far_cells": [
+    {
+     "cell": "d7p4_off0p15",
+     "aim": "오프셋 0.15",
+     "remaining_median_gf": 0.52,
+     "remaining_median_eng": 0.56,
+     "late_share_gf": 0.1348,
+     "late_share_eng": 0.0447,
+     "avoid_gf": 0.8418,
+     "avoid_eng": 0.9176
+    },
+    {
+     "cell": "d7p4_off0p00",
+     "aim": "중앙 조준",
+     "remaining_median_gf": 0.52,
+     "remaining_median_eng": 0.56,
+     "late_share_gf": 0.468,
+     "late_share_eng": 0.219,
+     "avoid_gf": 0.3075,
+     "avoid_eng": 0.4339
+    }
+   ],
+   "na1_gf_alarms_at_larger_size": true,
+   "na2_gf_later_in_closed_loop": true,
+   "verdict": "지지",
+   "mark": "[탐색]"
+  }
+ },
+ "missing": [],
+ "note": "[확실] 실패 분해는 공 전체 분모이고 한 공은 한 칸에만 들어간다 - 합이 피격률(1 − 회피율)과 같은지 각 칸의 `검산` 항에서 확인한다. 없는 칸은 0으로 메우지 않고 `missing`에 적었다(규칙 5)",
+ "_provenance": {
+  "source": "reports/f3_d331_cause_decomposition.json",
+  "script": "scripts/d331_cause_decomposition.py",
+  "run_id": "d331_cause_decomposition",
+  "generating_commit_inferred": "a6861772f372",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "c049119ef93a737c4a6c6154e599a28b966ee660ef25e320b4b3ed1dbab2936a",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

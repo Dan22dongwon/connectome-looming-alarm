@@ -1,0 +1,10 @@
+{
+  "confidence": "[확실]",
+  "status": "PASS",
+  "traces": 96,
+  "pairs": 32,
+  "byte_identical": true,
+  "sha256": "c395ba73f3ca2a63bb42b2fda9dc2100e98c319398bd044dfbc305b63ecba99b",
+  "command": "python -I -B scripts/extract_trajectories.py --out output/trajectories.json",
+  "simulation_executed": false
+}

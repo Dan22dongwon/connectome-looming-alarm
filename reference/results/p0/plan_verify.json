@@ -1,0 +1,1641 @@
+{
+ "stage": "p0_plan_verify",
+ "date": "2026-11-16",
+ "registered": "심사 추가 지시 2 (장면 동일성 확대 검증)",
+ "bearing_tolerance_deg": 0.005,
+ "method": "[확실] 팔의 계획 번호는 실행에 **입력으로 준** plan_start 파일에서 오므로 기록과 무관하게 정해진다. 그 번호로 `episode_plan_for`를 다시 돌려 ⑥·팔 양쪽의 기록과 맞댄다. 발사 시각(launch_step)은 기록에 없고 계획에서만 나오므로, 같은 계획 번호를 받은 두 팔은 **정의상 같은 발사 시각**을 쓴다",
+ "what_is_not_in_the_run_report": "[확실] 거리(--distance)와 조준(--fixed-aim)은 실행 보고서에 없다 - 칸 이름과 실행 스크립트에만 있다 (결함 A8). `settle_s`·`launch_window_s`·`null_episode_ratio`·`train_speed_m_s`는 `setup.f3`에 **있다**",
+ "arms": {
+  "camera_side": {
+   "status": "완료",
+   "detector": "camera_side",
+   "records": "f3_p0_2_camera_side_records_{}.json",
+   "plan_start_file": "runs/p0_2/plan_start_main_{}.json",
+   "run_report": "f3_p0_2_camera_side_{}.json",
+   "totals": {
+    "n_checked": 10937,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1647,
+     "n_checked": 1647,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1586,
+     "n_checked": 1586,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1626,
+     "n_checked": 1626,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1573,
+     "n_checked": 1573,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1507,
+     "n_checked": 1507,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_keepw_gf_s1": {
+   "status": "완료",
+   "detector": "circuit_keepw_gf_s1",
+   "records": "f3_d388_keepw_records_{}.json",
+   "plan_start_file": "runs/d388/plan_start_main_{}.json",
+   "run_report": "f3_d388_keepw_{}.json",
+   "totals": {
+    "n_checked": 10935,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1646,
+     "n_checked": 1646,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1586,
+     "n_checked": 1586,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1625,
+     "n_checked": 1625,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1573,
+     "n_checked": 1573,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1507,
+     "n_checked": 1507,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s1": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s2": {
+   "status": "완료",
+   "detector": "circuit_keepw_gf_s2",
+   "records": "f3_d388_keepw_records_{}.json",
+   "plan_start_file": "runs/d388/plan_start_main_{}.json",
+   "run_report": "f3_d388_keepw_{}.json",
+   "totals": {
+    "n_checked": 10936,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1646,
+     "n_checked": 1646,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1586,
+     "n_checked": 1586,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1626,
+     "n_checked": 1626,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1573,
+     "n_checked": 1573,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1507,
+     "n_checked": 1507,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s2": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s3": {
+   "status": "완료",
+   "detector": "circuit_keepw_gf_s3",
+   "records": "f3_d388_keepw_records_{}.json",
+   "plan_start_file": "runs/d388/plan_start_main_{}.json",
+   "run_report": "f3_d388_keepw_{}.json",
+   "totals": {
+    "n_checked": 10935,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1647,
+     "n_checked": 1647,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1585,
+     "n_checked": 1585,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1626,
+     "n_checked": 1626,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1572,
+     "n_checked": 1572,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1507,
+     "n_checked": 1507,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s3": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s4": {
+   "status": "완료",
+   "detector": "circuit_keepw_gf_s4",
+   "records": "f3_d388_keepw_records_{}.json",
+   "plan_start_file": "runs/d388/plan_start_main_{}.json",
+   "run_report": "f3_d388_keepw_{}.json",
+   "totals": {
+    "n_checked": 10932,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1646,
+     "n_checked": 1646,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1585,
+     "n_checked": 1585,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1626,
+     "n_checked": 1626,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1571,
+     "n_checked": 1571,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1506,
+     "n_checked": 1506,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s4": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s5": {
+   "status": "완료",
+   "detector": "circuit_keepw_gf_s5",
+   "records": "f3_d388_keepw_records_{}.json",
+   "plan_start_file": "runs/d388/plan_start_main_{}.json",
+   "run_report": "f3_d388_keepw_{}.json",
+   "totals": {
+    "n_checked": 10932,
+    "has_ball_mismatch_ref": 0,
+    "has_ball_mismatch_arm": 0,
+    "bearing_mismatch_ref": 0,
+    "bearing_mismatch_arm": 0,
+    "episode_steps_mismatch": 0,
+    "max_abs_bearing_deviation": 0.004989
+   },
+   "all_match": true,
+   "constants": {
+    "d4p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 4.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p15": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.15,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d5p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 5.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d6p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 6.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    },
+    "d7p4_off0p00": {
+     "equal_between_runs": {
+      "settle_s": true,
+      "launch_window_s": true,
+      "null_episode_ratio": true,
+      "train_speed_m_s": true,
+      "policy_dt_s": true,
+      "seed": true
+     },
+     "values": {
+      "seed": 20291101,
+      "distance_m": 7.4,
+      "fixed_aim_m": 0.0,
+      "settle_s": 1.0,
+      "launch_window_s": 1.0,
+      "null_episode_ratio": 0.5,
+      "train_speed_m_s": 10.0,
+      "policy_dt_s": 0.02
+     },
+     "all_equal": true
+    }
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_shared": 1647,
+     "n_checked": 1647,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p15": {
+     "n_shared": 1586,
+     "n_checked": 1586,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p15": {
+     "n_shared": 1519,
+     "n_checked": 1519,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p15": {
+     "n_shared": 1479,
+     "n_checked": 1479,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d5p4_off0p00": {
+     "n_shared": 1626,
+     "n_checked": 1626,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d6p4_off0p00": {
+     "n_shared": 1569,
+     "n_checked": 1569,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    },
+    "d7p4_off0p00": {
+     "n_shared": 1506,
+     "n_checked": 1506,
+     "has_ball_mismatch_ref": 0,
+     "has_ball_mismatch_arm": 0,
+     "bearing_mismatch_ref": 0,
+     "bearing_mismatch_arm": 0,
+     "episode_steps_mismatch": 0,
+     "launch_step_min": 50,
+     "launch_step_max": 100,
+     "max_abs_bearing_deviation": 0.004989,
+     "n_without_start": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s5": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  }
+ },
+ "_provenance": {
+  "source": "reports/p0/plan_verify.json",
+  "script": "scripts/p0_plan_verify.py",
+  "run_id": "p0_plan_verify",
+  "generating_commit_inferred": "c406038f1845",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "88497d5ba8a4948244fa7e3e1bb3b05a501d28cd1297f894b4224ed0c11a67b3",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

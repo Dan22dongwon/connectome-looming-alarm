@@ -1,0 +1,6458 @@
+{
+ "stage": "f3_detect",
+ "rows": [
+  {
+   "speed_m_s": 10.0,
+   "detector": "engineered",
+   "threshold": 0.042368978263486894,
+   "min_frames": 1,
+   "n_ball": 81,
+   "n_alarm": 75,
+   "alarm_rate": 0.9259,
+   "miss_rate": 0.0741,
+   "remaining_s": {
+    "median": 0.56,
+    "p25": 0.52,
+    "p75": 0.58,
+    "max": 0.78
+   },
+   "fraction_remaining_ge_0p43": 0.8765,
+   "direction_by_bearing": {
+    "judged": 66,
+    "correct": 56,
+    "accuracy": 0.8485
+   },
+   "direction_by_hit_side": {
+    "judged": 75,
+    "correct": 65,
+    "accuracy": 0.8667
+   },
+   "joint_bearing": 0.8182,
+   "joint_hit_side": 0.8133,
+   "false_alarm_by_movement": {
+    "still": {
+     "n": 37,
+     "fa": 5,
+     "rate": 0.1351
+    },
+    "slow": {
+     "n": 37,
+     "fa": 10,
+     "rate": 0.2703
+    },
+    "fast": {
+     "n": 37,
+     "fa": 7,
+     "rate": 0.1892
+    }
+   },
+   "lateness": {
+    "confirm_cost_frames_median": 0.0,
+    "frames_after_first_detection_median": 11.0,
+    "angular_size_at_alarm_deg_median": 1.942,
+    "n_alarms_without_size": 0,
+    "note": "확정 비용은 경보 규칙이 요구하는 연속 프레임(최소 1프레임), 검출 지연은 인코더가 처음 물체를 본 프레임부터 경보까지"
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_gf",
+   "threshold": 5.0,
+   "min_frames": 2,
+   "n_ball": 81,
+   "n_alarm": 78,
+   "alarm_rate": 0.963,
+   "miss_rate": 0.037,
+   "remaining_s": {
+    "median": 0.5,
+    "p25": 0.48,
+    "p75": 0.52,
+    "max": 0.72
+   },
+   "fraction_remaining_ge_0p43": 0.9012,
+   "direction_by_bearing": {
+    "judged": 69,
+    "correct": 56,
+    "accuracy": 0.8116
+   },
+   "direction_by_hit_side": {
+    "judged": 78,
+    "correct": 59,
+    "accuracy": 0.7564
+   },
+   "joint_bearing": 0.7391,
+   "joint_hit_side": 0.6923,
+   "false_alarm_by_movement": {
+    "still": {
+     "n": 37,
+     "fa": 3,
+     "rate": 0.0811
+    },
+    "slow": {
+     "n": 37,
+     "fa": 5,
+     "rate": 0.1351
+    },
+    "fast": {
+     "n": 37,
+     "fa": 5,
+     "rate": 0.1351
+    }
+   },
+   "lateness": {
+    "confirm_cost_frames_median": 1.0,
+    "frames_after_first_detection_median": 14.0,
+    "angular_size_at_alarm_deg_median": 2.221,
+    "n_alarms_without_size": 1,
+    "note": "확정 비용은 경보 규칙이 요구하는 연속 프레임(최소 1프레임), 검출 지연은 인코더가 처음 물체를 본 프레임부터 경보까지"
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_pattern",
+   "threshold": 24.0,
+   "min_frames": 2,
+   "n_ball": 81,
+   "n_alarm": 79,
+   "alarm_rate": 0.9753,
+   "miss_rate": 0.0247,
+   "remaining_s": {
+    "median": 0.5,
+    "p25": 0.48,
+    "p75": 0.52,
+    "max": 0.72
+   },
+   "fraction_remaining_ge_0p43": 0.9506,
+   "direction_by_bearing": {
+    "judged": 70,
+    "correct": 66,
+    "accuracy": 0.9429
+   },
+   "direction_by_hit_side": {
+    "judged": 79,
+    "correct": 70,
+    "accuracy": 0.8861
+   },
+   "joint_bearing": 0.9286,
+   "joint_hit_side": 0.8734,
+   "false_alarm_by_movement": {
+    "still": {
+     "n": 37,
+     "fa": 3,
+     "rate": 0.0811
+    },
+    "slow": {
+     "n": 37,
+     "fa": 6,
+     "rate": 0.1622
+    },
+    "fast": {
+     "n": 37,
+     "fa": 13,
+     "rate": 0.3514
+    }
+   },
+   "lateness": {
+    "confirm_cost_frames_median": 1.0,
+    "frames_after_first_detection_median": 14.0,
+    "angular_size_at_alarm_deg_median": 2.155,
+    "n_alarms_without_size": 4,
+    "note": "확정 비용은 경보 규칙이 요구하는 연속 프레임(최소 1프레임), 검출 지연은 인코더가 처음 물체를 본 프레임부터 경보까지"
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_shuffled",
+   "threshold": 20.0,
+   "min_frames": 2,
+   "n_ball": 81,
+   "n_alarm": 79,
+   "alarm_rate": 0.9753,
+   "miss_rate": 0.0247,
+   "remaining_s": {
+    "median": 0.5,
+    "p25": 0.48,
+    "p75": 0.54,
+    "max": 0.74
+   },
+   "fraction_remaining_ge_0p43": 0.9506,
+   "direction_by_bearing": {
+    "judged": 70,
+    "correct": 27,
+    "accuracy": 0.3857
+   },
+   "direction_by_hit_side": {
+    "judged": 79,
+    "correct": 32,
+    "accuracy": 0.4051
+   },
+   "joint_bearing": 0.3857,
+   "joint_hit_side": 0.4051,
+   "false_alarm_by_movement": {
+    "still": {
+     "n": 37,
+     "fa": 3,
+     "rate": 0.0811
+    },
+    "slow": {
+     "n": 37,
+     "fa": 8,
+     "rate": 0.2162
+    },
+    "fast": {
+     "n": 37,
+     "fa": 11,
+     "rate": 0.2973
+    }
+   },
+   "lateness": {
+    "confirm_cost_frames_median": 1.0,
+    "frames_after_first_detection_median": 14.0,
+    "angular_size_at_alarm_deg_median": 2.155,
+    "n_alarms_without_size": 3,
+    "note": "확정 비용은 경보 규칙이 요구하는 연속 프레임(최소 1프레임), 검출 지연은 인코더가 처음 물체를 본 프레임부터 경보까지"
+   }
+  }
+ ],
+ "needed_s": 0.43,
+ "fa_ceiling": 0.2,
+ "window_ms": 80.0,
+ "split": "dev",
+ "runtime_s": 145.71460922400001,
+ "graph_version": "v0.3.0",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "pilot_config": "./configs/F3_connectome.yaml",
+ "capture_dir": "data/derived/f3_capture_coincide",
+ "n_output_neurons": 31,
+ "n_gf_neurons": 2,
+ "shuffle_report": {
+  "seed": 101,
+  "n_edges": 1160,
+  "n_swaps_attempted": 23200,
+  "n_swaps_applied": 13673,
+  "edges_changed": 894,
+  "edges_changed_fraction": 0.7706896551724138,
+  "weights_permuted": true,
+  "weight_positions_changed": 1051,
+  "degree_preserved": true,
+  "sign_multiset_preserved": true,
+  "weight_multiset_preserved": true,
+  "reaches_output": false,
+  "n_sources_reaching_output": 0,
+  "max_possible_rewirings": 1160,
+  "note": ""
+ },
+ "shuffle_reaches_output": {
+  "n_sources": 313,
+  "n_reaching": 313,
+  "reaches_output": true
+ },
+ "fa_levels": [
+  0.0,
+  0.05,
+  0.1,
+  0.2
+ ],
+ "sweeps": [
+  {
+   "speed_m_s": 10.0,
+   "detector": "engineered",
+   "n_points": 649,
+   "curve": [
+    {
+     "threshold": 0.0,
+     "fa_rate": 1.0,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.8
+    },
+    {
+     "threshold": 8.808429388428118e-20,
+     "fa_rate": 0.3333,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.7528021108810997e-18,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.347317980729887e-18,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3941784258485072e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.7969351318447558e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.8139111887874488e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.228826826733327e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.2930180663813296e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.308606869205759e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.317250949803078e-17,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.351386660933856e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 3.653788794262547e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 3.864512596562446e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.3758590783719e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.4486901867088754e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.490717979805913e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.4956255187250764e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 4.719832944153111e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 5.095740813754126e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 5.112289865318436e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 5.453355702452131e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 6.062074847388026e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 6.683410460685093e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 8.491157283496807e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.562869880113131e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.592169649002521e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.610868937670234e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.666031293304222e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.749660019819313e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 9.806623614509666e-17,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.0626750986572853e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.1614146751290621e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.2128415028825353e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.2358740879221915e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3268667194525822e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3442992212879816e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3608571035203257e-16,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3754351151231757e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.3900995557587886e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.4272896229143858e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.53822366848422e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.5790602570324774e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.616182773445218e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.669808634163165e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.7202990826621993e-16,
+     "fa_rate": 0.3063,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.7847657510915862e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.7939850198247763e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.8172998893603152e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.8259688929058396e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 1.9867622476913906e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.138861665636931e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.2416470833864574e-16,
+     "fa_rate": 0.2973,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.3157001760443496e-16,
+     "fa_rate": 0.2793,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.58
+    },
+    {
+     "threshold": 2.591086754411725e-16,
+     "fa_rate": 0.2793,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.6280051412761224e-16,
+     "fa_rate": 0.2793,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.6499001732853525e-16,
+     "fa_rate": 0.2703,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.7794627377746813e-16,
+     "fa_rate": 0.2703,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.814251189121598e-16,
+     "fa_rate": 0.2703,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.9399250304473317e-16,
+     "fa_rate": 0.2613,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 3.0222895431794886e-16,
+     "fa_rate": 0.2432,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 3.106162350684677e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 3.74425138025886e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.0100929456524757e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.317842127887603e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.767304441805896e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.83870752242952e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.848106821337e-16,
+     "fa_rate": 0.2342,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 5.838865387428431e-16,
+     "fa_rate": 0.2252,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 6.079722073639251e-16,
+     "fa_rate": 0.2252,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 7.269227689983752e-16,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 9.862241190182927e-16,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.017906288259795632,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.01790628825979579,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.02037943343306569,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.024216570830922567,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.02539726110077464,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.025397261100774896,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.026764616494325117,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.026764616494325485,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.027534640683824507,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.027534640683824645,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.027534640683824656,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.027534640683824795,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.02753464068382483,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.028373674497944788,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.028373674497944854,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.029292687746959742,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.02929268774695989,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.029292687746959912,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.029292687746959974,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.029292687746959978,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.030305258900082302,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03030525890008253,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.030305258900082784,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03142843140691077,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.031428431406911005,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03142843140691105,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03142843140691115,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03268394090834604,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03268394090834616,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.032683940908346205,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.032683940908346386,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.032683940908346414,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03268394090834642,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.034100019601630525,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0341000196016307,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03410001960163082,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.034100019601631046,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03410001960163112,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03757724409083705,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03757724409083716,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03757724409083723,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03757724409083724,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0375772440908373,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03976085379130426,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.03976085379130428,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04109076250044233,
+     "fa_rate": 0.2072,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.041090762500442614,
+     "fa_rate": 0.2072,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04236897826348641,
+     "fa_rate": 0.2072,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04236897826348662,
+     "fa_rate": 0.2072,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04236897826348684,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.042368978263486894,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04236897826348697,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04411081162404254,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.044972835737414354,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0449728357374146,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.045560108609330956,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04556010860933104,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.045560108609331094,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04556010860933113,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.045630637158051345,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04588611789123836,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04685595208863871,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04788843140778879,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04788843140778887,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.048990610192550854,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04899061019255109,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0489906101925515,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.04959049995682221,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0495904999568224,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0501707084157088,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05017070841570892,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0528050068639438,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05280500686394417,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.052805006863944286,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.052805006863944376,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05370748293596689,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05428421707357726,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.054284217073577605,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05428421707357774,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.054284217073577834,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.054908831296304805,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.054908831296304944,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.054908831296305124,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05589237971534602,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05748181842298617,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05748181842298669,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05764941898545389,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.057649418985453935,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.057649418985454046,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05858537549391952,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05957986058111602,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.059579860581116195,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0595798605811162,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.059579860581116285,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05957986058111649,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.059579860581116674,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05957986058111668,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.059579860581116716,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.05957986058111675,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06061051780016457,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.061714297354655064,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.061714297354655105,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06171429735465516,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.061714297354655216,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06171429735465561,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06285686281382243,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06322451747775883,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0639722892599684,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06554554533394466,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06648532176037948,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06676129653716688,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06676129653716693,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06676129653716698,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06676129653716707,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0667612965371672,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06676129653716735,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.0695474617945428,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06954746179454321,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06978940014643258,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06978940014643281,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06978940014643294,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.069789400146433,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.06978940014643321,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.07104930054834212,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.07142825785117332,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 0.07265046553843588,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07265046553843608,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07326412034878899,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07436243212328464,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07619862543015515,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0761986254301554,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07619862543015567,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07619862543015599,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725184,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725194,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725204,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725215,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725225,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725229,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07730777981725244,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0781748689551335,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07817486895513373,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07817486895513376,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07817486895513397,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07904705167666862,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07952170758260829,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.07952170758260838,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08030996641251677,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08030996641251689,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08030996641251713,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08084836481058039,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08209567473604214,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08209567473604228,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08209567473604236,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0826264664037669,
+     "fa_rate": 0.1712,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08262646640376715,
+     "fa_rate": 0.1712,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08473795652697298,
+     "fa_rate": 0.1712,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08473795652697315,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08504706588932874,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0851516821081476,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08515168210814777,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08515168210814793,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08659493810729757,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08659493810729793,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08659493810729821,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08788998016810327,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0878899801681033,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.087919073337463,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0879190733374632,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08822162324808368,
+     "fa_rate": 0.1622,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08995544726443337,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.08995544726443387,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822558,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822574,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822581,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822585,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.0909701542382259,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822596,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822617,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822642,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09097015423822649,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09112021721866206,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09112021721866209,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151579998,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151580014,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151580019,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151580028,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151580033,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 0.09435718151580057,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.0943571815158006,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.0943571815158007,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09435718151580075,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.0943571815158008,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09510487712274827,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.0951048771227486,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09800999255923372,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09800999255923401,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09814703287230696,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09814703287230697,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.0981470328723074,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.09918099991364433,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10242695676861663,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10242695676861664,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10242695676861673,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10242695676861703,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10242695676861706,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10444426897745845,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10444426897745848,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10731337101378859,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.1086371370448608,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10863713704486096,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.1086371370448617,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10981766259260968,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10981766259260987,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.10981766259261011,
+     "fa_rate": 0.1441,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.11097822850976198,
+     "fa_rate": 0.1441,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.8395,
+     "remaining_median_s": 0.53
+    },
+    {
+     "threshold": 0.11100633293925258,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11137000996787386,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11186978663893879,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11529883797090812,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11540433615726632,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8025,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11540433615726636,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.8025,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1154043361572673,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11595668055054094,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1159566805505411,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1175646689559852,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11846832517856595,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1184683251785667,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1184683251785668,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11846832517856688,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11846832517856737,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345002,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345013,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345022,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345033,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345042,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345072,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345084,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11929121045345102,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.11961032002035457,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12077556402346083,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12114707469351203,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12114707469351235,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12114707469351237,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12129849271403872,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12330035748214559,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12330035748214573,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12359355724737375,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12359355724737384,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1235935572473741,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12359355724737454,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12401241260630397,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12708717527954685,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1275799782014818,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12761264874555486,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12761264874555522,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12761264874555583,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12818294067297603,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.12839173002478055,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13039833639206347,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13039833639206375,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13039833639206416,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7901,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1303983363920646,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13239958570092625,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13378988426087454,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13378988426087474,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1339780294386517,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13397802943865192,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13397802943865206,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13397802943865295,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13397802943865306,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1341557778047511,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13415577780475138,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13437059029293139,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1373922217277547,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.137392221727755,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13775563370241298,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13786489919271577,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13786489919271594,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1395788002928653,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.7654,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13992598799472278,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.7531,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.13992598799472358,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.7531,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14068416121545163,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.7531,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14210591593708255,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.7531,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14210591593708335,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.7531,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14380402582811527,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14652824069757717,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14675885378453776,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.146758853784538,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1469875807972029,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1469875807972032,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14698758079720348,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14698758079720378,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.7284,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14713715434825242,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1476147808868062,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14761478088680677,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.14990806101043222,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1507091858763765,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1518957436754989,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15189574367549916,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15224429540183362,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1530632764693471,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15447897976642325,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15455032723895065,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15523770228912442,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15523770228912448,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15523770228912473,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15601891914838423,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15760779406424408,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.716,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1586964643658813,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15869646436588206,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15869646436588256,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1586964643658827,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.15914916498405082,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16247203833779322,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16247203833779392,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16319062613567578,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16319062613567586,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16319062613567614,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1631906261356767,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16319062613567673,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16319062613567706,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16401258794796453,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16401258794796456,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.6914,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16401258794796506,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.6914,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1641913494720843,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.6914,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16505994123095236,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.679,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16808494220736112,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.679,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16808494220736156,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8148,
+     "fraction_ge_needed": 0.679,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16808494220736234,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8148,
+     "fraction_ge_needed": 0.679,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.16978201547816146,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1697820154781622,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1700944055861627,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17009440558616296,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17025929959267247,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17126493416977137,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17126493416977182,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17126493416977207,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.8025,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17126493416977248,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17344330694812726,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17344330694812782,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17344330694812787,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17344330694812796,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17344330694812823,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1734433069481283,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17382125769546622,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17577996033620627,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17667256465932574,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1775564700367636,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1781590294899788,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1793450753690013,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17934507536900138,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.642,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17957382901875532,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.6296,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17957382901875563,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.6296,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17957382901875565,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.6296,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1795738290187562,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.6296,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.17957382901875635,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18283444051976522,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18283444051976563,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18385469474278307,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1858903062294829,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18695700455667277,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18695700455667294,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1878942605165477,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1878942605165486,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1878942605165489,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18789426051654945,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.18923014872898541,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.6049,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19214836507942692,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5926,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19214836507942723,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19214836507942773,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19214836507942779,
+     "fa_rate": 0.1081,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19259046714060044,
+     "fa_rate": 0.1081,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19320739359175304,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19629406574461403,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7407,
+     "fraction_ge_needed": 0.5679,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.1962940657446147,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7284,
+     "fraction_ge_needed": 0.5556,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19645370597636053,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7284,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19940566103953905,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7284,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19940566103953955,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19940566103953986,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.19963803318362033,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2006543614384813,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.20065436143848142,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.204853913537234,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.716,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2064294365960311,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.20642943659603166,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.20801549168928712,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.208355815989097,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.208447369105738,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2093070256578964,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21088741967337762,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21088741967337796,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21130799498489913,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21201777641532965,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21373933971911213,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2137393397191133,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6914,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21448455918369327,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2144845591836937,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.21750266102846474,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2180833201901002,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22146931450034993,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.5185,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22146931450035026,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6667,
+     "fraction_ge_needed": 0.5062,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22178832117749755,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22469945623920765,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22469945623920815,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2261237069734943,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22729406661196386,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22729406661196488,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22864681430684888,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22864681430684922,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.22951506434747734,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2297520544560278,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2306369683046828,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.23195675610605357,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2319567561060541,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.23461533605448995,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4815,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.23461533605449023,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4815,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.23559863056329822,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4691,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.23922064004070775,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4691,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2392768010823231,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4691,
+     "remaining_median_s": 0.51
+    },
+    {
+     "threshold": 0.2410625502312109,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4691,
+     "remaining_median_s": 0.51
+    },
+    {
+     "threshold": 0.24106255023121095,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4568,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.24106255023121162,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4568,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2410625502312118,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4568,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 0.2425846804951931,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4444,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 0.24604549628708264,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4444,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 0.25307491489128603,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4444,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 0.2530749148912864,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6296,
+     "fraction_ge_needed": 0.4444,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 0.2530749148912866,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6049,
+     "fraction_ge_needed": 0.4198,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2530749148912874,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.6049,
+     "fraction_ge_needed": 0.4198,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2567834600495608,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5926,
+     "fraction_ge_needed": 0.4074,
+     "remaining_median_s": 0.49
+    },
+    {
+     "threshold": 0.25723366147237586,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5679,
+     "fraction_ge_needed": 0.3827,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.25723366147237675,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5679,
+     "fraction_ge_needed": 0.3827,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.25723366147237736,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5679,
+     "fraction_ge_needed": 0.3827,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.25723366147237803,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5679,
+     "fraction_ge_needed": 0.3827,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.25887723947594676,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5556,
+     "fraction_ge_needed": 0.3704,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.25887723947594693,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5556,
+     "fraction_ge_needed": 0.358,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26070728751639943,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26070728751640093,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2614163143568535,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2631580592454714,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26572432424560866,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2658956022751797,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2671433440437565,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26909510315150625,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26909510315150786,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2691548403761272,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.26915484037612747,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2691548403761276,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 0.2691548403761279,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.47
+    },
+    {
+     "threshold": 0.27346499619080955,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5309,
+     "fraction_ge_needed": 0.3333,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.2747844434555102,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5309,
+     "fraction_ge_needed": 0.321,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.27668659911913,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.2780150945504278,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.27945728118452884,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.27945728118453084,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.27985197598944667,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.2801651239585138,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.2807531311485208,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.28173620872702887,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.28188964900012703,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5062,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.28188964900012786,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.5062,
+     "fraction_ge_needed": 0.3086,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.28269984268951265,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2963,
+     "remaining_median_s": 0.47
+    },
+    {
+     "threshold": 0.2832240136031967,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2963,
+     "remaining_median_s": 0.47
+    },
+    {
+     "threshold": 0.28427857624516456,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.284,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.291154897743754,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.284,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.29290553453898677,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.2960044922112809,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.30112132604604175,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3014162972874338,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.30356869565036226,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.30379148735099964,
+     "fa_rate": 0.0721,
+     "alarm_rate": 0.4938,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.304673766391426,
+     "fa_rate": 0.0721,
+     "alarm_rate": 0.4815,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.30549352871093105,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4815,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.30705604217771343,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4815,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3100752048841249,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4691,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3100752048841253,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4691,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.31139454366964603,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4568,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3133374223567345,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4444,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3152155881284882,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4444,
+     "fraction_ge_needed": 0.2593,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3164650901374294,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.31646509013742946,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.31877566230343407,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3252887260632266,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.325795788148877,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3280251758959311,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3299337819551632,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2346,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3301198824619044,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4321,
+     "fraction_ge_needed": 0.2346,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3335223461900455,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.45
+    },
+    {
+     "threshold": 0.33826890408370147,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.45
+    },
+    {
+     "threshold": 0.33826890408370225,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.45
+    },
+    {
+     "threshold": 0.3426231321399829,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4074,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.34262313213998347,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4074,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.35090438660826273,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.4074,
+     "fraction_ge_needed": 0.2222,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3557487021986071,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3951,
+     "fraction_ge_needed": 0.2099,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3576186896272185,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3951,
+     "fraction_ge_needed": 0.2099,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.3591476580375125,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3951,
+     "fraction_ge_needed": 0.2099,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 0.37824960143947906,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3827,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.379074301481948,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3827,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3791412114581635,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3827,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3791412114581638,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 0.3842967301588553,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 0.3873397294778621,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3904086843690688,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3904174942227463,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3948837380593895,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.358,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.39624870088280173,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.3989728346612679,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.39897283466126937,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.40402141175272394,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.40891749222125046,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.41310348548717196,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.43453437594893873,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.43453437594894084,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.43777403226079387,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.44357664235499483,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.44433370257905075,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.321,
+     "fraction_ge_needed": 0.1481,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.44433370257905214,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.321,
+     "fraction_ge_needed": 0.1481,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4450455828845957,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.3086,
+     "fraction_ge_needed": 0.1358,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4548668053248331,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.2963,
+     "fraction_ge_needed": 0.1358,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.46130452128029664,
+     "fa_rate": 0.0631,
+     "alarm_rate": 0.284,
+     "fraction_ge_needed": 0.1358,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4692306721089809,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.284,
+     "fraction_ge_needed": 0.1358,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.47414782615554923,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2593,
+     "fraction_ge_needed": 0.1111,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4759947199805863,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2593,
+     "fraction_ge_needed": 0.1111,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4799372822392826,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2593,
+     "fraction_ge_needed": 0.1111,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 0.4987438544089794,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2593,
+     "fraction_ge_needed": 0.0988,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 0.5101056359411165,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2469,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.38
+    },
+    {
+     "threshold": 0.51529597016533,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2469,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.38
+    },
+    {
+     "threshold": 0.5299490253324098,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 0.5342866880875086,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 0.5382148034031762,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 0.5404227454875082,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 0.5411694359755181,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5434201228884591,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5506342637276569,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5510164879591359,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.2222,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.562423753501199,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.2222,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5679397695460173,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.2222,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5689192027323965,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5720333768627575,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5776311763669011,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5782449983739821,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1975,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 0.5968018647796257,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1975,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.33
+    },
+    {
+     "threshold": 0.6222842196000256,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 0.6255089316148202,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 0.631953314556792,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 0.631953314556795,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 0.6689000383721954,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.33
+    },
+    {
+     "threshold": 0.6889995477160517,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1605,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 0.6953822726472064,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1481,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.31
+    },
+    {
+     "threshold": 0.7063034666174155,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 0.7078751945051024,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 0.7212399564408203,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 0.7562931512683482,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 0.7562931512683503,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 0.7681734489544979,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1111,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.8092115212275127,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1111,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.8633843911545614,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.1111,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.893341410751344,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.9365397764631538,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.9501230053243183,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0864,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 0.9633452321247051,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0864,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 1.0106896397203418,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 1.015124118346933,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 1.0333422894124011,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 1.1059361723923933,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0247,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 1.2370132443595543,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0247,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 1.2541460461272984,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0247,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 1.264590798979777,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.0494,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.2
+    },
+    {
+     "threshold": 1.3509057505828836,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.0494,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.2
+    },
+    {
+     "threshold": 1.8924535262466473,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.037,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.16
+    },
+    {
+     "threshold": 2.2110292788836268,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.037,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.14
+    },
+    {
+     "threshold": 2.3129879977951258,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 2.3965290153213736,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 2.399660781721955,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 5.687323903564726,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.0
+    },
+    {
+     "threshold": 5.687324903564726,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    }
+   ],
+   "at_false_alarm": {
+    "0.00": {
+     "threshold": 2.399660781721955,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.28
+    },
+    "0.05": {
+     "threshold": 0.5506342637276569,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0741,
+     "remaining_median_s": 0.34
+    },
+    "0.10": {
+     "threshold": 0.19320739359175304,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.5802,
+     "remaining_median_s": 0.52
+    },
+    "0.20": {
+     "threshold": 0.04236897826348684,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.56
+    }
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_gf",
+   "n_points": 17,
+   "curve": [
+    {
+     "threshold": 0.0,
+     "fa_rate": 1.0,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.78
+    },
+    {
+     "threshold": 1.0,
+     "fa_rate": 0.5586,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 2.0,
+     "fa_rate": 0.4595,
+     "alarm_rate": 0.9877,
+     "fraction_ge_needed": 0.9877,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 3.0,
+     "fa_rate": 0.3423,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9753,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 4.0,
+     "fa_rate": 0.2523,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.963,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 5.0,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 6.0,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 7.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.679,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 8.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 9.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5432,
+     "fraction_ge_needed": 0.3333,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 10.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1235,
+     "remaining_median_s": 0.38
+    },
+    {
+     "threshold": 11.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0247,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 12.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 13.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0864,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 14.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 15.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    },
+    {
+     "threshold": 15.000001,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    }
+   ],
+   "at_false_alarm": {
+    "0.00": {
+     "threshold": 8.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7531,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.46
+    },
+    "0.05": {
+     "threshold": 6.0,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    "0.10": {
+     "threshold": 6.0,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    "0.20": {
+     "threshold": 5.0,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.9012,
+     "remaining_median_s": 0.5
+    }
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_pattern",
+   "n_points": 96,
+   "curve": [
+    {
+     "threshold": 0.0,
+     "fa_rate": 1.0,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.78
+    },
+    {
+     "threshold": 1.0,
+     "fa_rate": 1.0,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.74
+    },
+    {
+     "threshold": 2.0,
+     "fa_rate": 0.8288,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.7
+    },
+    {
+     "threshold": 3.0,
+     "fa_rate": 0.6847,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.0,
+     "fa_rate": 0.6126,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 5.0,
+     "fa_rate": 0.5676,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 6.0,
+     "fa_rate": 0.5405,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 7.0,
+     "fa_rate": 0.5135,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 8.0,
+     "fa_rate": 0.5045,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 9.0,
+     "fa_rate": 0.4685,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 10.0,
+     "fa_rate": 0.4414,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 11.0,
+     "fa_rate": 0.4324,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 12.0,
+     "fa_rate": 0.4234,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 13.0,
+     "fa_rate": 0.3964,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 14.0,
+     "fa_rate": 0.3694,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 15.0,
+     "fa_rate": 0.3423,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 16.0,
+     "fa_rate": 0.3333,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 17.0,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9877,
+     "fraction_ge_needed": 0.9877,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 18.0,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9877,
+     "fraction_ge_needed": 0.9877,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 19.0,
+     "fa_rate": 0.2883,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9753,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 20.0,
+     "fa_rate": 0.2883,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.963,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 21.0,
+     "fa_rate": 0.2883,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.963,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 22.0,
+     "fa_rate": 0.2703,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 23.0,
+     "fa_rate": 0.2252,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 24.0,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 25.0,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 26.0,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9259,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 27.0,
+     "fa_rate": 0.1441,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9136,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 28.0,
+     "fa_rate": 0.1351,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9136,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 29.0,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9136,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 30.0,
+     "fa_rate": 0.1081,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 31.0,
+     "fa_rate": 0.1081,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.8519,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 32.0,
+     "fa_rate": 0.0991,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 33.0,
+     "fa_rate": 0.0901,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 34.0,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 35.0,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 36.0,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 37.0,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 38.0,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 39.0,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 40.0,
+     "fa_rate": 0.027,
+     "alarm_rate": 0.8889,
+     "fraction_ge_needed": 0.7037,
+     "remaining_median_s": 0.47
+    },
+    {
+     "threshold": 41.0,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.6914,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 42.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8642,
+     "fraction_ge_needed": 0.6667,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 43.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 44.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8395,
+     "fraction_ge_needed": 0.5926,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 45.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.5679,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 46.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7901,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 47.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.45
+    },
+    {
+     "threshold": 48.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7407,
+     "fraction_ge_needed": 0.4691,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 49.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.7037,
+     "fraction_ge_needed": 0.4568,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 50.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.642,
+     "fraction_ge_needed": 0.4198,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 51.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.6173,
+     "fraction_ge_needed": 0.4074,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 52.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.6049,
+     "fraction_ge_needed": 0.3457,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 53.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5926,
+     "fraction_ge_needed": 0.3333,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 54.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5802,
+     "fraction_ge_needed": 0.321,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 55.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5556,
+     "fraction_ge_needed": 0.284,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 56.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5185,
+     "fraction_ge_needed": 0.2716,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 57.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4568,
+     "fraction_ge_needed": 0.1852,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 58.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4444,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 59.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 60.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.1481,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 61.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1235,
+     "remaining_median_s": 0.38
+    },
+    {
+     "threshold": 62.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1111,
+     "remaining_median_s": 0.38
+    },
+    {
+     "threshold": 63.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.358,
+     "fraction_ge_needed": 0.0988,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 64.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.358,
+     "fraction_ge_needed": 0.0988,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 65.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 66.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.321,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.33
+    },
+    {
+     "threshold": 67.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.284,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 68.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2346,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 69.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 70.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 71.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1975,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 72.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 73.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 74.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 75.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 76.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 77.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 78.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 79.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 80.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 81.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 82.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 83.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0864,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.26
+    },
+    {
+     "threshold": 84.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 86.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 87.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 88.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0494,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.24
+    },
+    {
+     "threshold": 90.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.037,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.18
+    },
+    {
+     "threshold": 93.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.037,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.18
+    },
+    {
+     "threshold": 94.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 95.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 98.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 99.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 103.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 103.000001,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    }
+   ],
+   "at_false_alarm": {
+    "0.00": {
+     "threshold": 45.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.5679,
+     "remaining_median_s": 0.46
+    },
+    "0.05": {
+     "threshold": 35.0,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    "0.10": {
+     "threshold": 32.0,
+     "fa_rate": 0.0991,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.48
+    },
+    "0.20": {
+     "threshold": 24.0,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    }
+   }
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_shuffled",
+   "n_points": 100,
+   "curve": [
+    {
+     "threshold": 0.0,
+     "fa_rate": 1.0,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.78
+    },
+    {
+     "threshold": 1.0,
+     "fa_rate": 0.8739,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.7
+    },
+    {
+     "threshold": 2.0,
+     "fa_rate": 0.6937,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 3.0,
+     "fa_rate": 0.6216,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 4.0,
+     "fa_rate": 0.6036,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 5.0,
+     "fa_rate": 0.5405,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.56
+    },
+    {
+     "threshold": 6.0,
+     "fa_rate": 0.5045,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 7.0,
+     "fa_rate": 0.4685,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 8.0,
+     "fa_rate": 0.4505,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 9.0,
+     "fa_rate": 0.4144,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 10.0,
+     "fa_rate": 0.3964,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 11.0,
+     "fa_rate": 0.3784,
+     "alarm_rate": 1.0,
+     "fraction_ge_needed": 1.0,
+     "remaining_median_s": 0.54
+    },
+    {
+     "threshold": 12.0,
+     "fa_rate": 0.3514,
+     "alarm_rate": 0.9877,
+     "fraction_ge_needed": 0.9877,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 13.0,
+     "fa_rate": 0.3333,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9753,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 14.0,
+     "fa_rate": 0.3333,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9753,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 15.0,
+     "fa_rate": 0.3243,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9753,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 16.0,
+     "fa_rate": 0.3153,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 17.0,
+     "fa_rate": 0.2703,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 18.0,
+     "fa_rate": 0.2252,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.52
+    },
+    {
+     "threshold": 19.0,
+     "fa_rate": 0.2162,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 20.0,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 21.0,
+     "fa_rate": 0.1892,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9383,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 22.0,
+     "fa_rate": 0.1802,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9259,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 23.0,
+     "fa_rate": 0.1532,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9259,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 24.0,
+     "fa_rate": 0.1441,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9136,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 25.0,
+     "fa_rate": 0.1441,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9136,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 26.0,
+     "fa_rate": 0.1351,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.8889,
+     "remaining_median_s": 0.5
+    },
+    {
+     "threshold": 27.0,
+     "fa_rate": 0.1261,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.8765,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 28.0,
+     "fa_rate": 0.1171,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.8642,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 29.0,
+     "fa_rate": 0.1081,
+     "alarm_rate": 0.963,
+     "fraction_ge_needed": 0.8272,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 30.0,
+     "fa_rate": 0.0991,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 31.0,
+     "fa_rate": 0.0811,
+     "alarm_rate": 0.9383,
+     "fraction_ge_needed": 0.8025,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 32.0,
+     "fa_rate": 0.0541,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 33.0,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    {
+     "threshold": 34.0,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.9136,
+     "fraction_ge_needed": 0.7407,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 35.0,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.7284,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 36.0,
+     "fa_rate": 0.036,
+     "alarm_rate": 0.9012,
+     "fraction_ge_needed": 0.6914,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 37.0,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.6543,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 38.0,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.8765,
+     "fraction_ge_needed": 0.642,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 39.0,
+     "fa_rate": 0.018,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.6296,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 40.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.6173,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 41.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8519,
+     "fraction_ge_needed": 0.5926,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 42.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8272,
+     "fraction_ge_needed": 0.5556,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 43.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.8148,
+     "fraction_ge_needed": 0.5432,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 44.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.7778,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 45.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.7654,
+     "fraction_ge_needed": 0.5309,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 46.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.7284,
+     "fraction_ge_needed": 0.4938,
+     "remaining_median_s": 0.46
+    },
+    {
+     "threshold": 47.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.6914,
+     "fraction_ge_needed": 0.4444,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 48.0,
+     "fa_rate": 0.009,
+     "alarm_rate": 0.679,
+     "fraction_ge_needed": 0.4321,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 49.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4198,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 50.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5926,
+     "fraction_ge_needed": 0.3827,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 51.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5926,
+     "fraction_ge_needed": 0.358,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 52.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5802,
+     "fraction_ge_needed": 0.321,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 53.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5556,
+     "fraction_ge_needed": 0.2963,
+     "remaining_median_s": 0.44
+    },
+    {
+     "threshold": 54.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.5062,
+     "fraction_ge_needed": 0.2469,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 55.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4815,
+     "fraction_ge_needed": 0.2346,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 56.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4568,
+     "fraction_ge_needed": 0.2099,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 57.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4568,
+     "fraction_ge_needed": 0.1975,
+     "remaining_median_s": 0.42
+    },
+    {
+     "threshold": 58.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4444,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 59.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4444,
+     "fraction_ge_needed": 0.1728,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 60.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.4198,
+     "fraction_ge_needed": 0.1605,
+     "remaining_median_s": 0.4
+    },
+    {
+     "threshold": 61.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3951,
+     "fraction_ge_needed": 0.1358,
+     "remaining_median_s": 0.39
+    },
+    {
+     "threshold": 62.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.1235,
+     "remaining_median_s": 0.39
+    },
+    {
+     "threshold": 63.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.0988,
+     "remaining_median_s": 0.37
+    },
+    {
+     "threshold": 64.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3704,
+     "fraction_ge_needed": 0.0864,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 65.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3457,
+     "fraction_ge_needed": 0.0617,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 66.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3333,
+     "fraction_ge_needed": 0.0494,
+     "remaining_median_s": 0.36
+    },
+    {
+     "threshold": 67.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.3086,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 68.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.284,
+     "fraction_ge_needed": 0.037,
+     "remaining_median_s": 0.34
+    },
+    {
+     "threshold": 69.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2593,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 70.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2469,
+     "fraction_ge_needed": 0.0123,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 71.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.2099,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.32
+    },
+    {
+     "threshold": 72.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1975,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 73.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1975,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 74.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 75.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1852,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 76.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1728,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 77.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1605,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 78.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1481,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 79.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1481,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 80.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1358,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.3
+    },
+    {
+     "threshold": 81.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 82.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1235,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 83.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1111,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.26
+    },
+    {
+     "threshold": 84.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.1111,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.26
+    },
+    {
+     "threshold": 86.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 87.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 88.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0988,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.27
+    },
+    {
+     "threshold": 89.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0741,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.29
+    },
+    {
+     "threshold": 90.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 91.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0617,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.28
+    },
+    {
+     "threshold": 92.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0494,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.22
+    },
+    {
+     "threshold": 93.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.2
+    },
+    {
+     "threshold": 98.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0247,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.2
+    },
+    {
+     "threshold": 100.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 101.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 102.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 108.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0123,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": 0.12
+    },
+    {
+     "threshold": 111.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    },
+    {
+     "threshold": 111.000001,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.0,
+     "fraction_ge_needed": 0.0,
+     "remaining_median_s": null
+    }
+   ],
+   "at_false_alarm": {
+    "0.00": {
+     "threshold": 49.0,
+     "fa_rate": 0.0,
+     "alarm_rate": 0.6543,
+     "fraction_ge_needed": 0.4198,
+     "remaining_median_s": 0.44
+    },
+    "0.05": {
+     "threshold": 33.0,
+     "fa_rate": 0.045,
+     "alarm_rate": 0.9259,
+     "fraction_ge_needed": 0.7778,
+     "remaining_median_s": 0.48
+    },
+    "0.10": {
+     "threshold": 30.0,
+     "fa_rate": 0.0991,
+     "alarm_rate": 0.9506,
+     "fraction_ge_needed": 0.8148,
+     "remaining_median_s": 0.48
+    },
+    "0.20": {
+     "threshold": 20.0,
+     "fa_rate": 0.1982,
+     "alarm_rate": 0.9753,
+     "fraction_ge_needed": 0.9506,
+     "remaining_median_s": 0.5
+    }
+   }
+  }
+ ],
+ "min_frames_by_detector": {
+  "engineered": 1,
+  "circuit_gf": 2,
+  "circuit_pattern": 2,
+  "circuit_shuffled": 2
+ },
+ "note": "해독기(D92) 없는 **임계 판독**이다. rows의 임계값은 공 없는 클립에서 헛경보율 <= 0.20이 되도록 잡았고, sweeps는 같은 헛경보 기준에서 감지기를 맞대 보는 곡선이다 (D116)",
+ "_provenance": {
+  "source": "reports/f3_detect_coincide.json",
+  "script": "scripts/f3_detect.py",
+  "run_id": "f3_detect",
+  "generating_commit_inferred": "14a6ca925e27",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "02dffce8e1705e8b05199f64abda5d5d40cb863a15d0fd55ffbda5d54a679813",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

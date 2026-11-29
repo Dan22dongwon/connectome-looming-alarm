@@ -1,0 +1,135 @@
+{
+ "stage": "d463_joint_test",
+ "setup": {
+  "n_envs": 512,
+  "steps": 25,
+  "step_ms": 20.0,
+  "window_ms": 80.0,
+  "rng_seed": 7,
+  "azimuth_rad": 0.0,
+  "expansion_rad_s": 0.25,
+  "centroid_speed_rad_s": 0.08,
+  "note": "[확실] 방위 0°이므로 좌우 이득이 같다 — 공유를 늘려도 각 GF의 (세포형, 반구)별 가중치 다중집합과 입력률이 그대로다"
+ },
+ "arms": {
+  "share_0": {
+   "shared_presyn_cells": 0,
+   "gf_input_statistics": {
+    "GF_left": {
+     "sum": 634,
+     "sumsq": 5816,
+     "n_edges": 77
+    },
+    "GF_right": {
+     "sum": 967,
+     "sumsq": 9291,
+     "n_edges": 111
+    }
+   },
+   "GF_left": {
+    "mean": 14.8398,
+    "sd": 1.1849
+   },
+   "GF_right": {
+    "mean": 25.4766,
+    "sd": 1.053
+   },
+   "left_right_pearson_r": -0.0468,
+   "n_dropped_coincident": 694,
+   "runtime_s": 10.8
+  },
+  "share_10": {
+   "shared_presyn_cells": 10,
+   "gf_input_statistics": {
+    "GF_left": {
+     "sum": 634,
+     "sumsq": 5816,
+     "n_edges": 77
+    },
+    "GF_right": {
+     "sum": 967,
+     "sumsq": 9291,
+     "n_edges": 111
+    }
+   },
+   "GF_left": {
+    "mean": 14.8398,
+    "sd": 1.1849
+   },
+   "GF_right": {
+    "mean": 25.4668,
+    "sd": 1.049
+   },
+   "left_right_pearson_r": 0.0523,
+   "n_dropped_coincident": 694,
+   "runtime_s": 11.1
+  },
+  "share_25": {
+   "shared_presyn_cells": 25,
+   "gf_input_statistics": {
+    "GF_left": {
+     "sum": 634,
+     "sumsq": 5816,
+     "n_edges": 77
+    },
+    "GF_right": {
+     "sum": 967,
+     "sumsq": 9291,
+     "n_edges": 111
+    }
+   },
+   "GF_left": {
+    "mean": 14.8398,
+    "sd": 1.1849
+   },
+   "GF_right": {
+    "mean": 25.4375,
+    "sd": 1.0551
+   },
+   "left_right_pearson_r": 0.1591,
+   "n_dropped_coincident": 694,
+   "runtime_s": 10.4
+  },
+  "share_49": {
+   "shared_presyn_cells": 40,
+   "gf_input_statistics": {
+    "GF_left": {
+     "sum": 634,
+     "sumsq": 5816,
+     "n_edges": 77
+    },
+    "GF_right": {
+     "sum": 967,
+     "sumsq": 9291,
+     "n_edges": 111
+    }
+   },
+   "GF_left": {
+    "mean": 14.8398,
+    "sd": 1.1849
+   },
+   "GF_right": {
+    "mean": 25.332,
+    "sd": 1.1071
+   },
+   "left_right_pearson_r": 0.2564,
+   "n_dropped_coincident": 694,
+   "runtime_s": 10.5
+  }
+ },
+ "verdict": {
+  "marginals_preserved": true,
+  "correlation_rises_with_sharing": true,
+  "note": "[확실] 주변분포는 보존되고 좌우 상관만 오르면, '다중집합이 GF 발화 법칙을 결정한다'는 명제는 **한 GF의 주변분포**에 대해서만 참이다"
+ },
+ "_provenance": {
+  "source": "reports/d463/joint_test.json (scripts/d463_joint_test.py · CPU 단위시험, 로봇·GPU 없음)",
+  "script": "scripts/d463_joint_test.py",
+  "run_id": "d463_joint_test",
+  "generating_commit_inferred": "982bd6e1301d",
+  "collected_at_commit": "982bd6e",
+  "collected_at": "2026-11-25T20:56:56+00:00",
+  "trimmed_keys": [],
+  "note": "[확실] 정정된 다중집합 명제의 검증 — 주변 보존 · 공유 입력에 따른 결합 변화 · 구현의 중복 사건 제거"
+ }
+}

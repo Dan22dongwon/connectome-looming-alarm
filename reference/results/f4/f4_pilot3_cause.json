@@ -1,0 +1,1199 @@
+{
+ "stage": "f4_pilot3_cause",
+ "registered": "D418 (원인 분리 - 기존 기록만 읽었다)",
+ "seed": 20261119,
+ "instrument_audit": {
+  "by_arm": {
+   "R0": {
+    "segment_eval_has_clip_field": false,
+    "segment_eval_clip_applied": false,
+    "segment_eval_hand_torque_max_nm": 300.0,
+    "chain_audit_clip_applied": false,
+    "chain_audit_clip_joints": 0
+   },
+   "R1": {
+    "segment_eval_has_clip_field": false,
+    "segment_eval_clip_applied": false,
+    "segment_eval_hand_torque_max_nm": 300.0,
+    "chain_audit_clip_applied": true,
+    "chain_audit_clip_joints": 14
+   }
+  },
+  "finding": "[확실] `f4_stand_dodge_eval.py`에 `cfg.clip` 지원이 없었다. 그래서 D417의 구간 평가는 **두 조건 모두 자르기 없이** 쟀고, R1의 손 토크가 여전히 300 N·m에 닿는다. 사슬 감사만 자르기를 켰다",
+  "consequence": "D417이 보고한 정지·회피·복귀 비교는 **R1 가중치 + 자르기 없음**(셀 ④)과 R0를 견준 것이다. 'R1을 배운 그대로'(셀 ③)는 재지 않았다. G1·G2·G8c만 자르기가 켜진 측정에서 나왔다",
+  "d417_verdict_untouched": "[확실] D417의 기록된 판정은 바꾸지 않는다 (지시서 §1). 뜻만 바로잡는다",
+  "gates_from_segment_eval": [
+   "G3",
+   "G4",
+   "G5a",
+   "G5b",
+   "G6a",
+   "G6b",
+   "G6c",
+   "G7a",
+   "G7b",
+   "G8a",
+   "G8b",
+   "G9"
+  ],
+  "gates_from_chain_audit": [
+   "G1",
+   "G2",
+   "G8c"
+  ]
+ },
+ "exploration": {
+  "by_policy": {
+   "R0": {
+    "std_sq_sum": 47.903,
+    "ankle": 0.69704,
+    "knee_hip": 0.06181,
+    "waist": 0.0206,
+    "shoulder_elbow": 0.99966,
+    "hand": 1.57302
+   },
+   "R1": {
+    "std_sq_sum": 48.1922,
+    "ankle": 0.70253,
+    "knee_hip": 0.06061,
+    "waist": 0.02086,
+    "shoulder_elbow": 0.99859,
+    "hand": 1.57978
+   },
+   "v5": {
+    "std_sq_sum": 49.2344,
+    "ankle": 0.77703,
+    "knee_hip": 0.0701,
+    "waist": 0.02132,
+    "shoulder_elbow": 1.02302,
+    "hand": 1.58196
+   },
+   "P0": {
+    "std_sq_sum": 47.6292,
+    "ankle": 0.69994,
+    "knee_hip": 0.06108,
+    "waist": 0.02045,
+    "shoulder_elbow": 0.99789,
+    "hand": 1.56694
+   },
+   "P1": {
+    "std_sq_sum": 28.6826,
+    "ankle": 0.4889,
+    "knee_hip": 0.0638,
+    "waist": 0.02367,
+    "shoulder_elbow": 1.01319,
+    "hand": 1.07533
+   }
+  },
+  "change": {
+   "ankle": 0.00549,
+   "knee_hip": -0.0012,
+   "waist": 0.00026,
+   "shoulder_elbow": -0.00107,
+   "hand": 0.00676
+  },
+  "finding": "[확실] D는 탐색 폭을 **바꾸지 않는다**. R0와 R1의 σ가 묶음마다 거의 같고(Σσ² 47.90 대 48.19) 둘 다 v5·P0 자리에 있다. A1(−0.5)이 손 σ를 1.567 → 1.07, 발목 σ를 0.700 → 0.397~0.492로 줄였던 것과 **다르다**. 따라서 R1의 변화는 분산이 아니라 **평균**의 이동이다"
+ },
+ "policy_mean_shift": {
+  "mode": "det",
+  "per_joint": [
+   {
+    "name": "left_hip_pitch_joint",
+    "group": "hip",
+    "raw_mean": [
+     0.04701,
+     0.05607
+    ],
+    "raw_mean_shift": 0.00906,
+    "raw_std": [
+     0.09722,
+     0.11097
+    ],
+    "torque_mean_nm": [
+     4.7605,
+     4.2883
+    ],
+    "torque_mean_shift_nm": -0.4722,
+    "actual_dev_mean_rad": [
+     0.0443,
+     0.04547
+    ]
+   },
+   {
+    "name": "left_hip_roll_joint",
+    "group": "hip",
+    "raw_mean": [
+     0.25528,
+     0.40588
+    ],
+    "raw_mean_shift": 0.1506,
+    "raw_std": [
+     0.05971,
+     0.07763
+    ],
+    "torque_mean_nm": [
+     9.2998,
+     12.03
+    ],
+    "torque_mean_shift_nm": 2.7302,
+    "actual_dev_mean_rad": [
+     0.07031,
+     0.12622
+    ]
+   },
+   {
+    "name": "left_hip_yaw_joint",
+    "group": "hip",
+    "raw_mean": [
+     0.05746,
+     0.00075
+    ],
+    "raw_mean_shift": -0.05671,
+    "raw_std": [
+     0.06626,
+     0.06189
+    ],
+    "torque_mean_nm": [
+     4.0341,
+     5.8134
+    ],
+    "torque_mean_shift_nm": 1.7793,
+    "actual_dev_mean_rad": [
+     0.05652,
+     0.03895
+    ]
+   },
+   {
+    "name": "left_knee_joint",
+    "group": "knee",
+    "raw_mean": [
+     -0.18016,
+     -0.14134
+    ],
+    "raw_mean_shift": 0.03882,
+    "raw_std": [
+     0.19577,
+     0.18751
+    ],
+    "torque_mean_nm": [
+     16.2806,
+     12.5156
+    ],
+    "torque_mean_shift_nm": -3.765,
+    "actual_dev_mean_rad": [
+     0.03647,
+     0.03467
+    ]
+   },
+   {
+    "name": "left_ankle_pitch_joint",
+    "group": "ankle",
+    "raw_mean": [
+     0.15129,
+     0.481
+    ],
+    "raw_mean_shift": 0.32971,
+    "raw_std": [
+     0.68394,
+     0.75099
+    ],
+    "torque_mean_nm": [
+     2.0057,
+     5.0319
+    ],
+    "torque_mean_shift_nm": 3.0262,
+    "actual_dev_mean_rad": [
+     0.06,
+     0.03586
+    ]
+   },
+   {
+    "name": "left_ankle_roll_joint",
+    "group": "ankle",
+    "raw_mean": [
+     -0.08115,
+     0.01876
+    ],
+    "raw_mean_shift": 0.09991,
+    "raw_std": [
+     0.159,
+     0.1827
+    ],
+    "torque_mean_nm": [
+     1.327,
+     2.2161
+    ],
+    "torque_mean_shift_nm": 0.8891,
+    "actual_dev_mean_rad": [
+     0.04811,
+     0.09301
+    ]
+   },
+   {
+    "name": "right_hip_pitch_joint",
+    "group": "hip",
+    "raw_mean": [
+     0.07084,
+     0.053
+    ],
+    "raw_mean_shift": -0.01784,
+    "raw_std": [
+     0.09213,
+     0.10318
+    ],
+    "torque_mean_nm": [
+     2.0383,
+     2.8155
+    ],
+    "torque_mean_shift_nm": 0.7772,
+    "actual_dev_mean_rad": [
+     0.03751,
+     0.02893
+    ]
+   },
+   {
+    "name": "right_hip_roll_joint",
+    "group": "hip",
+    "raw_mean": [
+     -0.30358,
+     -0.32551
+    ],
+    "raw_mean_shift": -0.02193,
+    "raw_std": [
+     0.06528,
+     0.0778
+    ],
+    "torque_mean_nm": [
+     8.4353,
+     14.5498
+    ],
+    "torque_mean_shift_nm": 6.1145,
+    "actual_dev_mean_rad": [
+     0.10151,
+     0.07255
+    ]
+   },
+   {
+    "name": "right_hip_yaw_joint",
+    "group": "hip",
+    "raw_mean": [
+     0.0201,
+     -0.0275
+    ],
+    "raw_mean_shift": -0.0476,
+    "raw_std": [
+     0.05787,
+     0.05591
+    ],
+    "torque_mean_nm": [
+     4.0385,
+     8.463
+    ],
+    "torque_mean_shift_nm": 4.4245,
+    "actual_dev_mean_rad": [
+     0.02355,
+     0.0694
+    ]
+   },
+   {
+    "name": "right_knee_joint",
+    "group": "knee",
+    "raw_mean": [
+     -0.12956,
+     -0.10214
+    ],
+    "raw_mean_shift": 0.02742,
+    "raw_std": [
+     0.17834,
+     0.1914
+    ],
+    "torque_mean_nm": [
+     12.1846,
+     13.2442
+    ],
+    "torque_mean_shift_nm": 1.0596,
+    "actual_dev_mean_rad": [
+     0.02974,
+     0.0256
+    ]
+   },
+   {
+    "name": "right_ankle_pitch_joint",
+    "group": "ankle",
+    "raw_mean": [
+     0.40244,
+     0.64169
+    ],
+    "raw_mean_shift": 0.23925,
+    "raw_std": [
+     0.70606,
+     0.76017
+    ],
+    "torque_mean_nm": [
+     3.6749,
+     6.7656
+    ],
+    "torque_mean_shift_nm": 3.0907,
+    "actual_dev_mean_rad": [
+     0.06155,
+     0.0327
+    ]
+   },
+   {
+    "name": "right_ankle_roll_joint",
+    "group": "ankle",
+    "raw_mean": [
+     -0.0116,
+     -0.00534
+    ],
+    "raw_mean_shift": 0.00626,
+    "raw_std": [
+     0.18715,
+     0.23233
+    ],
+    "torque_mean_nm": [
+     1.9331,
+     1.7231
+    ],
+    "torque_mean_shift_nm": -0.21,
+    "actual_dev_mean_rad": [
+     0.07529,
+     0.05414
+    ]
+   },
+   {
+    "name": "torso_joint",
+    "group": "waist",
+    "raw_mean": [
+     -0.10372,
+     -0.1286
+    ],
+    "raw_mean_shift": -0.02488,
+    "raw_std": [
+     0.05865,
+     0.06958
+    ],
+    "torque_mean_nm": [
+     0.8783,
+     1.0301
+    ],
+    "torque_mean_shift_nm": 0.1518,
+    "actual_dev_mean_rad": [
+     0.05351,
+     0.06708
+    ]
+   },
+   {
+    "name": "left_shoulder_pitch_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.00485,
+     0.03102
+    ],
+    "raw_mean_shift": 0.03587,
+    "raw_std": [
+     0.21345,
+     0.19384
+    ],
+    "torque_mean_nm": [
+     0.8281,
+     1.1459
+    ],
+    "torque_mean_shift_nm": 0.3178,
+    "actual_dev_mean_rad": [
+     0.01536,
+     0.01437
+    ]
+   },
+   {
+    "name": "left_shoulder_roll_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.02072,
+     -0.0666
+    ],
+    "raw_mean_shift": -0.04588,
+    "raw_std": [
+     0.15543,
+     0.17583
+    ],
+    "torque_mean_nm": [
+     1.1268,
+     1.0848
+    ],
+    "torque_mean_shift_nm": -0.042,
+    "actual_dev_mean_rad": [
+     0.03376,
+     0.05299
+    ]
+   },
+   {
+    "name": "left_shoulder_yaw_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.12771,
+     -0.1045
+    ],
+    "raw_mean_shift": 0.02321,
+    "raw_std": [
+     0.09364,
+     0.10397
+    ],
+    "torque_mean_nm": [
+     0.2885,
+     0.2862
+    ],
+    "torque_mean_shift_nm": -0.0023,
+    "actual_dev_mean_rad": [
+     0.06935,
+     0.05681
+    ]
+   },
+   {
+    "name": "left_elbow_pitch_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.10031,
+     -0.14341
+    ],
+    "raw_mean_shift": -0.0431,
+    "raw_std": [
+     0.16581,
+     0.19513
+    ],
+    "torque_mean_nm": [
+     1.1855,
+     1.1704
+    ],
+    "torque_mean_shift_nm": -0.0151,
+    "actual_dev_mean_rad": [
+     0.0284,
+     0.05111
+    ]
+   },
+   {
+    "name": "left_elbow_roll_joint",
+    "group": "arm",
+    "raw_mean": [
+     0.09311,
+     0.12152
+    ],
+    "raw_mean_shift": 0.02841,
+    "raw_std": [
+     0.09052,
+     0.1014
+    ],
+    "torque_mean_nm": [
+     0.029,
+     0.029
+    ],
+    "torque_mean_shift_nm": 0.0,
+    "actual_dev_mean_rad": [
+     0.04784,
+     0.06074
+    ]
+   },
+   {
+    "name": "left_five_joint",
+    "group": "hand",
+    "raw_mean": [
+     0.00881,
+     0.38954
+    ],
+    "raw_mean_shift": 0.38073,
+    "raw_std": [
+     0.171,
+     0.21456
+    ],
+    "torque_mean_nm": [
+     0.0282,
+     0.0274
+    ],
+    "torque_mean_shift_nm": -0.0008,
+    "actual_dev_mean_rad": [
+     0.01379,
+     0.18759
+    ]
+   },
+   {
+    "name": "left_six_joint",
+    "group": "hand",
+    "raw_mean": [
+     8.17896,
+     10.76911
+    ],
+    "raw_mean_shift": 2.59015,
+    "raw_std": [
+     1.14616,
+     1.45721
+    ],
+    "torque_mean_nm": [
+     162.8559,
+     0.0024
+    ],
+    "torque_mean_shift_nm": -162.8535,
+    "actual_dev_mean_rad": [
+     0.01658,
+     0.00235
+    ]
+   },
+   {
+    "name": "left_three_joint",
+    "group": "hand",
+    "raw_mean": [
+     -0.16555,
+     0.99343
+    ],
+    "raw_mean_shift": 1.15898,
+    "raw_std": [
+     0.13663,
+     0.18059
+    ],
+    "torque_mean_nm": [
+     0.0221,
+     0.0191
+    ],
+    "torque_mean_shift_nm": -0.003,
+    "actual_dev_mean_rad": [
+     0.08488,
+     0.28954
+    ]
+   },
+   {
+    "name": "left_four_joint",
+    "group": "hand",
+    "raw_mean": [
+     6.48476,
+     13.34417
+    ],
+    "raw_mean_shift": 6.85941,
+    "raw_std": [
+     1.14681,
+     2.21799
+    ],
+    "torque_mean_nm": [
+     129.1334,
+     0.0029
+    ],
+    "torque_mean_shift_nm": -129.1305,
+    "actual_dev_mean_rad": [
+     0.01388,
+     0.00236
+    ]
+   },
+   {
+    "name": "left_zero_joint",
+    "group": "hand",
+    "raw_mean": [
+     0.05711,
+     -0.00734
+    ],
+    "raw_mean_shift": -0.06445,
+    "raw_std": [
+     0.12085,
+     0.19035
+    ],
+    "torque_mean_nm": [
+     0.0209,
+     0.0261
+    ],
+    "torque_mean_shift_nm": 0.0052,
+    "actual_dev_mean_rad": [
+     0.03307,
+     0.01809
+    ]
+   },
+   {
+    "name": "left_one_joint",
+    "group": "hand",
+    "raw_mean": [
+     0.66027,
+     1.60214
+    ],
+    "raw_mean_shift": 0.94187,
+    "raw_std": [
+     0.19312,
+     0.23738
+    ],
+    "torque_mean_nm": [
+     5.1104,
+     0.0069
+    ],
+    "torque_mean_shift_nm": -5.1035,
+    "actual_dev_mean_rad": [
+     0.19844,
+     0.19467
+    ]
+   },
+   {
+    "name": "left_two_joint",
+    "group": "hand",
+    "raw_mean": [
+     0.03491,
+     -0.39676
+    ],
+    "raw_mean_shift": -0.43167,
+    "raw_std": [
+     0.11735,
+     0.11988
+    ],
+    "torque_mean_nm": [
+     0.0181,
+     0.0176
+    ],
+    "torque_mean_shift_nm": -0.0005,
+    "actual_dev_mean_rad": [
+     0.02554,
+     0.19303
+    ]
+   },
+   {
+    "name": "right_shoulder_pitch_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.05433,
+     0.0188
+    ],
+    "raw_mean_shift": 0.07313,
+    "raw_std": [
+     0.15828,
+     0.18765
+    ],
+    "torque_mean_nm": [
+     0.5773,
+     1.0912
+    ],
+    "torque_mean_shift_nm": 0.5139,
+    "actual_dev_mean_rad": [
+     0.03432,
+     0.01213
+    ]
+   },
+   {
+    "name": "right_shoulder_roll_joint",
+    "group": "arm",
+    "raw_mean": [
+     0.04891,
+     0.06062
+    ],
+    "raw_mean_shift": 0.01171,
+    "raw_std": [
+     0.16382,
+     0.19332
+    ],
+    "torque_mean_nm": [
+     1.021,
+     1.1488
+    ],
+    "torque_mean_shift_nm": 0.1278,
+    "actual_dev_mean_rad": [
+     0.04374,
+     0.0515
+    ]
+   },
+   {
+    "name": "right_shoulder_yaw_joint",
+    "group": "arm",
+    "raw_mean": [
+     0.07303,
+     0.03026
+    ],
+    "raw_mean_shift": -0.04277,
+    "raw_std": [
+     0.12218,
+     0.13128
+    ],
+    "torque_mean_nm": [
+     0.2527,
+     0.2882
+    ],
+    "torque_mean_shift_nm": 0.0355,
+    "actual_dev_mean_rad": [
+     0.04131,
+     0.01874
+    ]
+   },
+   {
+    "name": "right_elbow_pitch_joint",
+    "group": "arm",
+    "raw_mean": [
+     -0.1234,
+     -0.11795
+    ],
+    "raw_mean_shift": 0.00545,
+    "raw_std": [
+     0.10192,
+     0.13243
+    ],
+    "torque_mean_nm": [
+     1.1877,
+     1.1131
+    ],
+    "torque_mean_shift_nm": -0.0746,
+    "actual_dev_mean_rad": [
+     0.03658,
+     0.03853
+    ]
+   },
+   {
+    "name": "right_elbow_roll_joint",
+    "group": "arm",
+    "raw_mean": [
+     0.07048,
+     0.04448
+    ],
+    "raw_mean_shift": -0.026,
+    "raw_std": [
+     0.11943,
+     0.12389
+    ],
+    "torque_mean_nm": [
+     0.0306,
+     0.0294
+    ],
+    "torque_mean_shift_nm": -0.0012,
+    "actual_dev_mean_rad": [
+     0.0395,
+     0.02885
+    ]
+   },
+   {
+    "name": "right_five_joint",
+    "group": "hand",
+    "raw_mean": [
+     -0.06916,
+     -0.60567
+    ],
+    "raw_mean_shift": -0.53651,
+    "raw_std": [
+     0.15249,
+     0.23135
+    ],
+    "torque_mean_nm": [
+     0.0255,
+     0.0266
+    ],
+    "torque_mean_shift_nm": 0.0011,
+    "actual_dev_mean_rad": [
+     0.03809,
+     0.27335
+    ]
+   },
+   {
+    "name": "right_six_joint",
+    "group": "hand",
+    "raw_mean": [
+     -11.35767,
+     -13.70054
+    ],
+    "raw_mean_shift": -2.34287,
+    "raw_std": [
+     1.4922,
+     1.48625
+    ],
+    "torque_mean_nm": [
+     226.1563,
+     0.0021
+    ],
+    "torque_mean_shift_nm": -226.1542,
+    "actual_dev_mean_rad": [
+     0.02272,
+     0.0021
+    ]
+   },
+   {
+    "name": "right_three_joint",
+    "group": "hand",
+    "raw_mean": [
+     -0.0618,
+     -0.78804
+    ],
+    "raw_mean_shift": -0.72624,
+    "raw_std": [
+     0.13092,
+     0.18629
+    ],
+    "torque_mean_nm": [
+     0.0255,
+     0.0229
+    ],
+    "torque_mean_shift_nm": -0.0026,
+    "actual_dev_mean_rad": [
+     0.03441,
+     0.28603
+    ]
+   },
+   {
+    "name": "right_four_joint",
+    "group": "hand",
+    "raw_mean": [
+     -13.83496,
+     -10.11995
+    ],
+    "raw_mean_shift": 3.71501,
+    "raw_std": [
+     2.41252,
+     1.4264
+    ],
+    "torque_mean_nm": [
+     275.3294,
+     0.003
+    ],
+    "torque_mean_shift_nm": -275.3264,
+    "actual_dev_mean_rad": [
+     0.02781,
+     0.00246
+    ]
+   },
+   {
+    "name": "right_zero_joint",
+    "group": "hand",
+    "raw_mean": [
+     -0.05896,
+     0.20616
+    ],
+    "raw_mean_shift": 0.26512,
+    "raw_std": [
+     0.17487,
+     0.14649
+    ],
+    "torque_mean_nm": [
+     0.0235,
+     0.0232
+    ],
+    "torque_mean_shift_nm": -0.0003,
+    "actual_dev_mean_rad": [
+     0.04489,
+     0.10256
+    ]
+   },
+   {
+    "name": "right_one_joint",
+    "group": "hand",
+    "raw_mean": [
+     -1.24693,
+     -1.87376
+    ],
+    "raw_mean_shift": -0.62683,
+    "raw_std": [
+     0.36462,
+     0.4337
+    ],
+    "torque_mean_nm": [
+     17.0008,
+     0.0129
+    ],
+    "torque_mean_shift_nm": -16.9879,
+    "actual_dev_mean_rad": [
+     0.19698,
+     0.19161
+    ]
+   },
+   {
+    "name": "right_two_joint",
+    "group": "hand",
+    "raw_mean": [
+     0.09785,
+     0.40844
+    ],
+    "raw_mean_shift": 0.31059,
+    "raw_std": [
+     0.11465,
+     0.13227
+    ],
+    "torque_mean_nm": [
+     0.017,
+     0.0192
+    ],
+    "torque_mean_shift_nm": 0.0022,
+    "actual_dev_mean_rad": [
+     0.04981,
+     0.19959
+    ]
+   }
+  ],
+  "by_group": {
+   "ankle": {
+    "n_joints": 4,
+    "abs_mean_shift_sum": 0.6751,
+    "torque_mean_shift_sum_nm": 6.796,
+    "largest": "left_ankle_pitch_joint"
+   },
+   "arm": {
+    "n_joints": 10,
+    "abs_mean_shift_sum": 0.3355,
+    "torque_mean_shift_sum_nm": 0.86,
+    "largest": "right_shoulder_pitch_joint"
+   },
+   "hand": {
+    "n_joints": 14,
+    "abs_mean_shift_sum": 20.9504,
+    "torque_mean_shift_sum_nm": -815.555,
+    "largest": "left_four_joint"
+   },
+   "hip": {
+    "n_joints": 6,
+    "abs_mean_shift_sum": 0.3037,
+    "torque_mean_shift_sum_nm": 15.354,
+    "largest": "left_hip_roll_joint"
+   },
+   "knee": {
+    "n_joints": 2,
+    "abs_mean_shift_sum": 0.0662,
+    "torque_mean_shift_sum_nm": -2.705,
+    "largest": "left_knee_joint"
+   },
+   "waist": {
+    "n_joints": 1,
+    "abs_mean_shift_sum": 0.0249,
+    "torque_mean_shift_sum_nm": 0.152,
+    "largest": "torso_joint"
+   }
+  },
+  "hand_sustained_torque_sum_nm": {
+   "R0": 815.77,
+   "R1": 0.21
+  },
+  "finding": "[확실] 발목·엉덩이의 **평균 행동이 뚜렷이 옮겼다** - 발목 피치 0.151 → 0.481 · 0.402 → 0.642이고 그 토크가 2.01 → 5.03 · 3.67 → 6.77 N·m로 두 배가 됐다. 엉덩이 롤도 0.255 → 0.406이다. σ는 그대로이므로 이것은 **재학습이 만든 평균 이동**이다",
+  "hand_finding": "[확실] 손의 **지속 토크 합이 815.4 → 0.11 N·m**로 사라졌다 - 네 결함 관절이 129~275 N·m를 계속 쓰고 있었다. 대신 날 행동 평균은 오히려 더 멀리 나갔다(예: left_four 6.48 → 13.34) - 자르기가 막아 주므로 밖으로 밀 값이 없기 때문이다"
+ },
+ "standing_breakdown": {
+  "by_arm": {
+   "R0": {
+    "n_envs": 512,
+    "n": 512,
+    "runaway_share": 0.0,
+    "mean": 0.019349,
+    "median": 0.019317,
+    "tail_median": null,
+    "body_median": 0.019317,
+    "tail_contribution_to_mean": 0.0,
+    "body_contribution_to_mean": 0.019349,
+    "body_median_m": 0.019317,
+    "body_p95_m": 0.03032,
+    "body_max_m": 0.06833,
+    "runaway_envs": [],
+    "airborne_both_count": 27,
+    "airborne_share_of_samples": 2.197e-06,
+    "both_contact_below_0p99_envs": [],
+    "airborne_confined_to_runaway": true,
+    "envs_above_0p05_m": [
+     102
+    ]
+   },
+   "R1": {
+    "n_envs": 512,
+    "n": 512,
+    "runaway_share": 0.009766,
+    "mean": 0.037698,
+    "median": 0.029584,
+    "tail_median": 0.838188,
+    "body_median": 0.029534,
+    "tail_contribution_to_mean": 0.007177,
+    "body_contribution_to_mean": 0.030521,
+    "body_median_m": 0.029534,
+    "body_p95_m": 0.045897,
+    "body_max_m": 0.05775,
+    "runaway_envs": [
+     101,
+     291,
+     346,
+     350,
+     480
+    ],
+    "airborne_both_count": 1246,
+    "airborne_share_of_samples": 0.0001014,
+    "both_contact_below_0p99_envs": [
+     101,
+     291,
+     346,
+     350,
+     480
+    ],
+    "airborne_confined_to_runaway": true,
+    "envs_above_0p05_m": [
+     101,
+     291,
+     346,
+     350,
+     438,
+     460,
+     480,
+     487,
+     502
+    ]
+   }
+  },
+  "finding": "[확실] 악화의 **81 %가 몸통**이다 - R1의 평균 0.03770 = 꼬리 0.00718 + 몸통 0.03052이고, 폭주 다섯을 빼도 몸통 중앙값이 0.01932 → 0.02953로 오른다. 곧 '환경 몇 개가 망가진 것'이 아니라 **모든 환경에서 발이 더 움직인다**",
+  "airborne_finding": "[확실] 동시 공중 27 → 1,246회는 **따로 생긴 현상이 아니다**. 양발 접촉 비율이 0.99 아래인 환경이 폭주 환경 다섯과 **정확히 같고**, 그 다섯이 '양발 접촉 아님' 표본 5,102개를 거의 다 차지한다. 분모를 적으면 1,246 / 12,288,000 = **1.0×10⁻⁴**(정지 시간의 0.01 %)이고 R0는 2.2×10⁻⁶다 - D417 표에 분모를 적지 않아 46배가 커 보였다",
+  "level_finding": "[확실] R1의 몸통 중앙값 0.02953은 **P0의 0.03029와 같은 자리**다. R0의 0.01932가 둘보다 36 % 좋다 - 상대 관문이 빡빡해진 까닭이고, 'R1 퇴화'와 'R0 행운'을 1시드로 가를 수 없는 까닭이다"
+ },
+ "hand_coupling": {
+  "hand_link_mass_kg": 0.476,
+  "robot_mass_kg": 32.239,
+  "hand_mass_share": 0.01476,
+  "hand_armature": 0.001,
+  "sustained_hand_torque_sum_nm": {
+   "R0": 815.77,
+   "R1": 0.21
+  },
+  "sustained_hand_torque_drop_nm": 815.56,
+  "at_the_limit_argument": "[추정] 한계에 눌린 관절에서는 자녀의 운동방정식이 I·α = τ_모터 − τ_한계이고 α ≈ 0이므로 τ_한계 = τ_모터다. 부모가 받는 알짜는 −τ_모터 + τ_한계 ≈ **0**이다. 곧 R0의 815 N·m은 같은 관절의 한계 구속력에 거의 다 상쇄된다",
+  "inside_the_range_argument": "[추정] 자르기를 켜면 목표가 범위 안이므로 한계 구속력이 사라지고 모터 토크가 자녀의 유효 관성(armature 0.001 + 링크 약 1e-5)에 실린다. 감쇠 10 · 강성 40이면 시간상수 0.25 s로 과감쇠 정착이므로 과도 구간에 부모로 가는 토크가 남는다. 크기를 기록으로는 셀 수 없다",
+  "sign_test": "[확실] 측정된 방향이 결합 가설과 **어긋난다**: R1의 손 지속 토크가 815.77 → 0.21 N·m로 **줄었는데** 정지는 나빠졌다. 손 토크가 정지를 흔드는 교란이었다면 R1이 더 안정해야 한다",
+  "cannot_separate": "[확실] 그래도 **확정할 수 없다**. 자르기가 켜진 측정은 모두 **재학습된 가중치**와 함께 오기 때문이다. 셀 ②(R0 가중치 + 자르기)가 물리만 떼어내는 유일한 길이다"
+ },
+ "design": {
+  "cells": [
+   {
+    "cell": "①",
+    "label": "R0-noclip",
+    "weights": "R0",
+    "clip": false,
+    "status": "있음",
+    "source": "reports/f4_stand_dodge_R0_val20261119.json"
+   },
+   {
+    "cell": "②",
+    "label": "R0-clip",
+    "weights": "R0",
+    "clip": true,
+    "status": "없음",
+    "source": null,
+    "asks": "**A효과** - 가중치를 고정하고 물리 경로만 바꾼 효과"
+   },
+   {
+    "cell": "③",
+    "label": "R1-clip",
+    "weights": "R1",
+    "clip": true,
+    "status": "없음",
+    "source": null,
+    "asks": "R1을 **배운 그대로** 돌린 값. D417에 빠져 있다"
+   },
+   {
+    "cell": "④",
+    "label": "R1-noclip",
+    "weights": "R1",
+    "clip": false,
+    "status": "있음",
+    "source": "reports/f4_stand_dodge_R1_val20261119.json",
+    "asks": "D417이 실제로 본 칸 - R1 가중치를 자르기 없이 돌린 값"
+   }
+  ],
+  "contrasts": [
+   {
+    "contrast": "② − ①",
+    "isolates": "**A: 자르기 자체**(물리)",
+    "holds_fixed": "가중치 (R0)"
+   },
+   {
+    "contrast": "③ − ②",
+    "isolates": "**B: 재학습**(정책)",
+    "holds_fixed": "자르기 (켜짐)"
+   },
+   {
+    "contrast": "④ − ③",
+    "isolates": "R1 가중치가 자르기 없이도 버티는가",
+    "holds_fixed": "가중치 (R1)"
+   },
+   {
+    "contrast": "① − ④",
+    "isolates": "자르기 없는 조건의 가중치 차 (D417이 본 것)",
+    "holds_fixed": "자르기 (꺼짐)"
+   }
+  ],
+  "problems": []
+ },
+ "cost": {
+  "runs": [
+   {
+    "run": "셀 ② 구간 평가",
+    "script": "scripts/f4_stand_dodge_eval.py",
+    "args": "--hand_clip on · 512환경 · 검증 시드",
+    "seconds": 120
+   },
+   {
+    "run": "셀 ② 사슬 감사",
+    "script": "scripts/f4_clip_audit.py",
+    "args": "--hand_clip on · 128환경 · 두 동작점",
+    "seconds": 62
+   },
+   {
+    "run": "셀 ③ 구간 평가",
+    "script": "scripts/f4_stand_dodge_eval.py",
+    "args": "--hand_clip on · 512환경 · 검증 시드",
+    "seconds": 120
+   }
+  ],
+  "total_seconds": 302,
+  "total_gpu_hours": 0.0839,
+  "training_runs": 0,
+  "note": "[추정] D417의 실측에서 환산했다(구간 평가 512환경 119~120 s · 사슬 감사 128환경 61~62 s). **새 PPO 학습은 없다** - 기존 체크포인트를 평가만 한다. 셀 ③의 사슬 감사는 이미 있다",
+  "approval": "[확실] 지시서 §3대로 **범위와 비용만 보고하고 돌리지 않았다**. 승인을 받으면 돈다"
+ },
+ "priority": [
+  {
+   "rank": 1,
+   "what": "셀 ②·③ 측정 (자르기를 켠 구간 평가)",
+   "gpu_hours": 0.0839,
+   "training": false,
+   "why": "**이것 없이는 R1이 무엇을 하는지 모른다.** D417은 R1의 가중치를 자르기 **없이** 쟀으므로, 보고된 정지 퇴화가 '자르기를 켠 R1'의 성질인지 '자르기를 뺀 off-distribution 실행'의 성질인지 가려지지 않는다. 다른 모든 일이 이 답에 달려 있다",
+   "blocks": [
+    "multi_seed",
+    "stage2"
+   ]
+  },
+  {
+   "rank": 2,
+   "what": "시드를 늘린 R0·R1 재측정 (학습 포함)",
+   "gpu_hours": 0.37,
+   "training": true,
+   "why": "'R1 퇴화'와 'R0 행운'을 가른다. 다만 셀 ③이 R0 수준으로 나오면 이 물음의 **절반이 사라진다** - 그래서 1순위 뒤로 미룬다",
+   "blocks": []
+  },
+  {
+   "rank": 3,
+   "what": "R2~R5 (2단계)",
+   "gpu_hours": 0.55,
+   "training": true,
+   "why": "넷 다 D 위에 쌓는 조건이다. D의 참 효과를 모르는 채 돌리면 같은 혼동을 네 번 되풀이한다. 게다가 R2~R5의 등록 설계는 구간 평가가 자르기를 켠다고 **전제했는데** 그렇지 않았으므로, 계기를 고친 뒤에야 뜻이 생긴다",
+   "blocks": []
+  },
+  {
+   "rank": 4,
+   "what": "3시드 본학습",
+   "gpu_hours": 3.67,
+   "training": true,
+   "why": "통과한 조건이 아직 없다. 1~3순위가 끝나야 후보가 생긴다",
+   "blocks": []
+  }
+ ],
+ "priority_problems": [],
+ "priority_note": "[확실] D417의 흠(구간 평가에 자르기가 없었다)을 찾은 뒤 순서가 바뀌었다. 전에는 '시드 추가'와 'R2~R5'를 같은 자리에 두었는데, 지금은 **셀 ②·③을 재는 것이 먼저**다 - 0.084 GPU h이고 학습이 없다",
+ "answerable_now": [
+  "탐색 폭(σ)은 변하지 않았다 - D는 A1과 달리 탐색을 억제하지 않는다",
+  "정책 **평균**이 발목·엉덩이에서 옮겼고 그 토크가 두 배가 됐다",
+  "정지 악화의 81 %는 몸통이고 꼬리는 19 %다",
+  "동시 공중 1,246회는 폭주 환경 다섯에 **전부** 들어 있다",
+  "손 지속 토크 합이 815.4 → 0.11 N·m로 사라졌다",
+  "D417의 구간 평가는 자르기를 켜지 않았다 - 셀 ④를 쟀다"
+ ],
+ "not_answerable_now": [
+  "손 링크의 물리적 결합이 정지에 주는 몫 - 셀 ②가 필요하다",
+  "R1을 배운 그대로 돌리면 정지가 어떤지 - 셀 ③이 필요하다",
+  "정지 퇴화가 R1의 것인지 R0의 행운인지 - 시드가 더 필요하다"
+ ],
+ "note": "[확실] 새 시뮬레이션도 새 학습도 돌리지 않았다. D417의 기록된 판정은 바꾸지 않았고, 그 판정이 무엇을 뜻하는지만 바로잡았다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3_cause.json",
+  "script": "scripts/f4_pilot3_cause.py",
+  "run_id": "f4_pilot3_cause",
+  "generating_commit_inferred": "cfbb7fb0e009",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "40688435bab2d55d86214f1fafedeeb988c0c78174c415c89b0e97afb29cca47",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

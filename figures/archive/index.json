@@ -1,0 +1,172 @@
+[
+  {
+    "file": "figures/archive/fig01_architecture.meta.json",
+    "original": "figures/out_en/fig01_architecture.meta.json",
+    "sha256": "c783935a77bbe95608f4c030d4c7f8a5ddd07ba46dc8a12947eefcd9461fa34f"
+  },
+  {
+    "file": "figures/archive/fig01_architecture.png",
+    "original": "figures/out_en/fig01_architecture.png",
+    "sha256": "46510c06ac705397c02cb5e1667e2f00b6ca459fe9ae6c391e281c55641936fa"
+  },
+  {
+    "file": "figures/archive/fig02_circuit.meta.json",
+    "original": "figures/out_en/fig02_circuit.meta.json",
+    "sha256": "4fcd8f9e6330435728cce61012dba7104af1319fe6821e00f8f650defcaac4c8"
+  },
+  {
+    "file": "figures/archive/fig02_circuit.png",
+    "original": "figures/out_en/fig02_circuit.png",
+    "sha256": "90d1f56dfa8d09af03f4d9a2e4aae46486b4afc78d7ef2fd827457a116e2e9b9"
+  },
+  {
+    "file": "figures/archive/fig03_e0_roc.meta.json",
+    "original": "figures/out_en/fig03_e0_roc.meta.json",
+    "sha256": "5bfc3e078066e27510506f7a7f01a59db7ea6e12b01481d183d52bf1c537d9c3"
+  },
+  {
+    "file": "figures/archive/fig03_e0_roc.png",
+    "original": "figures/out_en/fig03_e0_roc.png",
+    "sha256": "2ba3e36161e54d441bd08e52fc0659c31ad2ed5659c7439b4a4a66fd6d12218b"
+  },
+  {
+    "file": "figures/archive/fig04_f1_speed.meta.json",
+    "original": "figures/out_en/fig04_f1_speed.meta.json",
+    "sha256": "e4faae4044e3592f44b5d632229f4a593e7b877326caa64d7cc42e19d941d557"
+  },
+  {
+    "file": "figures/archive/fig04_f1_speed.png",
+    "original": "figures/out_en/fig04_f1_speed.png",
+    "sha256": "bb7f440490dcbd4bc7684e07f2b6819a9b4b556d6a35e45c8584f180e84fce20"
+  },
+  {
+    "file": "figures/archive/fig05_detector.meta.json",
+    "original": "figures/out_en/fig05_detector.meta.json",
+    "sha256": "c63386583d9bed84bbacbba8d34304fc19c3101f545161bb8ba3d9364acc3050"
+  },
+  {
+    "file": "figures/archive/fig05_detector.png",
+    "original": "figures/out_en/fig05_detector.png",
+    "sha256": "a3812743c7937ed2eb7b90ec4ad97d5f27e98331619373504b288a02df988776"
+  },
+  {
+    "file": "figures/archive/fig06_learning_curves.meta.json",
+    "original": "figures/out_en/fig06_learning_curves.meta.json",
+    "sha256": "18f2188142c04e3959213bd6d65c022c3455f3c39f0332b0e54cb5763376717f"
+  },
+  {
+    "file": "figures/archive/fig06_learning_curves.png",
+    "original": "figures/out_en/fig06_learning_curves.png",
+    "sha256": "a75797d54219d83f683e6456b9da26f3cca204629d69db09a795fcdaf9220f8d"
+  },
+  {
+    "file": "figures/archive/fig07_expA_body_limit.meta.json",
+    "original": "figures/out_en/fig07_expA_body_limit.meta.json",
+    "sha256": "02c08161b40cccf0d2dac0f35e6ecc4f01eb38d173063217da310f9b778d54e3"
+  },
+  {
+    "file": "figures/archive/fig07_expA_body_limit.png",
+    "original": "figures/out_en/fig07_expA_body_limit.png",
+    "sha256": "dac5550056ff3ab6efa4626e0d5cad459d1d00c4d0f4deaa110ba7948c107949"
+  },
+  {
+    "file": "figures/archive/fig08_expC_distance.meta.json",
+    "original": "figures/out_en/fig08_expC_distance.meta.json",
+    "sha256": "7fb2cc76bef3d538b64bc767d6a05712d418e953c667275c2f5a3b3d8f2880fc"
+  },
+  {
+    "file": "figures/archive/fig08_expC_distance.png",
+    "original": "figures/out_en/fig08_expC_distance.png",
+    "sha256": "3e6a06c52e69e01e62bbab6b19a04858609b9a4623cc6f89cd471b8060da968e"
+  },
+  {
+    "file": "figures/archive/fig09_wiring.meta.json",
+    "original": "figures/out_en/fig09_wiring.meta.json",
+    "sha256": "c4c84ef336d63a81a65491e1c3002b74d3d5418182b99c4bd2e9c6577d14202f"
+  },
+  {
+    "file": "figures/archive/fig09_wiring.png",
+    "original": "figures/out_en/fig09_wiring.png",
+    "sha256": "12d2731d56210eddd0bec31059908f57062864f25ba1ebd1b0b655ee1bc3c6f1"
+  },
+  {
+    "file": "figures/archive/fig10_main_result_v1.meta.json",
+    "original": "figures/out_en/fig10_main_result_v1.meta.json",
+    "sha256": "741606498a304b88ec623c5a3a744a7d297814d9b4a3aeae831a98ba907abe55"
+  },
+  {
+    "file": "figures/archive/fig10_main_result_v1.png",
+    "original": "figures/out_en/fig10_main_result_v1.png",
+    "sha256": "070c5a76641680115f80eef6a889384065bf27703a2b1928ce17c41e59eeba56"
+  },
+  {
+    "file": "figures/archive/fig11_surrogate_vs_closedloop.meta.json",
+    "original": "figures/out_en/fig11_surrogate_vs_closedloop.meta.json",
+    "sha256": "c5b9e7829e15b3d8f46cf7f68de18c92824636993a5251a527493230b96ee972"
+  },
+  {
+    "file": "figures/archive/fig11_surrogate_vs_closedloop.png",
+    "original": "figures/out_en/fig11_surrogate_vs_closedloop.png",
+    "sha256": "d9608994af757789e6259735250ab6905b59f45ffbd22d267632ca621be5abd0"
+  },
+  {
+    "file": "figures/archive/fig12_timeline.meta.json",
+    "original": "figures/out_en/fig12_timeline.meta.json",
+    "sha256": "d7a702273c38c66545fa44f50a08d84001f07205c50f035d3aed0c164edb468a"
+  },
+  {
+    "file": "figures/archive/fig12_timeline.png",
+    "original": "figures/out_en/fig12_timeline.png",
+    "sha256": "58ee630caafcd40bb58d95df8bde18505d3b0ca53d9b42a854b6a2b9fd924689"
+  },
+  {
+    "file": "figures/archive/fig13_p4_negative.meta.json",
+    "original": "figures/out_en/fig13_p4_negative.meta.json",
+    "sha256": "ca75ac2fb28a0dfce9ef7039e4a2b9636b5b933dd49f5b63c557994789b1c8aa"
+  },
+  {
+    "file": "figures/archive/fig13_p4_negative.png",
+    "original": "figures/out_en/fig13_p4_negative.png",
+    "sha256": "29823baa59dc43180cd947b81d58b36514d2bbae555f0afc0face246f2fea1db"
+  },
+  {
+    "file": "figures/archive/fig14_episode_frames.meta.json",
+    "original": "figures/out_en/fig14_episode_frames.meta.json",
+    "sha256": "c42f92860c66db59006af08a70ebe5f7b595454ac18620e965a8ef208c95a3d5"
+  },
+  {
+    "file": "figures/archive/fig14_episode_frames.png",
+    "original": "figures/out_en/fig14_episode_frames.png",
+    "sha256": "6c9626d4a33b53c1aec925fa974bf20ea24a6faab044b0cfe1a1b73d5f28c5c5"
+  },
+  {
+    "file": "figures/archive/fig15_engineered_frames.meta.json",
+    "original": "figures/out_en/fig15_engineered_frames.meta.json",
+    "sha256": "f3cbf366c12d52d88148e87537993ac59a154b02abfdbb135b94361c933b6115"
+  },
+  {
+    "file": "figures/archive/fig15_engineered_frames.png",
+    "original": "figures/out_en/fig15_engineered_frames.png",
+    "sha256": "df6acaee62c4ef6fc5b826b9e41136ca1ffbf0712bfd7cfae984f3b2916941bc"
+  },
+  {
+    "file": "figures/archive/fig16_p0_axes.meta.json",
+    "original": "figures/out_en/fig16_p0_axes.meta.json",
+    "sha256": "8e1664bdfb53fcf37d283650e63ff0f7de5bc1d71ec8c869e2ceb994612c1f21"
+  },
+  {
+    "file": "figures/archive/fig16_p0_axes.png",
+    "original": "figures/out_en/fig16_p0_axes.png",
+    "sha256": "278ef03308b324ae842c7c716ecd4118277648a8b91a950ddf471930bae2a624"
+  },
+  {
+    "file": "figures/archive/fig17_p0_5_factorial.meta.json",
+    "original": "figures/out_en/fig17_p0_5_factorial.meta.json",
+    "sha256": "55f3ee8bc9c5e824ca65abf9965dc8aa43a3de3c4f04a0d5fa1db9e01f0cba86"
+  },
+  {
+    "file": "figures/archive/fig17_p0_5_factorial.png",
+    "original": "figures/out_en/fig17_p0_5_factorial.png",
+    "sha256": "675986294d440c97fff98a0df997ae2e7b4ec25d83491f080b485d5a18b07397"
+  }
+]

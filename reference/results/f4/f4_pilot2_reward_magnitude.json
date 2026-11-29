@@ -1,0 +1,105 @@
+{
+ "stage": "f4_pilot2_reward_magnitude",
+ "registered": "D412 (§3 상대 크기 기록)",
+ "source": "연기 시험 2반복 · 64환경 · v5에서 이어서",
+ "p0_existing_terms": {
+  "track_lin_vel_xy_exp": 0.024,
+  "track_ang_vel_z_exp": 0.0426,
+  "lin_vel_z_l2": 0.0,
+  "ang_vel_xy_l2": -0.0004,
+  "dof_torques_l2": -0.0,
+  "dof_acc_l2": -0.0004,
+  "action_rate_l2": -0.0112,
+  "feet_air_time": 0.0001,
+  "flat_orientation_l2": -0.0,
+  "dof_pos_limits": -0.0001,
+  "termination_penalty": 0.0,
+  "feet_slide": -0.0005,
+  "joint_deviation_hip": -0.0007,
+  "joint_deviation_arms": -0.0027,
+  "joint_deviation_fingers": -0.0025,
+  "joint_deviation_torso": -0.0002,
+  "stand_still_foot_travel": -0.002,
+  "stand_still_feet_air": -0.0022,
+  "stand_still_knee_deviation": -0.0014,
+  "stand_still_base_height": -0.0,
+  "stand_still_head_rate": -0.004,
+  "stand_still_both_feet_contact": 0.0016,
+  "launch_acceleration": 0.0005,
+  "dodge_reach": 0.0002
+ },
+ "p0_largest_penalty": -0.0112,
+ "p0_largest_reward": 0.0426,
+ "new_terms": {
+  "P1": {
+   "joint_target_outside_limits": {
+    "value": -0.2585,
+    "ratio_to_largest_existing_penalty": 23.0804
+   }
+  },
+  "P2": {
+   "joint_target_outside_limits": {
+    "value": -0.2585,
+    "ratio_to_largest_existing_penalty": 23.0804
+   },
+   "dodge_reach_time_shaped": {
+    "value": 0.0,
+    "ratio_to_largest_existing_penalty": 0.0
+   }
+  },
+  "P3": {
+   "joint_target_outside_limits": {
+    "value": -0.2585,
+    "ratio_to_largest_existing_penalty": 23.0804
+   },
+   "balance_torque_margin": {
+    "value": -0.0004,
+    "ratio_to_largest_existing_penalty": 0.0357
+   },
+   "dodge_reach_time_shaped": {
+    "value": 0.0,
+    "ratio_to_largest_existing_penalty": 0.0
+   }
+  },
+  "P4": {
+   "joint_target_outside_limits": {
+    "value": -0.2586,
+    "ratio_to_largest_existing_penalty": 23.0893
+   },
+   "leg_target_rate_excess": {
+    "value": -0.0064,
+    "ratio_to_largest_existing_penalty": 0.5714
+   },
+   "dodge_reach_time_shaped": {
+    "value": 0.0,
+    "ratio_to_largest_existing_penalty": 0.0
+   }
+  },
+  "P5": {
+   "joint_target_outside_limits": {
+    "value": -0.2586,
+    "ratio_to_largest_existing_penalty": 23.0893
+   },
+   "recover_settle": {
+    "value": 0.0001,
+    "ratio_to_largest_existing_penalty": 0.0089
+   },
+   "reversal_reach_time_shaped": {
+    "value": 0.0,
+    "ratio_to_largest_existing_penalty": 0.0
+   }
+  }
+ },
+ "note": "[확실] 2반복의 에피소드가 짧아 **절대 크기는 학습이 진행되면 커진다**. 여기서 보는 것은 새 항이 기존 항과 같은 자릿수인지이고, A1이 가장 큰 기존 벌점(action_rate_l2)과 비슷한 자리에 있다는 점이다. A1 저울 −0.5이 적절하다는 뜻은 아니다 - 검증되지 않았다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot2_reward_magnitude.json",
+  "script": "scripts/f4_pilot2_*.py",
+  "run_id": "f4_pilot2_reward_magnitude",
+  "generating_commit_inferred": "472de4a93c92",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "7a0a568e5c5b6a46f4e57caa9367bd585b4b9e57349177d507503d594bb6582d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

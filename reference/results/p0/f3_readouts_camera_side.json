@@ -1,0 +1,174 @@
+{
+ "stage": "p0_camera_side_calibrate",
+ "registered": "P0-2 (2026-11-16 심사)",
+ "split": "dev",
+ "form": "logistic",
+ "readouts": {
+  "camera_side": {
+   "spec": {
+    "name": "camera_side",
+    "graph": "none",
+    "label": "⑧ 좌우 전용 기준선 (각크기 경보 + 덩어리 방위)",
+    "question": "P0-2",
+    "n_features": 1,
+    "alarm_feature": "angular_size_deg (보정 임계 판독)",
+    "direction_feature": "mean azimuth_deg (④와 같다)",
+    "uses_connectome": false
+   },
+   "alarm": null,
+   "alarm_status": "쓰지 않는다 - 보정 임계 판독 (사유: 아래 기록)",
+   "alarm_logistic_rejected": {
+    "model": {
+     "form": "logistic",
+     "weights": [
+      -0.13384366200693856
+     ],
+     "bias": -1.2416908437482541,
+     "mean": [
+      10.941604544896459
+     ],
+     "std": [
+      11.187753713332022
+     ],
+     "n_features": 1,
+     "n_samples": 38880,
+     "seed": 20271101,
+     "l2": 0.001,
+     "steps": 4000,
+     "fit_accuracy": 0.775,
+     "cross_validation": {
+      "accuracy": 0.775,
+      "n_folds": 5,
+      "n_tested": 38880,
+      "n_folds_skipped": 0,
+      "k": 5,
+      "seed": 20271101,
+      "ci95": [
+       0.7343,
+       0.813
+      ]
+     },
+     "n_groups": 387
+    },
+    "capture": {
+     "threshold": 0.247724,
+     "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+     "n_ball": 768,
+     "n_null": 768,
+     "alarm_rate": 0.0,
+     "false_alarm_rate": 0.0,
+     "lead_s": {
+      "median": null,
+      "p25": null,
+      "p75": null,
+      "fraction_ge_needed": null,
+      "n_late": 0,
+      "n": 0,
+      "n_ball_denominator": 768,
+      "fraction_ge_needed_all_balls": 0.0,
+      "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+     },
+     "lead_median_plus_one_frame": null,
+     "ceiling_s": {
+      "median": 0.59
+     },
+     "min_frames": 2,
+     "fa_ceiling": 0.1,
+     "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)",
+     "reading": "해독기 확률"
+    },
+    "why": "[확실: 실측] dev 적합 가중치가 음수(-0.1338)여서 각크기가 클수록 경보 확률이 낮아진다. 캡처에서 경보율 0.0 - 작동점이 서지 않는다. 지우지 않고 결과로 남긴다"
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     4.044810267982194
+    ],
+    "bias": -2.8720144463307613,
+    "mean": [
+     -5.549758978560538
+    ],
+    "std": [
+     14.212765438800274
+    ],
+    "n_features": 1,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.97,
+    "cross_validation": {
+     "accuracy": 0.97,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.9444,
+      0.9901
+     ]
+    },
+    "n_groups": 181
+   },
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 4.136507,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9336,
+    "false_alarm_rate": 0.099,
+    "lead_s": {
+     "median": 0.2,
+     "p25": 0.2,
+     "p75": 0.22,
+     "fraction_ge_needed": 0.0237,
+     "n_late": 4,
+     "n": 717,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.0221,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.18,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)",
+    "reading": "보정 임계 (각크기 도)"
+   },
+   "capture_direction": {
+    "judged": 670,
+    "correct": 664,
+    "accuracy": 0.991,
+    "frontal_excluded_deg": 5.0
+   }
+  }
+ },
+ "window_ms": 80.0,
+ "frontal_excluded_deg": 5.0,
+ "n_dev_clips": 432,
+ "n_dev_approach_clips": 119,
+ "n_direction_clips": 200,
+ "n_capture_ball": 768,
+ "n_capture_null": 768,
+ "capture_dir": "data/derived/f3_capture_v5c_pooled",
+ "capture_speed_m_s": 10.0,
+ "seed": 20271101,
+ "folds": 5,
+ "runtime_s": 93.1469455100596,
+ "note": "[확실] 커넥톰을 쓰지 않는다. 경보는 각크기 한 개, 방향은 ④와 같은 덩어리 방위다. 적합·보정 절차와 함수는 등록된 판독과 같은 것을 썼다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/p0/f3_readouts_camera_side.json",
+  "script": "scripts/p0_camera_side_calibrate.py",
+  "run_id": "p0_camera_side_calibrate",
+  "generating_commit_inferred": "32c438c87da6",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4bdfb47ef5ecad2a981080fd3cb3325ea9b1f081673fe27f4bc71441448e0a7c",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

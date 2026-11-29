@@ -1,0 +1,567 @@
+{
+ "stage": "p0_launch_geometry",
+ "date": "2026-11-17",
+ "registered": "D397 (사후 분석) · 심사 추가 지시 1",
+ "analysis_status": "사후(탐색적) — 자료를 본 뒤 정한 분석이다",
+ "what_is_identical": "[확실] 계획이 정하는 것: has_ball · launch_step · bearing_deg · 계획 길이, 그리고 그것으로 정해지는 **머리 기준** 발사 위치·속도·조준 설계값",
+ "what_is_not_identical": {
+  "aim_noise": "[확실: 코드] f3_env가 `self.rng`(환경 전역 난수)에서 뽑는다 - 에피소드 난수가 아니므로 짝의 일부가 아니다. σ는 `aim_noise_sigma_m`",
+  "lead_aim": "[확실: 코드] 최근 로봇 속도로 정한다 - 감지기가 다르면 다르다. **처치의 결과**이므로 통제 대상이 아니다",
+  "world_frame": "[확실: 코드] 발사 위치·속도는 로봇의 그 순간 요·위치에 얹힌다. 감지기가 보는 것은 머리 기준 기하이므로 이 차이는 감지기 입력을 바꾸지 않는다 [추정]",
+  "not_recorded": "[확실] 실제 발사 위치·속도·조준점은 에피소드 기록에 **없다**. 그래서 실제 궤적 동일성은 기존 자료로 **검증할 수 없다** - 새 실행에서 기록해야 한다"
+ },
+ "consequence": "[추정] 투수 오차(σ)는 팔과 무관한 잡음이므로 짝 차이를 **치우치게 하지 않고 분산을 키운다**. 짝 구간이 독립 구간보다 거의 좁아지지 않은 관찰과 방향이 맞는다",
+ "arms": {
+  "camera_side": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5342,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5342
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5342
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5342
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5342
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 811,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 772,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 767,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_keepw_gf_s1": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5341,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5341
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5341
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5341
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5341
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 810,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 772,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 767,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s1": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s2": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5341,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5341
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5341
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5341
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5341
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 810,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 772,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 767,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s2": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s3": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5341,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5341
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5341
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5341
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5341
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 811,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 772,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 766,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s3": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s4": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5339,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5339
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5339
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5339
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5339
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 811,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 771,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 765,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s4": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  },
+  "circuit_keepw_gf_s5": {
+   "status": "완료",
+   "plan_determined_geometry_identical": true,
+   "totals": {
+    "n_balls": 5340,
+    "offset_mismatch": 0,
+    "velocity_mismatch": 0,
+    "aim_mismatch": 0
+   },
+   "head_frame_ranges": {
+    "launch_x_m": {
+     "min": 3.779817,
+     "max": 7.399998,
+     "n": 5340
+    },
+    "launch_y_m": {
+     "min": -3.785789,
+     "max": 3.789117,
+     "n": 5340
+    },
+    "speed_m_s": {
+     "min": 10.0,
+     "max": 10.0,
+     "n": 5340
+    },
+    "aim_dy_m": {
+     "min": -0.15,
+     "max": 0.15,
+     "n": 5340
+    }
+   },
+   "aim_noise_sigma_m": [
+    0.05
+   ],
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_balls": 811,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p15": {
+     "n_balls": 772,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p15": {
+     "n_balls": 740,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p15": {
+     "n_balls": 727,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d5p4_off0p00": {
+     "n_balls": 790,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d6p4_off0p00": {
+     "n_balls": 765,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    },
+    "d7p4_off0p00": {
+     "n_balls": 735,
+     "offset_mismatch": 0,
+     "velocity_mismatch": 0,
+     "aim_mismatch": 0
+    }
+   },
+   "missing_cells": []
+  },
+  "circuit_gfio_gf_s5": {
+   "status": "PENDING",
+   "missing_cells": [
+    "d4p4_off0p15",
+    "d5p4_off0p15",
+    "d6p4_off0p15",
+    "d7p4_off0p15",
+    "d5p4_off0p00",
+    "d6p4_off0p00",
+    "d7p4_off0p00"
+   ]
+  }
+ },
+ "_provenance": {
+  "source": "reports/p0/launch_geometry.json",
+  "script": "scripts/p0_launch_geometry.py",
+  "run_id": "p0_launch_geometry",
+  "generating_commit_inferred": "f482f89e097d",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "aef274d8d4af85ada669916d6a415ef9af10645bae721aef86035a10785d0b6f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": "[확실]",
+  "status": "PASS",
+  "hashes_checked": 2807,
+  "paper_numbers_checked": 988,
+  "pending_ledger_rows": 0,
+  "errors": [],
+  "scope": "Integrity and paper/result numeric bindings only; not a simulation rerun or proof of scientific validity."
+}

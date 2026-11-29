@@ -1,0 +1,51 @@
+{
+ "aim_check": {
+  "n_envs": 64,
+  "n_inside": 64,
+  "lean_deg_mean": 22.61492919921875,
+  "body_up_world_mean": [
+   -0.006,
+   0.027,
+   0.923
+  ],
+  "body_forward_world_mean": [
+   -0.023,
+   0.057,
+   -0.376
+  ],
+  "roundtrip_max_err_m": 6.705522537231445e-08,
+  "lead_norm_m": {
+   "mean": 0.02566470205783844,
+   "max": 0.05976307764649391
+  }
+ },
+ "motion_0p4s": {
+  "root_m": {
+   "mean": 0.01745496690273285,
+   "max": 0.03630998730659485
+  },
+  "torso_centre_m": {
+   "mean": 0.017694862559437752,
+   "max": 0.03620089218020439
+  },
+  "aim_error_no_lead_m": {
+   "mean": 0.017694862559437752,
+   "max": 0.03620089218020439
+  },
+  "aim_error_with_lead_m": {
+   "mean": 0.020842425525188446,
+   "max": 0.047385066747665405
+  }
+ },
+ "_provenance": {
+  "source": "reports/f1_geometry.json",
+  "script": "scripts/f1_dodge.py",
+  "run_id": "f1_geometry",
+  "generating_commit_inferred": "24a5fd2428b4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "1bd6f23fd641f99fa08cd58f8a9b118b9338da21603ee1f172f88696f5f46e1f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

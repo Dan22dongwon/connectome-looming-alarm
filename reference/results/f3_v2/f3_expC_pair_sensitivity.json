@@ -1,0 +1,312 @@
+{
+ "stage": "f3_expC_pair_sensitivity",
+ "registered": "D295 · D304 · D315 · D316 · D320",
+ "cells": [
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "marks": {
+  "circuit_gf": "⑥",
+  "circuit_pattern": "②",
+  "circuit_shuffled": "③",
+  "engineered": "④",
+  "ttc_integrator": "⑦"
+ },
+ "avoid_by_cell": {
+  "main": {
+   "d6p4_off0p15": {
+    "circuit_gf": 0.7486,
+    "circuit_pattern": 0.3707,
+    "circuit_shuffled": 0.4112
+   },
+   "d7p4_off0p15": {
+    "circuit_gf": 0.8418,
+    "circuit_pattern": 0.4519,
+    "circuit_shuffled": 0.5533
+   },
+   "d6p4_off0p00": {
+    "circuit_gf": 0.1486,
+    "circuit_pattern": 0.0925,
+    "circuit_shuffled": 0.0801
+   },
+   "d7p4_off0p00": {
+    "circuit_gf": 0.3075,
+    "circuit_pattern": 0.2192,
+    "circuit_shuffled": 0.2524
+   }
+  },
+  "secondary": {
+   "d6p4_off0p15": {
+    "circuit_gf": 0.7089,
+    "circuit_pattern": 0.7058,
+    "circuit_shuffled": 0.6788
+   },
+   "d7p4_off0p15": {
+    "circuit_gf": 0.7665,
+    "circuit_pattern": 0.7226,
+    "circuit_shuffled": 0.7756
+   },
+   "d6p4_off0p00": {
+    "circuit_gf": 0.2168,
+    "circuit_pattern": 0.2477,
+    "circuit_shuffled": 0.1653
+   },
+   "d7p4_off0p00": {
+    "circuit_gf": 0.4455,
+    "circuit_pattern": 0.4856,
+    "circuit_shuffled": 0.4033
+   }
+  }
+ },
+ "pairs": {
+  "main": {
+   "circuit_pattern-circuit_shuffled": {
+    "label": "H2 (② − ③)",
+    "cell_mean": -0.0407,
+    "cell_mean_ci95": [
+     -0.0632,
+     -0.0191
+    ],
+    "pooled": -0.0394,
+    "pooled_ci95": [
+     -0.062,
+     -0.0179
+    ],
+    "n_a": 2974,
+    "n_b": 2967,
+    "cells": 4,
+    "iters": 10000,
+    "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+   },
+   "circuit_gf-circuit_shuffled": {
+    "label": "⑥ − ③",
+    "cell_mean": 0.1874,
+    "cell_mean_ci95": [
+     0.1662,
+     0.209
+    ],
+    "pooled": 0.1857,
+    "pooled_ci95": [
+     0.1645,
+     0.2073
+    ],
+    "n_a": 2969,
+    "n_b": 2967,
+    "cells": 4,
+    "iters": 10000,
+    "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+   }
+  },
+  "secondary": {
+   "circuit_pattern-circuit_shuffled": {
+    "label": "H2 (② − ③)",
+    "cell_mean": 0.0347,
+    "cell_mean_ci95": [
+     0.0115,
+     0.0572
+    ],
+    "pooled": 0.0365,
+    "pooled_ci95": [
+     0.0134,
+     0.0593
+    ],
+    "n_a": 2942,
+    "n_b": 2939,
+    "cells": 4,
+    "iters": 10000,
+    "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+   },
+   "circuit_gf-circuit_shuffled": {
+    "label": "⑥ − ③",
+    "cell_mean": 0.0287,
+    "cell_mean_ci95": [
+     0.0059,
+     0.0511
+    ],
+    "pooled": 0.0297,
+    "pooled_ci95": [
+     0.007,
+     0.052
+    ],
+    "n_a": 2965,
+    "n_b": 2939,
+    "cells": 4,
+    "iters": 10000,
+    "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+   }
+  }
+ },
+ "readout_comparison": {
+  "circuit_pattern-circuit_shuffled": {
+   "label": "H2 (② − ③)",
+   "main_cell_mean": -0.0407,
+   "main_ci95": [
+    -0.0632,
+    -0.0191
+   ],
+   "secondary_cell_mean": 0.0347,
+   "secondary_ci95": [
+    0.0115,
+    0.0572
+   ],
+   "same_sign": false,
+   "both_exclude_zero": true,
+   "ratio_main_over_secondary": -1.17
+  },
+  "circuit_gf-circuit_shuffled": {
+   "label": "⑥ − ③",
+   "main_cell_mean": 0.1874,
+   "main_ci95": [
+    0.1662,
+    0.209
+   ],
+   "secondary_cell_mean": 0.0287,
+   "secondary_ci95": [
+    0.0059,
+    0.0511
+   ],
+   "same_sign": true,
+   "both_exclude_zero": true,
+   "ratio_main_over_secondary": 6.53
+  }
+ },
+ "frontal_band": {
+  "cells": [
+   "d4p4_off0p15",
+   "d5p4_off0p15",
+   "d6p4_off0p15",
+   "d7p4_off0p15",
+   "d5p4_off0p00",
+   "d6p4_off0p00",
+   "d7p4_off0p00"
+  ],
+  "frontal_deg": 5.0,
+  "pairs": {
+   "with_frontal": {
+    "circuit_pattern-circuit_shuffled": {
+     "label": "H2 (② − ③)",
+     "cell_mean": -0.0327,
+     "cell_mean_ci95": [
+      -0.047,
+      -0.0183
+     ],
+     "pooled": -0.0312,
+     "pooled_ci95": [
+      -0.0452,
+      -0.017
+     ],
+     "n_a": 5346,
+     "n_b": 5361,
+     "cells": 7,
+     "iters": 10000,
+     "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+    },
+    "circuit_gf-circuit_shuffled": {
+     "label": "⑥ − ③",
+     "cell_mean": 0.1491,
+     "cell_mean_ci95": [
+      0.1341,
+      0.1637
+     ],
+     "pooled": 0.1464,
+     "pooled_ci95": [
+      0.1317,
+      0.1608
+     ],
+     "n_a": 5342,
+     "n_b": 5361,
+     "cells": 7,
+     "iters": 10000,
+     "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+    }
+   },
+   "outside_frontal": {
+    "circuit_pattern-circuit_shuffled": {
+     "label": "H2 (② − ③)",
+     "cell_mean": -0.0219,
+     "cell_mean_ci95": [
+      -0.0377,
+      -0.0057
+     ],
+     "pooled": -0.0197,
+     "pooled_ci95": [
+      -0.0352,
+      -0.0039
+     ],
+     "n_a": 4507,
+     "n_b": 4411,
+     "cells": 7,
+     "iters": 10000,
+     "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+    },
+    "circuit_gf-circuit_shuffled": {
+     "label": "⑥ − ③",
+     "cell_mean": 0.1596,
+     "cell_mean_ci95": [
+      0.1436,
+      0.1754
+     ],
+     "pooled": 0.1575,
+     "pooled_ci95": [
+      0.1417,
+      0.1732
+     ],
+     "n_a": 4489,
+     "n_b": 4411,
+     "cells": 7,
+     "iters": 10000,
+     "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+    }
+   }
+  },
+  "comparison": {
+   "circuit_pattern-circuit_shuffled": {
+    "label": "H2 (② − ③)",
+    "with_frontal": -0.0327,
+    "with_frontal_ci95": [
+     -0.047,
+     -0.0183
+    ],
+    "outside_frontal": -0.0219,
+    "outside_frontal_ci95": [
+     -0.0377,
+     -0.0057
+    ],
+    "same_sign": true,
+    "both_exclude_zero": true,
+    "size_ratio_outside_over_with": 0.67
+   },
+   "circuit_gf-circuit_shuffled": {
+    "label": "⑥ − ③",
+    "with_frontal": 0.1491,
+    "with_frontal_ci95": [
+     0.1341,
+     0.1637
+    ],
+    "outside_frontal": 0.1596,
+    "outside_frontal_ci95": [
+     0.1436,
+     0.1754
+    ],
+    "same_sign": true,
+    "both_exclude_zero": true,
+    "size_ratio_outside_over_with": 1.07
+   }
+  },
+  "note": "[확실] 주 판독 판정 7칸만. 정면 띠를 빼면 공이 줄므로 구간이 넓어지는 몫도 섞인다 - 크기 비는 그만큼 거칠게 읽는다"
+ },
+ "note": "[확실] 새로 돌린 것이 없다 - 같은 4칸의 두 판독 기록을 다시 읽어 `f3_expC_table.diff_stats`로 쟀다. 주 판독의 **판정 7칸** 값은 `f3_expC_table_main.json`에 그대로 있고 이 파일은 **보조와 같은 4칸**만 센다. ④·⑦은 D317 표시 대상이라 이 표에 없다",
+ "_provenance": {
+  "source": "reports/f3_expC_pair_sensitivity.json",
+  "script": "scripts/f3_expC_pair_sensitivity.py",
+  "run_id": "f3_expC_pair_sensitivity",
+  "generating_commit_inferred": "8e5a007bb29c",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "ac5f426c73bc828cc145cd414a60cbbe7f3a7b734b8d80f8342713367eaa717d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

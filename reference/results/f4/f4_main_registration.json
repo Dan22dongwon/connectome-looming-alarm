@@ -1,0 +1,245 @@
+{
+ "stage": "f4_main_registration",
+ "registered": "D408 (본학습 승인·조건 고정·선택 규칙)",
+ "approved": "사용자 지시서 2026-11-18 'F4 Phase 3 PPO 본학습 승인' · 기준 커밋 177aa89",
+ "scope": {
+  "phase": 3,
+  "num_envs": 4096,
+  "iterations_per_seed": 5000,
+  "seeds": [
+   20271101,
+   20240312,
+   20250615
+  ],
+  "start_policy": "v5",
+  "start_checkpoint": "./runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+  "start_checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+  "run_id_pattern": "f4_main_phase3_seed<시드>",
+  "note": "[확실] 파일럿(`f4_phase*_seed*`)과 **다른 실행 ID**다 - 기존 학습 로그와 충돌하지 않는다"
+ },
+ "interfaces": {
+  "obs_dim": 310,
+  "action_dim": 37,
+  "action_scale": 0.5,
+  "action_note": "관절 목표[rad] = 기본 자세 + 0.5 × 행동",
+  "source": "runs/f1_v5_seed20250615/train.log:144-156"
+ },
+ "reward_plan": [
+  {
+   "name": "stand_still_foot_travel",
+   "weight": -0.5,
+   "gate": "standing",
+   "source": "D240 (f1_rewards_v2.stand_still_foot_travel)"
+  },
+  {
+   "name": "stand_still_feet_air",
+   "weight": -0.25,
+   "gate": "standing",
+   "source": "D245 ㉮ (f1_rewards_v2.stand_still_feet_air)"
+  },
+  {
+   "name": "stand_still_knee_deviation",
+   "weight": -0.5,
+   "gate": "standing",
+   "source": "D247 (f1_rewards_v2.stand_still_knee_deviation)"
+  },
+  {
+   "name": "stand_still_base_height",
+   "weight": -2.0,
+   "gate": "standing",
+   "source": "D247 (f1_rewards_v2.stand_still_base_height)"
+  },
+  {
+   "name": "stand_still_head_rate",
+   "weight": -0.2,
+   "gate": "standing",
+   "source": "D406 신규 - 머리 각속도 RMS가 카메라 흔들림의 지표다"
+  },
+  {
+   "name": "stand_still_both_feet_contact",
+   "weight": 0.1,
+   "gate": "standing",
+   "source": "D406 신규 - 양발 접지에 **작은 양 보상**. 절대 제약이 아니다"
+  },
+  {
+   "name": "launch_acceleration",
+   "weight": 0.5,
+   "gate": "dodging",
+   "source": "D245 ㉰ (f1_rewards_v2.make_launch_acceleration_cls)"
+  },
+  {
+   "name": "dodge_reach",
+   "weight": 1.0,
+   "gate": "dodging",
+   "source": "D406 신규 - 명령 방향 변위가 목표에 닿으면 한 번 준다"
+  }
+ ],
+ "reward_plan_problems": [],
+ "reward_change_rule": "[확실] 학습 도중 저울을 바꾸지 않는다. 바꾸려면 이 실험을 끝내고 **새 실험 ID로 따로 제안한다** (지시서 §3)",
+ "command_plan": {
+  "rel_standing_envs": 0.5,
+  "lin_vel_y": [
+   -2.0,
+   2.0
+  ],
+  "lin_vel_x": [
+   0.0,
+   1.0
+  ],
+  "ang_vel_z": [
+   -1.0,
+   1.0
+  ],
+  "resampling_s": [
+   1.0,
+   3.0
+  ]
+ },
+ "extra_reward_terms": [
+  "launch_acceleration",
+  "dodge_reach"
+ ],
+ "standing_reward_terms": [
+  "stand_still_foot_travel",
+  "stand_still_feet_air",
+  "stand_still_knee_deviation",
+  "stand_still_base_height",
+  "stand_still_head_rate",
+  "stand_still_both_feet_contact"
+ ],
+ "evaluation": {
+  "validation_seed": 20261118,
+  "final_seed": 20271231,
+  "seeds_are_disjoint_from_training": true,
+  "num_envs": 256,
+  "stages": [
+   "settle",
+   "stand30",
+   "dodge",
+   "reversal"
+  ],
+  "baseline": "같은 시드에서 **v5를 다시 잰다** - 초기 상태와 명령 계획이 같아야 견줄 수 있다",
+  "metric_groups": [
+   "정지",
+   "자세",
+   "반응",
+   "초기 이동",
+   "회피",
+   "균형",
+   "복귀",
+   "종합",
+   "안전"
+  ]
+ },
+ "selection": {
+  "candidate_fractions": [
+   0.6,
+   0.8,
+   1.0
+  ],
+  "gates": [
+   {
+    "name": "정지 판정 통과율",
+    "rule": "정지/standstill_reached_s의 실패율이 0.0 (256/256 도달)"
+   },
+   {
+    "name": "넘어짐",
+    "rule": "균형/fall_rate와 균형/reversal_fall_rate의 평균이 모두 0.0"
+   },
+   {
+    "name": "복귀 실패",
+    "rule": "복귀/recovery_to_standstill_s의 실패율 ≤ 0.01"
+   },
+   {
+    "name": "자세 한계",
+    "rule": "안전/posture_problems가 비어 있다 (무릎 ≤ 0.6 rad · 높이 ≥ 0.70 m · 기울기 ≤ 45°, D247 등록 값)"
+   },
+   {
+    "name": "연한 관절 한계",
+    "rule": "안전/soft_limit_violation_share의 최댓값이 0.0"
+   }
+  ],
+  "score": [
+   {
+    "group": "회피",
+    "metric": "clear_0p22_s",
+    "statistic": "median"
+   },
+   {
+    "group": "균형",
+    "metric": "reversal_clear_0p22_s",
+    "statistic": "median"
+   },
+   {
+    "group": "정지",
+    "metric": "foot_travel_m",
+    "statistic": "p95"
+   },
+   {
+    "group": "복귀",
+    "metric": "recovery_to_standstill_s",
+    "statistic": "median"
+   }
+  ],
+  "score_rule": "[확실] 관문을 넘은 후보 가운데 네 비율(후보/같은 검증 시드의 v5)의 **합이 가장 작은** 것. 동점이면 더 이른 반복. 관문을 넘은 후보가 없으면 **그 시드는 선택 없음**으로 적고 관문을 낮추지 않는다",
+  "data_separation": "[확실] 선택은 검증 시드, 최종 보고는 평가 시드다 - 같은 자료로 고르고 자랑하지 않는다 (지시서 §5)"
+ },
+ "acceptance_criteria": {
+  "source": "f1_logic.v2_verdict (D235 기준 ①~④ · D247 ⑥) - **바꾸지 않는다**",
+  "stand_foot_travel_m": 0.05,
+  "dodge_fall_rate": 0.01,
+  "posture_limits": {
+   "knee_rad_max": 0.6,
+   "root_z_min_m": 0.7,
+   "tilt_deg_max": 45.0
+  },
+  "standstill": {
+   "window_s": 0.5,
+   "foot_travel_m": 0.015,
+   "base_speed_m_s": 0.03,
+   "head_rate_rms_rad_s": 0.148,
+   "feet_airborne_count": 0
+  }
+ },
+ "safety_checks": [
+  "torque_abs_max_nm",
+  "knee_abs_max_rad",
+  "ankle_abs_max_rad",
+  "root_z_min_m",
+  "tilt_max_deg",
+  "soft_limit_violation_share",
+  "command_step_gap_legs_rad"
+ ],
+ "safety_rule": "[확실] 기존 v5보다 위험한 동작이 늘면 **정지 성능이 좋아져도 최종 성공으로 적지 않는다** (지시서 §6)",
+ "out_of_scope": [
+  "실 로봇 전송·실행 (승인하지 않았다)",
+  "GF 발화를 관측에 넣는 학습 (별도 승인 대상, 지시서 §7)",
+  "D403 논문의 자동 수정 (하지 않는다, 지시서 §8)",
+  "보상 저울 변경 (새 실험 ID로 따로 제안한다)"
+ ],
+ "cost_estimate": {
+  "lower_bound_s": 2549.5,
+  "upper_bound_s": 2549.5,
+  "lower_bound_h": 0.708,
+  "upper_bound_h": 0.708,
+  "reference": {
+   "seconds": 2549.5,
+   "num_envs": 4096,
+   "iterations": 5000,
+   "source": "runs/f1_v5_seed20250615/train.json"
+  },
+  "note": "[추정] 하한은 환경 수에 선형 비례, 상한은 반복당 시간이 그대로일 때. 환경을 줄이면 GPU 점유가 낮아 실제는 둘 사이다"
+ },
+ "reporting_rule": "[확실] 발 이동은 **평균·중앙값·p95를 따로** 적는다. 회피시간 0.00182 s 차이를 유의한 개선으로 단정하지 않는다. 가장 좋은 시드 하나로 전체 성공을 주장하지 않는다 (지시서 §4·§5)",
+ "_provenance": {
+  "source": "reports/f4/f4_main_registration.json",
+  "script": "scripts/f4_main_register.py",
+  "run_id": "f4_main_registration",
+  "generating_commit_inferred": "177aa89b75a3",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "3feac4f03aa23b3093c415ec46a3f16cac2fccf085ab5c0e0f25a1cc2cc3cc13",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

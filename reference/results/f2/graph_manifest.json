@@ -1,0 +1,737 @@
+{
+ "selection_rule": {
+  "direct": "seed cell types -> output cell types only",
+  "extended": "direct graph plus the hand-written extended.candidates list; never auto-expanded",
+  "seed_cell_types": [
+   "LC4",
+   "LPLC2"
+  ],
+  "output_cell_types": [],
+  "output_selection": {
+   "rule_id": "descending_from_seeds_v1",
+   "class_column": "super_class",
+   "class_contains": "descending",
+   "min_synapses": 5,
+   "n_output_neurons": 31,
+   "n_output_cell_types": 17,
+   "cell_types": {
+    "DNg40": 2,
+    "DNp01": 2,
+    "DNp02": 2,
+    "DNp03": 1,
+    "DNp04": 2,
+    "DNp05": 2,
+    "DNp06": 2,
+    "DNp09": 2,
+    "DNp103": 2,
+    "DNp11": 2,
+    "DNp35": 2,
+    "DNp55": 2,
+    "DNp70": 1,
+    "DNp71": 2,
+    "DNpe021": 1,
+    "DNpe025": 2,
+    "DNpe056": 2
+   },
+   "neuron_ids": [
+    "720575940604954289",
+    "720575940606179686",
+    "720575940610505006",
+    "720575940611622826",
+    "720575940611644529",
+    "720575940612203482",
+    "720575940617245652",
+    "720575940619654053",
+    "720575940620054694",
+    "720575940620468718",
+    "720575940621401222",
+    "720575940622673860",
+    "720575940622838154",
+    "720575940622996579",
+    "720575940623276168",
+    "720575940623781127",
+    "720575940624349993",
+    "720575940625673196",
+    "720575940626009852",
+    "720575940626901136",
+    "720575940627645514",
+    "720575940627652358",
+    "720575940628437291",
+    "720575940629757036",
+    "720575940629777018",
+    "720575940632472850",
+    "720575940632499757",
+    "720575940633095137",
+    "720575940634458719",
+    "720575940635872101",
+    "720575940643347616"
+   ],
+   "n_class_in_release": 1303,
+   "n_pairs_before_threshold": 2729,
+   "n_pairs_kept": 1160
+  },
+  "extended_candidates": [],
+  "aggregation": {
+   "merge_duplicate_pairs": "sum",
+   "include_intra_set_edges": false,
+   "drop_self_connections": true,
+   "strict_dangling_edges": false
+  },
+  "sign_rule": {
+   "rule_id": "nt_map_v2",
+   "mapping": {
+    "acetylcholine": "excitatory",
+    "gaba": "inhibitory",
+    "glutamate": "unknown",
+    "dopamine": "unknown",
+    "serotonin": "unknown",
+    "octopamine": "unknown"
+   },
+   "min_confidence": null,
+   "default": "unknown"
+  }
+ },
+ "edge_threshold": {
+  "primary": 5,
+  "sweep": [
+   1,
+   3,
+   5,
+   10
+  ]
+ },
+ "hashes": {
+  "config": "7565476fb059f62f34152f16c8a6019fe0945cbcc2149e812d165e0952c7e527",
+  "inputs": {
+   "neurons": {
+    "path": "./data/raw/flywire_annotations_v3.2.0/Supplemental_file1_neuron_annotations.tsv",
+    "sha256": "b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd",
+    "kind": "file"
+   },
+   "edges": {
+    "path": "./data/raw/flywire_783/proofread_connections_783.feather",
+    "sha256": "24f960ae3e7d4f8cd30db3b62e99fb5179cc3d1e76d8c155bfb441e9737d3faf",
+    "kind": "file"
+   },
+   "config": {
+    "path": "configs/graph_extraction_dn.yaml",
+    "sha256": "7565476fb059f62f34152f16c8a6019fe0945cbcc2149e812d165e0952c7e527",
+    "kind": "file"
+   }
+  },
+  "neurons_parquet": "fdba1c9e1f8e630eca4633421118366900d96450c5a9a34284d050d66b29ba5c",
+  "edges_parquet": "1253158d7b938138a5ce0f4aae836df8ed17b7a32c09fb0ba36b7280ee8db01c",
+  "fidelity_csv": "efe0fe93e8dd7df229d46df36cd8871843bf1cc705fa09f0e8fc2feb7cab2727",
+  "threshold_sensitivity_csv": "6041309d53d77fd6fbd68f1ac51ad2bd26fe5846fca06fbc2c1e6069dab8f2ff",
+  "manifest_body": "6e9fad6bfa2d2c53cbd165e93a5c9777a16e58b52fe69717847c2e84218de295",
+  "graph": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd"
+ },
+ "removed_nodes": [
+  {
+   "neuron_id": "720575940622992205",
+   "cell_type": "LPLC2",
+   "side": "right",
+   "role": "seed",
+   "status": NaN,
+   "reason": "below primary threshold 5 (connected at threshold 1)"
+  }
+ ],
+ "retained_input_fraction": {
+  "direct": 0.024639024490720716,
+  "extended": 0.024639024490720716
+ },
+ "retained_input_fraction_outputs": {
+  "direct": 0.072723514463237,
+  "extended": 0.072723514463237,
+  "note": "출력 뉴런에 들어오는 전체 시냅스 중 그래프에 남은 비율. 1 - 값은 그래프 밖 입력이며 모형에는 없다"
+ },
+ "environment": {
+  "recorded_at": "2026-10-20T13:49:36+00:00",
+  "hostname": "<HOST>",
+  "os": {
+   "system": "Linux",
+   "release": "7.0.0-38-generic",
+   "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+   "distribution": "Ubuntu 24.04.4 LTS"
+  },
+  "cpu": {
+   "model": "AMD Ryzen 9 9950X3D 16-Core Processor",
+   "arch": "x86_64",
+   "logical_cores": 32
+  },
+  "gpu": {
+   "devices": [
+    {
+     "name": "NVIDIA GeForce RTX 5090",
+     "memory_total": "32607 MiB",
+     "compute_capability": "12.0"
+    }
+   ],
+   "driver": "580.159.04",
+   "cuda": "13.0"
+  },
+  "ram_total_gb": 123.2,
+  "driver": "580.159.04",
+  "python": {
+   "version": "3.12.15",
+   "implementation": "CPython",
+   "executable": "./.venv/bin/python"
+  },
+  "brian2": {
+   "version": "2.10.1",
+   "codegen_target": "auto"
+  },
+  "simulator": {
+   "name": "isaac_sim",
+   "isaac_sim": "6.1.0.0",
+   "conda_env": "isaac_env",
+   "python": "3.12",
+   "isaac_lab": {
+    "version": "32.0.0",
+    "branch": "develop",
+    "commit": "9f95f70efba082d2ccc7d94d3e58f68bd0126e99",
+    "commit_date": "2026-09-30T04:25:53+08:00",
+    "tag": "unknown",
+    "shallow_clone": true
+   },
+   "path": "<LOCAL_HOME>/isaacsim/IsaacLab",
+   "torch": "2.12.0+cu130",
+   "torchvision": "0.27.0+cu130",
+   "warp_lang": "1.17.0",
+   "mujoco_warp": "3.12.0",
+   "gpu": "NVIDIA GeForce RTX 5090",
+   "gpu_memory": "32607 MiB",
+   "driver": "580.159.04",
+   "verified_by": {
+    "isaac_sim": "isaac_env의 pip list: isaacsim 6.1.0.0 (isaacsim-app/core 등 동일 버전)",
+    "isaac_lab": "git -C <LOCAL_HOME>/isaacsim/IsaacLab log -1 → 9f95f70, develop, 2026-09-30; git describe --tags → 태그 없음(grafted)",
+    "torch": "isaac_env의 pip list: torch 2.12.0+cu130",
+    "gpu": "nvidia-smi --query-gpu=name,memory.total,driver_version",
+    "path": "pip list의 isaaclab source 경로"
+   },
+   "source": "recorded",
+   "record_path": "./configs/simulator.yaml",
+   "record_sha256": "96c3afcb03d2b0dd91e2d2a25e645cd291505525bdc959924967dad0cf6811d5"
+  }
+ },
+ "provenance": {
+  "git": {
+   "commit": "789267315f6721ddfb3450ef86e5e726608a6567",
+   "branch": "main",
+   "dirty": true,
+   "remote": "https://github.com/<ACCOUNT>/connectome_pilot.git"
+  },
+  "dataset_release": "FAFB_783",
+  "annotation_tag": "unknown",
+  "license": "unknown",
+  "sha256": {
+   "neurons": {
+    "path": "./data/raw/flywire_annotations_v3.2.0/Supplemental_file1_neuron_annotations.tsv",
+    "sha256": "b214970b55d2fbe0853bba536fdcb9e28730f4eb7ab06f600491df795da683cd",
+    "kind": "file"
+   },
+   "edges": {
+    "path": "./data/raw/flywire_783/proofread_connections_783.feather",
+    "sha256": "24f960ae3e7d4f8cd30db3b62e99fb5179cc3d1e76d8c155bfb441e9737d3faf",
+    "kind": "file"
+   },
+   "config": {
+    "path": "configs/graph_extraction_dn.yaml",
+    "sha256": "7565476fb059f62f34152f16c8a6019fe0945cbcc2149e812d165e0952c7e527",
+    "kind": "file"
+   }
+  },
+  "third_party": {
+   "Drosophila_brain_model": {
+    "path": "./third_party/Drosophila_brain_model",
+    "commit": "91bdd1e7dcf193f3e7ca5a8933497fcef63b7960",
+    "describe": "91bdd1e",
+    "remote": "https://github.com/philshiu/Drosophila_brain_model.git",
+    "committed_at": "2024-09-14T09:47:44-04:00",
+    "dirty": false
+   }
+  }
+ },
+ "model": {
+  "encoder_version": "unknown",
+  "graph_hash": "unknown",
+  "neural_parameters": {
+   "source": "third_party/Drosophila_brain_model@91bdd1e7dcf193f3e7ca5a8933497fcef63b7960",
+   "values": {
+    "v_0": "-52. mV",
+    "v_rst": "-52. mV",
+    "v_th": "-45. mV",
+    "t_mbr": "20. ms",
+    "tau": "5. ms",
+    "t_rfc": "2.2 ms",
+    "t_dly": "1.8 ms",
+    "w_syn": "275. uV",
+    "r_poi": "150. Hz",
+    "r_poi2": "0. Hz",
+    "f_poi": "250",
+    "t_run": "1. s",
+    "n_run": "30"
+   }
+  },
+  "controller_hash": "not_applicable",
+  "robot_model": "not_applicable",
+  "encoder": {},
+  "neural": {},
+  "connectome": {},
+  "control": {
+   "reason": "unknown does not use the controller"
+  },
+  "params_sha256": "2c7cf0b6a2b9a8850be40cd3019743714b56434ee6b08cbbce2d93c66e451069"
+ },
+ "experiment": {
+  "name": "unknown",
+  "id": "unknown",
+  "status": "unknown",
+  "scenario_hash": "unknown",
+  "split": "unknown",
+  "seeds": {
+   "config_seed": "unknown",
+   "run_seed": "unknown",
+   "graph_seeds": "unknown",
+   "model_seeds": "unknown"
+  },
+  "timestep": {
+   "neural_dt_ms": "unknown",
+   "physics_dt_ms": "not_applicable"
+  },
+  "latency_configuration": {
+   "injected_latency_ms": "unknown",
+   "camera_hz": "unknown"
+  },
+  "group_key": "unknown",
+  "test_locked": "unknown",
+  "required_sections": [
+   "connectome",
+   "encoder",
+   "neural"
+  ]
+ },
+ "measurement": {
+  "simulation_clock": "brian2.defaultclock",
+  "monotonic_clock": "time.monotonic_ns",
+  "timestamp_units": {
+   "log": "ns",
+   "neural": "ms",
+   "manifest": "ISO-8601 UTC"
+  },
+  "neural_dt_ms": "unknown",
+  "physics_dt_ms": "unknown",
+  "camera_hz": "unknown",
+  "injected_latency_ms": "unknown",
+  "outputs": {}
+ },
+ "manifest_sha256": "6e9fad6bfa2d2c53cbd165e93a5c9777a16e58b52fe69717847c2e84218de295",
+ "extraction": {
+  "schema_version": "0.3.0",
+  "doc_reference": "implementation_spec.md ch.2 (필수 열 표 적용); 출력 선택 규칙은 D114",
+  "output_version": "v0.3.0",
+  "required_columns": {
+   "neurons": [
+    "dataset",
+    "release",
+    "neuron_id",
+    "cell_type",
+    "side",
+    "annotation_source"
+   ],
+   "edges": [
+    "pre_id",
+    "post_id",
+    "synapse_count",
+    "sign",
+    "sign_basis",
+    "inclusion_reason"
+   ],
+   "fidelity": [
+    "component",
+    "evidence_level",
+    "source",
+    "assumed_value",
+    "uncertainty"
+   ]
+  },
+  "targets": {
+   "seed_cell_types": [
+    "LC4",
+    "LPLC2"
+   ],
+   "output_cell_types": [],
+   "output_selection": {
+    "rule_id": "descending_from_seeds_v1",
+    "class_column": "super_class",
+    "class_contains": "descending",
+    "min_synapses_from_seed_pair": 5
+   },
+   "output_label": "DN"
+  },
+  "extended_candidates_are_manual": true,
+  "validation": {
+   "n_raw_edge_rows": 16847997,
+   "n_negative_syn_rows": 0,
+   "n_zero_syn_rows_dropped": 0,
+   "n_dangling_edges_dropped": 1117,
+   "n_duplicate_pairs_merged": 1755997,
+   "n_self_connections": 0,
+   "n_self_connections_dropped": 0,
+   "n_missing_nt": 0,
+   "notes": [
+    "dropped 1117 edge(s) with an endpoint missing from the neuron table"
+   ]
+  },
+  "graphs": [
+   {
+    "graph": "direct",
+    "threshold": 1,
+    "n_neurons": 345,
+    "n_edges": 2529,
+    "total_synapses": 14877,
+    "retained_input_fraction": 0.03064326762652166,
+    "retained_input_fraction_outputs": 0.09044538744938779,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "direct",
+    "threshold": 3,
+    "n_neurons": 345,
+    "n_edges": 1651,
+    "total_synapses": 13654,
+    "retained_input_fraction": 0.02812416321654411,
+    "retained_input_fraction_outputs": 0.08301010420339724,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "direct",
+    "threshold": 5,
+    "n_neurons": 345,
+    "n_edges": 1160,
+    "total_synapses": 11962,
+    "retained_input_fraction": 0.024639024490720716,
+    "retained_input_fraction_outputs": 0.072723514463237,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "direct",
+    "threshold": 10,
+    "n_neurons": 345,
+    "n_edges": 512,
+    "total_synapses": 7612,
+    "retained_input_fraction": 0.015679004716883972,
+    "retained_input_fraction_outputs": 0.04627749474119378,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 11,
+    "isolated_output_nodes": [
+     "720575940606179686",
+     "720575940611622826",
+     "720575940617245652",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940627652358",
+     "720575940632472850",
+     "720575940633095137",
+     "720575940634458719",
+     "720575940635872101",
+     "720575940643347616"
+    ],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "extended",
+    "threshold": 1,
+    "n_neurons": 345,
+    "n_edges": 2529,
+    "total_synapses": 14877,
+    "retained_input_fraction": 0.03064326762652166,
+    "retained_input_fraction_outputs": 0.09044538744938779,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "extended",
+    "threshold": 3,
+    "n_neurons": 345,
+    "n_edges": 1651,
+    "total_synapses": 13654,
+    "retained_input_fraction": 0.02812416321654411,
+    "retained_input_fraction_outputs": 0.08301010420339724,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "extended",
+    "threshold": 5,
+    "n_neurons": 345,
+    "n_edges": 1160,
+    "total_synapses": 11962,
+    "retained_input_fraction": 0.024639024490720716,
+    "retained_input_fraction_outputs": 0.072723514463237,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 0,
+    "isolated_output_nodes": [],
+    "n_sign_unknown_edges": 0
+   },
+   {
+    "graph": "extended",
+    "threshold": 10,
+    "n_neurons": 345,
+    "n_edges": 512,
+    "total_synapses": 7612,
+    "retained_input_fraction": 0.015679004716883972,
+    "retained_input_fraction_outputs": 0.04627749474119378,
+    "n_seed_neurons": 314,
+    "n_output_neurons": 31,
+    "n_extended_neurons": 0,
+    "n_self_connections": 0,
+    "n_isolated_output_nodes": 11,
+    "isolated_output_nodes": [
+     "720575940606179686",
+     "720575940611622826",
+     "720575940617245652",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940627652358",
+     "720575940632472850",
+     "720575940633095137",
+     "720575940634458719",
+     "720575940635872101",
+     "720575940643347616"
+    ],
+    "n_sign_unknown_edges": 0
+   }
+  ],
+  "side_counts": [
+   {
+    "cell_type": "DNg40",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNg40",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp01",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp01",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp02",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp02",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp03",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp04",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp04",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp05",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp05",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp06",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp06",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp09",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp09",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp103",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp103",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp11",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp11",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp35",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp35",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp55",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp55",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp70",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp71",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNp71",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNpe021",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNpe025",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNpe025",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "DNpe056",
+    "side": "left",
+    "n": 1
+   },
+   {
+    "cell_type": "DNpe056",
+    "side": "right",
+    "n": 1
+   },
+   {
+    "cell_type": "LC4",
+    "side": "left",
+    "n": 54
+   },
+   {
+    "cell_type": "LC4",
+    "side": "right",
+    "n": 50
+   },
+   {
+    "cell_type": "LPLC2",
+    "side": "left",
+    "n": 108
+   },
+   {
+    "cell_type": "LPLC2",
+    "side": "right",
+    "n": 102
+   }
+  ],
+  "outputs": {
+   "neuron_ids": "./data/derived/v0.3.0/neuron_ids.csv",
+   "removed_nodes": "./data/derived/v0.3.0/removed_nodes.csv",
+   "neurons": "./data/derived/v0.3.0/neurons.parquet",
+   "edges": "./data/derived/v0.3.0/edges.parquet",
+   "fidelity": "./data/derived/v0.3.0/fidelity.csv",
+   "threshold_sensitivity": "./data/derived/v0.3.0/threshold_sensitivity.csv"
+  }
+ },
+ "_provenance": {
+  "source": "data/derived/v0.3.0/graph_manifest.json",
+  "script": "src/connectome/extract.py",
+  "run_id": "graph_manifest",
+  "generating_commit_inferred": "789267315f67",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "8d5a430253041bfcce5a6a5d588651cc1dc03b09079b922267f960263ee48dd0",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

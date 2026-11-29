@@ -1,0 +1,356 @@
+{
+ "stage": "f3_direction_value",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 64,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 15,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103"
+   ]
+  },
+  "aim_lateral_range_m": [
+   0.1,
+   0.2
+  ],
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt"
+ },
+ "rows": [
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "still",
+   "n_ball_episodes": 112,
+   "n_hit": 112,
+   "avoid_rate": 0.0,
+   "ci95_avoid": [
+    0.0,
+    0.0332
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "away",
+   "n_ball_episodes": 112,
+   "n_hit": 2,
+   "avoid_rate": 0.9821,
+   "ci95_avoid": [
+    0.9372,
+    0.9951
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "same",
+   "n_ball_episodes": 112,
+   "n_hit": 112,
+   "avoid_rate": 0.0,
+   "ci95_avoid": [
+    0.0,
+    0.0332
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "away_bearing",
+   "n_ball_episodes": 112,
+   "n_hit": 59,
+   "avoid_rate": 0.4732,
+   "ci95_avoid": [
+    0.3832,
+    0.565
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "forward",
+   "n_ball_episodes": 112,
+   "n_hit": 110,
+   "avoid_rate": 0.0179,
+   "ci95_avoid": [
+    0.0049,
+    0.0628
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "policy": "random",
+   "n_ball_episodes": 112,
+   "n_hit": 56,
+   "avoid_rate": 0.5,
+   "ci95_avoid": [
+    0.4089,
+    0.5911
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "still",
+   "n_ball_episodes": 112,
+   "n_hit": 112,
+   "avoid_rate": 0.0,
+   "ci95_avoid": [
+    0.0,
+    0.0332
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "away",
+   "n_ball_episodes": 112,
+   "n_hit": 0,
+   "avoid_rate": 1.0,
+   "ci95_avoid": [
+    0.9668,
+    1.0
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "same",
+   "n_ball_episodes": 112,
+   "n_hit": 112,
+   "avoid_rate": 0.0,
+   "ci95_avoid": [
+    0.0,
+    0.0332
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "away_bearing",
+   "n_ball_episodes": 112,
+   "n_hit": 0,
+   "avoid_rate": 1.0,
+   "ci95_avoid": [
+    0.9668,
+    1.0
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "forward",
+   "n_ball_episodes": 112,
+   "n_hit": 110,
+   "avoid_rate": 0.0179,
+   "ci95_avoid": [
+    0.0049,
+    0.0628
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "policy": "random",
+   "n_ball_episodes": 112,
+   "n_hit": 48,
+   "avoid_rate": 0.5714,
+   "ci95_avoid": [
+    0.4789,
+    0.6592
+   ],
+   "fall_rate": 0.0,
+   "distance_m": 6.0,
+   "flight_s": 0.6
+  }
+ ],
+ "coupling_note": "away/same은 맞을 쪽(조준 오프셋) 기준, away_bearing은 방위 기준이다. independent에서는 두 부호가 독립으로 뽑히고 coincide에서는 같다 (D110)",
+ "verdicts": [
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "vs": "same",
+   "gain": 0.9821,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "vs": "away_bearing",
+   "gain": 0.5089,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "vs": "forward",
+   "gain": 0.9642,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "vs": "random",
+   "gain": 0.4821,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "independent",
+   "vs": "still",
+   "gain": 0.9821,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "vs": "same",
+   "gain": 1.0,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "vs": "away_bearing",
+   "gain": 0.0,
+   "overlap": true,
+   "away_higher_nonoverlapping": false
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "vs": "forward",
+   "gain": 0.9821,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "vs": "random",
+   "gain": 0.4286,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  },
+  {
+   "speed_m_s": 10.0,
+   "coupling": "coincide",
+   "vs": "still",
+   "gain": 1.0,
+   "overlap": false,
+   "away_higher_nonoverlapping": true
+  }
+ ],
+ "direction_matters": true,
+ "runtime_s": 303.71727934404043,
+ "note": "정답으로 공이 오는 쪽을 알려준 뒤 네 고정 정책을 비교했다. away가 same·random보다 구간 비중첩으로 높아야 방향 성분이 의미 있다",
+ "_provenance": {
+  "source": "reports/f3_direction_coupling.json",
+  "script": "scripts/f3_direction_value.py",
+  "run_id": "f3_direction_value",
+  "generating_commit_inferred": "40fd8148d5be",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "469dd6a8c9a1d91656a82351de6bf8f677d86f5ee786f05ff4e1ad3ae48e1720",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

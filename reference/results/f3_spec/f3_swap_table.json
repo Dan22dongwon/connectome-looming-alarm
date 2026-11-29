@@ -1,0 +1,312 @@
+{
+ "stage": "f3_swap_table",
+ "registered": "D216 ((c)2)",
+ "no_gpu": true,
+ "swap_dir": "./reports/f3_swap",
+ "spec_dir": "./reports/f3_spec_coincide",
+ "calibration": "등록 보정 (D206) - reports/f3_alarm_timing_coincide.json · ⑥ 임계 0.234718",
+ "run_to_run_spread": {
+  "value": 0.0273,
+  "mark": "[확실]",
+  "source": "등록 보정 묶음에서 직접 쟀다 (D220)"
+ },
+ "hypothesis": {
+  "mark": "[추정]",
+  "registered": "D216 ((c)2, 실행 전 커밋)",
+  "text": "A ≈ ⑥ 이고 B ≈ 섞기 GF → 배선의 이득은 주로 **좌우 분리(방향)**에서 온다. C는 시점의 상한을 준다",
+  "reporting": "어느 쪽이든 그대로 보고한다 - 가설이 틀리면 틀렸다고 적는다",
+  "not_a_proposal": "A는 방향을, C는 경보 시점을 **정답**에서 받는다 - 대조군이고 성능 제안이 아니다"
+ },
+ "arms": {
+  "A": {
+   "label": "A: 경보 시점 = 섞기 GF(s3) · 방향 = 정답 쪽",
+   "truth_injected": "방향 (정답 쪽 = `bearing_deg`의 부호)",
+   "status": "측정",
+   "avoid_rate": 0.2944,
+   "ci95": [
+    0.269,
+    0.3211
+   ],
+   "n_ball": 1172,
+   "false_alarm_rate_per_episode": 0.0042,
+   "swap": {
+    "arm": "A",
+    "label": "A: 경보 시점 = 섞기 GF(s3) · 방향 = 정답 쪽",
+    "expects_readout": "circuit_shuffled_gf_s3",
+    "seed": 20271101,
+    "n_envs": 32,
+    "counters": {
+     "episodes": 2350,
+     "steps": 5121,
+     "alarm_overridden": 0,
+     "side_overridden": 113601,
+     "draws": 0
+    },
+    "registered": "D216 ((c)2, 실행 전 커밋)",
+    "truth_injected": "방향 (정답 쪽 = `bearing_deg`의 부호)",
+    "rule_3": "정답 주입은 `src/eval/` 안에서만 한다 - 감지기 작업자는 프레임만 받고 이 모듈을 보지 않는다 (CLAUDE.md 규칙 3)",
+    "limit": "이 팔은 **대조군이고 제안이 아니다** - 정답을 쓰므로 성능으로 보고하지 않는다"
+   },
+   "n_rows": 2350
+  },
+  "B": {
+   "label": "B: 경보 시점 = 진짜 GF · 방향 = 무작위 (에피소드당 1회)",
+   "truth_injected": "없다 - 무작위 쪽이다 (정답을 읽지 않는다)",
+   "status": "측정",
+   "avoid_rate": 0.2309,
+   "ci95": [
+    0.2076,
+    0.256
+   ],
+   "n_ball": 1165,
+   "false_alarm_rate_per_episode": 0.0008,
+   "swap": {
+    "arm": "B",
+    "label": "B: 경보 시점 = 진짜 GF · 방향 = 무작위 (에피소드당 1회)",
+    "expects_readout": "circuit_gf",
+    "seed": 20271101,
+    "n_envs": 32,
+    "counters": {
+     "episodes": 2364,
+     "steps": 5121,
+     "alarm_overridden": 0,
+     "side_overridden": 148852,
+     "draws": 2396
+    },
+    "registered": "D216 ((c)2, 실행 전 커밋)",
+    "truth_injected": "없다 - 무작위 쪽이다 (정답을 읽지 않는다)",
+    "rule_3": "정답 주입은 `src/eval/` 안에서만 한다 - 감지기 작업자는 프레임만 받고 이 모듈을 보지 않는다 (CLAUDE.md 규칙 3)",
+    "limit": "이 팔은 **대조군이고 제안이 아니다** - 정답을 쓰므로 성능으로 보고하지 않는다"
+   },
+   "n_rows": 2364
+  },
+  "C": {
+   "label": "C: 경보 시점 = 정답 (발사 시각 기준) · 방향 = 진짜 GF 판독",
+   "truth_injected": "경보 시점 (발사 시각 = `launched`)",
+   "status": "측정",
+   "avoid_rate": 0.5226,
+   "ci95": [
+    0.4937,
+    0.5513
+   ],
+   "n_ball": 1152,
+   "false_alarm_rate_per_episode": 0.0,
+   "swap": {
+    "arm": "C",
+    "label": "C: 경보 시점 = 정답 (발사 시각 기준) · 방향 = 진짜 GF 판독",
+    "expects_readout": "circuit_gf",
+    "seed": 20271101,
+    "n_envs": 32,
+    "counters": {
+     "episodes": 2309,
+     "steps": 5121,
+     "alarm_overridden": 13573,
+     "side_overridden": 0,
+     "draws": 0
+    },
+    "registered": "D216 ((c)2, 실행 전 커밋)",
+    "truth_injected": "경보 시점 (발사 시각 = `launched`)",
+    "rule_3": "정답 주입은 `src/eval/` 안에서만 한다 - 감지기 작업자는 프레임만 받고 이 모듈을 보지 않는다 (CLAUDE.md 규칙 3)",
+    "limit": "이 팔은 **대조군이고 제안이 아니다** - 정답을 쓰므로 성능으로 보고하지 않는다"
+   },
+   "n_rows": 2309
+  }
+ },
+ "references": {
+  "circuit_gf": {
+   "status": "측정",
+   "avoid_rate": 0.3761,
+   "ci95": [
+    0.3487,
+    0.4043
+   ]
+  },
+  "circuit_shuffled_gf_s3": {
+   "status": "측정",
+   "avoid_rate": 0.2218,
+   "ci95": [
+    0.199,
+    0.2465
+   ]
+  }
+ },
+ "pairs": {
+  "A_vs_gf": {
+   "a": "팔 A",
+   "b": "circuit_gf",
+   "question": "A ≈ ⑥ 인가 (가설이 예측한 짝)",
+   "n_envs": 32,
+   "cluster": "환경",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+   "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+   "n_envs_only_a": 0,
+   "n_envs_only_b": 0,
+   "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+   "rate_a": 0.2944,
+   "rate_b": 0.3761,
+   "point": -0.0817,
+   "ci95": [
+    -0.1202,
+    -0.043
+   ],
+   "excludes_zero": true,
+   "n_envs_same_direction": 24,
+   "direction_phrase": "24/32 환경 같은 방향",
+   "run_to_run_spread": 0.0273,
+   "separable": true,
+   "order_claimable": true,
+   "direction": "A < B",
+   "n_without_outcome": 0,
+   "verdict": "A < B",
+   "verdict_rule": "구간이 0을 빼고 **그리고** 차이가 퍼짐보다 클 때만 순서를 주장한다 (퍼짐 0.0273, D202·D220)"
+  },
+  "A_vs_shuffled": {
+   "a": "팔 A",
+   "b": "circuit_shuffled_gf_s3",
+   "question": "A가 안쪽 판독(섞기 GF)보다 높은가",
+   "n_envs": 32,
+   "cluster": "환경",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+   "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+   "n_envs_only_a": 0,
+   "n_envs_only_b": 0,
+   "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+   "rate_a": 0.2944,
+   "rate_b": 0.2218,
+   "point": 0.0725,
+   "ci95": [
+    0.0409,
+    0.1029
+   ],
+   "excludes_zero": true,
+   "n_envs_same_direction": 24,
+   "direction_phrase": "24/32 환경 같은 방향",
+   "run_to_run_spread": 0.0273,
+   "separable": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "n_without_outcome": 0,
+   "verdict": "A > B",
+   "verdict_rule": "구간이 0을 빼고 **그리고** 차이가 퍼짐보다 클 때만 순서를 주장한다 (퍼짐 0.0273, D202·D220)"
+  },
+  "B_vs_shuffled": {
+   "a": "팔 B",
+   "b": "circuit_shuffled_gf_s3",
+   "question": "B ≈ 섞기 GF 인가 (가설이 예측한 짝)",
+   "n_envs": 32,
+   "cluster": "환경",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+   "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+   "n_envs_only_a": 0,
+   "n_envs_only_b": 0,
+   "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+   "rate_a": 0.2309,
+   "rate_b": 0.2218,
+   "point": 0.0091,
+   "ci95": [
+    -0.0173,
+    0.0353
+   ],
+   "excludes_zero": false,
+   "n_envs_same_direction": 17,
+   "direction_phrase": "17/32 환경 같은 방향",
+   "run_to_run_spread": 0.0273,
+   "separable": false,
+   "order_claimable": false,
+   "direction": null,
+   "n_without_outcome": 0,
+   "verdict": "구별되지 않는다",
+   "verdict_rule": "구간이 0을 빼고 **그리고** 차이가 퍼짐보다 클 때만 순서를 주장한다 (퍼짐 0.0273, D202·D220)"
+  },
+  "B_vs_gf": {
+   "a": "팔 B",
+   "b": "circuit_gf",
+   "question": "B가 ⑥보다 낮은가",
+   "n_envs": 32,
+   "cluster": "환경",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+   "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+   "n_envs_only_a": 0,
+   "n_envs_only_b": 0,
+   "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+   "rate_a": 0.2309,
+   "rate_b": 0.3761,
+   "point": -0.1452,
+   "ci95": [
+    -0.1874,
+    -0.1014
+   ],
+   "excludes_zero": true,
+   "n_envs_same_direction": 29,
+   "direction_phrase": "29/32 환경 같은 방향",
+   "run_to_run_spread": 0.0273,
+   "separable": true,
+   "order_claimable": true,
+   "direction": "A < B",
+   "n_without_outcome": 0,
+   "verdict": "A < B",
+   "verdict_rule": "구간이 0을 빼고 **그리고** 차이가 퍼짐보다 클 때만 순서를 주장한다 (퍼짐 0.0273, D202·D220)"
+  },
+  "C_vs_gf": {
+   "a": "팔 C",
+   "b": "circuit_gf",
+   "question": "시점을 정답으로 주면 얼마나 오르는가 (상한)",
+   "n_envs": 32,
+   "cluster": "환경",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+   "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+   "n_envs_only_a": 0,
+   "n_envs_only_b": 0,
+   "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+   "rate_a": 0.5226,
+   "rate_b": 0.3761,
+   "point": 0.1465,
+   "ci95": [
+    0.1108,
+    0.183
+   ],
+   "excludes_zero": true,
+   "n_envs_same_direction": 29,
+   "direction_phrase": "29/32 환경 같은 방향",
+   "run_to_run_spread": 0.0273,
+   "separable": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "n_without_outcome": 0,
+   "verdict": "A > B",
+   "verdict_rule": "구간이 0을 빼고 **그리고** 차이가 퍼짐보다 클 때만 순서를 주장한다 (퍼짐 0.0273, D202·D220)"
+  }
+ },
+ "verdict": {
+  "mark": "[추정] 가설 · [확실] 수치",
+  "a_matches_gf": false,
+  "b_matches_shuffled": true,
+  "holds": false,
+  "reading": "가설과 **어긋난다** - A가 ⑥과 구별된다(A < B). 가설이 **틀렸다**고 적는다",
+  "equivalence_limit": "'≈'는 **구별되지 않는다**는 뜻이고 같다는 증거가 아니다 - 동등성 검정을 한 것이 아니다",
+  "reason": "두 예측을 다 보았다"
+ },
+ "rule_3": "정답 주입은 `src/eval/f3_signal_swap.py` 안에서만 했다 - 감지기 작업자는 프레임만 받는다 (CLAUDE.md 규칙 3)",
+ "note": "[확실] 학습 없음 · 사람 규칙 · 팔마다 한 번. 통계는 D202(군집 = 환경 32)이고 1단계와 **같은 절차**다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_swap_table.json",
+  "script": "scripts/f3_swap_table.py",
+  "run_id": "f3_swap_table",
+  "generating_commit_inferred": "f69482f34435",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "927945c1ff3cf3cb0840759aeca1616ea0c00b1db269969d88b34203cefd9495",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,610 @@
+{
+ "stage": "f3_rule_gate",
+ "registered": "D160",
+ "rows": [
+  {
+   "detector": "circuit_pattern",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 575,
+   "n_null": 596,
+   "command_sum_mean": 8.215,
+   "signal_report": {
+    "detector": "circuit_pattern",
+    "threshold": 0.234321,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 최댓값",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 11040,
+     "n_edges": 37120,
+     "n_envs": 32,
+     "weights": {
+      "n_edges": 37120,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 37120,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 382784.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20271101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2561
+    },
+    "calibration": {
+     "threshold": 0.234321,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.1982,
+     "source": "reports/f3_alarm_timing_coincide.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.234321,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.1982,
+    "source": "reports/f3_alarm_timing_coincide.json"
+   },
+   "avoid_rate": 0.2017,
+   "ci95": [
+    0.171,
+    0.2365
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_pattern",
+   "signal": "대리 신호",
+   "n_ball": 569,
+   "n_null": 590,
+   "command_sum_mean": 20.545,
+   "avoid_rate": 0.3743,
+   "ci95": [
+    0.3355,
+    0.4148
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_pattern",
+   "signal": "충실도 (D160 기준 (나))",
+   "closed_loop": 0.2017,
+   "surrogate": 0.3743,
+   "ci95_closed_loop": [
+    0.171,
+    0.2365
+   ],
+   "ci95_surrogate": [
+    0.3355,
+    0.4148
+   ],
+   "overlap": false,
+   "verdict": "비중첩 - 표집 규칙을 고치고 다시 잰 뒤 학습을 시작한다"
+  },
+  {
+   "detector": "circuit_gf",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 573,
+   "n_null": 584,
+   "command_sum_mean": 10.331,
+   "signal_report": {
+    "detector": "circuit_gf",
+    "threshold": 0.234718,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 최댓값",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 11040,
+     "n_edges": 37120,
+     "n_envs": 32,
+     "weights": {
+      "n_edges": 37120,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 37120,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 382784.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20271101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2561
+    },
+    "calibration": {
+     "threshold": 0.234718,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.1982,
+     "source": "reports/f3_alarm_timing_coincide.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.234718,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.1982,
+    "source": "reports/f3_alarm_timing_coincide.json"
+   },
+   "avoid_rate": 0.3822,
+   "ci95": [
+    0.3433,
+    0.4226
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_gf",
+   "signal": "대리 신호",
+   "n_ball": 566,
+   "n_null": 615,
+   "command_sum_mean": 16.788,
+   "avoid_rate": 0.4223,
+   "ci95": [
+    0.3822,
+    0.4633
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_gf",
+   "signal": "충실도 (D160 기준 (나))",
+   "closed_loop": 0.3822,
+   "surrogate": 0.4223,
+   "ci95_closed_loop": [
+    0.3433,
+    0.4226
+   ],
+   "ci95_surrogate": [
+    0.3822,
+    0.4633
+   ],
+   "overlap": true,
+   "verdict": "대리 분포를 쓴다"
+  },
+  {
+   "detector": "circuit_shuffled",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 572,
+   "n_null": 617,
+   "command_sum_mean": 7.417,
+   "signal_report": {
+    "detector": "circuit_shuffled",
+    "threshold": 0.254047,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 최댓값",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 11040,
+     "n_edges": 37120,
+     "n_envs": 32,
+     "weights": {
+      "n_edges": 37120,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 37120,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 382784.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20271101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2561
+    },
+    "calibration": {
+     "threshold": 0.254047,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.1982,
+     "source": "reports/f3_alarm_timing_coincide.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.254047,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.1982,
+    "source": "reports/f3_alarm_timing_coincide.json"
+   },
+   "avoid_rate": 0.1748,
+   "ci95": [
+    0.1459,
+    0.2081
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_shuffled",
+   "signal": "대리 신호",
+   "n_ball": 588,
+   "n_null": 572,
+   "command_sum_mean": 16.509,
+   "avoid_rate": 0.3078,
+   "ci95": [
+    0.2719,
+    0.3463
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_shuffled",
+   "signal": "충실도 (D160 기준 (나))",
+   "closed_loop": 0.1748,
+   "surrogate": 0.3078,
+   "ci95_closed_loop": [
+    0.1459,
+    0.2081
+   ],
+   "ci95_surrogate": [
+    0.2719,
+    0.3463
+   ],
+   "overlap": false,
+   "verdict": "비중첩 - 표집 규칙을 고치고 다시 잰 뒤 학습을 시작한다"
+  },
+  {
+   "detector": "engineered",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 575,
+   "n_null": 604,
+   "command_sum_mean": 9.678,
+   "signal_report": {
+    "detector": "engineered",
+    "threshold": 0.218598,
+    "min_frames": 1,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 평균 방위",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": null,
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2561
+    },
+    "calibration": {
+     "threshold": 0.218598,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.1982,
+     "source": "reports/f3_alarm_timing_coincide.json"
+    },
+    "graph_version": null,
+    "graph_hash": null,
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.218598,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.1982,
+    "source": "reports/f3_alarm_timing_coincide.json"
+   },
+   "avoid_rate": 0.2487,
+   "ci95": [
+    0.2151,
+    0.2856
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "engineered",
+   "signal": "대리 신호",
+   "n_ball": 565,
+   "n_null": 585,
+   "command_sum_mean": 21.529,
+   "avoid_rate": 0.5239,
+   "ci95": [
+    0.4827,
+    0.5648
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "engineered",
+   "signal": "충실도 (D160 기준 (나))",
+   "closed_loop": 0.2487,
+   "surrogate": 0.5239,
+   "ci95_closed_loop": [
+    0.2151,
+    0.2856
+   ],
+   "ci95_surrogate": [
+    0.4827,
+    0.5648
+   ],
+   "overlap": false,
+   "verdict": "비중첩 - 표집 규칙을 고치고 다시 잰 뒤 학습을 시작한다"
+  },
+  {
+   "detector": "ttc_integrator",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 581,
+   "n_null": 579,
+   "command_sum_mean": 8.741,
+   "signal_report": {
+    "detector": "ttc_integrator",
+    "threshold": 0.26142,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 평균 방위",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 6048,
+     "n_edges": 6016,
+     "n_envs": 32,
+     "weights": {
+      "n_edges": 6016,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 6016,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 51232.0,
+      "mean_weight_mV": 2.3418882978723405
+     },
+     "rng_seed": 20271101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2561
+    },
+    "calibration": {
+     "threshold": 0.26142,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.1351,
+     "source": "reports/f3_alarm_timing_coincide.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.26142,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.1351,
+    "source": "reports/f3_alarm_timing_coincide.json"
+   },
+   "avoid_rate": 0.1687,
+   "ci95": [
+    0.1404,
+    0.2013
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "ttc_integrator",
+   "signal": "대리 신호",
+   "n_ball": 561,
+   "n_null": 583,
+   "command_sum_mean": 14.655,
+   "avoid_rate": 0.5775,
+   "ci95": [
+    0.5363,
+    0.6178
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "ttc_integrator",
+   "signal": "충실도 (D160 기준 (나))",
+   "closed_loop": 0.1687,
+   "surrogate": 0.5775,
+   "ci95_closed_loop": [
+    0.1404,
+    0.2013
+   ],
+   "ci95_surrogate": [
+    0.5363,
+    0.6178
+   ],
+   "overlap": false,
+   "verdict": "비중첩 - 표집 규칙을 고치고 다시 잰 뒤 학습을 시작한다"
+  }
+ ],
+ "floor": {
+  "signal": "constant_silent",
+  "avoid_rate": 0.0018,
+  "ci95": [
+   0.0007,
+   0.0045
+  ]
+ },
+ "num_envs": 32,
+ "episodes": 16,
+ "seed": 20271101,
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 32,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "coupling": "coincide",
+   "limit_coupling": "independent",
+   "lead_window_s": 0.3,
+   "aim_noise_sigma_m": 0.05,
+   "zigzag_period_s": 0.4,
+   "frontal_bearing_deg": 5.0,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 42,
+   "base_obs_dim": 15,
+   "signal_history_s": 0.2,
+   "signal_history_steps": 10,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103",
+    "D120",
+    "D131"
+   ]
+  },
+  "camera": {
+   "width": 160,
+   "height": 120,
+   "fps": 50.0,
+   "mount": "매 정책 스텝 수동 포즈 (D96)"
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+  "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531"
+ },
+ "graph_version": "v0.3.0",
+ "runtime_s": 2900.9837212319835,
+ "note": "[확실] 학습 없음 - 사람 규칙을 그대로 돌렸다. 이 값이 그 입력의 **실현 가능 상한**이다. test 분할과 무관하다",
+ "_provenance": {
+  "source": "reports/f3_rule_gate.json",
+  "script": "scripts/f3_rule_gate.py",
+  "run_id": "f3_rule_gate",
+  "generating_commit_inferred": "2685f3eaa8d4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "30d7fd844a2918657a779b0044c76ceb04d029e7f7c98674be359c2810a0a4bf",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

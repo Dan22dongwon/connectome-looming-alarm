@@ -1,0 +1,989 @@
+번호,문장_파일,값,결과_파일,경로,run_id,D번호,비고
+N01,02_methods.md,31,f2/graph_manifest.json,/selection_rule/output_selection/n_output_neurons,graph_manifest,D114,하강뉴런 수 (규칙 descending_from_seeds_v1)
+N02,02_methods.md,17,f2/graph_manifest.json,/selection_rule/output_selection/n_output_cell_types,graph_manifest,D114,하강뉴런 세포형 수
+N03,02_methods.md,"1,160",f2/graph_manifest.json,/selection_rule/output_selection/n_pairs_kept,graph_manifest,D61·D114,5시냅스 기준 통과 간선 수
+N04,02_methods.md,"2,729",f2/graph_manifest.json,/selection_rule/output_selection/n_pairs_before_threshold,graph_manifest,D61·D114,기준 적용 전 쌍 수
+N05,02_methods.md,5,f2/graph_manifest.json,/edge_threshold/primary,graph_manifest,D61,간선 포함 최소 시냅스 수
+N06,02_methods.md,b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd,f2/graph_manifest.json,/hashes/graph,graph_manifest,D132,그래프 v0.3.0 해시 (게이트가 실행 때마다 확인)
+N07,04_limitations.md,0.073,f2/graph_manifest.json,/retained_input_fraction_outputs/direct,graph_manifest,D114,하강뉴런 입력 중 그래프에 남은 비율
+N08,02_methods.md,432,e0/e0_pathB_dev_summary.json,/n_clips,e0_pathB_dev_summary,D06,E0 dev 클립 수
+N09,02_methods.md,144,e0/e0_pathB_dev_summary.json,/n_approach,e0_pathB_dev_summary,D06,그 중 접근 클립 수
+N10,03_results.md,0.774,e0/roc_dev.json,/auc_envelope/connectome_pathB,roc_dev,D08,회로 경로 B AUC
+N11,03_results.md,0.915,e0/roc_dev.json,/auc_envelope/ttc_integrator,roc_dev,D08,가장 높은 기준선(TTC 적분기) AUC
+N12,03_results.md,0.965,e0/e0_pathB_dev_summary.json,/hit_rate,e0_pathB_dev_summary,D08,회로 기본 판독 적중률 (작동점 1개)
+N13,03_results.md,0.726,e0/e0_pathB_dev_summary.json,/false_alarm_rate,e0_pathB_dev_summary,D08,같은 작동점의 오경보율
+N14,03_results.md,0.479,e0/e0_pathB_dev_summary.json,/lead_time_s/median,e0_pathB_dev_summary,D08,선행시간 중앙값 (s)
+N15,03_results.md,0.917,e0/roc_dev.json,"/fixed_fa[model=ttc,fa_target=0.2]/hit_rate",roc_dev,D08,오경보 0.20에서 TTC 적중률
+N16,03_results.md,64,f1/f1_dir_6m.json,"/rows[bearing_deg=0.0,speed_m_s=10.0,action=none]/n_hit",f1,D120,"10 m/s·정면, 아무것도 안 하면 64/64 피격"
+N17,03_results.md,32,f1/f1_dir_6m.json,"/rows[bearing_deg=0.0,speed_m_s=10.0,action=A]/n_hit",f1,D120,같은 조건에서 최대 횡이동(A)의 피격 수
+N18,03_results.md,0,f1/f1_dir_6m.json,"/rows[bearing_deg=0.0,speed_m_s=5.0,action=A]/n_hit",f1,D120,5 m/s에서는 A가 전부 피한다
+N20,03_results.md,0.909,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_pattern]/fraction_remaining_ge_0p43",f3_detect,D116,②DN 패턴: 남은 시간 ≥ 0.43 s 비율
+N21,03_results.md,0.833,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_gf]/fraction_remaining_ge_0p43",f3_detect,D116,⑥GF 단독
+N22,03_results.md,0.894,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_shuffled]/fraction_remaining_ge_0p43",f3_detect,D116,③섞은 회로
+N23,03_results.md,0.258,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=engineered]/fraction_remaining_ge_0p43",f3_detect,D116,"④공학식 (원 설정, 2프레임)"
+N24,03_results.md,0.963,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_pattern]/direction_by_bearing/accuracy",f3_detect,D119,②의 방향 정답률 (방위 틀)
+N25,03_results.md,0.980,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=engineered]/direction_by_bearing/accuracy",f3_detect,D119,④의 방향 정답률
+N26,03_results.md,0.333,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_shuffled]/direction_by_bearing/accuracy",f3_detect,D119,③의 방향 정답률
+N27,03_results.md,0.115,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=circuit_pattern]/false_alarm_by_movement/slow/rate",f3_detect,D123,②의 헛경보율 (느린 이동 중)
+N28,03_results.md,7,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=engineered]/lateness/frames_after_first_detection_median",f3_detect,D126,④가 최초 검출 뒤 경보까지 쓴 프레임
+N29,03_results.md,2.693,f3_detect/f3_detect.json,"/rows[speed_m_s=10.0,detector=engineered]/lateness/angular_size_at_alarm_deg_median",f3_detect,D126,그때의 각크기 (도)
+N30,03_results.md,0.409,f3_detect/f3_engineered_tuning.json,"/rows[speed_m_s=10.0,alpha=0.5,min_frames=1]/at_false_alarm/0.20/fraction_ge_needed",f3_engineered_tuning,D126,④를 같은 예산으로 조정한 뒤 (1프레임)
+N31,03_results.md,0.771,f3_detect/f3_detect.json,/shuffle_report/edges_changed_fraction,f3_detect,D09·D114,섞은 회로에서 바뀐 간선 비율
+N32,03_results.md,0.925,f3_detect/f3_decoders.json,/models/circuit_pattern/cross_validation/accuracy,f3_fit_decoder,D117,방향 해독기 군집 교차검증 정답률 (②)
+N33,03_results.md,0.935,f3_detect/f3_decoders.json,/models/circuit_gf/cross_validation/accuracy,f3_fit_decoder,D117,같은 해독기 (⑥)
+N34,03_results.md,0.874,f3_detect/f3_alarm_decoders.json,/models/circuit_pattern/dev_alarm_timing/alarm_rate,f3_fit_alarm,D129,경보 해독기 경보율 (②)
+N35,03_results.md,0.283,f3_detect/f3_alarm_decoders.json,/models/circuit_pattern/dev_alarm_timing/lead_time_s/median,f3_fit_alarm,D129,②의 선행시간 중앙값 (s)
+N36,03_results.md,0.437,f3_detect/f3_alarm_decoders.json,/models/circuit_gf/dev_alarm_timing/alarm_rate,f3_fit_alarm,D129,⑥의 경보율
+N37,03_results.md,0.133,f3_detect/f3_alarm_decoders.json,/models/circuit_gf/dev_alarm_timing/lead_time_s/median,f3_fit_alarm,D129,⑥의 선행시간 중앙값 (s)
+N38,02_methods.md,4.92,f3_design/f3_circuit_cost.json,/rows[graph_version=v0.3.0]/circuit_ms_per_frame,f3_circuit_cost,D118,회로 1프레임 계산 비용 (ms)
+N40,02_methods.md,1.00,f3_detect/f3_obs_check.json,/sign_agreement_dir_y,f3_obs_check,D146,관측의 방향 칸 부호가 참 방향과 일치하는 비율
+N41,02_methods.md,1.779,f3_detect/f3_obs_check.json,/normalised_separation_dir_y,f3_obs_check,D146,좌우 두 집단의 정규화된 분리
+N45,03_results.md,0.925,f3_design/f3_rule_baseline.json,/rows[policy=on_alarm]/avoid_rate,f3_lead_check,D131·D133,사람 규칙 기준점의 회피율
+N46,03_results.md,0.907,f3_design/f3_rule_baseline.json,"wilson95_lo(/rows[policy=on_alarm]/avoid_rate,/rows[policy=on_alarm]/n_ball)",f3_lead_check,D131·D135,같은 값의 윌슨 95 % 하한 (파생)
+N47,03_results.md,0.940,f3_design/f3_rule_baseline.json,"wilson95_hi(/rows[policy=on_alarm]/avoid_rate,/rows[policy=on_alarm]/n_ball)",f3_lead_check,D131·D135,윌슨 95 % 상한 (파생)
+N48,03_results.md,0.370,f3_design/f3_rule_baseline.json,/rows[policy=on_alarm]/reward_mean,f3_lead_check,D131,규칙의 평균 보상
+N49,03_results.md,41.0,f3_design/f3_rule_baseline.json,/rows[policy=on_alarm]/command_sum_mean,f3_lead_check,D131,규칙의 이동량
+N50,03_results.md,0.000,f3_design/f3_rule_baseline.json,/rows[policy=lateral]/avoid_rate,f3_lead_check,D131,상시 횡이동 꼼수는 선행 조준에서 0이 된다
+N51,03_results.md,0.036,f3_design/f3_rule_baseline.json,/rows[policy=zigzag]/avoid_rate,f3_lead_check,D131,지그재그
+N55,03_results.md,0.915,f3_gate/f3_gate8_oracle.json,/eval/avoid_rate,f3_oracle_seed20271101_it600,D153,관문 8차 ①정답 입력의 회피율
+N56,03_results.md,0.903,f3_gate/f3_gate8_oracle.json,"wilson95_lo(/eval/avoid_rate,/eval/n_ball)",f3_oracle_seed20271101_it600,D135·D153,윌슨 95 % 하한 (파생)
+N57,03_results.md,0.926,f3_gate/f3_gate8_oracle.json,"wilson95_hi(/eval/avoid_rate,/eval/n_ball)",f3_oracle_seed20271101_it600,D135·D153,윌슨 95 % 상한 (파생)
+N58,03_results.md,0.414,f3_gate/f3_gate8_oracle.json,/eval/reward_mean,f3_oracle_seed20271101_it600,D153,같은 정책의 평균 보상
+N59,03_results.md,18.4,f3_gate/f3_gate8_oracle.json,/eval/command_sum_mean,f3_oracle_seed20271101_it600,D153,같은 정책의 이동량
+N60,03_results.md,0.999,f3_gate/f3_gate8_oracle.json,/imitation/discrete_agreement,f3_oracle_seed20271101_it600,D153,모방 적합이 규칙과 같은 쪽을 고른 비율
+N61,03_results.md,0.785,f3_gate/f3_gate8_oracle.json,/imitation/avoid_rate_after_imitation,f3_oracle_seed20271101_it600,D153,RL 전 (모방만) 회피율
+N62,03_results.md,0.837,f3_gate/f3_gate6_oracle.json,/eval/avoid_rate,f3_oracle_seed20271101_it240,D149,"관문 6차 (shaping, 240 it)"
+N63,03_results.md,0.0009,f3_gate/f3_gate6_constant_silent.json,/eval/avoid_rate,f3_constant_silent_seed20271101_it240,D149,같은 관문의 하한 입력 ⑤b
+N64,03_results.md,0.503,f3_gate/f3_gate4_oracle.json,/eval/avoid_rate,f3_oracle_seed20271101_it240,D144,관문 4차 (이산 행동)
+N65,03_results.md,0.000,f3_gate/f3_gate8_constant_alarm.json,/eval/avoid_rate,f3_constant_alarm_seed20271101_it600,D151·D153,관문 8차 ⑤a (항상 경보) 같은 절차
+N66,03_results.md,0.0018,f3_gate/f3_gate8_constant_silent.json,/eval/avoid_rate,f3_constant_silent_seed20271101_it600,D151·D153,관문 8차 ⑤b (경보 없음) 같은 절차
+N67,03_results.md,0.0045,f3_gate/f3_gate8_constant_silent.json,"wilson95_hi(/eval/avoid_rate,/eval/n_ball)",f3_constant_silent_seed20271101_it600,D135·D153,하한의 윌슨 95 % 상한 (파생) - ①의 하한 0.903과 비교한다
+N68,03_results.md,55.8,f3_gate/f3_gate8_constant_alarm.json,/imitation/command_sum_after_imitation,f3_constant_alarm_seed20271101_it600,D153,⑤a는 모방을 똑같이 해도 (이동량 55.8) 피하지 못한다
+N70,03_results.md,6.12,f3_sanity/f3_sanity_perstep.json,/checks[check=S1]/eval_command_sum_mean,f3_sanity,D140,S1 (이동 벌점만): 정지에 수렴한 뒤의 이동량
+N71,03_results.md,480,f3_sanity/f3_sanity_perstep.json,/checks[check=S1]/command_sum_max_possible,f3_sanity,D140,같은 척도의 최대값
+N80,03_results.md,0.477,f3_design/p4_judge.json,"/rows[bearing_deg=0.0,candidate=none]/rate",p4_judge,D56·D57,P-4: PREPARE 없이 넘어진 비율
+N81,03_results.md,0.469,f3_design/p4_judge.json,"/rows[bearing_deg=0.0,candidate=shallow_slow]/rate",p4_judge,D56·D57,P-4: 후보 자세에서 넘어진 비율 (차이 없음)
+N90,03_results.md,25,f3_main/f3_loopc_table.json,/n_runs,f3_loopc_table,D151·D196,"본 결과 - 폐루프 평가 회수 (5입력 × 시드 5, 실패 0)"
+N91,03_results.md,4.13,f3_design/f3_eval_time.json,/closed_loop_hours_camera_4,f3_eval_time,D118·D154,"폐루프 평가 시간 (카메라 입력 4종, 직렬 1환경 환산 [추정])"
+N92,03_results.md,0.05,f3_main/f3_loopc_table.json,/gap_verdict/threshold,f3_loopc_table,D151·D178,대리와 폐루프의 간격 기준 - 넘는 입력이 둘이라 판정 발동
+N93,02_methods.md,0.9148,e0/roc_dev.json,/auc_envelope/ttc_integrator,roc_dev,D159,E0 AUC 포락선 - 단순 적분 대조 (최고). ④가 아니다
+N94,02_methods.md,0.8390,e0/roc_dev.json,/auc_envelope/lplc2_functional,roc_dev,D159,E0 AUC 포락선 - ④ 공학식이 쓰는 모델
+N95,03_results.md,0.37,f3_detect/f3_alarm_timing.json,"/rows[dataset=capture,detector=circuit_pattern,reading=해독기 확률]/lead_s/median",f3_alarm_timing,D158,로봇 캡처에 해독기를 적용한 ② 선행 중앙
+N96,03_results.md,0.44,f3_detect/f3_alarm_timing.json,"/rows[dataset=capture,detector=circuit_gf,reading=해독기 확률]/lead_s/median",f3_alarm_timing,D158,같은 적용의 ⑥ 선행 중앙
+N97,03_results.md,0.304,f3_detect/f3_alarm_timing.json,"/rows[dataset=capture,detector=circuit_pattern,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing,D158,② 0.43 s 이상 비율 (캡처·해독기)
+N98,03_results.md,0.677,f3_detect/f3_alarm_timing.json,"/rows[dataset=capture,detector=circuit_gf,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing,D158,⑥ 0.43 s 이상 비율 (캡처·해독기)
+N99,03_results.md,0.9935,f3_main/f3_bearing_sides.json,/rows[file=f3_gate8_oracle.json]/plus/avoid_rate,f3_bearing_sides,D171,관문 8차 ① 방위 + 회피율 (정면 띠 제외)
+N100,03_results.md,0.9945,f3_main/f3_bearing_sides.json,/rows[file=f3_gate8_oracle.json]/minus/avoid_rate,f3_bearing_sides,D171,관문 8차 ① 방위 − 회피율
+N101,03_results.md,0.5134,f3_main/f3_main_oracle_seed20271101.json,/eval/avoid_rate,f3_main_oracle_seed20271101_it600,D169,본 학습 1회차 ① 회피율 (중간 관문 ⓐ 미달)
+N102,03_results.md,0.0473,f3_main/f3_bearing_sides.json,/rows[file=f3_main_oracle_seed20271101.json]/plus/avoid_rate,f3_bearing_sides,D171,본 학습 1회차 ① 방위 + 회피율 (쏠린 쪽)
+N103,03_results.md,0.9882,f3_main/f3_bearing_sides.json,/rows[file=f3_main_oracle_seed20271101.json]/minus/avoid_rate,f3_bearing_sides,D171,본 학습 1회차 ① 방위 − 회피율
+N104,03_results.md,0.947,f3_detect/f3_alarm_timing_coincide.json,"/rows[dataset=capture,detector=engineered,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing_coincide,D170,재촬영 캡처 ④ 0.43 s 이상 비율 (주 판독)
+N105,03_results.md,0.932,f3_detect/f3_alarm_timing_coincide.json,"/rows[dataset=capture,detector=ttc_integrator,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing_coincide,D170·D163,재촬영 캡처 ⑦ 0.43 s 이상 비율 · 결함 표시 D321(캡처 오프라인 ⑦이 모든 클립에 같은 Poisson 실현을 썼다) - 재보정 전 비교에 쓰지 않는다
+N106,03_results.md,0.881,f3_detect/f3_alarm_timing_coincide.json,"/rows[dataset=capture,detector=circuit_gf,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing_coincide,D170,재촬영 캡처 ⑥ 0.43 s 이상 비율
+N107,03_results.md,0.836,f3_detect/f3_alarm_timing_coincide.json,"/rows[dataset=capture,detector=circuit_pattern,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing_coincide,D170,재촬영 캡처 ② 0.43 s 이상 비율
+N108,03_results.md,0.611,f3_detect/f3_alarm_timing_coincide.json,"/rows[dataset=capture,detector=circuit_shuffled,reading=해독기 확률]/lead_s/fraction_ge_needed",f3_alarm_timing_coincide,D170,재촬영 캡처 ③ 0.43 s 이상 비율
+N109,03_results.md,0.3822,f3_main/f3_rule_gate.json,"/rows[detector=circuit_gf,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D173,D160 관문 - ⑥ 폐루프 사람 규칙 회피율 (가장 높다)
+N110,03_results.md,0.2487,f3_main/f3_rule_gate.json,"/rows[detector=engineered,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D173,D160 관문 - ④ 폐루프 사람 규칙 회피율 · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)
+N111,03_results.md,0.2017,f3_main/f3_rule_gate.json,"/rows[detector=circuit_pattern,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D173,D160 관문 - ② 폐루프 사람 규칙 회피율
+N112,03_results.md,0.1687,f3_main/f3_rule_gate.json,"/rows[detector=ttc_integrator,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D173,D160 관문 - ⑦ 폐루프 사람 규칙 회피율 (가장 낮다) · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N113,03_results.md,0.5775,f3_main/f3_rule_gate.json,"/rows[detector=ttc_integrator,signal=대리 신호]/avoid_rate",f3_rule_gate,D173,D160 관문 - ⑦ 대리 신호 값 (간격 0.409로 가장 크다)
+N120,03_results.md,0.39,f3_main/f3_loopc_table.json,/inputs/surrogate_circuit_gf/closed_loop/cluster_bootstrap/point,f3_loopc_table,D214·D206,주 결과(등록 보정) - ⑥ GF 단독 폐루프 회피율 (가장 높다)
+N121,03_results.md,0.1657,f3_main/f3_loopc_table.json,/inputs/surrogate_circuit_shuffled/closed_loop/cluster_bootstrap/point,f3_loopc_table,D214·D206,주 결과(등록 보정) - ③ 섞은 회로 폐루프 회피율 (가장 낮다)
+N122,03_results.md,0.2146,f3_main/f3_loopc_table.json,/inputs/surrogate_engineered/closed_loop/cluster_bootstrap/point,f3_loopc_table,D214·D206,주 결과(등록 보정) - ④ 공학식 폐루프 회피율 · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)
+N123,03_results.md,0.2241,f3_main/f3_loopc_table.json,/inputs/surrogate_circuit_pattern/closed_loop/cluster_bootstrap/point,f3_loopc_table,D214·D206,주 결과(등록 보정) - ② DN 패턴 폐루프 회피율
+N124,03_results.md,0.1466,f3_main/f3_loopc_table.json,/inputs/surrogate_ttc_integrator/closed_loop/cluster_bootstrap/point,f3_loopc_table,D214·D206,주 결과(등록 보정) - ⑦ 단순 적분 폐루프 회피율 · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N125,03_results.md,0.0396,f3_main/f3_loopc_table.json,/gap_verdict/gaps/surrogate_circuit_gf,f3_loopc_table,D178·D211,D178 간격(등록 보정) - ⑥ (기준 0.05 이내)
+N126,03_results.md,0.0075,f3_main/f3_loopc_table.json,/gap_verdict/gaps/surrogate_circuit_shuffled,f3_loopc_table,D178·D211,D178 간격(등록 보정) - ③ (기준 이내)
+N127,03_results.md,0.0249,f3_main/f3_loopc_table.json,/gap_verdict/gaps/surrogate_circuit_pattern,f3_loopc_table,D178·D211,D178 간격(등록 보정) - ② (기준 이내)
+N128,03_results.md,0.0097,f3_main/f3_loopc_table.json,/gap_verdict/gaps/surrogate_engineered,f3_loopc_table,D178·D211,D178 간격(등록 보정) - ④ (기준 이내) · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)
+N129,03_results.md,0.0011,f3_main/f3_loopc_table.json,/gap_verdict/gaps/surrogate_ttc_integrator,f3_loopc_table,D178·D211,D178 간격(등록 보정) - ⑦ (기준 이내) · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N130,03_results.md,0.0585,f3_main/f3_loopc_table.json,"/pairs[a=surrogate_circuit_pattern,b=surrogate_circuit_shuffled]/point",f3_loopc_table,D192·D214,"H2 - ②−③ 폐루프 짝 차이(등록 보정). 5/5 시드 같은 방향, 구간 0 미포함 → **지지**"
+N131,03_results.md,0.0506,f3_stage2/f3_stage2_table.json,"/pairs[a=surrogate_circuit_pattern,b=surrogate_circuit_shuffled]/point",f3_stage2_table,D192,H2 - ②−③ 대리 짝 차이 (폐루프와 부호가 다르다)
+N132,03_results.md,0.1661,f3_main/f3_loopc_table.json,"/pairs[a=surrogate_circuit_gf,b=surrogate_circuit_pattern]/point",f3_loopc_table,D192·D197·D214,판독 차이 - ⑥−② 폐루프 짝 차이(등록 보정)
+N133,03_results.md,0.5274,f3_loop/f3_lead_table_policy.json,/per_detector/circuit_shuffled/share_at_or_above,f3_lead_table_policy,D193,선행 ≥0.43 s 비율 - ③ (학습된 정책 폐루프에서 1위)
+N134,03_results.md,0.4744,f3_loop/f3_lead_table_policy.json,/per_detector/circuit_gf/share_at_or_above,f3_lead_table_policy,D193,선행 ≥0.43 s 비율 - ⑥
+N135,03_results.md,0.7522,f3_loop/f3_lead_table_policy.json,/per_detector/circuit_gf/early/avoid_rate,f3_lead_table_policy,D193,⑥ 이른 경보(≥0.43 s)의 회피율
+N136,03_results.md,0.4486,f3_loop/f3_lead_table_policy.json,/per_detector/circuit_gf/late/avoid_rate,f3_lead_table_policy,D193,⑥ 늦은 경보의 회피율 (이른 쪽이 높다)
+N137,03_results.md,0.004,f3_loop/f3_gap_cause.json,/per_input/surrogate_circuit_gf/policy/false_alarm_rate_per_episode,f3_gap_cause,D199,"간격 원인 - ⑥ 폐루프 헛경보 (에피소드당, 사실상 없음)"
+N138,03_results.md,0.445,f3_loop/f3_gap_cause.json,/per_input/surrogate_ttc_integrator/policy/false_alarm_rate_per_episode,f3_gap_cause,D199,간격 원인 - ⑦ 폐루프 헛경보 (경보 증가를 상쇄한다) · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N139,03_results.md,0.134,f3_loop/f3_gap_cause.json,/per_input/surrogate_ttc_integrator/policy/direction_correct_share,f3_gap_cause,D199,간격 원인 - ⑦ 폐루프 방향 정답률 (무너진다) · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N140,03_results.md,0.5788,f3_loop/f3_loop_table.json,/inputs/surrogate_circuit_gf/closed_loop/cluster_bootstrap/point,f3_loop_table,D121·D203·D208,보정 민감도 - ⑥ 재촬영 전 보정의 폐루프 회피율 (주 결과 아님)
+N141,03_results.md,0.3123,f3_loop/f3_loop_table.json,/inputs/surrogate_circuit_shuffled/closed_loop/cluster_bootstrap/point,f3_loop_table,D121·D203·D208,보정 민감도 - ③ 재촬영 전
+N142,03_results.md,0.2374,f3_loop/f3_loop_table.json,/inputs/surrogate_engineered/closed_loop/cluster_bootstrap/point,f3_loop_table,D121·D203·D208,보정 민감도 - ④ 재촬영 전 · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)
+N143,03_results.md,0.2257,f3_loop/f3_loop_table.json,/inputs/surrogate_circuit_pattern/closed_loop/cluster_bootstrap/point,f3_loop_table,D121·D203·D208,보정 민감도 - ② 재촬영 전
+N144,03_results.md,0.1326,f3_loop/f3_loop_table.json,/inputs/surrogate_ttc_integrator/closed_loop/cluster_bootstrap/point,f3_loop_table,D121·D203·D208,보정 민감도 - ⑦ 재촬영 전 · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)
+N145,03_results.md,-0.0867,f3_loop/f3_loop_table.json,"/pairs[a=surrogate_circuit_pattern,b=surrogate_circuit_shuffled]/point",f3_loop_table,D121·D203·D208,보정 민감도 - H2 ②−③ 재촬영 전 (부호가 등록 보정과 반대다)
+N146,03_results.md,0.3531,f3_loop/f3_loop_table.json,"/pairs[a=surrogate_circuit_gf,b=surrogate_circuit_pattern]/point",f3_loop_table,D121·D203·D208,보정 민감도 - ⑥−② 재촬영 전
+N147,03_results.md,0.2213,f3_loop/f3_loop_table.json,/gap_verdict/gaps/surrogate_circuit_gf,f3_loop_table,D121·D203·D208,"보정 민감도 - D178 간격 ⑥ 재촬영 전 (0.05 초과, 그 보정 하에서는 발동)"
+N148,03_results.md,0.1646,f3_loop/f3_loop_table.json,/gap_verdict/gaps/surrogate_circuit_shuffled,f3_loop_table,D121·D203·D208,보정 민감도 - D178 간격 ③ 재촬영 전 (0.05 초과)
+N150,03_results.md,0.0269,f3_main/f3_rule_pairs.json,/pairs/circuit_pattern-circuit_shuffled/point,f3_rule_pairs,D269,1차 **사람 규칙** 기준 H2 짝 차이 ②−③ (학습 없음)
+N151,03_results.md,-0.0183,f3_main/f3_rule_pairs.json,/pairs/circuit_pattern-circuit_shuffled/ci95/0,f3_rule_pairs,D269,같은 짝 차이의 95 % 구간 아래끝 - 0을 포함한다 → 규칙 기준 H2는 미결
+N152,03_results.md,0.0721,f3_main/f3_rule_pairs.json,/pairs/circuit_pattern-circuit_shuffled/ci95/1,f3_rule_pairs,D269,같은 짝 차이의 95 % 구간 위끝
+N153,03_results.md,1623,f3_main/f3_rule_pairs.json,/pairs/circuit_pattern-circuit_shuffled/balls_needed_per_detector,f3_rule_pairs,D269,"②−③를 95 %로 가르는 데 필요한 공 수 (감지기당, 독립 가정)"
+N154,03_results.md,0.016,f3_main/f3_rule_pairs.json,/pooled_resolution/cells_8_balls_4600/half_width_95,f3_rule_pairs,D269,"층 8칸 합동(4,600공)에서의 95 % 반폭 - 0.027을 가를 수 있다"
+N160,05_supplement.md,0.554,f3_main/f3_rule_gate_v1c.json,"/rows[detector=circuit_gf,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D288,1차 **재촬영** 규칙 표 - ⑥ (기존 0.3822)
+N161,05_supplement.md,0.3474,f3_main/f3_rule_gate_v1c.json,"/rows[detector=circuit_shuffled,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D288,"같은 표 - ③ (기존 0.1748, 순위가 ②보다 위로 올라갔다)"
+N162,05_supplement.md,0.2489,f3_main/f3_rule_gate_v1c.json,"/rows[detector=engineered,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D288,"같은 표 - ④ (기존 0.2487, 거의 그대로) · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)"
+N163,05_supplement.md,0.2394,f3_main/f3_rule_gate_v1c.json,"/rows[detector=circuit_pattern,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D288,같은 표 - ② (기존 0.2017)
+N164,05_supplement.md,0.1385,f3_main/f3_rule_gate_v1c.json,"/rows[detector=ttc_integrator,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D288,"같은 표 - ⑦ (기존 0.1687, 내려갔다) · 결함 표시 D315(방위 누적합 미초기화 + 온라인/오프라인 적분기 불일치) - 재측정 전 비교에 쓰지 않는다(D317)"
+N165,05_supplement.md,-0.108,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_pattern-circuit_shuffled/point,f3_rule_pairs,D288,재촬영 표의 ②−③ (기존 +0.0269) - 부호가 뒤집혔다
+N166,05_supplement.md,-0.1448,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_pattern-circuit_shuffled/ci95/0,f3_rule_pairs,D288,같은 짝 차이의 95 % 구간 아래끝 `[추정: 독립 근사]`
+N167,05_supplement.md,-0.0712,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_pattern-circuit_shuffled/ci95/1,f3_rule_pairs,D288,같은 구간 위끝 - 0을 넘지 않는다
+N168,05_supplement.md,0.2066,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_gf-circuit_shuffled/point,f3_rule_pairs,D288,재촬영 표의 ⑥−③
+N169,05_supplement.md,0.2074,f3_main/f3_rule_pairs_stock.json,/pairs/circuit_gf-circuit_shuffled/point,f3_rule_pairs,D288,같은 짝을 **재고 기하** 표에서 - 기하를 바꿔도 거의 같다 (재고 기하 민감도)
+N170,05_supplement.md,0.3146,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_gf-circuit_pattern/point,f3_rule_pairs,D288,재촬영 표의 ⑥−② (기존 +0.1805)
+N171,05_supplement.md,0.0095,f3_main/f3_rule_pairs_v1c.json,/pairs/engineered-circuit_pattern/point,f3_rule_pairs,D288,"재촬영 표의 ④−② (기존 +0.0470, 여전히 미결) · 결함 표시 D315(방위 누적합 미초기화) - 재측정 전 비교에 쓰지 않는다(D317)"
+N172,05_supplement.md,137,f3_main/f3_rule_pairs_v1c.json,/pairs/circuit_pattern-circuit_shuffled/balls_needed_per_detector,f3_rule_pairs,D288,"새 ②−③를 가르는 데 필요한 공 수 (기존 1,623)"
+N180,03_results.md,0.3759,f3_v2/f3_d321_tables.json,/first/engineered/avoid,f3_d321_tables,D322,1차 규칙 표 ④ **고친 값**(옛 0.2487 = N110은 결함 값 그대로 보존)
+N181,03_results.md,0.3371,f3_v2/f3_d321_tables.json,/first/engineered/avoid_ci95/0,f3_d321_tables,D322,같은 값의 95 % 구간 아래끝
+N182,03_results.md,0.4163,f3_v2/f3_d321_tables.json,/first/engineered/avoid_ci95/1,f3_d321_tables,D322,같은 구간 위끝
+N183,03_results.md,0.2993,f3_v2/f3_d321_tables.json,/first/ttc_integrator/avoid,f3_d321_tables,D322,1차 규칙 표 ⑦ **고친 값**(옛 0.1687 = N112은 결함 값 그대로 보존)
+N184,03_results.md,0.2637,f3_v2/f3_d321_tables.json,/first/ttc_integrator/avoid_ci95/0,f3_d321_tables,D322,같은 값의 95 % 구간 아래끝
+N185,03_results.md,0.3375,f3_v2/f3_d321_tables.json,/first/ttc_integrator/avoid_ci95/1,f3_d321_tables,D322,같은 구간 위끝
+N186,03_results.md,0.9176,f3_v2/f3_d321_tables.json,/main/d7p4_off0p15/engineered/avoid,f3_d321_tables,D322·D323,2차 주 판독 7.4 m · 오프셋 0.15 ④ (같은 칸 ⑥ N188보다 **높다**)
+N187,03_results.md,0.2839,f3_v2/f3_d321_tables.json,/main/d5p4_off0p15/engineered/avoid,f3_d321_tables,D322·D323,2차 주 판독 5.4 m · 오프셋 0.15 ④ (같은 칸 ⑥ N189보다 **낮다**)
+N188,03_results.md,0.8418,f3_v2/f3_expC_table_main.json,"/rows[cell=d7p4_off0p15,detector=circuit_gf]/avoid",f3_expC_table,D316·D323,같은 칸 ⑥ (7.4 m · 0.15)
+N189,03_results.md,0.4637,f3_v2/f3_expC_table_main.json,"/rows[cell=d5p4_off0p15,detector=circuit_gf]/avoid",f3_expC_table,D316·D323,같은 칸 ⑥ (5.4 m · 0.15)
+N190,03_results.md,0.4339,f3_v2/f3_d321_tables.json,/main/d7p4_off0p00/engineered/avoid,f3_d321_tables,D322·D317,2차 주 판독 7.4 m · **중앙 조준** ④ - D317의 '방향 결함 무관'이 재측정으로 확인됐다(고치기 전 0.4223)
+N191,03_results.md,0.0268,f3_v2/f3_d321_pairs_main.json,/circuit_gf-engineered/cell_mean,f3_d321_pairs_main,D322·D323,"⑥ − ④ 2차 주 판독 짝 차이 (판정 7칸 칸 평균, 독립 표본 부트스트랩) `[불확실]` - 칸마다 방향이 다르다"
+N192,03_results.md,0.013,f3_v2/f3_d321_pairs_main.json,/circuit_gf-engineered/cell_mean_ci95/0,f3_d321_pairs_main,D322·D323,같은 차의 95 % 구간 아래끝
+N193,03_results.md,0.0409,f3_v2/f3_d321_pairs_main.json,/circuit_gf-engineered/cell_mean_ci95/1,f3_d321_pairs_main,D322·D323,같은 구간 위끝
+N194,03_results.md,0.043,f3_v2/f3_d321_pairs_main.json,/circuit_gf-engineered/capture_fa_gap,f3_d321_pairs_main,D292·D323,⑥·④의 캡처 실현 헛경보 차 - 0.03을 넘어 D292 (2)의 `[불확실]` 표시 근거 · 초록(0장)에도 같은 값으로 인용
+N195,03_results.md,-0.155,f3_v2/f3_d321_pairs_main.json,/circuit_pattern-engineered/cell_mean,f3_d321_pairs_main,D322·D323,② − ④ 2차 주 판독 짝 차이 - 공학식이 DN 집단 패턴보다 **높다** `[불확실]`(FA 차 0.0352)
+N196,03_results.md,-0.0327,f3_v2/f3_expC_table_main.json,/h2_pattern_minus_shuffled/cell_mean,f3_expC_table,D316,H2 2차 주 판독 ② − ③ (판정 7칸) - 1차 학습 표의 +0.0585(N130)와 **부호가 반대**
+N197,03_results.md,-0.047,f3_v2/f3_expC_table_main.json,/h2_pattern_minus_shuffled/cell_mean_ci95/0,f3_expC_table,D316,같은 차의 95 % 구간 아래끝
+N198,03_results.md,-0.0183,f3_v2/f3_expC_table_main.json,/h2_pattern_minus_shuffled/cell_mean_ci95/1,f3_expC_table,D316,같은 구간 위끝 - 0을 넘지 않는다
+N199,04_limitations.md,-0.0407,f3_v2/f3_expC_pair_sensitivity.json,/pairs/main/circuit_pattern-circuit_shuffled/cell_mean,f3_expC_pair_sensitivity,D320,H2 - 보조 판독과 **같은 4칸**에서 센 주 판독 값
+N200,04_limitations.md,0.0347,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_pattern-circuit_shuffled/cell_mean,f3_expC_pair_sensitivity,D320,H2 - 같은 4칸의 **보조 판독**(로봇 적합 해독기) - 부호가 뒤집힌다
+N201,03_results.md,0.0115,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_pattern-circuit_shuffled/cell_mean_ci95/0,f3_expC_pair_sensitivity,D320,같은 보조 판독 차의 95 % 구간 아래끝
+N202,03_results.md,0.0572,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_pattern-circuit_shuffled/cell_mean_ci95/1,f3_expC_pair_sensitivity,D320,같은 구간 위끝
+N203,03_results.md,0.1874,f3_v2/f3_expC_pair_sensitivity.json,/pairs/main/circuit_gf-circuit_shuffled/cell_mean,f3_expC_pair_sensitivity,D320,⑥ − ③ 주 판독 (보조와 같은 4칸)
+N204,03_results.md,0.1662,f3_v2/f3_expC_pair_sensitivity.json,/pairs/main/circuit_gf-circuit_shuffled/cell_mean_ci95/0,f3_expC_pair_sensitivity,D320,같은 차의 95 % 구간 아래끝
+N205,03_results.md,0.209,f3_v2/f3_expC_pair_sensitivity.json,/pairs/main/circuit_gf-circuit_shuffled/cell_mean_ci95/1,f3_expC_pair_sensitivity,D320,같은 구간 위끝
+N206,03_results.md,0.0287,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_gf-circuit_shuffled/cell_mean,f3_expC_pair_sensitivity,D320,⑥ − ③ **보조 판독** - 0 밖이지만 크기가 크게 준다
+N207,03_results.md,0.0059,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_gf-circuit_shuffled/cell_mean_ci95/0,f3_expC_pair_sensitivity,D320,같은 차의 95 % 구간 아래끝
+N208,03_results.md,0.0511,f3_v2/f3_expC_pair_sensitivity.json,/pairs/secondary/circuit_gf-circuit_shuffled/cell_mean_ci95/1,f3_expC_pair_sensitivity,D320,같은 구간 위끝
+N209,03_results.md,6.53,f3_v2/f3_expC_pair_sensitivity.json,/readout_comparison/circuit_gf-circuit_shuffled/ratio_main_over_secondary,f3_expC_pair_sensitivity,D320,⑥ − ③의 주 판독 대 보조 판독 **크기 비**
+N210,03_results.md,0.1491,f3_v2/f3_expC_table_main.json,/gf_minus_shuffled/cell_mean,f3_expC_table,D316,⑥ − ③ 주 판독 **판정 7칸** 값 (D316 판정에 쓴 값)
+N211,04_limitations.md,-0.0219,f3_v2/f3_expC_pair_sensitivity.json,/frontal_band/comparison/circuit_pattern-circuit_shuffled/outside_frontal,f3_expC_pair_sensitivity,D315·D316,H2 - 정면 띠(|방위| < 5°)를 빼면 크기가 2/3로 준다 (D316 기록과 점추정 같음)
+N212,04_limitations.md,0.67,f3_v2/f3_expC_pair_sensitivity.json,/frontal_band/comparison/circuit_pattern-circuit_shuffled/size_ratio_outside_over_with,f3_expC_pair_sensitivity,D315·D316,같은 민감도의 크기 비
+N213,03_results.md,0.58,f3_v2/f3_expB.json,/body_limit_s/0.22,f3_expB,D308,"실험 A **피격 기준 몸 한계** - 오프셋 0.15(필요 0.22 m). 격자 마지막 점이라 참값은 (0.56, 0.58]"
+N214,03_results.md,0.54,f3_v2/f3_expB.json,/body_limit_s/0.37,f3_expB,D308,"같은 한계 - 중앙 조준(필요 0.37 m), 참값 (0.52, 0.54]"
+N215,03_results.md,0.0859,f3_v2/f3_expA_fine.json,/cells/lead0.50_off0.15/hit_rate,f3_expA,D308·D301,실험 A 오프셋 0.15의 **고원** 피격률 (선행 0.48~0.54에서 같은 값) = 정면 띠 몫
+N216,03_results.md,0.0111,f3_v2/f3_expA_fine.json,/cells/lead0.58_off0.15/hit_rate,f3_expA,D308,오프셋 0.15에서 고원이 꺼지는 칸 (0.56은 아직 0.0803)
+N217,03_results.md,0.0139,f3_v2/f3_expA_fine.json,/cells/lead0.54_off0.00/hit_rate,f3_expA,D308,중앙 조준의 한계 칸 피격률
+N218,03_results.md,0.0014,f3_v2/f3_expA_fixed.json,/cells/lead0.60_off0.15/hit_rate,f3_expA,D303·D308,바닥 칸(선행 0.6 s) 피격률 - 문턱 0.0214의 기준
+N219,03_results.md,0.4,f3_v2/f3_expA_t90.json,/t90_by_condition/off0.15_need0.22,f3_expA,D309,실험 A **비움 T90**(보수적 동반값) - 오프셋 0.15
+N220,03_results.md,6.2,f3_v2/f3_expB.json,"/calc_rows[speed_m_s=10.0,required_displacement_m=0.22]/d_req_m",f3_expB,D312,실험 B 계산표 - 10 m/s · 필요 0.22 m의 필요 거리 (발사 7.4 m 안이지만 경보 거리보다 멀다)
+N221,03_results.md,5.8,f3_v2/f3_expB.json,"/calc_rows[speed_m_s=10.0,required_displacement_m=0.37]/d_req_m",f3_expB,D312,같은 계산표 - 10 m/s · 필요 0.37 m
+N222,03_results.md,5.4,f3_v2/f3_expB.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/alarm_distance_m",f3_expB,D312·D321,실험 B ⑦ 줄 (10 m/s · FA ≤ 0.10) - **D321 결함(오프라인 ⑦ 같은 Poisson 실현)에 닿는 값이라 재계산이 필요하다**
+N223,03_results.md,0.3,f3_v2/f3_hypothesis_metric.json,/spearman/v1/lead_share_at_or_above~avoid_rate/spearman,f3_hypothesis_metric,D233·D324,"D233 (ㄷ) 가설 지표 `[탐색]` - v1 이른 경보–회피 Spearman (감지기 다섯 점, 구간 없음)"
+N224,03_results.md,0.7,f3_v2/f3_hypothesis_metric.json,/spearman/v1/direction_correct_share~avoid_rate/spearman,f3_hypothesis_metric,D233·D324,같은 지표 - v1 방향–회피 Spearman
+N225,03_results.md,0.9,f3_v2/f3_hypothesis_metric.json,/spearman/v2_cells7/lead_share_at_or_above~avoid_rate/spearman,f3_hypothesis_metric,D233·D324,같은 지표 - v2 이른 경보–회피 Spearman (**커졌다** - 등록 예측과 반대)
+N226,03_results.md,0.6,f3_v2/f3_hypothesis_metric.json,/spearman/v2_cells7/direction_correct_share~avoid_rate/spearman,f3_hypothesis_metric,D233·D324,같은 지표 - v2 방향–회피 Spearman (**작아졌다** - 등록 예측과 반대)
+N227,04_limitations.md,0.1596,f3_v2/f3_expC_pair_sensitivity.json,/frontal_band/comparison/circuit_gf-circuit_shuffled/outside_frontal,f3_expC_pair_sensitivity,D315·D316,⑥ − ③ - 정면 띠를 빼면 **커진다**(H2와 반대 방향)
+N228,04_limitations.md,-0.02,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_pattern/d,f3_d321_tables,D318·D319,"실행 간 퍼짐 - ② 두 회 회피율 차 (SD_이항 0.0251, 2 SD 안)"
+N229,04_limitations.md,-0.0107,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_shuffled/d,f3_d321_tables,D318·D319,"같은 퍼짐 - ③ (SD_이항 0.0255, 2 SD 안)"
+N230,04_limitations.md,0.2727,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_pattern/flip_rate,f3_d321_tables,D319,같은 공 계획인데 결과가 바뀐 공의 비율 - ② (독립일 때 기대 0.4671)
+N231,04_limitations.md,0.3646,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_shuffled/flip_rate,f3_d321_tables,D319,같은 비율 - ③ (기대 0.4839)
+N232,03_results.md,0.0803,f3_v2/f3_expA_fine.json,/cells/lead0.56_off0.15/hit_rate,f3_expA,D308,실험 A 오프셋 0.15 선행 0.56 s - 고원이 아직 꺼지지 않았다(한계가 격자 끝에 걸린 근거)
+N233,03_results.md,5.2,f3_v2/f3_expB.json,"/measured_rows[speed_m_s=10.0,detector=circuit_gf,fa_level=0.1]/alarm_distance_m",f3_expB,D312,실험 B 실측 - 10 m/s · ⑥의 경보 거리(필요 거리 6.2 m N220보다 짧다)
+N234,03_results.md,4.4,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/alarm_distance_m",f3_expB,D326·D328,실험 B **고친 ⑦** - 10 m/s 경보 거리(재계산 전 5.4 = N222)
+N235,03_results.md,0.5052,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/fraction_ge_needed",f3_expB,D326·D328,같은 줄 - 10 m/s ≥0.43 s 비율(재계산 전 0.8385)
+N236,03_results.md,0.44,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/remaining_median_s",f3_expB,D326·D328,같은 줄 - 10 m/s 남은 시간 중앙값(재계산 전 0.54)
+N237,03_results.md,0.0104,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/realized_fa",f3_expB,D326·D328,같은 줄 - 실현 헛경보(재계산 전 0.099로 천장에 거의 닿아 있었다)
+N238,03_results.md,5.8,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=5.0,detector=ttc_integrator,fa_level=0.1]/alarm_distance_m",f3_expB,D326·D328,고친 ⑦ - 5 m/s 경보 거리(재계산 전 6.3)
+N239,03_results.md,3.84,f3_v2/f3_expB_d326.json,"/measured_rows[speed_m_s=12.0,detector=ttc_integrator,fa_level=0.1]/alarm_distance_m",f3_expB,D326·D328,고친 ⑦ - 12 m/s 경보 거리(재계산 전 4.56)
+N240,03_results.md,0.1521,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s1/cell_mean,f3_d327_tables_main,D327·D330,"(다) v2 - ⑥ − 전역 섞기 GF s1 (2차 주 판독 7칸 칸 평균, 독립 표본 부트스트랩)"
+N241,03_results.md,0.1164,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s2/cell_mean,f3_d327_tables_main,D327·D330,(다) v2 - ⑥ − 섞기 s2
+N242,03_results.md,0.2107,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s3/cell_mean,f3_d327_tables_main,D327·D330,(다) v2 - ⑥ − 섞기 s3 **다섯 중 가장 큰 차**
+N243,03_results.md,0.1074,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s4/cell_mean,f3_d327_tables_main,D327·D330,"(다) v2 - ⑥ − 섞기 s4 `[불확실]`(캡처 FA 차 N249가 0.03을 넘는다, D292 (2))"
+N244,03_results.md,0.1026,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s5/cell_mean,f3_d327_tables_main,D327·D330,(다) v2 - ⑥ − 섞기 s5 **다섯 중 가장 작은 차** = 판정에 가장 빡빡한 짝
+N245,03_results.md,0.0876,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s5/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 s5 차의 95 % 구간 아래끝 - **'전부보다 높다'를 떠받치는 가장 낮은 끝**
+N246,03_results.md,0.1174,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s5/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 구간 위끝
+N247,05_supplement.md,0.0924,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s4/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,⑥ − 섞기 s4 차의 95 % 구간 아래끝 `[불확실]`
+N248,05_supplement.md,0.1224,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s4/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 구간 위끝
+N249,03_results.md,0.0377,f3_v2/f3_d327_tables_main.json,/verdict_da/rows/circuit_shuffled_gf_s4/capture_fa_gap,f3_d327_tables_main,D327·D330,섞기 s4와 ⑥의 캡처 실현 헛경보 차 - 0.03을 넘어 s4 짝에만 `[불확실]`을 붙인 근거
+N250,03_results.md,-0.0186,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s3/cell_mean,f3_d327_tables_main,D327·D330,(e) v2 - ⑥ − 반구 보존 GF s3 (1차 −0.0468과 **같은 부호**) `[불확실]`
+N251,03_results.md,-0.0332,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s3/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 차의 95 % 구간 아래끝
+N252,03_results.md,-0.0034,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s3/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 구간 위끝 - 0을 넘지 않는다
+N253,03_results.md,-0.0529,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s2/cell_mean,f3_d327_tables_main,D327·D330,"(e) v2 - ⑥ − 반구 보존 GF s2 (1차 −0.1152과 같은 부호, 크기는 준다) `[불확실]`"
+N254,03_results.md,-0.0674,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s2/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 차의 95 % 구간 아래끝
+N255,03_results.md,-0.0383,f3_v2/f3_d327_tables_main.json,/pairs/circuit_hemi_gf_s2/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 구간 위끝
+N256,03_results.md,0.0325,f3_v2/f3_d327_tables_main.json,/verdict_e/rows/circuit_hemi_gf_s3/capture_fa_gap,f3_d327_tables_main,D327·D330,반구 보존 s3와 ⑥의 캡처 실현 헛경보 차 - D292 (2) `[불확실]` 근거
+N257,03_results.md,0.0377,f3_v2/f3_d327_tables_main.json,/verdict_e/rows/circuit_hemi_gf_s2/capture_fa_gap,f3_d327_tables_main,D327·D330,반구 보존 s2와 ⑥의 캡처 실현 헛경보 차 - D292 (2) `[불확실]` 근거
+N258,05_supplement.md,0.447,f3_v2/f3_d327_tables_main.json,/per_cell/circuit_shuffled_gf_s3/d7p4_off0p15/avoid,f3_d327_tables_main,D327·D330,칸 수준 - 7.4 m · 오프셋 0.15에서 섞기 s3 회피율 (같은 칸 ⑥ 0.8418 = N188)
+N259,05_supplement.md,0.5744,f3_v2/f3_d327_tables_main.json,/per_cell/circuit_shuffled_gf_s5/d7p4_off0p15/avoid,f3_d327_tables_main,D327·D330,같은 칸 섞기 s5 - 가장 작은 차의 짝도 ⑥보다 낮다
+N260,05_supplement.md,0.9284,f3_v2/f3_d327_tables_main.json,/per_cell/circuit_hemi_gf_s2/d7p4_off0p15/avoid,f3_d327_tables_main,D327·D330,"같은 칸 반구 보존 s2 - **⑥보다 높다**(교란: 섞기 쪽 GF 입력 합이 늘어난다, D231·D234)"
+N261,03_results.md,1601,f3_v2/f3_d327_tables_main.json,/gf_input_sums/intact,f3_d327_tables_main,D327·D330,(e) 교란 - 진짜 배선에서 GF로 들어가는 시냅스 합
+N262,03_results.md,1.1499,f3_v2/f3_d327_tables_main.json,/gf_input_sums/ratio/circuit_hemi_gf_s3,f3_d327_tables_main,D327·D330,(e) 교란 - 반구 보존 s3의 GF 입력 합 비(진짜 = 1)
+N263,03_results.md,1.153,f3_v2/f3_d327_tables_main.json,/gf_input_sums/ratio/circuit_hemi_gf_s2,f3_d327_tables_main,D327·D330,(e) 교란 - 반구 보존 s2의 GF 입력 합 비 - 섞은 쪽이 **더 받는다**
+N264,03_results.md,1.2167,f3_v2/f3_d327_tables_main.json,/gf_input_sums/ratio/circuit_shuffled_gf_s5,f3_d327_tables_main,D327·D330,(e)·(다) 교란 - 전역 섞기 다섯 중 입력 합 비가 **가장 큰** s5 (가장 작은 s1은 1.1699)
+N265,03_results.md,0.2749,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s1/cell_mean,f3_d327_tables_sec,D327·D333,"(다) v2 **보조 판독** - ⑥ − 전역 섞기 s1 (로봇 적합 해독기, 4칸 칸 평균)"
+N266,03_results.md,0.406,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s2/cell_mean,f3_d327_tables_sec,D327·D333,(다) v2 보조 - ⑥ − 섞기 s2 **다섯 중 가장 큰 차** `[불확실]`(D296 관문)
+N267,03_results.md,0.2192,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s3/cell_mean,f3_d327_tables_sec,D327·D333,(다) v2 보조 - ⑥ − 섞기 s3 **다섯 중 가장 작은 차** = 판정에 가장 빡빡한 짝
+N268,03_results.md,0.3607,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s4/cell_mean,f3_d327_tables_sec,D327·D333,(다) v2 보조 - ⑥ − 섞기 s4 `[불확실]`(D296 관문)
+N269,03_results.md,0.2986,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s5/cell_mean,f3_d327_tables_sec,D327·D333,(다) v2 보조 - ⑥ − 섞기 s5 `[불확실]`(D296 관문)
+N270,03_results.md,0.1967,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_shuffled_gf_s3/cell_mean_ci95/0,f3_d327_tables_sec,D327·D333,가장 작은 짝(s3) 95 % 구간 아래끝 - 보조에서도 '전부보다 높다'를 떠받친다
+N271,04_limitations.md,0.0272,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_hemi_gf_s3/cell_mean,f3_d327_tables_sec,D327·D333,(e) v2 **보조** - ⑥ − 반구 보존 s3: **주 판독과 부호가 반대**(주 −0.0303 = N276)
+N272,03_results.md,0.0051,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_hemi_gf_s3/cell_mean_ci95/0,f3_d327_tables_sec,D327·D333,같은 차의 95 % 구간 아래끝 - 0을 넘지 않는다
+N273,03_results.md,0.0497,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_hemi_gf_s3/cell_mean_ci95/1,f3_d327_tables_sec,D327·D333,같은 구간 위끝
+N274,03_results.md,0.0162,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_hemi_gf_s2/cell_mean,f3_d327_tables_sec,D327·D333,(e) v2 보조 - ⑥ − 반구 보존 s2 (주 −0.0735 = N277)
+N275,03_results.md,-0.0068,f3_v2/f3_d327_tables_sec.json,/pairs/circuit_hemi_gf_s2/cell_mean_ci95/0,f3_d327_tables_sec,D327·D333,같은 차의 95 % 구간 아래끝 - **0을 품는다**(구별 안 된다)
+N276,04_limitations.md,-0.0303,f3_v2/f3_d327_tables_sec.json,/readout_comparison/rows/circuit_hemi_gf_s3/main,f3_d327_tables_sec,D327·D333,판독 비교 - **같은 4칸**에서 센 주 판독 ⑥ − 반구 s3 (7칸 판정값 −0.0186과 다른 자)
+N277,03_results.md,-0.0735,f3_v2/f3_d327_tables_sec.json,/readout_comparison/rows/circuit_hemi_gf_s2/main,f3_d327_tables_sec,D327·D333,같은 4칸 주 판독 ⑥ − 반구 s2
+N278,04_limitations.md,0.5714,f3_v2/f3_d327_tables_sec.json,/quality_gate/rows/circuit_shuffled_gf_s2/direction_accuracy_min,f3_d327_tables_sec,D327·D333,D296 관문 - 보조 판독에서 떼어 둔 층 방향 정답률 **최저값**(문턱 0.70 미만 → `[불확실]`)
+N279,03_results.md,0.0221,f3_v2/f3_d327_tables_sec.json,/capture_fa/gaps/circuit_hemi_gf_s2,f3_d327_tables_sec,D327·D333,보조 보정에서 ⑥과의 캡처 실현 헛경보 차 **최대값** - 0.03 밑이라 D292 (2) 표시 없음
+N280,03_results.md,0.1036,f3_v2/f3_d331_gf_eng_distance.json,/cells/d4p4_off0p15/diff,f3_d331_gf_eng_distance,D331·D335,⑥ − ④ 거리별 `[탐색]` - 4.4 m · 오프셋 0.15 `[불확실]`(FA 차 N194)
+N281,03_results.md,0.1799,f3_v2/f3_d331_gf_eng_distance.json,/cells/d5p4_off0p15/diff,f3_d331_gf_eng_distance,D331·D335,"같은 분해 - 5.4 m · 오프셋 0.15, ⑥의 우위가 가장 크다 `[불확실]`"
+N282,03_results.md,0.0177,f3_v2/f3_d331_gf_eng_distance.json,/cells/d6p4_off0p15/diff,f3_d331_gf_eng_distance,D331·D335,"같은 분해 - 6.4 m · 오프셋 0.15, 구간이 0을 품는다(아래끝 N287) `[불확실]`"
+N283,03_results.md,-0.0758,f3_v2/f3_d331_gf_eng_distance.json,/cells/d7p4_off0p15/diff,f3_d331_gf_eng_distance,D331·D335,"같은 분해 - 7.4 m · 오프셋 0.15, **부호가 뒤집혀 ④가 앞선다** `[불확실]`"
+N284,03_results.md,0.0165,f3_v2/f3_d331_gf_eng_distance.json,/cells/d5p4_off0p00/diff,f3_d331_gf_eng_distance,D331·D335,같은 분해 - 5.4 m · 중앙 조준 `[불확실]`
+N285,03_results.md,0.0719,f3_v2/f3_d331_gf_eng_distance.json,/cells/d6p4_off0p00/diff,f3_d331_gf_eng_distance,D331·D335,같은 분해 - 6.4 m · 중앙 조준 `[불확실]`
+N286,03_results.md,-0.1264,f3_v2/f3_d331_gf_eng_distance.json,/cells/d7p4_off0p00/diff,f3_d331_gf_eng_distance,D331·D335,"같은 분해 - 7.4 m · 중앙 조준, **여기서도 ④가 앞선다** `[불확실]`"
+N287,03_results.md,-0.0284,f3_v2/f3_d331_gf_eng_distance.json,/cells/d6p4_off0p15/diff_ci95/0,f3_d331_gf_eng_distance,D331·D335,6.4 m · 오프셋 0.15 차의 95 % 구간 아래끝 - 0을 품는 근거
+N288,03_results.md,0.52,f3_v2/f3_d331_cause_decomposition.json,/cells/d7p4_off0p15/circuit_gf/remaining_s/median,f3_d331_cause_decomposition,D332·D335,원인 분해 `[탐색]` - 7.4 m · 0.15에서 ⑥의 경보 뒤 남은 시간 중앙
+N289,03_results.md,0.56,f3_v2/f3_d331_cause_decomposition.json,/cells/d7p4_off0p15/engineered/remaining_s/median,f3_d331_cause_decomposition,D332·D335,같은 칸 ④ - ⑥보다 이르다
+N290,03_results.md,0.1207,f3_v2/f3_d331_cause_decomposition.json,/cells/d4p4_off0p15/engineered/failure/경보 없음/failure_share,f3_d331_cause_decomposition,D332·D335,원인 분해 - 4.4 m · 0.15 ④의 '경보 없음' 실패 몫(공 전체 분모)
+N291,03_results.md,0.8374,f3_v2/f3_d331_cause_decomposition.json,/cells/d4p4_off0p15/engineered/failure/늦음/failure_share,f3_d331_cause_decomposition,D332·D335,같은 칸 ④의 '늦음' 실패 몫
+N292,03_results.md,0.0567,f3_v2/f3_d331_cause_decomposition.json,/cells/d4p4_off0p15/circuit_gf/failure/경보 없음/failure_share,f3_d331_cause_decomposition,D332·D335,같은 칸 ⑥의 '경보 없음' 실패 몫
+N293,03_results.md,0.7941,f3_v2/f3_d331_cause_decomposition.json,/cells/d4p4_off0p15/circuit_gf/failure/늦음/failure_share,f3_d331_cause_decomposition,D332·D335,같은 칸 ⑥의 '늦음' 실패 몫
+N294,03_results.md,1,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d4p4/detectors/engineered/min_frames,f3_d331_cause_decomposition,D332·D335,④의 확인 프레임 설정값 (캡처 보고) - 가설 (가)의 기제가 반대임을 보이는 값
+N295,03_results.md,2,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d4p4/detectors/circuit_gf/min_frames,f3_d331_cause_decomposition,D332·D335,⑥의 확인 프레임 설정값 - ④보다 크다
+N296,03_results.md,6,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d4p4/detectors/engineered/frames_after_first_detection_median,f3_d331_cause_decomposition,D332·D335,4.4 m 캡처에서 ④의 최초 검출 → 경보 프레임 수 중앙
+N297,03_results.md,3,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d4p4/detectors/circuit_gf/frames_after_first_detection_median,f3_d331_cause_decomposition,D332·D335,같은 칸 ⑥ - ④보다 짧다
+N298,03_results.md,1.616,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d7p4/detectors/circuit_gf/angular_size_at_alarm_deg_median,f3_d331_cause_decomposition,D332·D335,7.4 m 캡처에서 ⑥의 경보 시 각크기 중앙 - 가설 (나)의 근거 `[탐색]`
+N299,03_results.md,1.524,f3_v2/f3_d331_cause_decomposition.json,/capture_level/d7p4/detectors/engineered/angular_size_at_alarm_deg_median,f3_d331_cause_decomposition,D332·D335,같은 칸 ④ - ⑥보다 작다
+N300,05_supplement.md,0.1379,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s1/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 s1 차의 95 % 구간 아래끝 (보충 표 S2 - 다섯 실현 구간을 다 싣는다)
+N301,05_supplement.md,0.1667,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s1/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 s1 구간 위끝
+N302,05_supplement.md,0.1015,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s2/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 s2 구간 아래끝
+N303,05_supplement.md,0.131,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s2/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 s2 구간 위끝
+N304,05_supplement.md,0.197,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s3/cell_mean_ci95/0,f3_d327_tables_main,D327·D330,같은 s3 구간 아래끝
+N305,05_supplement.md,0.2245,f3_v2/f3_d327_tables_main.json,/pairs/circuit_shuffled_gf_s3/cell_mean_ci95/1,f3_d327_tables_main,D327·D330,같은 s3 구간 위끝
+N306,05_supplement.md,0.5123,f3_main/f3_rule_gate_v1c_fa010.json,"/rows[detector=circuit_gf,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D289·D297,1차 재촬영을 **같은 헛경보 기준 FA ≤ 0.10**에서 다시 낸 표 - ⑥ (천장 0.20에서는 0.554 = N160). D116이 등록한 절차의 적용이다
+N307,05_supplement.md,0.271,f3_main/f3_rule_gate_v1c_fa010.json,"/rows[detector=circuit_shuffled,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D289·D297,같은 표 - ③ (천장 0.20에서는 0.3474 = N161)
+N308,05_supplement.md,0.2612,f3_main/f3_rule_gate_v1c_fa010.json,"/rows[detector=circuit_pattern,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D289·D297,같은 표 - ② (천장 0.20에서는 0.2394 = N163)
+N309,05_supplement.md,0.2269,f3_main/f3_rule_gate_v1c_fa010.json,"/rows[detector=engineered,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D289·D297,같은 표 - ④ (천장 0.20에서는 0.2489 = N162) · 결함 표시 D315 - 재측정 전 비교에 쓰지 않는다(D317)
+N310,05_supplement.md,0.1522,f3_main/f3_rule_gate_v1c_fa010.json,"/rows[detector=ttc_integrator,signal=폐루프 (실제 감지기)]/avoid_rate",f3_rule_gate,D289·D297,같은 표 - ⑦ (천장 0.20에서는 0.1385 = N164) · 결함 표시 D315 - 재측정 전 비교에 쓰지 않는다(D317)
+N311,05_supplement.md,-0.0098,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_pattern-circuit_shuffled/point,f3_rule_pairs,D289·D297,FA ≤ 0.10에서의 ②−③ - **천장 0.20의 역전(−0.108 = N165)이 사라진다**
+N312,05_supplement.md,-0.0609,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_pattern-circuit_shuffled/ci95/0,f3_rule_pairs,D289·D297,같은 차의 95 % 구간 아래끝 `[추정: 독립 근사]`
+N313,05_supplement.md,0.0413,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_pattern-circuit_shuffled/ci95/1,f3_rule_pairs,D289·D297,같은 구간 위끝 - **0을 품는다** = 미결
+N314,05_supplement.md,0.2413,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_gf-circuit_shuffled/point,f3_rule_pairs,D289·D297,FA ≤ 0.10에서의 ⑥−③ (천장 0.20에서는 0.2066 = N168) - 작동점을 맞춰도 남는다
+N315,05_supplement.md,0.1864,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_gf-circuit_shuffled/ci95/0,f3_rule_pairs,D289·D297,같은 차의 95 % 구간 아래끝 `[추정: 독립 근사]`
+N316,05_supplement.md,0.2962,f3_main/f3_rule_pairs_v1c_fa010.json,/pairs/circuit_gf-circuit_shuffled/ci95/1,f3_rule_pairs,D289·D297,같은 구간 위끝
+N317,04_limitations.md,0.4671,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_pattern/flip_reference_2p1mp,f3_d321_tables,D318·D319,뒤집힘 비율의 **독립일 때 기대치** - ② (실측 0.2727 = N230보다 높다 = 실행 간에 남는 상관이 있다)
+N318,04_limitations.md,0.4839,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_shuffled/flip_reference_2p1mp,f3_d321_tables,D318·D319,같은 기대치 - ③ (실측 0.3646 = N231)
+N319,04_limitations.md,0.0251,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_pattern/sd_binom,f3_d321_tables,D318·D319,두 회 회피율 차를 재는 이항 SD - ② (차 -0.02 = N228은 2 SD 안)
+N320,04_limitations.md,0.0255,f3_v2/f3_d321_tables.json,/spread/per_detector/circuit_shuffled/sd_binom,f3_d321_tables,D318·D319,같은 이항 SD - ③ (차 -0.0107 = N229)
+N321,03_results.md,0.5536,f3_v2/f3_gf_readouts_v5c.json,/readouts/circuit_shuffled_gf_s2/capture_direction/accuracy,f3_gf_readouts_v5c,D329,"(다) 캡처 수준 방향 정답률 - 전역 섞기 GF 최저 (s2·s3·s4가 같은 값, 판정 공 672개, 정면 띠 제외)"
+N322,03_results.md,0.6682,f3_v2/f3_gf_readouts_v5c.json,/readouts/circuit_shuffled_gf_s1/capture_direction/accuracy,f3_gf_readouts_v5c,D329,(다) 캡처 수준 방향 정답률 - 전역 섞기 GF 최고 (s1)
+N323,03_results.md,0.9539,f3_v2/f3_gf_readouts_v5c.json,/readouts/circuit_hemi_gf_s2/capture_direction/accuracy,f3_gf_readouts_v5c,D329,(e) 캡처 수준 방향 정답률 - 반구 보존 s2
+N324,03_results.md,0.9613,f3_v2/f3_gf_readouts_v5c.json,/readouts/circuit_hemi_gf_s3/capture_direction/accuracy,f3_gf_readouts_v5c,D329,(e) 캡처 수준 방향 정답률 - 반구 보존 s3
+N325,03_results.md,0.0873,f3_v2/f3_expA_fine.json,/cells/lead0.44_off0.15/hit_rate,f3_expA_fine,D308,실험 A 세밀 격자 - 오프셋 0.15 · 선행 0.44 s의 피격률(회피율 약 0.91). 몸 한계가 **고원**임을 보이는 값
+N326,03_results.md,0.8385,f3_v2/f3_expB.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/fraction_ge_needed",f3_expB,D312·D321,실험 B **재계산 전** ⑦ 줄 - 10 m/s ≥0.43 s 비율(고친 값 0.5052 = N235). D321 결함에 닿는 값
+N327,03_results.md,0.54,f3_v2/f3_expB.json,"/measured_rows[speed_m_s=10.0,detector=ttc_integrator,fa_level=0.1]/remaining_median_s",f3_expB,D312·D321,실험 B **재계산 전** ⑦ 줄 - 10 m/s 남은 시간 중앙값(고친 값 0.44 = N236)
+N328,03_results.md,0.52,f3_v2/f3_expA_t90.json,/t90_by_condition/off0.00_need0.37,f3_expA_t90,D309,실험 A 비움 T90 - 중앙 조준(필요 변위 0.37 m). 오프셋 0.15는 0.4 = N219
+N329,03_results.md,1.0,f3_v2/f3_expA_fine.json,/cells/lead0.44_off0.00/hit_rate,f3_expA_fine,D308,실험 A 세밀 격자 - 중앙 조준 · 선행 0.44 s의 피격률(전부 맞는다)
+N330,03_results.md,0.8385,f3_v2/f3_expA_fine.json,/cells/lead0.46_off0.00/hit_rate,f3_expA_fine,D308,실험 A 세밀 격자 - 중앙 조준 · 선행 0.46 s의 피격률(0.48에서 0.4829로 떨어진다)
+N331,03_results.md,4.4,f3_v2/f3_expB.json,"/calc_rows[speed_m_s=10.0,required_displacement_m=0.22]/d_req_t90_m",f3_expB,D312,실험 B 보수적 필요 거리(비움 T90 기준) - 10 m/s · 필요 변위 0.22 m. 피격 기준은 6.2 = N220
+N332,03_results.md,5.4,f3_v2/f3_expB.json,"/measured_rows[speed_m_s=10.0,detector=engineered,fa_level=0.1]/alarm_distance_m",f3_expB,D312,실험 B 실측 - 10 m/s · ④의 경보 거리(⑥은 5.2 = N233)
+N333,02_methods.md,0.5319,f1_ctrl/f1_controller_eval_d259_v5_seed20250615_cmd20.json,/rows[stage=sweep_2.0_left]/clear_time_s/0.37/mean,f1_controller_eval_d259,D260,v5 · 명령 2.0 - 0.37 m 비우는 시간. 2차가 쓰는 조건
+N334,02_methods.md,0.6081,f1_ctrl/f1_controller_eval_d259_v5_seed20250615_cmd10.json,/rows[stage=sweep_1.0_left]/clear_time_s/0.37/mean,f1_controller_eval_d259,D260,v5 · 명령 1.0 - 같은 제어기에서 명령만 낮춘 값(2.0이 0.0762 s 빠르다)
+N335,02_methods.md,0.5675,f1_ctrl/f1_controller_eval_d259_v1_cmd10.json,/rows[stage=sweep_1.0_left]/clear_time_s/0.37/mean,f1_controller_eval_d259,D260,v1 · 명령 1.0 - 1차 제어기. v5@2.0이 0.0356 s 빠르다
+N336,02_methods.md,0.4323,f1_ctrl/f1_controller_eval_d259_v5_seed20250615_cmd20.json,/rows[stage=sweep_2.0_left]/clear_time_s/0.248/mean,f1_controller_eval_d259,D260,v5 · 명령 2.0 - 0.248 m(1차와 잇는 거리). v1과 사실상 같다
+N337,02_methods.md,0.4336,f1_ctrl/f1_controller_eval_d259_v1_cmd10.json,/rows[stage=sweep_1.0_left]/clear_time_s/0.248/mean,f1_controller_eval_d259,D260,v1 · 명령 1.0 - 0.248 m. N336과의 차는 0.0013 s
+N338,03_results.md,20,f3_v2/f3_d336_video_pair_counts.json,/intact_avoided_shuffled_hit,fig14_pair_counts,D369,⑥ 피함 · 섞기 s3 맞음인 같은 공 짝 수 (6.4 m · 같은 공 37개 기준)
+N339,03_results.md,2,f3_v2/f3_d336_video_pair_counts.json,/intact_hit_shuffled_avoided,fig14_pair_counts,D369,반대 방향 - ⑥ 맞음 · s3 피함 (같은 37개 기준)
+N340,03_results.md,37,f3_v2/f3_d336_video_pair_counts.json,/shared_balls,fig14_pair_counts,D369,⑥과 s3가 **같은 공**을 모두 본 짝의 수 (6.4 m)
+N341,03_results.md,2,f3_v2/f3_d336_video_pair_counts.json,/video_pairs_intact_avoided_shuffled_hit,fig14_pair_counts,D369,그 가운데 **영상이 있는** 짝 (⑥ 피함 · s3 맞음) - 그림 ⑭의 후보
+N342,03_results.md,1,f3_v2/f3_d336_video_pair_counts.json,/video_pairs_intact_hit_shuffled_avoided,fig14_pair_counts,D369,영상이 있는 **반대 방향** 짝
+N343,03_results.md,11,f3_v2/f3_d370_engineered_pairs.json,/distances/5.4/gf_avoided_engineered_hit,fig15_engineered_pairs,D370,5.4 m - ⑥ 피함 · ④ 맞음인 같은 공 짝 수 · 같은 공 37개 기준
+N344,03_results.md,4,f3_v2/f3_d370_engineered_pairs.json,/distances/5.4/gf_hit_engineered_avoided,fig15_engineered_pairs,D370,5.4 m - ⑥ 맞음 · ④ 피함 · 같은 공 37개 기준
+N345,03_results.md,7,f3_v2/f3_d370_engineered_pairs.json,/distances/5.4/both_avoided,fig15_engineered_pairs,D370,5.4 m - 둘 다 피함 · 같은 공 37개 기준
+N346,03_results.md,15,f3_v2/f3_d370_engineered_pairs.json,/distances/5.4/both_hit,fig15_engineered_pairs,D370,5.4 m - 둘 다 맞음 · 같은 공 37개 기준
+N347,03_results.md,2,f3_v2/f3_d370_engineered_pairs.json,/distances/7.4/gf_avoided_engineered_hit,fig15_engineered_pairs,D370,7.4 m - ⑥ 피함 · ④ 맞음 · 같은 공 37개 기준
+N348,03_results.md,4,f3_v2/f3_d370_engineered_pairs.json,/distances/7.4/gf_hit_engineered_avoided,fig15_engineered_pairs,D370,7.4 m - ⑥ 맞음 · ④ 피함 · 같은 공 37개 기준
+N349,03_results.md,30,f3_v2/f3_d370_engineered_pairs.json,/distances/7.4/both_avoided,fig15_engineered_pairs,D370,7.4 m - 둘 다 피함 · 같은 공 37개 기준
+N350,03_results.md,1,f3_v2/f3_d370_engineered_pairs.json,/distances/7.4/both_hit,fig15_engineered_pairs,D370,7.4 m - 둘 다 맞음 · 같은 공 37개 기준
+N351,03_results.md,1,f3_v2/f3_d370_engineered_pairs.json,/distances/5.4/recorded_pairs_differing,fig15_engineered_pairs,D370,5.4 m - **영상이 있는** 짝 중 결과가 다른 것(그림 ⑮가 고른 자리) · 같은 공 37개 기준
+N352,03_results.md,0,f3_v2/f3_d370_engineered_pairs.json,/distances/7.4/recorded_pairs_differing,fig15_engineered_pairs,D370,7.4 m - 영상이 있는 짝 중 결과가 다른 것(0이라 첫 짝을 썼다) · 같은 공 37개 기준
+N355,05_supplement.md,68,f3_v2/f3_video_coverage.json,/totals/(6) GF readout,f3_video_coverage,D372,"⑥ GF 단독 녹화 편수(원본 mp4, 0.25배속 제외)"
+N356,05_supplement.md,36,f3_v2/f3_video_coverage.json,/totals/(4) engineered,f3_video_coverage,D372,④ 공학식 녹화 편수
+N357,05_supplement.md,30,f3_v2/f3_video_coverage.json,/totals/global shuffle GF s3,f3_video_coverage,D372,전역 섞기 GF s3 녹화 편수
+N358,05_supplement.md,14,f3_v2/f3_video_coverage.json,/totals/global shuffle GF s5,f3_video_coverage,D372,전역 섞기 GF s5 녹화 편수
+N359,05_supplement.md,5,f3_v2/f3_video_coverage.json,/totals/(2) DN population,f3_video_coverage,D372,② DN 집단 패턴 녹화 편수(1차뿐)
+N360,05_supplement.md,2,f3_v2/f3_video_coverage.json,/totals/(3) shuffled circuit,f3_video_coverage,D372,③ 섞은 회로 녹화 편수(1차뿐)
+N361,05_supplement.md,2,f3_v2/f3_video_coverage.json,/totals/(7) TTC integrator,f3_video_coverage,D372,⑦ 단순 적분 녹화 편수(1차뿐)
+N362,05_supplement.md,1,f3_v2/f3_video_coverage.json,/totals/(5) lower bound,f3_video_coverage,D372,⑤ 하한 녹화 편수
+N363,05_supplement.md,37,f3_v2/f3_video_coverage.json,/section_totals/08_second_study,f3_video_coverage,D372,08 묶음 영상 편수(원본)
+N364,05_supplement.md,73,f3_v2/f3_video_coverage.json,/section_totals/09_second_study_all_envs,f3_video_coverage,D372,09 묶음 영상 편수(원본)
+N365,03_results.md,0.3761,f3_spec/f3_hemi_table.json,/real/circuit_gf/avoid_rate,f3_hemi_table,D374,1차 배선 비교 기준 ⑥ 회피율 (등록 보정)
+N366,03_results.md,0.2451,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s1]/avoid_rate,f3_hemi_table,D374,1차 전역 섞기 GF s1 회피율
+N367,03_results.md,0.2673,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s2]/avoid_rate,f3_hemi_table,D374,1차 전역 섞기 GF s2 회피율
+N368,03_results.md,0.2218,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s3]/avoid_rate,f3_hemi_table,D374,1차 전역 섞기 GF s3 회피율
+N369,03_results.md,0.2774,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s4]/avoid_rate,f3_hemi_table,D374,1차 전역 섞기 GF s4 회피율
+N370,03_results.md,0.2567,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s5]/avoid_rate,f3_hemi_table,D374,1차 전역 섞기 GF s5 회피율
+N371,03_results.md,0.131,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s1]/point,f3_hemi_table,D374,1차 ⑥ − 전역 섞기 GF s1
+N372,03_results.md,0.1088,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s2]/point,f3_hemi_table,D374,1차 ⑥ − 전역 섞기 GF s2
+N373,03_results.md,0.1542,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s3]/point,f3_hemi_table,D374,1차 ⑥ − 전역 섞기 GF s3
+N374,03_results.md,0.0987,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s4]/point,f3_hemi_table,D374,1차 ⑥ − 전역 섞기 GF s4
+N375,03_results.md,0.1194,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s5]/point,f3_hemi_table,D374,1차 ⑥ − 전역 섞기 GF s5
+N376,03_results.md,0.4314,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s1]/avoid_rate,f3_hemi_table,D374,1차 반구 보존 GF s1 회피율
+N377,03_results.md,0.4912,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s2]/avoid_rate,f3_hemi_table,D374,1차 반구 보존 GF s2 회피율
+N378,03_results.md,0.4228,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s3]/avoid_rate,f3_hemi_table,D374,1차 반구 보존 GF s3 회피율
+N379,03_results.md,0.4873,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s4]/avoid_rate,f3_hemi_table,D374,1차 반구 보존 GF s4 회피율
+N380,03_results.md,0.4337,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s5]/avoid_rate,f3_hemi_table,D374,1차 반구 보존 GF s5 회피율
+N381,03_results.md,-0.0553,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s1]/point,f3_hemi_table,D374,1차 ⑥ − 반구 보존 GF s1 (음수 = 섞기가 높다)
+N382,03_results.md,-0.1152,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s2]/point,f3_hemi_table,D374,1차 ⑥ − 반구 보존 GF s2 (음수 = 섞기가 높다)
+N383,03_results.md,-0.0468,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s3]/point,f3_hemi_table,D374,1차 ⑥ − 반구 보존 GF s3 (음수 = 섞기가 높다)
+N384,03_results.md,-0.1113,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s4]/point,f3_hemi_table,D374,1차 ⑥ − 반구 보존 GF s4 (음수 = 섞기가 높다)
+N385,03_results.md,-0.0576,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s5]/point,f3_hemi_table,D374,1차 ⑥ − 반구 보존 GF s5 (음수 = 섞기가 높다)
+N386,03_results.md,-0.0953,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s3]/ci95/0,f3_hemi_table,D374,1차 반구 보존 s3 구간 아래끝 (유일한 미결 짝)
+N387,03_results.md,0.0022,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_preserving[readout=circuit_hemi_gf_s3]/ci95/1,f3_hemi_table,D374,1차 반구 보존 s3 구간 위끝 — 0을 품는다
+N388,03_results.md,0.0626,f3_spec/f3_hemi_table.json,/arms/gf_hemisphere_ignoring_legacy[readout=circuit_shuffled_gf_s4]/ci95/0,f3_hemi_table,D374,1차 전역 섞기 가장 빡빡한 짝(s4) 구간 아래끝
+N389,03_results.md,0.0273,f3_spec/f3_hemi_table.json,/run_to_run_spread/value,f3_hemi_table,D374,1차 실행 간 퍼짐 (D220 등록 보정 묶음에서 측정)
+N390,05_supplement.md,0.4458,f3_spec/f3_hemi_table.json,/real/circuit_pattern_hemi2/avoid_rate,f3_hemi_table,D374,1차 반구 합 판독 Q3 회피율 — ⑥보다 높다
+N391,05_supplement.md,0.4173,f3_spec/f3_hemi_table.json,/real/circuit_pattern_hemi2/ci95/0,f3_hemi_table,D374,1차 Q3 구간 아래끝
+N392,05_supplement.md,0.4043,f3_spec/f3_hemi_table.json,/real/circuit_gf/ci95/1,f3_hemi_table,D374,1차 ⑥ 구간 위끝 — Q3 구간과 겹치지 않는다
+N393,03_results.md,632,f3_main/f3_loopc_table.json,/inputs/surrogate_circuit_gf/seeds[seed=20230907]/closed_loop_n_ball,f3_loop_table,D374,1차 학습 폐루프 시드당 공 수 (⑥ 시드 20230907)
+N394,03_results.md,"5,342",f3_v2/f3_d321_pairs_main.json,/circuit_gf-engineered/n_a,d321_tables,D374,2차 ⑥ 판정 7칸 공 수 합
+N395,03_results.md,0.0,f3_v2/f3_c1_table.json,/cell_mean_band/constant_alarm/cell_mean,f3_c1_table,D375,⑤a 항상 경보 칸 평균 회피 (판정 7칸)
+N396,03_results.md,0.0,f3_v2/f3_c1_table.json,/cell_mean_band/constant_silent/cell_mean,f3_c1_table,D375,⑤b 항상 침묵 칸 평균 회피
+N397,03_results.md,0.8923,f3_v2/f3_c1_table.json,/cell_mean_band/oracle_lead/cell_mean,f3_c1_table,D375,① 정답 경보(선행 0.54 s) 칸 평균 회피
+N398,03_results.md,0.8325,f3_v2/f3_c1_table.json,/cell_mean_band/oracle_lead/min,f3_c1_table,D375,① 칸 최저 (5.4 m 중앙)
+N399,03_results.md,0.9349,f3_v2/f3_c1_table.json,/cell_mean_band/oracle_lead/max,f3_c1_table,D375,① 칸 최고 (5.4 m 오프셋 0.15)
+N400,03_results.md,0.0696,f3_v2/f3_c1_table.json,/cells/d4p4_off0p00/arms/oracle_lead/avoid_rate,f3_c1_table,D375,① 바닥 칸(4.4 m 중앙) 회피 - 경보가 발사 순간으로 깎인 칸
+N401,03_results.md,191.964,f3_v2/f3_c1_table.json,/cells/d5p4_off0p15/arms/constant_alarm/command_sum_mean,f3_c1_table,D375,⑤a 이동량 (5.4 m 오프셋 0.15) - 쉬지 않고 움직인다
+N402,03_results.md,0.0,f3_v2/f3_c1_table.json,/cells/d5p4_off0p15/arms/constant_silent/command_sum_mean,f3_c1_table,D375,⑤b 이동량 - 전혀 움직이지 않는다
+N403,03_results.md,-0.0338,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s1/cell_mean,f3_d376_tables,D376,2차 ⑥ − 반구 보존 GF s1 (음수 = 섞기가 높다)
+N406,03_results.md,-0.0582,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s4/cell_mean,f3_d376_tables,D376,2차 ⑥ − 반구 보존 GF s4 (음수 = 섞기가 높다)
+N409,03_results.md,-0.0541,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s5/cell_mean,f3_d376_tables,D376,2차 ⑥ − 반구 보존 GF s5 (음수 = 섞기가 높다)
+N404,03_results.md,-0.0485,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s1/cell_mean_ci95/0,f3_d376_tables,D376,s1 구간 아래끝
+N405,03_results.md,-0.0192,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s1/cell_mean_ci95/1,f3_d376_tables,D376,s1 구간 위끝
+N407,03_results.md,-0.073,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s4/cell_mean_ci95/0,f3_d376_tables,D376,s4 구간 아래끝
+N408,03_results.md,-0.0433,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s4/cell_mean_ci95/1,f3_d376_tables,D376,s4 구간 위끝
+N410,03_results.md,-0.0693,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s5/cell_mean_ci95/0,f3_d376_tables,D376,s5 구간 아래끝
+N411,03_results.md,-0.0393,f3_v2/f3_d376_tables.json,/pairs/circuit_hemi_gf_s5/cell_mean_ci95/1,f3_d376_tables,D376,s5 구간 위끝
+N412,03_results.md,0.0312,f3_v2/f3_d376_tables.json,/marks/circuit_hemi_gf_s1/capture_fa_gap,f3_d376_tables,D376,반구 보존 다섯의 캡처 헛경보 차 최소 (s1)
+N413,03_results.md,0.0494,f3_v2/f3_d376_tables.json,/marks/circuit_hemi_gf_s4/capture_fa_gap,f3_d376_tables,D376,같은 차 최대 (s4) - 다섯 전부 0.03을 넘는다
+N414,03_results.md,1.1424,f3_v2/f3_d376_tables.json,/input_sums/ratio/circuit_hemi_gf_s4,f3_d376_tables,D376,반구 보존 GF 입력 합 배수 최소 (s4)
+N415,03_results.md,1.1911,f3_v2/f3_d376_tables.json,/input_sums/ratio/circuit_hemi_gf_s5,f3_d376_tables,D376,같은 배수 최대 (s5)
+N416,03_results.md,0.233244,f3_v2/f3_d378_threshold.json,/circuit_gf/threshold_after,f3_d378_threshold,D378,맞춤 뒤 ⑥ 임계 (FA <= 0.03이 되는 가장 낮은 값)
+N417,03_results.md,0.0221,f3_v2/f3_d378_threshold.json,/circuit_gf/false_alarm_after,f3_d378_threshold,D378,맞춤 뒤 ⑥ 캡처 실현 헛경보 (④는 0.000이라 차도 같다)
+N418,03_results.md,0.8828,f3_v2/f3_d378_threshold.json,/circuit_gf/alarm_rate_after,f3_d378_threshold,D378,맞춤 뒤 ⑥ 캡처 경보율 (멈춤 문턱 0.50 넘김)
+N419,03_results.md,0.2257,f3_v2/f3_d378_threshold.json,/circuit_gf/lead_fraction_ge_needed_after,f3_d378_threshold,D378,맞춤 뒤 ⑥ ≥0.43 s 선행 비율
+N420,03_results.md,0.3257,f3_v2/f3_d378_threshold.json,/circuit_gf/lead_fraction_ge_needed_before,f3_d378_threshold,D378,맞춤 전 같은 비율 - 맞춤의 대가
+N421,03_results.md,-0.06,f3_v2/f3_d378_tables.json,/pair_gf_minus_eng/cell_mean,f3_d378_tables,D378,맞춤 뒤 ⑥ − ④ 칸 평균 (판정 7칸) - 부호가 뒤집힌다
+N422,03_results.md,-0.0739,f3_v2/f3_d378_tables.json,/pair_gf_minus_eng/cell_mean_ci95/0,f3_d378_tables,D378,그 구간 아래끝
+N423,03_results.md,-0.0461,f3_v2/f3_d378_tables.json,/pair_gf_minus_eng/cell_mean_ci95/1,f3_d378_tables,D378,그 구간 위끝
+N424,03_results.md,0.0633,f3_v2/f3_d378_tables.json,/by_cell/d4p4_off0p15,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d4p4_off0p15)
+N425,03_results.md,0.0812,f3_v2/f3_d378_tables.json,/by_cell/d5p4_off0p15,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d5p4_off0p15)
+N426,03_results.md,-0.1266,f3_v2/f3_d378_tables.json,/by_cell/d6p4_off0p15,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d6p4_off0p15)
+N427,03_results.md,-0.2068,f3_v2/f3_d378_tables.json,/by_cell/d7p4_off0p15,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d7p4_off0p15)
+N428,03_results.md,0.0076,f3_v2/f3_d378_tables.json,/by_cell/d5p4_off0p00,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d5p4_off0p00)
+N429,03_results.md,0.013,f3_v2/f3_d378_tables.json,/by_cell/d6p4_off0p00,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d6p4_off0p00)
+N430,03_results.md,-0.252,f3_v2/f3_d378_tables.json,/by_cell/d7p4_off0p00,f3_d378_tables,D378,맞춤 뒤 칸별 ⑥ − ④ (d7p4_off0p00)
+N431,02_methods.md,0.229572,f3_v2/f3_d387_detector_table.json,/detectors/circuit_pattern/threshold,f3_d387_detector_table,D387,② 임계
+N432,02_methods.md,2,f3_v2/f3_d387_detector_table.json,/detectors/circuit_pattern/min_frames,f3_d387_detector_table,D387,② 확정 프레임
+N433,02_methods.md,0.0352,f3_v2/f3_d387_detector_table.json,/detectors/circuit_pattern/capture_false_alarm,f3_d387_detector_table,D387,② 캡처 실현 헛경보
+N434,02_methods.md,0.217358,f3_v2/f3_d387_detector_table.json,/detectors/circuit_shuffled/threshold,f3_d387_detector_table,D387,③ 임계
+N435,02_methods.md,2,f3_v2/f3_d387_detector_table.json,/detectors/circuit_shuffled/min_frames,f3_d387_detector_table,D387,③ 확정 프레임
+N436,02_methods.md,0.0521,f3_v2/f3_d387_detector_table.json,/detectors/circuit_shuffled/capture_false_alarm,f3_d387_detector_table,D387,③ 캡처 실현 헛경보
+N437,02_methods.md,0.208895,f3_v2/f3_d387_detector_table.json,/detectors/engineered/threshold,f3_d387_detector_table,D387,④ 임계
+N438,02_methods.md,1,f3_v2/f3_d387_detector_table.json,/detectors/engineered/min_frames,f3_d387_detector_table,D387,④ 확정 프레임
+N439,02_methods.md,0.0,f3_v2/f3_d387_detector_table.json,/detectors/engineered/capture_false_alarm,f3_d387_detector_table,D387,④ 캡처 실현 헛경보
+N440,02_methods.md,0.210976,f3_v2/f3_d387_detector_table.json,/detectors/circuit_gf/threshold,f3_d387_detector_table,D387,⑥ 임계
+N441,02_methods.md,2,f3_v2/f3_d387_detector_table.json,/detectors/circuit_gf/min_frames,f3_d387_detector_table,D387,⑥ 확정 프레임
+N442,02_methods.md,0.043,f3_v2/f3_d387_detector_table.json,/detectors/circuit_gf/capture_false_alarm,f3_d387_detector_table,D387,⑥ 캡처 실현 헛경보
+N443,02_methods.md,0.164823,f3_v2/f3_d387_detector_table.json,/detectors/ttc_integrator/threshold,f3_d387_detector_table,D387,⑦ 임계 - **결함판** (D321 이전). D449에서 방법 표 칸은 수정판 N716으로 정정하고 이 값은 각주 ⁷로 옮겼다(판정 미사용)
+N444,02_methods.md,2,f3_v2/f3_d387_detector_table.json,/detectors/ttc_integrator/min_frames,f3_d387_detector_table,D387,⑦ 확정 프레임
+N445,02_methods.md,0.0,f3_v2/f3_d387_detector_table.json,/detectors/ttc_integrator/capture_false_alarm,f3_d387_detector_table,D387,⑦ 캡처 실현 헛경보 - **결함판** (D449 각주 ⁷로 옮김, 수정판 N717)
+N446,02_methods.md,0.221898,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s1/threshold,f3_d387_detector_table,D387,전역 섞기 s1 임계
+N447,02_methods.md,0.0534,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s1/capture_false_alarm,f3_d387_detector_table,D387,전역 섞기 s1 캡처 실현 헛경보
+N448,02_methods.md,871,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s1/edges_changed,f3_d387_detector_table,D387,전역 섞기 s1 바뀐 간선 수
+N449,02_methods.md,0.19611,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s2/threshold,f3_d387_detector_table,D387,전역 섞기 s2 임계
+N450,02_methods.md,0.0599,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s2/capture_false_alarm,f3_d387_detector_table,D387,전역 섞기 s2 캡처 실현 헛경보
+N451,02_methods.md,870,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s2/edges_changed,f3_d387_detector_table,D387,전역 섞기 s2 바뀐 간선 수
+N452,02_methods.md,0.255501,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s3/threshold,f3_d387_detector_table,D387,전역 섞기 s3 임계
+N453,02_methods.md,0.0195,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s3/capture_false_alarm,f3_d387_detector_table,D387,전역 섞기 s3 캡처 실현 헛경보
+N454,02_methods.md,850,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s3/edges_changed,f3_d387_detector_table,D387,전역 섞기 s3 바뀐 간선 수
+N455,02_methods.md,0.189505,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s4/threshold,f3_d387_detector_table,D387,전역 섞기 s4 임계
+N456,02_methods.md,0.0807,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s4/capture_false_alarm,f3_d387_detector_table,D387,전역 섞기 s4 캡처 실현 헛경보
+N457,02_methods.md,873,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s4/edges_changed,f3_d387_detector_table,D387,전역 섞기 s4 바뀐 간선 수
+N458,02_methods.md,0.208105,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s5/threshold,f3_d387_detector_table,D387,전역 섞기 s5 임계
+N459,02_methods.md,0.0664,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s5/capture_false_alarm,f3_d387_detector_table,D387,전역 섞기 s5 캡처 실현 헛경보
+N460,02_methods.md,868,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s5/edges_changed,f3_d387_detector_table,D387,전역 섞기 s5 바뀐 간선 수
+N461,02_methods.md,0.197638,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s1/threshold,f3_d387_detector_table,D387,반구 보존 섞기 s1 임계
+N462,02_methods.md,0.0742,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s1/capture_false_alarm,f3_d387_detector_table,D387,반구 보존 섞기 s1 캡처 실현 헛경보
+N463,02_methods.md,575,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s1/edges_changed,f3_d387_detector_table,D387,반구 보존 섞기 s1 바뀐 간선 수
+N464,02_methods.md,0.200873,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s2/threshold,f3_d387_detector_table,D387,반구 보존 섞기 s2 임계
+N465,02_methods.md,0.0807,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s2/capture_false_alarm,f3_d387_detector_table,D387,반구 보존 섞기 s2 캡처 실현 헛경보
+N466,02_methods.md,556,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s2/edges_changed,f3_d387_detector_table,D387,반구 보존 섞기 s2 바뀐 간선 수
+N467,02_methods.md,0.20773,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s3/threshold,f3_d387_detector_table,D387,반구 보존 섞기 s3 임계
+N468,02_methods.md,0.0755,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s3/capture_false_alarm,f3_d387_detector_table,D387,반구 보존 섞기 s3 캡처 실현 헛경보
+N469,02_methods.md,573,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s3/edges_changed,f3_d387_detector_table,D387,반구 보존 섞기 s3 바뀐 간선 수
+N470,02_methods.md,0.188947,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s4/threshold,f3_d387_detector_table,D387,반구 보존 섞기 s4 임계
+N471,02_methods.md,0.0924,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s4/capture_false_alarm,f3_d387_detector_table,D387,반구 보존 섞기 s4 캡처 실현 헛경보
+N472,02_methods.md,586,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s4/edges_changed,f3_d387_detector_table,D387,반구 보존 섞기 s4 바뀐 간선 수
+N473,02_methods.md,0.19561,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s5/threshold,f3_d387_detector_table,D387,반구 보존 섞기 s5 임계
+N474,02_methods.md,0.0859,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s5/capture_false_alarm,f3_d387_detector_table,D387,반구 보존 섞기 s5 캡처 실현 헛경보
+N475,02_methods.md,548,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_hemi_gf_s5/edges_changed,f3_d387_detector_table,D387,반구 보존 섞기 s5 바뀐 간선 수
+N476,02_methods.md,0.4948,f3_v2/f3_d387_detector_table.json,/shuffle_readouts/circuit_shuffled_gf_s1/ipsilateral_after,f3_d387_detector_table,D387,전역 섞기 s1의 섞은 뒤 동측 비율 (1.0에서 무너진다)
+N477,02_methods.md,"6,048",f3_v2/f3_d387_detector_table.json,/detectors/ttc_integrator/n_neurons_32env,f3_d387_detector_table,D387,⑦ 복제 표 뉴런 수 (32환경 합)
+N478,02_methods.md,"6,016",f3_v2/f3_d387_detector_table.json,/detectors/ttc_integrator/n_edges_32env,f3_d387_detector_table,D387,⑦ 복제 표 간선 수 (32환경 합)
+N479,03_results.md,0.1302,f3_v2/f3_d321_pairs_main.json,/circuit_gf-ttc_integrator/cell_mean,d321_tables,D387,2차 ⑥ − ⑦ 칸 평균 (판정 7칸)
+N480,03_results.md,0.1164,f3_v2/f3_d321_pairs_main.json,/circuit_gf-ttc_integrator/cell_mean_ci95/0,d321_tables,D387,그 구간 아래끝
+N481,03_results.md,0.1439,f3_v2/f3_d321_pairs_main.json,/circuit_gf-ttc_integrator/cell_mean_ci95/1,d321_tables,D387,그 구간 위끝
+N482,03_results.md,0.03,f3_v2/f3_d321_pairs_main.json,/circuit_gf-ttc_integrator/capture_fa_gap,d321_tables,D387,⑥ 대 ⑦ 캡처 헛경보 차 — 문턱 0.03 경계라 표시가 붙지 않는다
+N483,03_results.md,0.0074,f3_v2/f3_expC_table_main.json,"/rows[cell=d5p4_off0p15,detector=circuit_gf]/closed_loop_null_alarm",f3_expC_table,D390,⑥의 폐루프 공-없음 경보율 중 가장 높은 칸 (5.4 m · 오프셋 0.15)
+N484,03_results.md,0.0024,f3_v2/f3_d321_tables.json,/main/d5p4_off0p00/engineered/null_alarm,d321_tables,D390,④의 폐루프 공-없음 경보율 중 가장 높은 칸 (5.4 m · 중앙)
+N485,03_results.md,0.1197,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s1/cell_mean,f3_d388_tables,D388,⑥ − 가중치 보존 섞기 s1 (좌우 분리만 깨진다)
+N486,03_results.md,0.1053,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s1/cell_mean_ci95/0,f3_d388_tables,D388,s1 구간 아래끝
+N487,03_results.md,0.134,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s1/cell_mean_ci95/1,f3_d388_tables,D388,s1 구간 위끝
+N488,03_results.md,0.787,f3_v2/f3_d388_tables.json,/side_by_side/s1/share_of_global,f3_d388_tables,D388,s1: 가중치 보존 차 ÷ 기존 전역 차 (좌우 분리 몫)
+N489,03_results.md,0.0078,f3_v2/f3_d388_tables.json,/capture_fa/gaps/circuit_keepw_gf_s1,f3_d388_tables,D388,s1 ⑥과의 캡처 실현 헛경보 차
+N490,03_results.md,0.1343,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s2/cell_mean,f3_d388_tables,D388,⑥ − 가중치 보존 섞기 s2 (좌우 분리만 깨진다)
+N491,03_results.md,0.1196,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s2/cell_mean_ci95/0,f3_d388_tables,D388,s2 구간 아래끝
+N492,03_results.md,0.1488,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s2/cell_mean_ci95/1,f3_d388_tables,D388,s2 구간 위끝
+N493,03_results.md,1.1538,f3_v2/f3_d388_tables.json,/side_by_side/s2/share_of_global,f3_d388_tables,D388,s2: 가중치 보존 차 ÷ 기존 전역 차 (좌우 분리 몫)
+N494,03_results.md,0.0221,f3_v2/f3_d388_tables.json,/capture_fa/gaps/circuit_keepw_gf_s2,f3_d388_tables,D388,s2 ⑥과의 캡처 실현 헛경보 차
+N495,03_results.md,0.1167,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s3/cell_mean,f3_d388_tables,D388,⑥ − 가중치 보존 섞기 s3 (좌우 분리만 깨진다)
+N496,03_results.md,0.1019,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s3/cell_mean_ci95/0,f3_d388_tables,D388,s3 구간 아래끝
+N497,03_results.md,0.1314,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s3/cell_mean_ci95/1,f3_d388_tables,D388,s3 구간 위끝
+N498,03_results.md,0.5539,f3_v2/f3_d388_tables.json,/side_by_side/s3/share_of_global,f3_d388_tables,D388,s3: 가중치 보존 차 ÷ 기존 전역 차 (좌우 분리 몫)
+N499,03_results.md,0.0117,f3_v2/f3_d388_tables.json,/capture_fa/gaps/circuit_keepw_gf_s3,f3_d388_tables,D388,s3 ⑥과의 캡처 실현 헛경보 차
+N500,03_results.md,0.0993,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s4/cell_mean,f3_d388_tables,D388,⑥ − 가중치 보존 섞기 s4 (좌우 분리만 깨진다)
+N501,03_results.md,0.0841,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s4/cell_mean_ci95/0,f3_d388_tables,D388,s4 구간 아래끝
+N502,03_results.md,0.1146,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s4/cell_mean_ci95/1,f3_d388_tables,D388,s4 구간 위끝
+N503,03_results.md,0.9246,f3_v2/f3_d388_tables.json,/side_by_side/s4/share_of_global,f3_d388_tables,D388,s4: 가중치 보존 차 ÷ 기존 전역 차 (좌우 분리 몫)
+N504,03_results.md,0.0312,f3_v2/f3_d388_tables.json,/capture_fa/gaps/circuit_keepw_gf_s4,f3_d388_tables,D388,s4 ⑥과의 캡처 실현 헛경보 차
+N505,03_results.md,0.0888,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s5/cell_mean,f3_d388_tables,D388,⑥ − 가중치 보존 섞기 s5 (좌우 분리만 깨진다)
+N506,03_results.md,0.0735,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s5/cell_mean_ci95/0,f3_d388_tables,D388,s5 구간 아래끝
+N507,03_results.md,0.1038,f3_v2/f3_d388_tables.json,/pairs/circuit_keepw_gf_s5/cell_mean_ci95/1,f3_d388_tables,D388,s5 구간 위끝
+N508,03_results.md,0.8655,f3_v2/f3_d388_tables.json,/side_by_side/s5/share_of_global,f3_d388_tables,D388,s5: 가중치 보존 차 ÷ 기존 전역 차 (좌우 분리 몫)
+N509,03_results.md,0.0286,f3_v2/f3_d388_tables.json,/capture_fa/gaps/circuit_keepw_gf_s5,f3_d388_tables,D388,s5 ⑥과의 캡처 실현 헛경보 차
+N510,03_results.md,1.1699,f3_v2/f3_d388_tables.json,/input_sums/ratio/circuit_keepw_gf_s1,f3_d388_tables,D388,가중치 보존 섞기 GF 입력 합 배수 최소 (s1)
+N511,03_results.md,1.2167,f3_v2/f3_d388_tables.json,/input_sums/ratio/circuit_keepw_gf_s5,f3_d388_tables,D388,같은 배수 최대 (s5)
+N512,03_results.md,5342,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s3/stats/n_pairs,p0_paired,D397,짝 재분석에서 ⑥과 전역 섞기 s3이 **같은 공**을 본 에피소드 수
+N513,03_results.md,0,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s3/gate/plan_mismatch,p0_paired,D397,같은 비교의 계획 불일치 건수 (0 = 두 팔이 같은 공을 봤다)
+N514,03_results.md,0.2102,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s3/stats/cell_mean,p0_paired,D397,⑥ − 전역 섞기 s3 **짝** 칸 평균 (다섯 중 가장 큰 차)
+N515,03_results.md,0.1971,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s3/stats/cell_mean_ci95_pairboot/0,p0_paired,D397,같은 값의 짝 부트스트랩 95 % 아래끝
+N516,03_results.md,0.2231,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s3/stats/cell_mean_ci95_pairboot/1,p0_paired,D397,같은 값의 짝 부트스트랩 95 % 위끝
+N517,03_results.md,0.1024,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_shuffled_gf_s5/stats/cell_mean,p0_paired,D397,⑥ − 전역 섞기 s5 짝 칸 평균 (다섯 중 가장 작은 차)
+N518,03_results.md,0.1339,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_keepw_gf_s2/stats/cell_mean,p0_paired,D397,⑥ − 가중치 보존 섞기 s2 짝 칸 평균 (다섯 중 가장 큰 차)
+N519,03_results.md,0.0882,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_keepw_gf_s5/stats/cell_mean,p0_paired,D397,⑥ − 가중치 보존 섞기 s5 짝 칸 평균 (다섯 중 가장 작은 차)
+N520,03_results.md,-0.0186,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_hemi_gf_s3/stats/cell_mean,p0_paired,D397,⑥ − 반구 보존 섞기 s3 짝 칸 평균 (다섯 중 가장 약한 차)
+N521,03_results.md,-0.0053,p0/paired_reanalysis.json,/pairs/circuit_gf-circuit_hemi_gf_s3/stats/cell_mean_ci95_pairboot/1,p0_paired,D397,같은 값의 짝 95 % 위끝 (0에 가장 가까운 끝)
+N522,03_results.md,-0.0604,p0/paired_reanalysis.json,/pairs/d378:circuit_gf-engineered/stats/cell_mean,p0_paired,D397,"⑥ − ④ 짝 칸 평균 (D378 재실행, 같은 공)"
+N523,03_results.md,0.1374,p0/family_stats.json,/families/global/mean,p0_family,D397,전역 섞기 계열의 실현 5개 평균
+N524,03_results.md,0.045,p0/family_stats.json,/families/global/sd_between_realisations,p0_family,D397,같은 계열의 **실현 사이** 표준편차
+N525,03_results.md,0.0815,p0/family_stats.json,/families/global/t_ci95_over_realisations/0,p0_family,D397,같은 계열의 실현 단위 t 구간 아래끝 (자유도 4)
+N526,03_results.md,0.1116,p0/family_stats.json,/families/keepw/mean,p0_family,D397,가중치 보존 계열의 실현 5개 평균
+N527,03_results.md,0.0179,p0/family_stats.json,/families/keepw/sd_between_realisations,p0_family,D397,같은 계열의 실현 사이 표준편차
+N528,03_results.md,-0.0433,p0/family_stats.json,/families/hemi/mean,p0_family,D397,반구 보존 계열의 실현 5개 평균 (음수 = 섞기가 높다)
+N529,03_results.md,-0.0226,p0/family_stats.json,/families/hemi/t_ci95_over_realisations/1,p0_family,D397,같은 계열의 실현 단위 t 구간 위끝
+N530,03_results.md,18,p0/family_stats.json,/families/global/needed_n_for_effects/0.03,p0_family,D397,전역 섞기 계열에서 0.03 차이를 검정력 0.8로 잡는 데 필요한 실현 수
+N531,03_results.md,4,p0/family_stats.json,/families/hemi/needed_n_for_effects/0.03,p0_family,D397,반구 보존 계열의 같은 필요 실현 수
+N532,03_results.md,0.8119,p0/family_stats.json,/families/separation_share/share_of_global,p0_family,D397,계열 평균으로 본 좌우 분리의 몫 (가중치 보존 ÷ 전역)
+N533,03_results.md,1.1849,p0/gfio_graph_check.json,/input_sums_corrected/keepw/4/ratio,p0_graph,D396,**정정값** 가중치 보존 섞기 GF 입력 합 배수 최소 (s4)
+N534,03_results.md,1.2199,p0/gfio_graph_check.json,/input_sums_corrected/keepw/1/ratio,p0_graph,D396,**정정값** 같은 배수 최대 (s1)
+N535,03_results.md,1,p0/gfio_graph_check.json,/input_sums_corrected/gfio/1/ratio,p0_graph,D396,입력량 보존 좌우 교차 섞기의 GF 입력 합 배수 (정확히 1)
+N536,03_results.md,0.734043,p0/gfio_graph_check.json,/gfio_reports/1/gf_edges_changed_fraction,p0_graph,D396,같은 배선에서 반대쪽 GF로 간 입력 간선 비율
+N537,03_results.md,0.265957,p0/gfio_graph_check.json,/gfio_reports/1/gf_ipsilateral_fraction_after,p0_graph,D396,같은 배선의 GF 입력 동측 비율 (원래는 1.0)
+N538,03_results.md,1601,p0/gfio_graph_check.json,/intact_gf_input_sum,p0_graph,D396,원래 배선에서 GF로 들어가는 시냅스 합
+N539,05_supplement.md,105,p0/reproduce_check.json,/n_checked,p0_reproduce,D397,원시 에피소드 기록에서 다시 센 칸 수
+N540,05_supplement.md,0,p0/reproduce_check.json,/n_mismatched,p0_reproduce,D397,그 가운데 논문 표와 어긋난 칸 수
+N541,02_methods.md,80,p0/readout_audit.json,/n_arms,p0_readout,D397,해독기가 적합된 팔의 수
+N542,02_methods.md,45,p0/readout_audit.json,/n_distinct_alarm_weight_vectors,p0_readout,D397,그 팔들에서 서로 다른 경보 계수 벡터의 수
+N543,02_methods.md,75,p0/readout_audit.json,/n_distinct_thresholds,p0_readout,D397,서로 다른 경보 임계값의 수
+N544,02_methods.md,4.136507,p0/f3_readouts_camera_side.json,/readouts/camera_side/capture/threshold,p0_camera_side,D395,⑧ 좌우 전용 기준선의 각크기 임계 (도)
+N545,03_results.md,0.9336,p0/f3_readouts_camera_side.json,/readouts/camera_side/capture/alarm_rate,p0_camera_side,D395,⑧의 캡처 경보율
+N546,03_results.md,0.099,p0/f3_readouts_camera_side.json,/readouts/camera_side/capture/false_alarm_rate,p0_camera_side,D395,⑧의 캡처 실현 헛경보율 (천장 0.10)
+N547,03_results.md,0.2,p0/f3_readouts_camera_side.json,/readouts/camera_side/capture/lead_s/median,p0_camera_side,D395,⑧의 캡처 경보 선행 중앙값 (초)
+N548,03_results.md,0.991,p0/f3_readouts_camera_side.json,/readouts/camera_side/capture_direction/accuracy,p0_camera_side,D395,⑧의 캡처 방향 정확도 (정면 띠 제외)
+N549,03_results.md,0,p0/f3_readouts_camera_side.json,/readouts/camera_side/alarm_logistic_rejected/capture/alarm_rate,p0_camera_side,D395,⑧에서 **버린** 해독기 확률 판독의 경보율 (각크기 가중치가 음수여서 0)
+N550,03_results.md,188,p0/gfio_graph_check.json,/intact_gf_input_structure/n_gf_in_edges,p0_graph,D396,원래 배선에서 GF로 들어가는 간선 수
+N551,03_results.md,77,p0/gfio_graph_check.json,/intact_gf_input_structure/n_by_post_side/left,p0_graph,D396,그 가운데 좌 GF로 가는 간선 수 (전부 좌 세포에서 온다)
+N552,03_results.md,111,p0/gfio_graph_check.json,/intact_gf_input_structure/n_by_post_side/right,p0_graph,D396,우 GF로 가는 간선 수 (전부 우 세포에서 온다)
+N553,03_results.md,0,p0/gfio_graph_check.json,/intact_gf_input_structure/n_crossing_edges,p0_graph,D396,좌우를 교차하는 간선 수 (0 = 분리가 완벽하다)
+N554,03_results.md,138,p0/gfio_graph_check.json,/gfio_reports/1/edges_changed,p0_graph,D396,입력량 보존 교차 섞기에서 바뀐 간선 수
+N555,03_results.md,1160,p0/gfio_graph_check.json,/n_edges,p0_graph,D396,그래프 전체 간선 수
+N556,03_results.md,0.0007,p0/paired_vs_independent.json,/max_abs_point_shift,p0_paired,D397,짝으로 다시 재서 점추정이 움직인 **최대** 크기 (16개 비교)
+N557,03_results.md,0,p0/paired_vs_independent.json,/n_verdict_changed,p0_paired,D397,그 가운데 판정(0 제외 여부)이 바뀐 비교 수
+N558,03_results.md,7704,p0/paired_reanalysis.json,/pairs/expC:circuit_gf-circuit_pattern/gate/plan_mismatch,p0_paired,D397,**원 실행** 안의 ⑥ 대 ② 비교에서 계획이 어긋난 자리 수 (짝 복원 불가)
+N559,03_results.md,36,p0/gfio_graph_check.json,/realisation_edge_difference_min,p0_graph,D396,입력량 보존 교차 섞기 실현 사이에 다른 간선 수의 최소
+N560,03_results.md,48,p0/gfio_graph_check.json,/realisation_edge_difference_max,p0_graph,D396,같은 값의 최대
+N561,03_results.md,0.3618,p0/new_arms_table.json,/arms/camera_side/paired_cell_mean,p0_2,D395,"⑥ − ⑧ **짝** 칸 평균 (판정 7칸, 같은 공)"
+N562,03_results.md,0.3508,p0/new_arms_table.json,/arms/camera_side/paired_ci95/0,p0_2,D395,같은 값의 짝 95 % 아래끝
+N563,03_results.md,0.373,p0/new_arms_table.json,/arms/camera_side/paired_ci95/1,p0_2,D395,같은 값의 짝 95 % 위끝
+N564,03_results.md,0.3733,p0/new_arms_table.json,/arms/camera_side/pooled_reference/dodge,p0_2,D395,그 짝 묶음에서 ⑥의 회피율
+N565,03_results.md,0.0197,p0/new_arms_table.json,/arms/camera_side/pooled_arm/dodge,p0_2,D395,같은 묶음에서 ⑧의 회피율
+N566,03_results.md,0.9067,p0/new_arms_table.json,/arms/camera_side/pooled_reference/direction_accuracy,p0_2,D395,⑥의 폐루프 방향 정확도 (경보가 켜진 공이 분모)
+N567,03_results.md,0.9469,p0/new_arms_table.json,/arms/camera_side/pooled_arm/direction_accuracy,p0_2,D395,⑧의 폐루프 방향 정확도 - ⑥보다 **높다**
+N568,03_results.md,0.44,p0/new_arms_table.json,/arms/camera_side/pooled_reference/lead_median_s,p0_2,D395,⑥의 폐루프 경보 선행 중앙값 (초)
+N569,03_results.md,0.22,p0/new_arms_table.json,/arms/camera_side/pooled_arm/lead_median_s,p0_2,D395,⑧의 같은 값 - ⑥의 절반이다
+N570,03_results.md,0.0039,p0/new_arms_table.json,/arms/camera_side/pooled_reference/false_alarm_rate,p0_2,D395,⑥의 폐루프 헛경보율 (공 없는 에피소드가 분모)
+N571,03_results.md,0.0013,p0/new_arms_table.json,/arms/camera_side/pooled_arm/false_alarm_rate,p0_2,D395,⑧의 같은 값 - ⑥보다 **낮다**
+N572,03_results.md,0,p0/new_arms_table.json,/arms/camera_side/plan_mismatch,p0_2,D395,⑥과 ⑧의 계획 불일치 건수 (0 = 같은 공을 봤다)
+N573,03_results.md,0.44,p0/new_arms_table.json,/arms/engineered/pooled_arm/lead_median_s,p0_2,D395,④ η 함수 감지기의 폐루프 경보 선행 중앙값 - 커넥톰 없이도 이르다
+N574,03_results.md,0.3536,p0/new_arms_table.json,/arms/camera_side/pooled_dodge_diff,p0_2,D395,⑥ − ⑧ **공 합산** 차 (칸의 공 수로 가중) - 칸 평균과 다른 값이다
+N575,03_results.md,0.0082,p0/new_arms_table.json,/arms/camera_side/cell_minus_pooled,p0_2,D395,칸 평균 − 공 합산 (두 가중의 차이)
+N576,03_results.md,-0.7802,p0/new_arms_table.json,/arms/camera_side/weight_vs_difference_correlation,p0_2,D395,칸의 공 수와 칸 차이의 상관 - 음수여서 공 합산이 더 작다
+N577,03_results.md,0.9312,p0/new_arms_table.json,/arms/engineered/pooled_reference/alarm_rate,p0_2,D378,④ 비교에서 ⑥의 **실현 경보율** (임계를 FA <= 0.03으로 올린 뒤)
+N578,03_results.md,0.957,p0/new_arms_table.json,/arms/engineered/pooled_arm/alarm_rate,p0_2,D378,같은 비교에서 ④의 실현 경보율
+N579,03_results.md,0.9736,p0/new_arms_table.json,/arms/camera_side/pooled_reference/alarm_rate,p0_2,D395,⑧ 비교에서 ⑥의 실현 경보율 (등록 임계 그대로)
+N580,03_results.md,0.9809,p0/new_arms_table.json,/arms/camera_side/pooled_arm/alarm_rate,p0_2,D395,같은 비교에서 ⑧의 실현 경보율
+N581,03_results.md,0.9635,f3_v2/f3_d378_threshold.json,/circuit_gf/alarm_rate_before,f3_d378_threshold,D378,임계를 올리기 **전** ⑥의 캡처 경보율
+N582,03_results.md,0.8828,f3_v2/f3_d378_threshold.json,/circuit_gf/alarm_rate_after,f3_d378_threshold,D378,올린 **뒤** ⑥의 캡처 경보율 - ④와 맞추려고 ⑥만 깎았다
+N583,03_results.md,10937,p0/plan_verify.json,/arms/camera_side/totals/n_checked,p0_plan_verify,D395,계획 함수로 다시 맞댄 에피소드 수 (⑥ 대 ⑧)
+N584,03_results.md,0,p0/plan_verify.json,/arms/camera_side/totals/bearing_mismatch_arm,p0_plan_verify,D395,그 가운데 방위가 계획과 어긋난 수
+N585,03_results.md,0.004989,p0/plan_verify.json,/arms/camera_side/totals/max_abs_bearing_deviation,p0_plan_verify,D395,방위의 최대 편차 (기록이 소수 2자리로 반올림된 몫)
+N586,03_results.md,5342,p0/launch_geometry.json,/arms/camera_side/totals/n_balls,p0_geometry,D397,머리 기준 발사 기하를 맞댄 공의 수 (⑥ 대 ⑧)
+N587,03_results.md,0,p0/launch_geometry.json,/arms/camera_side/totals/offset_mismatch,p0_geometry,D397,그 가운데 발사 **위치**가 어긋난 수
+N588,03_results.md,0,p0/launch_geometry.json,/arms/camera_side/totals/velocity_mismatch,p0_geometry,D397,발사 **속도 벡터**가 어긋난 수
+N589,03_results.md,0,p0/launch_geometry.json,/arms/camera_side/totals/aim_mismatch,p0_geometry,D397,**조준 설계값**이 어긋난 수
+N590,03_results.md,0.05,p0/launch_geometry.json,/arms/camera_side/aim_noise_sigma_m/0,p0_geometry,D397,투수 오차의 표준편차 (m) - 계획 밖에서 뽑히므로 짝의 일부가 아니다
+N591,03_results.md,0.0426,p0/comparison_table.json,/rows/2/realisation_mean,p0_4,D396,(g) 입력량 보존 좌우 교차 섞기 - 실현 5개 짝 칸 평균 차 (양수 = ⑥이 더 피한다)
+N592,03_results.md,-0.0144,p0/comparison_table.json,/rows/2/realisation_t_ci95/0,p0_4,D396,같은 값의 실현 단위 t 95 % 아래끝 (**음수** - 구간이 0을 포함한다)
+N593,03_results.md,0.0997,p0/comparison_table.json,/rows/2/realisation_t_ci95/1,p0_4,D396,같은 값의 실현 단위 t 95 % 위끝
+N594,03_results.md,5336,p0/comparison_table.json,/rows/2/n_paired_balls_mean,p0_4,D396,실현마다 ⑥과 **같은 공**을 본 에피소드 수의 평균
+N595,03_results.md,0.3736,p0/comparison_table.json,/rows/2/reference/dodge,p0_4,D396,(g)와 짝지은 묶음에서 다시 센 ⑥의 회피율
+N596,03_results.md,0.332,p0/comparison_table.json,/rows/2/arm/dodge,p0_4,D396,(g)의 회피율 (실현 5개 평균)
+N597,03_results.md,0.9068,p0/comparison_table.json,/rows/2/reference/direction_accuracy,p0_4,D396,같은 묶음 ⑥의 폐루프 방향 정확도
+N598,03_results.md,0.6705,p0/comparison_table.json,/rows/2/arm/direction_accuracy,p0_4,D396,(g)의 방향 정확도 - 좌우가 교차해 크게 떨어진다
+N599,03_results.md,0.44,p0/comparison_table.json,/rows/2/reference/lead_median_s,p0_4,D396,같은 묶음 ⑥의 경보 선행 중앙값 (초)
+N600,03_results.md,0.472,p0/comparison_table.json,/rows/2/arm/lead_median_s,p0_4,D396,(g)의 경보 선행 중앙값 (초) - ⑥과 사실상 같다
+N601,03_results.md,0.0039,p0/comparison_table.json,/rows/2/reference/false_alarm_rate,p0_4,D396,같은 묶음 ⑥의 헛경보율 (공 없는 에피소드가 분모)
+N602,03_results.md,0.0083,p0/comparison_table.json,/rows/2/arm/false_alarm_rate,p0_4,D396,(g)의 헛경보율
+N603,03_results.md,0.0813,p0/comparison_table.json,/rows/2/per_seed/circuit_gfio_gf_s1/paired_cell_mean,p0_4,D396,(g) 시드 1의 짝 칸 평균 차 (다섯 중 둘째로 큰 쪽)
+N604,03_results.md,0.1029,p0/comparison_table.json,/rows/2/per_seed/circuit_gfio_gf_s5/paired_cell_mean,p0_4,D396,(g) 시드 5의 짝 칸 평균 차 (다섯 중 가장 큰 차)
+N605,03_results.md,0.0064,p0/comparison_table.json,/rows/2/per_seed/circuit_gfio_gf_s3/paired_cell_mean,p0_4,D396,(g) 시드 3의 짝 칸 평균 차 (다섯 중 가장 작은 차)
+N606,03_results.md,0.0069,p0/comparison_table.json,/rows/2/per_seed/circuit_gfio_gf_s2/paired_cell_mean,p0_4,D396,(g) 시드 2의 짝 칸 평균 차
+N607,03_results.md,0.0156,p0/comparison_table.json,/rows/2/per_seed/circuit_gfio_gf_s4/paired_cell_mean,p0_4,D396,(g) 시드 4의 짝 칸 평균 차
+N608,03_results.md,0.3819,p0/p0_5_factorial.json,/arms/gf_gf/cell_mean_dodge,p0_5,D399,P0-5 2 × 2 - ⑥ 칸의 판정 7칸 평균 회피율 (네 팔 공통 공)
+N609,03_results.md,0.3715,p0/p0_5_factorial.json,/arms/gf_gf/cell_mean_ci95/0,p0_5,D399,같은 값의 짝 부트스트랩 95 % 아래끝
+N610,03_results.md,0.3924,p0/p0_5_factorial.json,/arms/gf_gf/cell_mean_ci95/1,p0_5,D399,같은 값의 짝 부트스트랩 95 % 위끝
+N611,03_results.md,0.386,p0/p0_5_factorial.json,/arms/gf_side/cell_mean_dodge,p0_5,D399,P0-5 2 × 2 - X2 칸의 판정 7칸 평균 회피율 (네 팔 공통 공)
+N612,03_results.md,0.376,p0/p0_5_factorial.json,/arms/gf_side/cell_mean_ci95/0,p0_5,D399,같은 값의 짝 부트스트랩 95 % 아래끝
+N613,03_results.md,0.3961,p0/p0_5_factorial.json,/arms/gf_side/cell_mean_ci95/1,p0_5,D399,같은 값의 짝 부트스트랩 95 % 위끝
+N614,03_results.md,0.0212,p0/p0_5_factorial.json,/arms/side_gf/cell_mean_dodge,p0_5,D399,P0-5 2 × 2 - X3 칸의 판정 7칸 평균 회피율 (네 팔 공통 공)
+N615,03_results.md,0.0174,p0/p0_5_factorial.json,/arms/side_gf/cell_mean_ci95/0,p0_5,D399,같은 값의 짝 부트스트랩 95 % 아래끝
+N616,03_results.md,0.0251,p0/p0_5_factorial.json,/arms/side_gf/cell_mean_ci95/1,p0_5,D399,같은 값의 짝 부트스트랩 95 % 위끝
+N617,03_results.md,0.0198,p0/p0_5_factorial.json,/arms/side_side/cell_mean_dodge,p0_5,D399,P0-5 2 × 2 - ⑧ 칸의 판정 7칸 평균 회피율 (네 팔 공통 공)
+N618,03_results.md,0.0162,p0/p0_5_factorial.json,/arms/side_side/cell_mean_ci95/0,p0_5,D399,같은 값의 짝 부트스트랩 95 % 아래끝
+N619,03_results.md,0.0236,p0/p0_5_factorial.json,/arms/side_side/cell_mean_ci95/1,p0_5,D399,같은 값의 짝 부트스트랩 95 % 위끝
+N620,03_results.md,0.3635,p0/p0_5_factorial.json,/effects/alarm_effect/cell_mean,p0_5,D399,P0-5 등록된 효과 - 경보 축 교체의 칸 평균
+N621,03_results.md,0.3551,p0/p0_5_factorial.json,/effects/alarm_effect/ci95/0,p0_5,D399,경보 축 교체 95 % 아래끝 (등록 · 공 단위 짝 부트스트랩)
+N622,03_results.md,0.3718,p0/p0_5_factorial.json,/effects/alarm_effect/ci95/1,p0_5,D399,경보 축 교체 95 % 위끝 (등록 · 공 단위 짝 부트스트랩)
+N623,03_results.md,-0.0014,p0/p0_5_factorial.json,/effects/direction_effect/cell_mean,p0_5,D399,P0-5 등록된 효과 - 방향 축 교체의 칸 평균
+N624,03_results.md,-0.0086,p0/p0_5_factorial.json,/effects/direction_effect/ci95/0,p0_5,D399,방향 축 교체 95 % 아래끝 (등록 · 공 단위 짝 부트스트랩)
+N625,03_results.md,0.0058,p0/p0_5_factorial.json,/effects/direction_effect/ci95/1,p0_5,D399,방향 축 교체 95 % 위끝 (등록 · 공 단위 짝 부트스트랩)
+N626,03_results.md,-0.0055,p0/p0_5_factorial.json,/effects/interaction/cell_mean,p0_5,D399,P0-5 등록된 효과 - 상호작용의 칸 평균
+N627,03_results.md,-0.0197,p0/p0_5_factorial.json,/effects/interaction/ci95/0,p0_5,D399,상호작용 95 % 아래끝 (등록 · 공 단위 짝 부트스트랩)
+N628,03_results.md,0.0084,p0/p0_5_factorial.json,/effects/interaction/ci95/1,p0_5,D399,상호작용 95 % 위끝 (등록 · 공 단위 짝 부트스트랩)
+N629,03_results.md,0.3621,p0/p0_5_factorial.json,/effects/gf_minus_side_baseline/cell_mean,p0_5,D399,P0-5 등록된 효과 - ⑥ − ⑧ (같은 묶음 참고값)의 칸 평균
+N630,03_results.md,0.3511,p0/p0_5_factorial.json,/effects/gf_minus_side_baseline/ci95/0,p0_5,D399,⑥ − ⑧ (같은 묶음 참고값) 95 % 아래끝 (등록 · 공 단위 짝 부트스트랩)
+N631,03_results.md,0.3734,p0/p0_5_factorial.json,/effects/gf_minus_side_baseline/ci95/1,p0_5,D399,⑥ − ⑧ (같은 묶음 참고값) 95 % 위끝 (등록 · 공 단위 짝 부트스트랩)
+N632,03_results.md,0.0061,p0/p0_5_factorial.json,/effects/direction_effect/ci95_cluster_env/1,p0_5,D399,방향 축 **사후** 환경 군집 부트스트랩 95 % 위끝 (판정이 바뀌지 않는다)
+N633,03_results.md,0.3553,p0/p0_5_factorial.json,/effects/alarm_effect/ci95_cluster_env/0,p0_5,D399,경보 축 **사후** 환경 군집 부트스트랩 95 % 아래끝
+N634,03_results.md,5331,p0/p0_5_factorial.json,/sampling/n_balls,p0_5,D399,P0-5 네 팔이 모두 같은 공을 본 에피소드 수 (집계 단위 = 공 하나)
+N635,03_results.md,32,p0/p0_5_factorial.json,/sampling/n_env_clusters,p0_5,D399,그 공들이 나온 환경(군집) 수 - 공은 독립 표본이 아니다
+N636,03_results.md,0.9124,p0/p0_5_factorial.json,/arms/gf_gf/axes/accuracy_at_alarm,p0_5,D399,**사후** - ⑥의 **경보 래치 그 순간** 방향 정확도 (분모 = 발사 뒤 경보)
+N637,03_results.md,0.9336,p0/p0_5_factorial.json,/arms/gf_side/axes/accuracy_at_alarm,p0_5,D399,**사후** - X2의 **경보 래치 그 순간** 방향 정확도 (분모 = 발사 뒤 경보)
+N638,03_results.md,0.9362,p0/p0_5_factorial.json,/arms/side_gf/axes/accuracy_at_alarm,p0_5,D399,**사후** - X3의 **경보 래치 그 순간** 방향 정확도 (분모 = 발사 뒤 경보)
+N639,03_results.md,0.9469,p0/p0_5_factorial.json,/arms/side_side/axes/accuracy_at_alarm,p0_5,D399,**사후** - ⑧의 **경보 래치 그 순간** 방향 정확도 (분모 = 발사 뒤 경보)
+N640,03_results.md,1,p0/p0_5_factorial.json,/arms/gf_gf/axes/side_valid_rate,p0_5,D399,**사후** - ⑥의 래치 순간 쪽값 유효 비율 (0이 아닌 쪽값이 있었나)
+N641,03_results.md,5160,p0/p0_5_factorial.json,/arms/gf_gf/axes/n_judged_at_alarm,p0_5,D399,**사후** - ⑥에서 래치 순간 방향을 판정한 경보 수
+N642,03_results.md,0.0058,p0/p0_5_factorial.json,/arms/gf_gf/axes/pre_launch_alarm_share,p0_5,D399,**사후** - ⑥에서 분모에서 뺀 발사 전 경보의 비중
+N643,03_results.md,0.4514,p0/p0_5_factorial.json,/arms/gf_side/axes/lead_median_s,p0_5,D399,X2의 경보 선행 중앙값 - ⑥과 같다 (경보 축이 설계대로 교차됐다)
+N644,03_results.md,0.22,p0/p0_5_factorial.json,/arms/side_gf/axes/lead_median_s,p0_5,D399,X3의 경보 선행 중앙값 - ⑧과 같다
+N645,03_results.md,0.2807,p0/p0_5_factorial.json,/arms/gf_gf/axes/side_flips_mean,p0_5,D399,⑥의 에피소드당 쪽 뒤집힘 횟수
+N646,03_results.md,0.0182,p0/p0_5_factorial.json,/arms/gf_side/axes/side_flips_mean,p0_5,D399,X2의 에피소드당 쪽 뒤집힘 횟수 (⑥의 15분의 1인데 회피율은 겹친다)
+N647,03_results.md,0,p0/p0_5_factorial.json,/timing_chain/downstream_measured_elsewhere/alarm_to_first_command_s/median,p0_5,D399,**다른 조건**(실험 A · 제어기 v5 · 오라클 경보)에서 잰 경보 → 첫 명령 중앙값 - 2 × 2 팔에 옮기지 않는다
+N648,03_results.md,0.1,p0/p0_5_factorial.json,/timing_chain/downstream_measured_elsewhere/first_command_to_move2cm_s/median,p0_5,D399,같은 실행의 첫 명령 → 첫 2 cm 중앙값 (초) - 조건이 달라 옮기지 않는다
+N649,03_results.md,1440,p0/p0_5_factorial.json,/timing_chain/downstream_measured_elsewhere/n_ball_alarmed,p0_5,D399,그 두 값을 잰 실험 A 에피소드 수
+N650,02_methods.md,37,p0/condition_audit.json,/audit/groups/second_study_closed_loop/controllers/v1,d403_audit,D403,2차 폐루프(판정 팔·기준선) 실행 보고서 중 **v1 체크포인트 해시**가 적힌 파일 수
+N651,02_methods.md,52,p0/condition_audit.json,/audit/groups/second_study_wiring_controls/controllers/v1,d403_audit,D403,2차 배선 대조(전역·반구 섞기 · D388 재실행) 중 v1 해시가 적힌 파일 수
+N652,02_methods.md,7,p0/condition_audit.json,/audit/groups/exp_a_oracle_limit/controllers/v5,d403_audit,D403,실험 A 보고서 중 **v5 해시**가 적힌 파일 수 - 실험 A만 v5다
+N653,02_methods.md,8,p0/condition_audit.json,/audit/groups/c1_floor_ceiling/controllers/v5,d403_audit,D403,바닥·천장 세 팔(①·⑤a·⑤b) 중 v5 해시가 적힌 파일 수 - 판정 팔과 제어기가 다르다
+N654,02_methods.md,1294,p0/condition_audit.json,/audit/n_files_scanned,d403_audit,D403,감사가 훑은 보고서 파일 수
+N655,02_methods.md,0,f1/f1_settle_length_v1.json,/first_standing_s/n_reached,f1_settle_length,D403,v1에서 **정지 판정 네 조건을 한 번이라도 만족한 환경 수** (256 중)
+N656,02_methods.md,256,f1/f1_settle_length_v1.json,/first_standing_s/n_envs,f1_settle_length,D403,같은 측정의 환경 수 - 분모
+N657,02_methods.md,256,f1/f1_settle_length_v5.json,/first_standing_s/n_reached,f1_settle_length,D403,v5에서 정지에 도달한 환경 수 (256 중 전부)
+N658,02_methods.md,1.76,f1/f1_settle_length_v5.json,/first_standing_s/p95_s,f1_settle_length,D403,v5 첫 정지 시각 95분위 - 안정화 길이 L = 1.8 s의 근거
+N659,04_limitations.md,0.06129,f1/f1_settle_length_v1.json,/window_quantities/foot_travel_max_m/median,f1_settle_length,D403,v1 정지 명령 아래 0.5 s 창의 발 이동 중앙값 (기준 0.015 m)
+N660,04_limitations.md,0.000424,f1/f1_settle_length_v5.json,/window_quantities/foot_travel_max_m/median,f1_settle_length,D403,같은 값의 v5
+N661,04_limitations.md,0.101669,f1/f1_settle_length_v1.json,/window_quantities/base_speed_mean_m_s/median,f1_settle_length,D403,v1 몸통 속도 중앙값 (기준 0.03 m/s)
+N662,04_limitations.md,1.080395,f1/f1_settle_length_v1.json,/window_quantities/head_rate_rms/median,f1_settle_length,D403,v1 머리 각속도 RMS 중앙값 (기준 0.148 rad/s) - 카메라가 흔들린다
+N663,04_limitations.md,0.002387,f1/f1_settle_length_v5.json,/window_quantities/head_rate_rms/median,f1_settle_length,D403,같은 값의 v5
+N664,04_limitations.md,6217,f1/f1_settle_length_v1.json,/airborne_bursts_ms/n,f1_settle_length,D403,v1에서 **두 발이 동시에 공중에 있던 구간** 수 - 접촉 센서로 센 것
+N665,04_limitations.md,311,f1/f1_settle_length_v5.json,/airborne_bursts_ms/n,f1_settle_length,D403,같은 값의 v5
+N666,04_limitations.md,0.896017,f1/f1_settle_length_v5.json,/share_all_four,f1_settle_length,D403,v5에서 네 조건이 동시에 만족된 시간 비율 - v1은 0이다
+N667,04_limitations.md,0.070789,f1/f1_v5_verdict.json,/rows[label=v5_seed20250615]/measurements/standing/foot_travel_m,f1_v2_verdict,D403,배치된 v5 시드의 30 s 정지 모드 발 이동 - 기준 ③ 0.05 m를 넘어 미달이다
+N668,03_results.md,0.7262,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v1/direction_accuracy_bearing,d403_audit,D403,6.0 m · v1 기하에서 **GF 방향 판독**의 방위 기준 정확도 (사후)
+N669,03_results.md,0.8072,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v5/direction_accuracy_bearing,d403_audit,D403,같은 값의 v5 기하
+N670,03_results.md,0.081,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v5_minus_v1/delta_direction_accuracy_bearing,d403_audit,D403,GF 방향 정확도의 v5 − v1 차 (사후 · 구간 없음)
+N671,03_results.md,0.987,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/engineered/v1/direction_accuracy_bearing,d403_audit,D403,같은 자리에서 **좌우 전용(각크기) 판독**의 방위 기준 정확도 (v1 기하)
+N672,03_results.md,0.9868,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/engineered/v5/direction_accuracy_bearing,d403_audit,D403,같은 값의 v5 기하
+N673,03_results.md,-0.0002,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/engineered/v5_minus_v1/delta_direction_accuracy_bearing,d403_audit,D403,좌우 전용 판독의 v5 − v1 차 - GF와 달리 사실상 0이다
+N674,03_results.md,0.1011,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v5_minus_v1/delta_direction_accuracy_hit_side,d403_audit,D403,GF 방향 정확도(피격측 기준)의 v5 − v1 차
+N675,03_results.md,0.4,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/engineered/v1/lead_median_s,d403_audit,D403,v1 기하에서 좌우 전용 판독의 선행 중앙값
+N676,03_results.md,0.44,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/engineered/v5/lead_median_s,d403_audit,D403,같은 값의 v5 기하
+N677,03_results.md,0,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v1/false_alarm_rate,d403_audit,D403,v1 기하에서 GF 판독의 캡처 헛경보율
+N678,03_results.md,0.0625,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v5/false_alarm_rate,d403_audit,D403,같은 값의 v5 기하
+N679,03_results.md,90,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v1/n_ball,d403_audit,D403,v1 기하 비교의 공 있는 클립 수 - 분모가 다르다
+N680,03_results.md,192,p0/condition_audit.json,/cross_geometry_6m_post_hoc/per_detector/circuit_gf/v5/n_ball,d403_audit,D403,v5 기하 비교의 공 있는 클립 수
+N681,04_limitations.md,0.401074,f1_ctrl/f1_controller_eval_d259_v1_cmd10.json,/rows[stage=sweep_1.0_left]/clear_time_s/0.22/mean,f1_controller_eval_d259,D403,v1@1.0 **정지 출발·좌**에서 0.22 m를 비우는 시간 - 폐루프가 쓴 조건
+N682,04_limitations.md,0.405771,f1_ctrl/f1_controller_eval_d259_v5_seed20250615_cmd20.json,/rows[stage=sweep_2.0_left]/clear_time_s/0.22/mean,f1_controller_eval_d259,D403,같은 변위를 v5@2.0(측정된 가장 빠른 수용 가능 설정)에서 비우는 시간
+N683,04_limitations.md,0.0273,f1/f1_controller_eval_v1_cmd20.json,/summary/measurements/dodge_falls/reversal,f1_controller_eval,D403,v1에 상한 2.0을 주면 생기는 방향 전환 넘어짐 비율 - 기준 ④(0.01)를 넘는다
+N684,03_results.md,-0.0048,f4/f4_d445_paper_numbers.json,/values/decoder_g0_weight_right_gf,d445_paper_numbers,D445,⑥ 경보 해독기의 오른쪽 GF 가중치
+N685,03_results.md,0.2844,f4/f4_d445_paper_numbers.json,/values/decoder_g0_weight_left_gf,d445_paper_numbers,D445,⑥ 경보 해독기의 왼쪽 GF 가중치
+N686,03_results.md,0.79,f4/f4_d445_paper_numbers.json,/values/dev_corr_gf_columns,d445_paper_numbers,D445,dev에서 두 GF 창 발화의 상관
+N687,03_results.md,0.97,f4/f4_d445_paper_numbers.json,/values/g0_laterality,d445_paper_numbers,D445,⑥ 해독기 치우침 (|wL|-|wR|)/(|wL|+|wR|)
+N688,03_results.md,0.56,f4/f4_d445_paper_numbers.json,/values/bootstrap_laterality_median,d445_paper_numbers,D445,dev 군집 부트스트랩 30회 치우침 중앙값
+N689,03_results.md,0.44,f4/f4_d445_paper_numbers.json,/values/e1_g0_lead_left,d445_paper_numbers,D445,E1 영상 ⑥ 왼쪽 접근 경보 선행 중앙 (s)
+N690,03_results.md,0.34,f4/f4_d445_paper_numbers.json,/values/e1_g0_lead_right,d445_paper_numbers,D445,E1 영상 ⑥ 오른쪽 접근 경보 선행 중앙 (s)
+N691,03_results.md,0.42,f4/f4_d445_paper_numbers.json,/values/e1_g1sym_lead_left,d445_paper_numbers,D445,E1 영상 대칭 판독 왼쪽 접근 경보 선행 중앙 (s)
+N692,03_results.md,0.45,f4/f4_d445_paper_numbers.json,/values/e1_g1sym_lead_right,d445_paper_numbers,D445,E1 영상 대칭 판독 오른쪽 접근 경보 선행 중앙 (s)
+N693,05_supplement.md,-0.028,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_orig_keepw,d445_paper_numbers,D445,캡처 경보 선행 ⑥-가중치 보존 섞기 평균 (등록 판독)
+N694,05_supplement.md,-0.016,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_orig_shuffled,d445_paper_numbers,D445,캡처 경보 선행 ⑥-전역 섞기 평균 (등록 판독)
+N695,05_supplement.md,0.02,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_a1b_keepw,d445_paper_numbers,D445,같은 대칭 규칙 · 같은 FA 규칙 임계 (A1b) ⑥-가중치 보존
+N696,05_supplement.md,0.02,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_a1b_shuffled,d445_paper_numbers,D445,A1b ⑥-전역 섞기
+N697,05_supplement.md,0.032,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_a2_keepw,d445_paper_numbers,D445,회로별 대칭 재적합 (A2) ⑥-가중치 보존
+N698,05_supplement.md,0.044,f4/f4_d445_paper_numbers.json,/values/capture_lead_diff_a2_shuffled,d445_paper_numbers,D445,A2 ⑥-전역 섞기
+N699,04_limitations.md,0.079,f4/f4_d445_paper_numbers.json,/values/env15_null_fa,d445_paper_numbers,D445,D403 폐루프 기록 환경 15 무공 헛경보율
+N700,04_limitations.md,0.023,f4/f4_d445_paper_numbers.json,/values/other_null_fa,d445_paper_numbers,D445,D403 폐루프 기록 다른 환경 무공 헛경보율
+N701,04_limitations.md,0.9,f4/f4_d445_paper_numbers.json,/values/laterality_corr_keepw,d445_paper_numbers,D445,가중치 보존 섞기: 대조 해독기 치우침 크기와 ⑥-대조 회피율 차의 상관 (실현 5)
+N702,04_limitations.md,-0.74,f4/f4_d445_paper_numbers.json,/values/laterality_corr_shuffled,d445_paper_numbers,D445,전역 섞기: 같은 상관 (실현 5)
+N703,05_supplement.md,10,f4/f4_d447_paper_numbers.json,/values/n_controls,d447_paper_numbers,D447,S6 탐색 회귀 대조 수
+N704,05_supplement.md,0.155,f4/f4_d447_paper_numbers.json,/values/intercept,d447_paper_numbers,D447,S6 회귀 절편 (선행 차 0에서 ⑥-대조 회피율 차)
+N705,05_supplement.md,1.39,f4/f4_d447_paper_numbers.json,/values/slope,d447_paper_numbers,D447,S6 회귀 기울기
+N706,05_supplement.md,0.95,f4/f4_d447_paper_numbers.json,/values/r,d447_paper_numbers,D447,S6 상관
+N707,05_supplement.md,0.78,f4/f4_d447_paper_numbers.json,/values/r_without_shuffled_s3,d447_paper_numbers,D447,S6 상관 (전역 섞기 s3 제외)
+N708,05_supplement.md,0.152,f4/f4_d447_paper_numbers.json,/values/loo_intercept_min,d447_paper_numbers,D447,S6 한 점 빼기 절편 최소
+N709,05_supplement.md,0.157,f4/f4_d447_paper_numbers.json,/values/loo_intercept_max,d447_paper_numbers,D447,S6 한 점 빼기 절편 최대
+N710,05_supplement.md,-0.04,f4/f4_d447_paper_numbers.json,/values/lead_diff_min,d447_paper_numbers,D447,S6 선행 차 최소
+N711,05_supplement.md,0.04,f4/f4_d447_paper_numbers.json,/values/lead_diff_max,d447_paper_numbers,D447,S6 선행 차 최대
+N712,05_supplement.md,-0.09,f4/f4_d447_paper_numbers.json,/values/dir_corr,d447_paper_numbers,D447,S6 방향 정확도 차와 회피율 차 상관
+N713,05_supplement.md,0.97,f4/f4_d447_paper_numbers.json,/values/gf_capture_dir_acc,d447_paper_numbers,D447,⑥ 캡처 방향 정확도
+N714,05_supplement.md,0.164823,f4/f4_d447_paper_numbers.json,/values/ttc_threshold_old,d447_paper_numbers,D447,S7 ⑦ 결함 판 임계
+N715,05_supplement.md,0.388309,f4/f4_d447_paper_numbers.json,/values/ttc_threshold_d321,d447_paper_numbers,D447,S7 ⑦ 고친 판 임계 (D321)
+N716,02_methods.md,0.388309,f4/f4_d449_paper_numbers.json,/values/ttc_threshold_d321,d449_paper_numbers,D449,⑦ 수정판 임계 (방법 표 정정, D321 보정 파일)
+N717,02_methods.md,0.013,f4/f4_d449_paper_numbers.json,/values/ttc_capture_fa_d321,d449_paper_numbers,D449,⑦ 수정판 캡처 실현 헛경보 (방법 표 정정)
+N718,05_supplement.md,6,f4/f4_d449_paper_numbers.json,/values/exact_replay_blocks,d449_paper_numbers,D449,S7 정확 재생 블록 수
+N719,05_supplement.md,32,f4/f4_d449_paper_numbers.json,/values/exact_replay_envs_identical_min,d449_paper_numbers,D449,S7 정확 재생 - 블록마다 일치 환경 수 최소
+N720,05_supplement.md,0.46,f4/f4_d449_paper_numbers.json,/values/d322_null_exposure_min_s,d449_paper_numbers,D449,S7 D322 무공 관측 길이 최소
+N721,05_supplement.md,0.76,f4/f4_d449_paper_numbers.json,/values/d322_null_exposure_max_s,d449_paper_numbers,D449,S7 D322 무공 관측 길이 최대
+N722,05_supplement.md,0.62,f4/f4_d449_paper_numbers.json,/values/d322_null_exposure_mean_s,d449_paper_numbers,D449,S7 D322 무공 관측 길이 평균
+N723,05_supplement.md,0.0045,f4/f4_d449_paper_numbers.json,/values/d322_null_rate,d449_paper_numbers,D449,S7 D322 무공 경보율 (8칸 합)
+N724,05_supplement.md,0.055,f4/f4_d449_paper_numbers.json,/values/current_6s_rate,d449_paper_numbers,D449,S7 현재 6 s 무공 헛경보율 (CPU 재생)
+N725,05_supplement.md,36.8,f4/f4_d449_paper_numbers.json,/values/d322_null_expected_current,d449_paper_numbers,D449,S7 같은 노출의 현재 코드 기대 경보 수
+N726,05_supplement.md,27,f4/f4_d449_paper_numbers.json,/values/d322_null_alarms,d449_paper_numbers,D449,S7 D322 무공 경보 수
+N727,05_supplement.md,0.12,f4/f4_d449_paper_numbers.json,/values/d322_null_p,d449_paper_numbers,D449,S7 기대 대 관측 양측 p
+N728,05_supplement.md,1.51,f4/f4_d449_paper_numbers.json,/values/d322_pre_exposure_mean_s,d449_paper_numbers,D449,S7 D322 발사 전 구간 평균
+N729,05_supplement.md,103,f4/f4_d449_paper_numbers.json,/values/d322_pre_alarms,d449_paper_numbers,D449,S7 D322 발사 전 경보 수
+N730,05_supplement.md,52.1,f4/f4_d449_paper_numbers.json,/values/d322_pre_expected_current,d449_paper_numbers,D449,S7 발사 전 기대 경보 수
+N731,03_results.md,814,f4/f4_d450_paper_numbers.json,/values/n483_cell_null,d450_paper_numbers,D450,N483 칸 무공 에피소드 수
+N732,03_results.md,6,f4/f4_d450_paper_numbers.json,/values/n483_cell_alarms,d450_paper_numbers,D450,N483 칸 경보 수
+N733,03_results.md,842,f4/f4_d450_paper_numbers.json,/values/n484_cell_null,d450_paper_numbers,D450,N484 칸 무공 에피소드 수
+N734,03_results.md,2,f4/f4_d450_paper_numbers.json,/values/n484_cell_alarms,d450_paper_numbers,D450,N484 칸 경보 수 (둘 다 환경 15)
+N735,03_results.md,1.5,f4/f4_d450_paper_numbers.json,/values/pre_mean_exposure_s,d450_paper_numbers,D450,발사 전 구간 평균 길이
+N736,03_results.md,13,f4/f4_d450_paper_numbers.json,/values/gf_pre_alarms,d450_paper_numbers,D450,⑥ 발사 전 경보 (환경 15 제외)
+N737,03_results.md,5449,f4/f4_d450_paper_numbers.json,/values/gf_pre_episodes,d450_paper_numbers,D450,⑥ 발사 전 공 에피소드
+N738,03_results.md,0.0016,f4/f4_d450_paper_numbers.json,/values/gf_pre_rate_per_s,d450_paper_numbers,D450,⑥ 발사 전 위험률 /s
+N739,03_results.md,0.0027,f4/f4_d450_paper_numbers.json,/values/gf_pre_rate_hi,d450_paper_numbers,D450,⑥ 발사 전 위험률 상한
+N740,03_results.md,0,f4/f4_d450_paper_numbers.json,/values/eng_pre_alarms,d450_paper_numbers,D450,④ 발사 전 경보
+N741,03_results.md,5403,f4/f4_d450_paper_numbers.json,/values/eng_pre_episodes,d450_paper_numbers,D450,④ 발사 전 공 에피소드
+N742,03_results.md,0.00045,f4/f4_d450_paper_numbers.json,/values/eng_pre_rate_hi,d450_paper_numbers,D450,④ 발사 전 위험률 상한
+N743,05_supplement.md,5705,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/episodes,d450_paper_numbers,D450,S8 무공 에피소드 수 (환경 15 제외)
+N744,05_supplement.md,10,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/alarmed,d450_paper_numbers,D450,S8 무공 경보 에피소드
+N745,05_supplement.md,3532,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/exposure_s,d450_paper_numbers,D450,S8 무공 총 노출 s
+N746,05_supplement.md,0.0028,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/hazard_per_s,d450_paper_numbers,D450,S8 무공 위험률
+N747,05_supplement.md,0.0014,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N748,05_supplement.md,0.0052,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/null/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N749,05_supplement.md,5449,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/episodes,d450_paper_numbers,D450,S8 발사 전 공 에피소드 수
+N750,05_supplement.md,13,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/alarmed,d450_paper_numbers,D450,S8 발사 전 경보 에피소드
+N751,05_supplement.md,0.0016,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/hazard_per_s,d450_paper_numbers,D450,S8 발사 전 위험률
+N752,05_supplement.md,0.0008,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N753,05_supplement.md,0.0027,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N754,05_supplement.md,0.009,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_gf/pre/p_alarm_by_t/6s/0,d450_paper_numbers,D450,S8 6 s 환산 (일정 위험 가정)
+N755,05_supplement.md,5785,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/episodes,d450_paper_numbers,D450,S8 무공 에피소드 수 (환경 15 제외)
+N756,05_supplement.md,0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/alarmed,d450_paper_numbers,D450,S8 무공 경보 에피소드
+N757,05_supplement.md,3582,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/exposure_s,d450_paper_numbers,D450,S8 무공 총 노출 s
+N758,05_supplement.md,0.0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/hazard_per_s,d450_paper_numbers,D450,S8 무공 위험률
+N759,05_supplement.md,0.0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N760,05_supplement.md,0.001,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/null/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N761,05_supplement.md,5403,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/episodes,d450_paper_numbers,D450,S8 발사 전 공 에피소드 수
+N762,05_supplement.md,0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/alarmed,d450_paper_numbers,D450,S8 발사 전 경보 에피소드
+N763,05_supplement.md,0.0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/hazard_per_s,d450_paper_numbers,D450,S8 발사 전 위험률
+N764,05_supplement.md,0.0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N765,05_supplement.md,0.0004,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N766,05_supplement.md,0.0,f4/f4_d450_paper_numbers.json,/prelaunch/engineered/pre/p_alarm_by_t/6s/0,d450_paper_numbers,D450,S8 6 s 환산 (일정 위험 가정)
+N767,05_supplement.md,5819,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/episodes,d450_paper_numbers,D450,S8 무공 에피소드 수 (환경 15 제외)
+N768,05_supplement.md,21,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/alarmed,d450_paper_numbers,D450,S8 무공 경보 에피소드
+N769,05_supplement.md,3605,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/exposure_s,d450_paper_numbers,D450,S8 무공 총 노출 s
+N770,05_supplement.md,0.0058,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/hazard_per_s,d450_paper_numbers,D450,S8 무공 위험률
+N771,05_supplement.md,0.0036,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N772,05_supplement.md,0.0089,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/null/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N773,05_supplement.md,5428,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/episodes,d450_paper_numbers,D450,S8 발사 전 공 에피소드 수
+N774,05_supplement.md,96,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/alarmed,d450_paper_numbers,D450,S8 발사 전 경보 에피소드
+N775,05_supplement.md,0.0117,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/hazard_per_s,d450_paper_numbers,D450,S8 발사 전 위험률
+N776,05_supplement.md,0.0094,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N777,05_supplement.md,0.0142,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N778,05_supplement.md,0.068,f4/f4_d450_paper_numbers.json,/prelaunch/ttc_integrator/pre/p_alarm_by_t/6s/0,d450_paper_numbers,D450,S8 6 s 환산 (일정 위험 가정)
+N779,05_supplement.md,5898,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/episodes,d450_paper_numbers,D450,S8 무공 에피소드 수 (환경 15 제외)
+N780,05_supplement.md,128,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/alarmed,d450_paper_numbers,D450,S8 무공 경보 에피소드
+N781,05_supplement.md,3640,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/exposure_s,d450_paper_numbers,D450,S8 무공 총 노출 s
+N782,05_supplement.md,0.0352,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/hazard_per_s,d450_paper_numbers,D450,S8 무공 위험률
+N783,05_supplement.md,0.0293,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N784,05_supplement.md,0.0418,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/null/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N785,05_supplement.md,5447,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/episodes,d450_paper_numbers,D450,S8 발사 전 공 에피소드 수
+N786,05_supplement.md,647,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/alarmed,d450_paper_numbers,D450,S8 발사 전 경보 에피소드
+N787,05_supplement.md,0.0792,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/hazard_per_s,d450_paper_numbers,D450,S8 발사 전 위험률
+N788,05_supplement.md,0.0732,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N789,05_supplement.md,0.0855,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N790,05_supplement.md,0.378,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_pattern/pre/p_alarm_by_t/6s/0,d450_paper_numbers,D450,S8 6 s 환산 (일정 위험 가정)
+N791,05_supplement.md,6108,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/episodes,d450_paper_numbers,D450,S8 무공 에피소드 수 (환경 15 제외)
+N792,05_supplement.md,37,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/alarmed,d450_paper_numbers,D450,S8 무공 경보 에피소드
+N793,05_supplement.md,3785,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/exposure_s,d450_paper_numbers,D450,S8 무공 총 노출 s
+N794,05_supplement.md,0.0098,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/hazard_per_s,d450_paper_numbers,D450,S8 무공 위험률
+N795,05_supplement.md,0.0069,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N796,05_supplement.md,0.0135,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/null/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N797,05_supplement.md,5453,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/episodes,d450_paper_numbers,D450,S8 발사 전 공 에피소드 수
+N798,05_supplement.md,103,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/alarmed,d450_paper_numbers,D450,S8 발사 전 경보 에피소드
+N799,05_supplement.md,0.0126,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/hazard_per_s,d450_paper_numbers,D450,S8 발사 전 위험률
+N800,05_supplement.md,0.0103,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/hazard_ci95/0,d450_paper_numbers,D450,S8 하한
+N801,05_supplement.md,0.0153,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/hazard_ci95/1,d450_paper_numbers,D450,S8 상한
+N802,05_supplement.md,0.073,f4/f4_d450_paper_numbers.json,/prelaunch/circuit_shuffled/pre/p_alarm_by_t/6s/0,d450_paper_numbers,D450,S8 6 s 환산 (일정 위험 가정)
+N803,05_supplement.md,256,f4/f4_d451_paper_numbers.json,/values/distinct_traj,d451_paper_numbers,D451,S9 distinct_traj
+N804,05_supplement.md,10,f4/f4_d451_paper_numbers.json,/values/n_types,d451_paper_numbers,D451,S9 n_types
+N805,05_supplement.md,0.782,f4/f4_d451_paper_numbers.json,/values/gpu_h,d451_paper_numbers,D451,S9 gpu_h
+N806,05_supplement.md,123,f4/f4_d451_paper_numbers.json,/values/p_both,d451_paper_numbers,D451,S9 p_both
+N807,05_supplement.md,55,f4/f4_d451_paper_numbers.json,/values/p_only_first,d451_paper_numbers,D451,S9 p_only_first
+N808,05_supplement.md,46,f4/f4_d451_paper_numbers.json,/values/p_only_second,d451_paper_numbers,D451,S9 p_only_second
+N809,05_supplement.md,32,f4/f4_d451_paper_numbers.json,/values/p_neither,d451_paper_numbers,D451,S9 p_neither
+N810,05_supplement.md,-0.035,f4/f4_d451_paper_numbers.json,/values/p_diff_second_minus_first,d451_paper_numbers,D451,S9 p_diff_second_minus_first
+N811,05_supplement.md,-0.114,f4/f4_d451_paper_numbers.json,/values/p_ci_lo,d451_paper_numbers,D451,S9 p_ci_lo
+N812,05_supplement.md,0.045,f4/f4_d451_paper_numbers.json,/values/p_ci_hi,d451_paper_numbers,D451,S9 p_ci_hi
+N813,05_supplement.md,160,f4/f4_d451_paper_numbers.json,/values/s_both,d451_paper_numbers,D451,S9 s_both
+N814,05_supplement.md,71,f4/f4_d451_paper_numbers.json,/values/s_only_first,d451_paper_numbers,D451,S9 s_only_first
+N815,05_supplement.md,9,f4/f4_d451_paper_numbers.json,/values/s_only_second,d451_paper_numbers,D451,S9 s_only_second
+N816,05_supplement.md,16,f4/f4_d451_paper_numbers.json,/values/s_neither,d451_paper_numbers,D451,S9 s_neither
+N817,05_supplement.md,-0.242,f4/f4_d451_paper_numbers.json,/values/s_diff_second_minus_first,d451_paper_numbers,D451,S9 s_diff_second_minus_first
+N818,05_supplement.md,-0.28,f4/f4_d451_paper_numbers.json,/values/s_ci_lo,d451_paper_numbers,D451,S9 s_ci_lo
+N819,05_supplement.md,-0.186,f4/f4_d451_paper_numbers.json,/values/s_ci_hi,d451_paper_numbers,D451,S9 s_ci_hi
+N820,05_supplement.md,164,f4/f4_d451_paper_numbers.json,/values/e_both,d451_paper_numbers,D451,S9 e_both
+N821,05_supplement.md,14,f4/f4_d451_paper_numbers.json,/values/e_only_first,d451_paper_numbers,D451,S9 e_only_first
+N822,05_supplement.md,67,f4/f4_d451_paper_numbers.json,/values/e_only_second,d451_paper_numbers,D451,S9 e_only_second
+N823,05_supplement.md,11,f4/f4_d451_paper_numbers.json,/values/e_neither,d451_paper_numbers,D451,S9 e_neither
+N824,05_supplement.md,0.207,f4/f4_d451_paper_numbers.json,/values/e_diff_second_minus_first,d451_paper_numbers,D451,S9 e_diff_second_minus_first
+N825,05_supplement.md,0.144,f4/f4_d451_paper_numbers.json,/values/e_ci_lo,d451_paper_numbers,D451,S9 e_ci_lo
+N826,05_supplement.md,0.254,f4/f4_d451_paper_numbers.json,/values/e_ci_hi,d451_paper_numbers,D451,S9 e_ci_hi
+N827,05_supplement.md,0.43,f4/f4_d451_paper_numbers.json,/values/p_mcnemar_exact_p,d451_paper_numbers,D451,S9 p_mcnemar_exact_p
+N828,05_supplement.md,116,f4/f4_d451_paper_numbers.json,/values/sp_left_first,d451_paper_numbers,D451,S9 sp_left_first
+N829,05_supplement.md,80,f4/f4_d451_paper_numbers.json,/values/sp_left_second,d451_paper_numbers,D451,S9 sp_left_second
+N830,05_supplement.md,-0.281,f4/f4_d451_paper_numbers.json,/values/sp_left_diff,d451_paper_numbers,D451,S9 sp_left_diff
+N831,05_supplement.md,-0.296,f4/f4_d451_paper_numbers.json,/values/sp_left_lo,d451_paper_numbers,D451,S9 sp_left_lo
+N832,05_supplement.md,-0.215,f4/f4_d451_paper_numbers.json,/values/sp_left_hi,d451_paper_numbers,D451,S9 sp_left_hi
+N833,05_supplement.md,62,f4/f4_d451_paper_numbers.json,/values/sp_right_first,d451_paper_numbers,D451,S9 sp_right_first
+N834,05_supplement.md,89,f4/f4_d451_paper_numbers.json,/values/sp_right_second,d451_paper_numbers,D451,S9 sp_right_second
+N835,05_supplement.md,0.211,f4/f4_d451_paper_numbers.json,/values/sp_right_diff,d451_paper_numbers,D451,S9 sp_right_diff
+N836,05_supplement.md,0.085,f4/f4_d451_paper_numbers.json,/values/sp_right_lo,d451_paper_numbers,D451,S9 sp_right_lo
+N837,05_supplement.md,0.316,f4/f4_d451_paper_numbers.json,/values/sp_right_hi,d451_paper_numbers,D451,S9 sp_right_hi
+N838,05_supplement.md,0.0009,f4/f4_d451_paper_numbers.json,/values/sp_right_p,d451_paper_numbers,D451,S9 sp_right_p
+N839,05_supplement.md,114,f4/f4_d451_paper_numbers.json,/values/ss_left_first,d451_paper_numbers,D451,S9 ss_left_first
+N840,05_supplement.md,80,f4/f4_d451_paper_numbers.json,/values/ss_left_second,d451_paper_numbers,D451,S9 ss_left_second
+N841,05_supplement.md,-0.266,f4/f4_d451_paper_numbers.json,/values/ss_left_diff,d451_paper_numbers,D451,S9 ss_left_diff
+N842,05_supplement.md,-0.303,f4/f4_d451_paper_numbers.json,/values/ss_left_lo,d451_paper_numbers,D451,S9 ss_left_lo
+N843,05_supplement.md,-0.185,f4/f4_d451_paper_numbers.json,/values/ss_left_hi,d451_paper_numbers,D451,S9 ss_left_hi
+N844,05_supplement.md,117,f4/f4_d451_paper_numbers.json,/values/ss_right_first,d451_paper_numbers,D451,S9 ss_right_first
+N845,05_supplement.md,89,f4/f4_d451_paper_numbers.json,/values/ss_right_second,d451_paper_numbers,D451,S9 ss_right_second
+N846,05_supplement.md,-0.219,f4/f4_d451_paper_numbers.json,/values/ss_right_diff,d451_paper_numbers,D451,S9 ss_right_diff
+N847,05_supplement.md,-0.277,f4/f4_d451_paper_numbers.json,/values/ss_right_lo,d451_paper_numbers,D451,S9 ss_right_lo
+N848,05_supplement.md,-0.126,f4/f4_d451_paper_numbers.json,/values/ss_right_hi,d451_paper_numbers,D451,S9 ss_right_hi
+N849,05_supplement.md,0.46,f4/f4_d451_paper_numbers.json,/values/g0_left_lead_med,d451_paper_numbers,D451,S9 g0_left_lead_med
+N850,05_supplement.md,0.36,f4/f4_d451_paper_numbers.json,/values/g0_right_lead_med,d451_paper_numbers,D451,S9 g0_right_lead_med
+N851,05_supplement.md,54,f4/f4_d451_paper_numbers.json,/values/g0_right_fail,d451_paper_numbers,D451,S9 g0_right_fail
+N852,05_supplement.md,50,f4/f4_d451_paper_numbers.json,/values/g0_right_late_fail,d451_paper_numbers,D451,S9 g0_right_late_fail
+N853,05_supplement.md,4,f4/f4_d451_paper_numbers.json,/values/g0_dir_err,d451_paper_numbers,D451,S9 g0_dir_err
+N854,05_supplement.md,0.46,f4/f4_d451_paper_numbers.json,/values/g1_right_lead_med,d451_paper_numbers,D451,S9 g1_right_lead_med
+N855,05_supplement.md,94,f4/f4_d451_paper_numbers.json,/values/g1_left_avoid,d451_paper_numbers,D451,S9 g1_left_avoid
+N856,05_supplement.md,94,f4/f4_d451_paper_numbers.json,/values/g1_right_avoid,d451_paper_numbers,D451,S9 g1_right_avoid
+N857,05_supplement.md,126,f4/f4_d456_stats.json,/s9_lead_040/G0/integer_steps_ge20/0,d456_stats,D451,S9 med_hi_g0 (D456 정정: 기존 116)
+N858,05_supplement.md,129,f4/f4_d456_stats.json,/s9_lead_040/G0/integer_steps_ge20/1,d456_stats,D451,S9 med_hi_g0_n (D456 정정: 기존 119)
+N859,05_supplement.md,185,f4/f4_d456_stats.json,/s9_lead_040/G1sym/integer_steps_ge20/0,d456_stats,D451,S9 med_hi_g1 (D456 정정: 기존 178)
+N860,05_supplement.md,189,f4/f4_d456_stats.json,/s9_lead_040/G1sym/integer_steps_ge20/1,d456_stats,D451,S9 med_hi_g1_n (D456 정정: 기존 182)
+N861,05_supplement.md,0.991,f4/f4_d456_stats.json,/s9_lead_curve/integer_steps/expected_g1_from_g0_curve,d456_stats,D451,S9 med_exp_g1 (D456 정정: 기존 0.996)
+N862,05_supplement.md,0.979,f4/f4_d451_paper_numbers.json,/values/med_obs_g1,d451_paper_numbers,D451,S9 med_obs_g1
+N863,05_supplement.md,0,f4/f4_d451_paper_numbers.json,/values/g0_null_fa,d451_paper_numbers,D451,S9 g0_null_fa
+N864,05_supplement.md,0,f4/f4_d451_paper_numbers.json,/values/g1_null_fa,d451_paper_numbers,D451,S9 g1_null_fa
+N865,05_supplement.md,0.014,f4/f4_d451_paper_numbers.json,/values/g0_null_hi,d451_paper_numbers,D451,S9 g0_null_hi
+N866,05_supplement.md,8,f4/f4_d451_paper_numbers.json,/values/ttc_null_fa,d451_paper_numbers,D451,S9 ttc_null_fa
+N867,05_supplement.md,0.014,f4/f4_d451_paper_numbers.json,/values/ttc_null_lo,d451_paper_numbers,D451,S9 ttc_null_lo
+N868,05_supplement.md,0.061,f4/f4_d451_paper_numbers.json,/values/ttc_null_hi,d451_paper_numbers,D451,S9 ttc_null_hi
+N869,05_supplement.md,0.42,f4/f4_d451_paper_numbers.json,/values/g0_lead_med,d451_paper_numbers,D451,S9 g0_lead_med
+N870,05_supplement.md,0.44,f4/f4_d451_paper_numbers.json,/values/g1_lead_med,d451_paper_numbers,D451,S9 g1_lead_med
+N871,05_supplement.md,0.38,f4/f4_d451_paper_numbers.json,/values/ttc_lead_med,d451_paper_numbers,D451,S9 ttc_lead_med
+N872,05_supplement.md,78,f4/f4_d451_paper_numbers.json,/values/g0_hits,d451_paper_numbers,D451,S9 g0_hits
+N873,05_supplement.md,25,f4/f4_d451_paper_numbers.json,/values/g1_hits,d451_paper_numbers,D451,S9 g1_hits
+N874,05_supplement.md,87,f4/f4_d451_paper_numbers.json,/values/ttc_hits,d451_paper_numbers,D451,S9 ttc_hits
+N875,05_supplement.md,-0.062,f4/f4_d451_paper_numbers.json,/values/p_type_mean,d451_paper_numbers,D451,S9 p_type_mean
+N876,05_supplement.md,-0.26,f4/f4_d451_paper_numbers.json,/values/p_type_t_lo,d451_paper_numbers,D451,S9 p_type_t_lo
+N877,05_supplement.md,0.135,f4/f4_d451_paper_numbers.json,/values/p_type_t_hi,d451_paper_numbers,D451,S9 p_type_t_hi
+N878,05_supplement.md,-0.237,f4/f4_d451_paper_numbers.json,/values/s_type_mean,d451_paper_numbers,D451,S9 s_type_mean
+N879,05_supplement.md,-0.323,f4/f4_d451_paper_numbers.json,/values/s_type_t_lo,d451_paper_numbers,D451,S9 s_type_t_lo
+N880,05_supplement.md,-0.152,f4/f4_d451_paper_numbers.json,/values/s_type_t_hi,d451_paper_numbers,D451,S9 s_type_t_hi
+N881,05_supplement.md,0.0039,f4/f4_d451_paper_numbers.json,/values/s_type_signflip_p,d451_paper_numbers,D451,S9 s_type_signflip_p
+N882,05_supplement.md,0.175,f4/f4_d451_paper_numbers.json,/values/e_type_mean,d451_paper_numbers,D451,S9 e_type_mean
+N883,05_supplement.md,-0.033,f4/f4_d451_paper_numbers.json,/values/e_type_t_lo,d451_paper_numbers,D451,S9 e_type_t_lo
+N884,05_supplement.md,0.383,f4/f4_d451_paper_numbers.json,/values/e_type_t_hi,d451_paper_numbers,D451,S9 e_type_t_hi
+N885,05_supplement.md,96,f4/f4_d452_paper_numbers.json,/values/pairs,d452_paper_numbers,D453,S10 pairs
+N886,05_supplement.md,192,f4/f4_d452_paper_numbers.json,/values/conditions,d452_paper_numbers,D453,S10 conditions
+N887,05_supplement.md,5.04,f4/f4_d452_paper_numbers.json,/values/bearing_lo,d452_paper_numbers,D453,S10 bearing_lo
+N888,05_supplement.md,25.88,f4/f4_d452_paper_numbers.json,/values/bearing_hi,d452_paper_numbers,D453,S10 bearing_hi
+N889,05_supplement.md,6,f4/f4_d452_paper_numbers.json,/values/blocks,d452_paper_numbers,D453,S10 blocks
+N890,05_supplement.md,0.306,f4/f4_d452_paper_numbers.json,/values/gpu_h,d452_paper_numbers,D453,S10 gpu_h
+N891,05_supplement.md,0.87,f4/f4_d452_paper_numbers.json,/values/power_h1_half,d452_paper_numbers,D453,S10 power_h1_half
+N892,05_supplement.md,0.98,f4/f4_d452_paper_numbers.json,/values/power_h2_half,d452_paper_numbers,D453,S10 power_h2_half
+N893,05_supplement.md,95,f4/f4_d452_paper_numbers.json,/values/g0_left_avoid,d452_paper_numbers,D453,S10 g0_left_avoid
+N894,05_supplement.md,40,f4/f4_d452_paper_numbers.json,/values/g0_right_avoid,d452_paper_numbers,D453,S10 g0_right_avoid
+N895,05_supplement.md,0.573,f4/f4_d452_paper_numbers.json,/values/g0_A,d452_paper_numbers,D453,S10 g0_A
+N896,05_supplement.md,0.472,f4/f4_d452_paper_numbers.json,/values/g0_A_lo,d452_paper_numbers,D453,S10 g0_A_lo
+N897,05_supplement.md,0.674,f4/f4_d452_paper_numbers.json,/values/g0_A_hi,d452_paper_numbers,D453,S10 g0_A_hi
+N898,05_supplement.md,94,f4/f4_d452_paper_numbers.json,/values/g1_left_avoid,d452_paper_numbers,D453,S10 g1_left_avoid
+N899,05_supplement.md,93,f4/f4_d452_paper_numbers.json,/values/g1_right_avoid,d452_paper_numbers,D453,S10 g1_right_avoid
+N900,05_supplement.md,0.01,f4/f4_d452_paper_numbers.json,/values/g1_A,d452_paper_numbers,D453,S10 g1_A
+N901,05_supplement.md,-0.026,f4/f4_d452_paper_numbers.json,/values/g1_A_lo,d452_paper_numbers,D453,S10 g1_A_lo
+N902,05_supplement.md,0.046,f4/f4_d452_paper_numbers.json,/values/g1_A_hi,d452_paper_numbers,D453,S10 g1_A_hi
+N903,05_supplement.md,63,f4/f4_d452_paper_numbers.json,/values/ttc_left_avoid,d452_paper_numbers,D453,S10 ttc_left_avoid
+N904,05_supplement.md,75,f4/f4_d452_paper_numbers.json,/values/ttc_right_avoid,d452_paper_numbers,D453,S10 ttc_right_avoid
+N905,05_supplement.md,-0.125,f4/f4_d452_paper_numbers.json,/values/ttc_A,d452_paper_numbers,D453,S10 ttc_A
+N906,05_supplement.md,-0.254,f4/f4_d452_paper_numbers.json,/values/ttc_A_lo,d452_paper_numbers,D453,S10 ttc_A_lo
+N907,05_supplement.md,0.004,f4/f4_d452_paper_numbers.json,/values/ttc_A_hi,d452_paper_numbers,D453,S10 ttc_A_hi
+N908,05_supplement.md,0.698,f4/f4_d452_paper_numbers.json,/values/h1_delta,d452_paper_numbers,D453,S10 h1_delta
+N909,05_supplement.md,0.534,f4/f4_d452_paper_numbers.json,/values/h1_lo,d452_paper_numbers,D453,S10 h1_lo
+N910,05_supplement.md,0.862,f4/f4_d452_paper_numbers.json,/values/h1_hi,d452_paper_numbers,D453,S10 h1_hi
+N911,05_supplement.md,0.531,f4/f4_d452_paper_numbers.json,/values/h1_boot_lo,d452_paper_numbers,D453,S10 h1_boot_lo
+N912,05_supplement.md,0.865,f4/f4_d452_paper_numbers.json,/values/h1_boot_hi,d452_paper_numbers,D453,S10 h1_boot_hi
+N913,05_supplement.md,0.00001,f4/f4_d452_paper_numbers.json,/values/h1_p_holm,d452_paper_numbers,D453,S10 h1_p_holm
+N914,05_supplement.md,0.5625,f4/f4_d452_paper_numbers.json,/values/h2_delta,d452_paper_numbers,D453,S10 h2_delta
+N915,05_supplement.md,0.457,f4/f4_d452_paper_numbers.json,/values/h2_lo,d452_paper_numbers,D453,S10 h2_lo
+N916,05_supplement.md,0.668,f4/f4_d452_paper_numbers.json,/values/h2_hi,d452_paper_numbers,D453,S10 h2_hi
+N917,05_supplement.md,0.458,f4/f4_d452_paper_numbers.json,/values/h2_boot_lo,d452_paper_numbers,D453,S10 h2_boot_lo
+N918,05_supplement.md,0.667,f4/f4_d452_paper_numbers.json,/values/h2_boot_hi,d452_paper_numbers,D453,S10 h2_boot_hi
+N919,05_supplement.md,0.00001,f4/f4_d452_paper_numbers.json,/values/h2_p_holm,d452_paper_numbers,D453,S10 h2_p_holm
+N920,05_supplement.md,0.5,f4/f4_d452_paper_numbers.json,/values/h1_block_min,d452_paper_numbers,D453,S10 h1_block_min
+N921,05_supplement.md,0.438,f4/f4_d452_paper_numbers.json,/values/h2_block_min,d452_paper_numbers,D453,S10 h2_block_min
+N922,05_supplement.md,0.031,f4/f4_d452_paper_numbers.json,/values/h1_block_p,d452_paper_numbers,D453,S10 h1_block_p
+N923,05_supplement.md,0.49,f4/f4_d452_paper_numbers.json,/values/h1_bc_lo,d452_paper_numbers,D453,S10 h1_bc_lo
+N924,05_supplement.md,0.9,f4/f4_d452_paper_numbers.json,/values/h1_bc_hi,d452_paper_numbers,D453,S10 h1_bc_hi
+N925,05_supplement.md,0.46,f4/f4_d452_paper_numbers.json,/values/h2_bc_lo,d452_paper_numbers,D453,S10 h2_bc_lo
+N926,05_supplement.md,0.66,f4/f4_d452_paper_numbers.json,/values/h2_bc_hi,d452_paper_numbers,D453,S10 h2_bc_hi
+N927,05_supplement.md,0.57,f4/f4_d452_paper_numbers.json,/values/h1_s0,d452_paper_numbers,D453,S10 h1_s0
+N928,05_supplement.md,0.63,f4/f4_d452_paper_numbers.json,/values/h1_s1,d452_paper_numbers,D453,S10 h1_s1
+N929,05_supplement.md,0.86,f4/f4_d452_paper_numbers.json,/values/h1_s2,d452_paper_numbers,D453,S10 h1_s2
+N930,05_supplement.md,0.4,f4/f4_d452_paper_numbers.json,/values/h2_s0,d452_paper_numbers,D453,S10 h2_s0
+N931,05_supplement.md,0.57,f4/f4_d452_paper_numbers.json,/values/h2_s1,d452_paper_numbers,D453,S10 h2_s1
+N932,05_supplement.md,0.69,f4/f4_d452_paper_numbers.json,/values/h2_s2,d452_paper_numbers,D453,S10 h2_s2
+N933,05_supplement.md,0.46,f4/f4_d452_paper_numbers.json,/values/g0_left_lead,d452_paper_numbers,D453,S10 g0_left_lead
+N934,05_supplement.md,0.34,f4/f4_d452_paper_numbers.json,/values/g0_right_lead,d452_paper_numbers,D453,S10 g0_right_lead
+N935,05_supplement.md,0.103,f4/f4_d452_paper_numbers.json,/values/g0_dlead,d452_paper_numbers,D453,S10 g0_dlead
+N936,05_supplement.md,0.086,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/ci95_exact_t/0,d456_stats,D453,S10 g0_dlead_lo (D456 정정: 기존 0.087)
+N937,05_supplement.md,0.119,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/ci95_exact_t/1,d456_stats,D453,S10 g0_dlead_hi (D456 정정: 기존 0.118)
+N938,05_supplement.md,95,f4/f4_d452_paper_numbers.json,/values/g0_dlead_pairs,d452_paper_numbers,D453,S10 g0_dlead_pairs
+N939,05_supplement.md,-0.024,f4/f4_d452_paper_numbers.json,/values/g1_dlead,d452_paper_numbers,D453,S10 g1_dlead
+N940,05_supplement.md,-0.005,f4/f4_d452_paper_numbers.json,/values/ttc_dlead,d452_paper_numbers,D453,S10 ttc_dlead
+N941,05_supplement.md,5,f4/f4_d452_paper_numbers.json,/values/g0_right_dir_err,d452_paper_numbers,D453,S10 g0_right_dir_err
+N942,05_supplement.md,95,f4/f4_d452_paper_numbers.json,/values/g0_right_dir_n,d452_paper_numbers,D453,S10 g0_right_dir_n
+N943,05_supplement.md,0.19,f4/f4_d452_paper_numbers.json,/values/g0_right_lat_arr,d452_paper_numbers,D453,S10 g0_right_lat_arr
+N944,05_supplement.md,0.33,f4/f4_d452_paper_numbers.json,/values/g0_left_lat_arr,d452_paper_numbers,D453,S10 g0_left_lat_arr
+N945,05_supplement.md,2.82,f4/f4_d452_paper_numbers.json,/values/g0_right_lat_fin,d452_paper_numbers,D453,S10 g0_right_lat_fin
+N946,05_supplement.md,2.86,f4/f4_d452_paper_numbers.json,/values/g0_left_lat_fin,d452_paper_numbers,D453,S10 g0_left_lat_fin
+N947,05_supplement.md,0.1,f4/f4_d452_paper_numbers.json,/values/g0_left_move_lat,d452_paper_numbers,D453,S10 g0_left_move_lat
+N948,05_supplement.md,-2.95,f4/f4_d452_paper_numbers.json,/values/torso_yaw_deg,d452_paper_numbers,D453,S10 torso_yaw_deg
+N949,05_supplement.md,0.61,f4/f4_d452_paper_numbers.json,/values/root_roll_deg,d452_paper_numbers,D453,S10 root_roll_deg
+N950,05_supplement.md,116,f4/f4_d456_stats.json,/s9_lead_040/G0/float_ge_0.40/0,d456_stats,D456,S9 기존 부동소수점 집계 G0 회피
+N951,05_supplement.md,119,f4/f4_d456_stats.json,/s9_lead_040/G0/float_ge_0.40/1,d456_stats,D456,S9 기존 부동소수점 집계 G0 n
+N952,05_supplement.md,178,f4/f4_d456_stats.json,/s9_lead_040/G1sym/float_ge_0.40/0,d456_stats,D456,S9 기존 부동소수점 집계 G1sym 회피
+N953,05_supplement.md,182,f4/f4_d456_stats.json,/s9_lead_040/G1sym/float_ge_0.40/1,d456_stats,D456,S9 기존 부동소수점 집계 G1sym n
+N954,05_supplement.md,10,f4/f4_d456_stats.json,/s9_lead_040/G0/float_misclassified_at_boundary,d456_stats,D456,S9 20스텝 경계에서 빠진 G0 공
+N955,05_supplement.md,7,f4/f4_d456_stats.json,/s9_lead_040/G1sym/float_misclassified_at_boundary,d456_stats,D456,S9 20스텝 경계에서 빠진 G1sym 공
+N956,05_supplement.md,0.996,f4/f4_d456_stats.json,/s9_lead_curve/float_as_D451/expected_g1_from_g0_curve,d456_stats,D456,S9 기존 부동소수점 기대 회피
+N957,05_supplement.md,0,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/1/avoid_rate,d456_stats,D456,S9 선행 15~17스텝 회피율
+N958,05_supplement.md,49,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/1/n,d456_stats,D456,S9 선행 15~17스텝 n
+N959,05_supplement.md,0.711,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/2/avoid_rate,d456_stats,D456,S9 선행 18~19스텝 회피율
+N960,05_supplement.md,114,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/2/n,d456_stats,D456,S9 선행 18~19스텝 n
+N961,05_supplement.md,0.982,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/3/avoid_rate,d456_stats,D456,S9 선행 20스텝 이상 회피율
+N962,05_supplement.md,389,f4/f4_d456_stats.json,/s9_lead_bins_all_arms/3/n,d456_stats,D456,S9 선행 20스텝 이상 n
+N963,05_supplement.md,0.087,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/registered_ci95/0,d456_stats,D456,S10 등록 코드 구간(1.96) 아래
+N964,05_supplement.md,0.118,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/registered_ci95/1,d456_stats,D456,S10 등록 코드 구간(1.96) 위
+N965,05_supplement.md,0,f4/f4_d456_stats.json,/d452_mc/H1/exceedances,d456_stats,D456,S10 MC 초과 수
+N966,05_supplement.md,200000,f4/f4_d456_stats.json,/d452_mc/H1/mc_draws,d456_stats,D456,S10 MC 표본 수
+N967,05_supplement.md,0.000005,f4/f4_d456_stats.json,/d452_mc/H1/p_hat,d456_stats,D456,S10 MC 추정 p (b+1)/(N+1)
+N968,05_supplement.md,0.000015,f4/f4_d456_stats.json,/d452_mc/H1/upper95_true_p,d456_stats,D456,S10 MC 참 p 단측 95 % 상한
+N969,05_supplement.md,0.00003,f4/f4_d456_stats.json,/d452_mc/H1/holm_upper95,d456_stats,D456,S10 MC 상한의 Holm
+N970,05_supplement.md,0.0625,f4/f4_d456_stats.json,/d452_block/H1/block_holm_p,d456_stats,D456,S10 블록 단위 Holm p
+N971,05_supplement.md,0.139,f4/f4_d456_stats.json,/s9_lead_bins_float_D451/1/avoid_rate,d456_stats,D456,S9 기존 칸 0.30~0.36 회피율
+N972,05_supplement.md,0.877,f4/f4_d456_stats.json,/s9_lead_bins_float_D451/2/avoid_rate,d456_stats,D456,S9 기존 칸 0.36~0.40 회피율
+N973,05_supplement.md,1.986,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/t975,d456_stats,D456,"S10 t(0.975, 94)"
+N974,05_supplement.md,94,f4/f4_d456_stats.json,/d452_t_intervals/g0_lead_left_minus_right/t975_df,d456_stats,D456,S10 t 자유도
+N975,05_supplement.md,1.23,p0/d458_verification.json,/equivalence_tests/max_abs_z_over_conditions/relabel,d458_verification,D458,S11 같은 (세포형·반구) 안에서 간선을 다시 배정한 relabel의 |z| 최대 - 세 입력 수준 전부
+N976,05_supplement.md,1.45,p0/d458_verification.json,/equivalence_tests/max_abs_z_over_conditions/sumonly,d458_verification,D458,S11 군별 합만 보존하고 가중치를 균일화한 sumonly의 |z| 최대
+N977,05_supplement.md,9.34,p0/d458_verification.json,/equivalence_tests/conditions/expansion0.08_speed0.03_n128/concentrate/z_GF_left,d458_verification,D458,S11 반례 concentrate - 역치 근처 입력에서 GF 왼쪽 z
+N978,05_supplement.md,-27.15,p0/d458_verification.json,/equivalence_tests/conditions/expansion0.25_speed0.08_n128/concentrate/z_GF_left,d458_verification,D458,S11 반례 concentrate - 중간 구동에서 GF 왼쪽 z (부호가 뒤집힌다)
+N979,05_supplement.md,25.6,p0/d458_verification.json,/gf_input_statistics/concentrate_sumsq_ratio/min,d458_verification,D458,S11 concentrate가 군별 제곱합을 올린 배수 - 최소
+N980,05_supplement.md,44.2,p0/d458_verification.json,/gf_input_statistics/concentrate_sumsq_ratio/max,d458_verification,D458,S11 concentrate가 군별 제곱합을 올린 배수 - 최대
+N981,05_supplement.md,35.43,p0/d458_verification.json,/equivalence_tests/max_abs_z_over_conditions/hemi_s1,d458_verification,D458,S11 입력 합을 바꾸는 반구 보존 섞기(hemi_s1)의 |z| 최대 - 대조
+N982,02_methods.md,634,p0/d458_verification.json,/gf_input_statistics/intact/GF_left/sum,d458_verification,D458,GF 왼쪽 세포가 받는 시냅스 합 (무손상)
+N983,02_methods.md,967,p0/d458_verification.json,/gf_input_statistics/intact/GF_right/sum,d458_verification,D458,GF 오른쪽 세포가 받는 시냅스 합 (무손상)
+N984,05_supplement.md,739,p0/d458_verification.json,/gf_input_statistics/hemisphere_preserving_sum_GF_left/min,d458_verification,D458,S11 반구 보존 섞기 다섯에서 GF 왼쪽 입력 합 - 최소
+N985,05_supplement.md,834,p0/d458_verification.json,/gf_input_statistics/hemisphere_preserving_sum_GF_left/max,d458_verification,D458,S11 반구 보존 섞기 다섯에서 GF 왼쪽 입력 합 - 최대
+N986,02_methods.md,0,p0/d458_verification.json,/gf_input_statistics/presyn_cells_shared_by_both_GF/intact,d458_verification,D458,무손상 그래프에서 두 GF에 모두 닿는 전시냅스 세포 수
+N987,05_supplement.md,24,p0/d458_verification.json,/gf_input_statistics/presyn_cells_shared_by_both_GF/min_crossing_family,d458_verification,D458,S11 좌우를 섞는 계열이 만든 두 GF 공유 세포 수 - 최소
+N988,05_supplement.md,26,p0/d458_verification.json,/gf_input_statistics/presyn_cells_shared_by_both_GF/max_crossing_family,d458_verification,D458,S11 좌우를 섞는 계열이 만든 두 GF 공유 세포 수 - 최대
+N989,05_supplement.md,-0.9778,p0/d458_verification.json,/gfio_realisation_link/pearson_r_share_vs_paired_diff,d458_verification,D458,"S11 입력량 보존 교차 다섯 실현 - GF 왼쪽 LC4 시냅스 몫과 짝 차의 피어슨 r (탐색적, 자유도 3)"
+N990,04_limitations.md,62.7,p0/d458_verification.json,/decoder_asymmetry/abs_ratio_left_over_right,d458_verification,D458,(6)의 경보 해독기가 GF 왼쪽 세포를 오른쪽 세포보다 크게 읽는 비 (원 단위 환산)
+N991,04_limitations.md,1,p0/d458_verification.json,/closed_loop_falls/n_fell_true,d458_verification,D458,폐루프 기록 전체에서 낙상으로 기록된 에피소드 수
+N992,04_limitations.md,579171,p0/d458_verification.json,/closed_loop_falls/n_episode_rows,d458_verification,D458,같은 셈의 분모 - 기록된 에피소드 행 수 (규칙 5)
+N993,04_limitations.md,169,p0/d458_verification.json,/closed_loop_falls/n_record_files,d458_verification,D458,같은 셈이 훑은 폐루프 기록 파일 수
+N994,02_methods.md,188,p0/d458_verification.json,/gf_input_statistics/gf_input_edges,d458_verification,D458,GF(DNp01) 두 세포로 들어오는 간선 수
+N995,02_methods.md,1601,p0/d458_verification.json,/gf_input_statistics/gf_input_synapses,d458_verification,D458,그 간선들의 시냅스 수 합
+N996,05_supplement.md,0.5,f3_detect/f3_alarm_timing_coincide.json,/rows/3/lead_s/median,f3_alarm_timing_coincide,D446,S11 실현 헛경보를 맞춘 캡처에서 (6)의 선행 중앙값
+N997,05_supplement.md,0.47,f3_detect/f3_alarm_timing_coincide.json,/rows/5/lead_s/median,f3_alarm_timing_coincide,D446,S11 같은 조건에서 전역 섞기 (3)의 선행 중앙값
+N998,05_supplement.md,0.56,f3_detect/f3_alarm_timing_coincide.json,/rows/7/lead_s/median,f3_alarm_timing_coincide,D446,S11 같은 조건에서 eta 감지기 (4)의 선행 중앙값
+N999,05_supplement.md,0.1982,f3_detect/f3_alarm_timing_coincide.json,/rows/3/false_alarm_rate,f3_alarm_timing_coincide,D446,S11 세 팔을 맞춘 실현 헛경보율
+N1000,05_supplement.md,384,p0/d458_verification.json,/side_environment_overlap/d450/left/n_rows,d458_verification,D458,S9 D450에서 왼쪽 접근 공이 들어 있는 기록 행 수 (세 팔 합)
+N1001,05_supplement.md,0,p0/d458_verification.json,/side_environment_overlap/d450/left/env_min,d458_verification,D458,S9 그 행들의 환경 번호 최소
+N1002,05_supplement.md,15,p0/d458_verification.json,/side_environment_overlap/d450/left/env_max,d458_verification,D458,S9 그 행들의 환경 번호 최대
+N1003,05_supplement.md,16,p0/d458_verification.json,/side_environment_overlap/d450/right/env_min,d458_verification,D458,S9 오른쪽 접근 공 행들의 환경 번호 최소
+N1004,05_supplement.md,31,p0/d458_verification.json,/side_environment_overlap/d450/right/env_max,d458_verification,D458,S9 오른쪽 접근 공 행들의 환경 번호 최대
+N1005,05_supplement.md,0.6953,f4/f4_d451_paper_numbers.json,/values/g0_avoid_rate,d451_paper_numbers,D451,S9 D450 1차 — 등록 해독기 G0의 회피율 (256쌍)
+N1006,05_supplement.md,0.6602,f4/f4_d451_paper_numbers.json,/values/ttc_avoid_rate,d451_paper_numbers,D451,S9 D450 1차 — TTC(7)-d321의 회피율 (같은 256쌍)
+N1007,05_supplement.md,0.9023,f4/f4_d451_paper_numbers.json,/values/g1_avoid_rate,d451_paper_numbers,D451,S9 D450 등록 보조 — 대칭 해독기 G1sym의 회피율 (같은 256쌍)
+N1008,05_supplement.md,0,p0/d460_cluster_stats.json,/paired_differences/verdict_changes,d460_verification,D460,S13 짝 차 16팔에서 환경 군집 구간으로 바뀐 판정 수
+N1009,05_supplement.md,16,p0/d460_cluster_stats.json,/paired_differences/n_recomputable,d460_verification,D460,S13 두 구간을 다 계산할 수 있는 팔 수 (18개 중)
+N1010,05_supplement.md,1.056,p0/d460_cluster_stats.json,/paired_differences/width_ratio_median,d460_verification,D460,S13 환경 군집 구간 폭 / 공 단위 구간 폭 - 중앙값
+N1011,05_supplement.md,0.3591,p0/d460_cluster_stats.json,/levels/gf_gf/env_cluster_boot95/0,d460_verification,D460,S13 (6)의 회피율 환경 군집 구간 아래끝 (사후)
+N1012,05_supplement.md,0.3872,p0/d460_cluster_stats.json,/levels/gf_gf/env_cluster_boot95/1,d460_verification,D460,S13 같은 구간 위끝
+N1013,05_supplement.md,1.083,p0/d460_cluster_stats.json,/levels/gf_gf/width_ratio_cluster_over_binomial,d460_verification,D460,S13 (6) 수준값에서 군집 구간 폭 / 이항 구간 폭
+N1014,02_methods.md,0.00125,p0/d460_run_conditions.json,/executed/f3_closed_loop_both_studies/sim_dt_s,d460_verification,D460,2.4a 2차 폐루프가 실제로 쓴 시뮬레이터 물리 스텝
+N1015,02_methods.md,16,p0/d460_run_conditions.json,/executed/f3_closed_loop_both_studies/action_hold_steps,d460_verification,D460,2.4a 같은 행동을 유지하는 물리 스텝 수
+N1016,02_methods.md,0.02,p0/d460_run_conditions.json,/executed/f3_closed_loop_both_studies/policy_dt_s,d460_verification,D460,2.4a 상위층 명령 주기
+N1017,02_methods.md,0.005,p0/d460_run_conditions.json,/stale_record_fields/recorded_physics_dt_s,d460_verification,D460,2.4a 기록 파일에 남은 덮어쓰기 전 물리 스텝 (실행값이 아니다)
+N1018,02_methods.md,1,p0/d460_run_conditions.json,/executed/f3_closed_loop_both_studies/env_decimation,d460_verification,D460,2.4a 실행이 건 환경 decimation (접촉을 물리 스텝마다 읽는다)
+N1019,02_methods.md,-0.0468,p0/d463_joint_test.json,/arms/share_0/left_right_pearson_r,d463_joint_test,D463,2.8 (ㄷ-2) 공유 세포 0개일 때 두 GF 창 발화의 피어슨 상관
+N1020,02_methods.md,0.2564,p0/d463_joint_test.json,/arms/share_49/left_right_pearson_r,d463_joint_test,D463,2.8 (ㄷ-2) 공유 세포 40개일 때 같은 상관. D465 정정: 이 팔은 공여 겹침으로 세포별 가중치 다중집합이 바뀌었다 - 주변분포 보존 대조가 아니다
+N1021,02_methods.md,694,p0/d463_joint_test.json,/arms/share_0/n_dropped_coincident,d463_joint_test,D463,"2.8 (ㄷ-4) 같은 (세포, 0.1 ms 격자칸) 중복으로 버린 사건 수 — 네 팔에서 개수가 같다. D465: 같은 개수가 출력에 같은 영향을 준다는 뜻은 아니다"
+N1022,05_supplement.md,-0.11168,p0/d463_d450_intervals.json,/comparisons/primary/C_newcombe_ci95/0,d463_intervals,D463,S9 1차(TTC − G0) Newcombe 짝 위험차 구간 아래끝
+N1023,05_supplement.md,0.04195,p0/d463_d450_intervals.json,/comparisons/primary/C_newcombe_ci95/1,d463_intervals,D463,S9 같은 구간 위끝
+N1024,05_supplement.md,-0.30403,p0/d463_d450_intervals.json,/comparisons/secondary/C_newcombe_ci95/0,d463_intervals,D463,S9 보조(TTC − G1sym) Newcombe 구간 아래끝
+N1025,05_supplement.md,-0.17935,p0/d463_d450_intervals.json,/comparisons/secondary/C_newcombe_ci95/1,d463_intervals,D463,S9 같은 구간 위끝
+N1026,05_supplement.md,0.14175,p0/d463_d450_intervals.json,/comparisons/exploratory/C_newcombe_ci95/0,d463_intervals,D463,S9 탐색(G1sym − G0) Newcombe 구간 아래끝
+N1027,05_supplement.md,0.27116,p0/d463_d450_intervals.json,/comparisons/exploratory/C_newcombe_ci95/1,d463_intervals,D463,S9 같은 구간 위끝
+N1028,05_supplement.md,0.572917,f4/f4_d452_paper_numbers.json,/values/g0_A,d452_paper_numbers,D463,S10·S12 G0 **자체**의 좌우 회피 차 A = 회피(왼) − 회피(오). D452-H1 상호작용(0.697917)과 다른 양이다
+N1029,05_supplement.md,0.010417,f4/f4_d452_paper_numbers.json,/values/g1_A,d452_paper_numbers,D463,S10·S12 G1sym 자체의 좌우 회피 차 — H2의 감소 조건 |A(G1sym)| < |A(G0)| 판정에 쓰인다
+N1030,05_supplement.md,9,p0/d465_multiset_signature.json,/static_signature_check/arms/share_49/GF_right_duplicate_edges,d465_multiset_signature,D465,S11 결합 시험 공유 40 팔 - 공여 세포가 모자라 이미 오른쪽 GF로 가던 세포에 겹친 간선 수
+N1031,05_supplement.md,111,p0/d465_multiset_signature.json,/static_signature_check/arms/share_0/GF_right_input_cells,d465_multiset_signature,D465,S11 오른쪽 GF의 서로 다른 입력 세포 수 - 기준 팔(공유 0)
+N1032,05_supplement.md,102,p0/d465_multiset_signature.json,/static_signature_check/arms/share_49/GF_right_input_cells,d465_multiset_signature,D465,S11 같은 수 - 공유 40 팔(겹침으로 줄었다)
+N1033,05_supplement.md,9291,p0/d465_multiset_signature.json,/static_signature_check/arms/share_0/GF_right_per_cell_sumsq,d465_multiset_signature,D465,S11 오른쪽 GF 입력의 세포별 합산 가중치 제곱합 - 기준 팔
+N1034,05_supplement.md,10447,p0/d465_multiset_signature.json,/static_signature_check/arms/share_49/GF_right_per_cell_sumsq,d465_multiset_signature,D465,S11 같은 제곱합 - 공유 40 팔(가중치 분포가 바뀌었다)

@@ -1,0 +1,35 @@
+[project]
+name = "connectome-pilot"
+version = "0.1.0"
+description = "E0 connectome pilot - reproducible simulation/measurement scaffold (tech doc ch.1 structure)"
+requires-python = "==3.12.*"
+dependencies = [
+    "numpy==2.5.4",
+    "pandas==3.0.6",
+    "pyarrow==26.0.0",
+    "brian2==2.10.1",
+    "opencv-python==5.0.0.93",
+    "pyyaml==6.0.3",
+    # needed to import third_party/Drosophila_brain_model/model.py as-is
+    "joblib==1.6.0",
+    # ROC 그림 (reports/*.png). 분석 결과 자체는 csv/json에 있다
+    "matplotlib==3.11.2",
+    "pytest==9.1.1",
+    # 녹화 (D179). isaac_env의 cv2 4.14.0은 mp4 코덱이 없어 쓰기가 조용히
+    # 실패한다 - F-1 녹화와 같은 imageio+ffmpeg로 쓰고, 두 환경의 버전을
+    # 맞춰 시험이 실행 경로와 **같은 수단**을 지나게 한다 (2026-10-22)
+    "imageio==2.37.2",
+    "imageio-ffmpeg==0.6.0",
+]
+
+[build-system]
+requires = ["setuptools>=84.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+log_level = "WARNING"

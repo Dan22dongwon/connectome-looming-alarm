@@ -1,0 +1,23 @@
+test_d450_registered_primary_negative_and_secondary (test_release.ReleaseTests.test_d450_registered_primary_negative_and_secondary) ... ok
+test_d452_registered_reaggregation (test_release.ReleaseTests.test_d452_registered_reaggregation) ... ok
+test_duplicate_and_unknown_outcomes_fail (test_release.ReleaseTests.test_duplicate_and_unknown_outcomes_fail) ... ok
+test_gzip_archives_integrity (test_release.ReleaseTests.test_gzip_archives_integrity) ... ok
+test_integrity_and_paper_numbers (test_release.ReleaseTests.test_integrity_and_paper_numbers) ... ok
+test_manifest_is_exhaustive_for_archived_results (test_release.ReleaseTests.test_manifest_is_exhaustive_for_archived_results) ... ok
+test_media_have_source_and_verified_pairing (test_release.ReleaseTests.test_media_have_source_and_verified_pairing) ... ok
+test_missing_row_fails_not_silently_dropped (test_release.ReleaseTests.test_missing_row_fails_not_silently_dropped) ... ok
+test_no_restricted_binaries_in_release (test_release.ReleaseTests.test_no_restricted_binaries_in_release) ... ok
+test_no_unexecuted_simulation_pass (test_release.ReleaseTests.test_no_unexecuted_simulation_pass) ... ok
+test_recorded_trajectory_coverage (test_release.ReleaseTests.test_recorded_trajectory_coverage) ... ok
+test_reproduction_never_overwrites_output (test_release.ReleaseTests.test_reproduction_never_overwrites_output) ... ok
+test_unique_ids_and_links (test_release.ReleaseTests.test_unique_ids_and_links) ... ok
+test_wrong_outcome_fails_stored_comparison (test_release.ReleaseTests.test_wrong_outcome_fails_stored_comparison) ... ok
+test_compressed_private_email_is_detected (test_security.SecurityTests.test_compressed_private_email_is_detected) ... ok
+test_credential_is_detected (test_security.SecurityTests.test_credential_is_detected) ... ok
+test_public_source_url_and_loopback_are_allowed (test_security.SecurityTests.test_public_source_url_and_loopback_are_allowed) ... ok
+test_truncated_gzip_fails_closed (test_security.SecurityTests.test_truncated_gzip_fails_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.635s
+
+OK

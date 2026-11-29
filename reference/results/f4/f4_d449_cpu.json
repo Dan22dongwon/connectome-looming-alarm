@@ -1,0 +1,633 @@
+{
+ "_provenance": {
+  "source": "reports/d449/{d322_exposure,exact_replay,repeat_structure,power}.json",
+  "script": "scripts/d449_d322_exposure.py · d449_exact_replay.py · d449_repeat_structure.py · d449_power.py",
+  "run_id": "d449_cpu",
+  "generating_commit_inferred": "a2ac5330",
+  "collected_at_commit": "a2ac5330",
+  "collected_at": "2026-11-23T16:49:40+00:00"
+ },
+ "d322_exposure": {
+  "cells": {
+   "d4p4_off0p00": {
+    "null": [
+     279,
+     1,
+     128.33999999999924,
+     1.634765625
+    ],
+    "pre": [
+     277,
+     4,
+     420.4600000000001,
+     2.5751953125
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     23
+    ],
+    "flight_steps": null
+   },
+   "d4p4_off0p15": {
+    "null": [
+     879,
+     4,
+     404.33999999999486,
+     5.150390625
+    ],
+    "pre": [
+     813,
+     12,
+     1228.9800000000005,
+     7.537109375
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     23
+    ],
+    "flight_steps": null
+   },
+   "d5p4_off0p00": {
+    "null": [
+     844,
+     4,
+     472.64000000000175,
+     4.9453125
+    ],
+    "pre": [
+     788,
+     19,
+     1191.1800000000005,
+     7.302734375
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     28
+    ],
+    "flight_steps": null
+   },
+   "d5p4_off0p15": {
+    "null": [
+     837,
+     2,
+     468.72000000000173,
+     4.904296875
+    ],
+    "pre": [
+     779,
+     15,
+     1179.3200000000006,
+     7.224609375
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     28
+    ],
+    "flight_steps": null
+   },
+   "d6p4_off0p00": {
+    "null": [
+     816,
+     5,
+     538.5600000000072,
+     4.78125
+    ],
+    "pre": [
+     761,
+     18,
+     1153.8600000000008,
+     7.0673828125
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     33
+    ],
+    "flight_steps": null
+   },
+   "d6p4_off0p15": {
+    "null": [
+     804,
+     4,
+     530.6400000000076,
+     4.7109375
+    ],
+    "pre": [
+     741,
+     12,
+     1123.1400000000008,
+     6.8837890625
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     33
+    ],
+    "flight_steps": null
+   },
+   "d7p4_off0p00": {
+    "null": [
+     791,
+     3,
+     601.1599999999947,
+     5.4072265625
+    ],
+    "pre": [
+     735,
+     11,
+     1114.4600000000007,
+     6.828125
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     38
+    ],
+    "flight_steps": null
+   },
+   "d7p4_off0p15": {
+    "null": [
+     769,
+     4,
+     584.4399999999949,
+     5.2568359375
+    ],
+    "pre": [
+     717,
+     12,
+     1087.380000000001,
+     6.6640625
+    ],
+    "seed": 20291101,
+    "null_steps_set": [
+     38
+    ],
+    "flight_steps": null
+   }
+  },
+  "cpu_reference": "reports/d448/noise.json ttc_real (1024편, 씨 20261301~332, 현재 코드)",
+  "totals": {
+   "null": {
+    "rows": 6019,
+    "alarms": 27,
+    "rate_per_episode": 0.004485794982555242,
+    "exposure_s": 3728.8,
+    "mean_exposure_s": 0.6195115467685666,
+    "alarms_per_env_s": 0.007240857746645064,
+    "expected_from_current_cpu": 36.79,
+    "poisson_p_two_sided": 0.11520046341241916
+   },
+   "pre": {
+    "rows": 5611,
+    "alarms": 103,
+    "rate_per_episode": 0.018356799144537514,
+    "exposure_s": 8498.8,
+    "mean_exposure_s": 1.5146640527535207,
+    "alarms_per_env_s": 0.012119386547245599,
+    "expected_from_current_cpu": 52.08,
+    "poisson_p_two_sided": 6.359041672891587e-10
+   },
+   "combined": {
+    "alarms": 130,
+    "exposure_s": 12227.6,
+    "alarms_per_env_s": 0.010631668305034007,
+    "expected_from_current_cpu": 88.87,
+    "poisson_p_two_sided": 5.168597520150158e-05
+   },
+   "plan_mismatch_rows": 0,
+   "current_6s_rate": 0.0546875,
+   "current_rate_at_d322_null_mean_exposure": 0.005859375
+  }
+ },
+ "exact_replay": [
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/resetcheck_TTC_d321_ep0",
+   "episode_arg": null,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/resetcheck_TTC_d321_ep0",
+   "episode_arg": 0,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/resetcheck_TTC_d321_ep0",
+   "episode_arg": 1,
+   "envs_first_alarm_identical": 31,
+   "n_envs": 32,
+   "mismatch": [
+    [
+     3,
+     38,
+     null
+    ]
+   ]
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/gf_TTC_d321_0.15_ep0",
+   "episode_arg": 1,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/gf_TTC_d321_0.15_ep0",
+   "episode_arg": 2,
+   "envs_first_alarm_identical": 23,
+   "n_envs": 32,
+   "mismatch": [
+    [
+     0,
+     84,
+     85
+    ],
+    [
+     4,
+     69,
+     67
+    ],
+    [
+     8,
+     69,
+     67
+    ],
+    [
+     10,
+     79,
+     78
+    ],
+    [
+     11,
+     106,
+     null
+    ],
+    [
+     16,
+     83,
+     84
+    ],
+    [
+     22,
+     62,
+     65
+    ],
+    [
+     26,
+     76,
+     77
+    ]
+   ]
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/gf_TTC_d321_0.15_ep1",
+   "episode_arg": 2,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D447",
+   "stem": "data/derived/d447_main/gf_TTC_d321_0.15_ep1",
+   "episode_arg": 3,
+   "envs_first_alarm_identical": 20,
+   "n_envs": 32,
+   "mismatch": [
+    [
+     2,
+     220,
+     null
+    ],
+    [
+     5,
+     73,
+     74
+    ],
+    [
+     9,
+     79,
+     80
+    ],
+    [
+     10,
+     null,
+     231
+    ],
+    [
+     11,
+     60,
+     61
+    ],
+    [
+     13,
+     84,
+     85
+    ],
+    [
+     17,
+     69,
+     72
+    ],
+    [
+     23,
+     68,
+     69
+    ]
+   ]
+  },
+  {
+   "run": "D448",
+   "stem": "data/derived/d448_main/resetcheck_TTC_d321_ep0",
+   "episode_arg": 0,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D448",
+   "stem": "data/derived/d448_main/gf_TTC_d321_0.15_ep0",
+   "episode_arg": 1,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  },
+  {
+   "run": "D448",
+   "stem": "data/derived/d448_main/gf_TTC_d321_0.15_ep1",
+   "episode_arg": 2,
+   "envs_first_alarm_identical": 32,
+   "n_envs": 32,
+   "mismatch": []
+  }
+ ],
+ "repeat_structure": {
+  "G0": {
+   "runs": [
+    "D443",
+    "D445",
+    "D447",
+    "D448"
+   ],
+   "same_scenario_structure": true,
+   "avoid_rate_per_run": [
+    0.75,
+    0.625,
+    0.625,
+    0.75
+   ],
+   "icc_env": 0.40441882804995194,
+   "icc_env_boot95": [
+    0.2087619047619048,
+    0.584994805171849
+   ],
+   "env_all_same_outcome": 17,
+   "by_scenario_avoid": {
+    "+15° dy+0.15": 1.0,
+    "+2.5° dy+0.15": 1.0,
+    "+2.5° dy-0.15": 0.375,
+    "+25° dy+0.15": 1.0,
+    "+8° dy+0.15": 1.0,
+    "-15° dy-0.15": 0.375,
+    "-2.5° dy+0.15": 0.5,
+    "-2.5° dy-0.15": 0.625,
+    "-25° dy-0.15": 0.125,
+    "-8° dy-0.15": 0.75
+   },
+   "design_effect_m2": 1.4044188280499519,
+   "design_effect_m4": 2.2132564841498557,
+   "design_effect_m8": 3.8309317963496636
+  }
+ },
+ "power": {
+  "exploratory_pairs": {
+   "n": 64,
+   "discordant": 34,
+   "G0_only_avoid": 20,
+   "TTC_only_avoid": 14,
+   "pd_hat": 0.53125,
+   "pd_cp95": [
+    0.4023098445983511,
+    0.6572034710603795
+   ],
+   "note": "[탐색] D447 + D448 (씨 둘). 검정력을 보장하는 근거로 쓰지 않고 범위로만 쓴다"
+  },
+  "grid": [
+   {
+    "pd": 0.3,
+    "delta": 0.1,
+    "power_n128": 0.48595008293937464,
+    "power_n256": 0.8126433479548126,
+    "power_n384": 0.9429826051143182,
+    "power_n512": 0.984645559832829,
+    "power_256_design_effect_m2": 0.6582257949765128,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.4342100938127704,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.2432723180650806,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.3,
+    "delta": 0.15,
+    "power_n128": 0.8607125566901213,
+    "power_n256": 0.9935842088818683,
+    "power_n384": 0.9998010195474076,
+    "power_n512": 0.9999952562956635,
+    "power_256_design_effect_m2": 0.960162077291871,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.8141280651905484,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.5408132094399043,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.3,
+    "delta": 0.2,
+    "power_n128": 0.9900805076403795,
+    "power_n256": 0.9999906671889773,
+    "power_n384": 0.9999999951774065,
+    "power_n512": 0.9999999999958894,
+    "power_256_design_effect_m2": 0.9994352742146709,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.9809716966749499,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.839970402638778,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.4,
+    "delta": 0.1,
+    "power_n128": 0.384889313493313,
+    "power_n256": 0.6879637611473243,
+    "power_n384": 0.8610670451724083,
+    "power_n512": 0.9430946218453736,
+    "power_256_design_effect_m2": 0.528031564182918,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.3467543306951612,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.18615770474396767,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.4,
+    "delta": 0.15,
+    "power_n128": 0.7399715823084819,
+    "power_n256": 0.96562545285884,
+    "power_n384": 0.9967014516814836,
+    "power_n512": 0.9997365207654847,
+    "power_256_design_effect_m2": 0.8830556692380268,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.6884166651082504,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.41012536186021586,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.4,
+    "delta": 0.2,
+    "power_n128": 0.948842038376734,
+    "power_n256": 0.9993774887454769,
+    "power_n384": 0.9999956025381229,
+    "power_n512": 0.9999999766957134,
+    "power_256_design_effect_m2": 0.9912691927876515,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.9233043601981281,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.6832053619480644,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.5,
+    "delta": 0.1,
+    "power_n128": 0.31790248415844546,
+    "power_n256": 0.5889525584838755,
+    "power_n384": 0.7752503338000543,
+    "power_n512": 0.8846643474918656,
+    "power_256_design_effect_m2": 0.44049174946528136,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.2855935215793221,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.15829509277092807,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.5,
+    "delta": 0.15,
+    "power_n128": 0.6363896281952526,
+    "power_n256": 0.918134748449352,
+    "power_n384": 0.9857010570751364,
+    "power_n512": 0.9978400086778907,
+    "power_256_design_effect_m2": 0.7975967368592192,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.58418894010091,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.3382060948398705,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.5,
+    "delta": 0.2,
+    "power_n128": 0.8851713097100856,
+    "power_n256": 0.9953859127081841,
+    "power_n384": 0.9998809937544045,
+    "power_n512": 0.9999975668912909,
+    "power_256_design_effect_m2": 0.9679533180949955,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.8462217891703094,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.5747771349466151,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.6,
+    "delta": 0.1,
+    "power_n128": 0.2688212543868682,
+    "power_n256": 0.5122464840207647,
+    "power_n384": 0.6955375593123224,
+    "power_n512": 0.8204681875989496,
+    "power_256_design_effect_m2": 0.3773762826067511,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.24573849789644958,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.143589289266528,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.6,
+    "delta": 0.15,
+    "power_n128": 0.5507737919329223,
+    "power_n256": 0.8614818259274921,
+    "power_n384": 0.9646036752407484,
+    "power_n512": 0.992105101755626,
+    "power_256_design_effect_m2": 0.7179568660037513,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.5065970576331073,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.29587072436492645,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.6,
+    "delta": 0.2,
+    "power_n128": 0.8136369532485104,
+    "power_n256": 0.9850330021155013,
+    "power_n384": 0.9991438476461557,
+    "power_n512": 0.999960889485698,
+    "power_256_design_effect_m2": 0.9317647059637378,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.7703181447489965,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.5029068955833387,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.7,
+    "delta": 0.1,
+    "power_n128": 0.23835885686249145,
+    "power_n256": 0.4528601802321933,
+    "power_n384": 0.6293064070140834,
+    "power_n512": 0.758147722339916,
+    "power_256_design_effect_m2": 0.3319202166340926,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.2131368391105829,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.13124082701475742,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.7,
+    "delta": 0.15,
+    "power_n128": 0.4890974531138195,
+    "power_n256": 0.8033354570734264,
+    "power_n384": 0.9360207146902492,
+    "power_n512": 0.9811306418598701,
+    "power_256_design_effect_m2": 0.6494025151876052,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.4413442770649001,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.2625786284344003,
+    "neff_256_design_effect_m8": 66
+   },
+   {
+    "pd": 0.7,
+    "delta": 0.2,
+    "power_n128": 0.7487856782572545,
+    "power_n256": 0.967461340985489,
+    "power_n384": 0.9969102986316423,
+    "power_n512": 0.9997516634134599,
+    "power_256_design_effect_m2": 0.8884164809005514,
+    "neff_256_design_effect_m2": 182,
+    "power_256_design_effect_m4": 0.6963637176065576,
+    "neff_256_design_effect_m4": 115,
+    "power_256_design_effect_m8": 0.44539233787863336,
+    "neff_256_design_effect_m8": 66
+   }
+  ]
+ }
+}

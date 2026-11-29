@@ -1,0 +1,109 @@
+{
+ "_provenance": {
+  "source": "reports/d446/direction_vs_alarm.json (= results/f4/f4_d446_cpu.json /direction_vs_alarm) · reports/f3_alarm_timing_v5c_pooled_fa010{,_d321}.json",
+  "script": "scripts/d447 (탐색 회귀 - 논문 번호표용)",
+  "run_id": "d447_paper_numbers",
+  "generating_commit_inferred": "5ed7230a",
+  "collected_at_commit": "5ed7230a",
+  "collected_at": "2026-11-23T15:21:59+00:00"
+ },
+ "note": "[추정] 탐색 회귀: 표본 10 · 대조끼리 ⑥ 기준을 공유해 독립 아님 · 해독기 교란 · 비인과",
+ "values": {
+  "n_controls": 10,
+  "intercept": 0.15539534883720932,
+  "slope": 1.3906976744186041,
+  "r": 0.9474075092397114,
+  "r_without_shuffled_s3": 0.7811618564731956,
+  "resid_sd": 0.010671145619717189,
+  "loo_intercept_min": 0.1524362068965517,
+  "loo_intercept_max": 0.15674482758620692,
+  "lead_diff_min": -0.03999999999999998,
+  "lead_diff_max": 0.03999999999999998,
+  "dir_corr": -0.09444894158249573,
+  "gf_capture_dir_acc": 0.9700787401574803,
+  "ttc_threshold_d321": 0.388309,
+  "ttc_threshold_old": 0.164823
+ },
+ "rows": [
+  {
+   "circuit": "circuit_keepw_gf_s1",
+   "paper_avoid_diff": 0.1197,
+   "dir_acc_diff": 0.2542787401574803,
+   "lead_diff_orig": -0.020000000000000018,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.0625
+  },
+  {
+   "circuit": "circuit_keepw_gf_s2",
+   "paper_avoid_diff": 0.1343,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": -0.020000000000000018,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.1015625
+  },
+  {
+   "circuit": "circuit_keepw_gf_s3",
+   "paper_avoid_diff": 0.1167,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": -0.020000000000000018,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.08333333333333337
+  },
+  {
+   "circuit": "circuit_keepw_gf_s4",
+   "paper_avoid_diff": 0.0993,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": -0.03999999999999998,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.15494791666666669
+  },
+  {
+   "circuit": "circuit_keepw_gf_s5",
+   "paper_avoid_diff": 0.0888,
+   "dir_acc_diff": 0.40307874015748035,
+   "lead_diff_orig": -0.03999999999999998,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.16276041666666669
+  },
+  {
+   "circuit": "circuit_shuffled_gf_s1",
+   "paper_avoid_diff": 0.1521,
+   "dir_acc_diff": 0.3018787401574803,
+   "lead_diff_orig": -0.020000000000000018,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.07421875
+  },
+  {
+   "circuit": "circuit_shuffled_gf_s2",
+   "paper_avoid_diff": 0.1164,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": -0.020000000000000018,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.08463541666666669
+  },
+  {
+   "circuit": "circuit_shuffled_gf_s3",
+   "paper_avoid_diff": 0.2107,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": 0.03999999999999998,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": 0.09114583333333331
+  },
+  {
+   "circuit": "circuit_shuffled_gf_s4",
+   "paper_avoid_diff": 0.1074,
+   "dir_acc_diff": 0.4164787401574803,
+   "lead_diff_orig": -0.03999999999999998,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.13671875
+  },
+  {
+   "circuit": "circuit_shuffled_gf_s5",
+   "paper_avoid_diff": 0.1026,
+   "dir_acc_diff": 0.4135787401574803,
+   "lead_diff_orig": -0.03999999999999998,
+   "lead_diff_a1b": 0.020000000000000018,
+   "frac043_diff_orig": -0.11328125
+  }
+ ]
+}

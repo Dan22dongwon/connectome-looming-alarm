@@ -1,0 +1,866 @@
+{
+ "stage": "d327_tables",
+ "registered": "D327",
+ "reading": "sec",
+ "cells": [
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "per_cell": {
+  "circuit_gf": {
+   "d6p4_off0p15": {
+    "n_ball": 742,
+    "avoid": 0.7089,
+    "avoid_ci95": [
+     0.6752,
+     0.7404
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 728,
+    "avoid": 0.7665,
+    "avoid_ci95": [
+     0.7344,
+     0.7958
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 761,
+    "avoid": 0.2168,
+    "avoid_ci95": [
+     0.189,
+     0.2475
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 734,
+    "avoid": 0.4455,
+    "avoid_ci95": [
+     0.4099,
+     0.4817
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s1": {
+   "d6p4_off0p15": {
+    "n_ball": 756,
+    "avoid": 0.3955,
+    "avoid_ci95": [
+     0.3613,
+     0.4308
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 738,
+    "avoid": 0.416,
+    "avoid_ci95": [
+     0.381,
+     0.4519
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 765,
+    "avoid": 0.068,
+    "avoid_ci95": [
+     0.0522,
+     0.0881
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 743,
+    "avoid": 0.1588,
+    "avoid_ci95": [
+     0.1343,
+     0.1868
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s2": {
+   "d6p4_off0p15": {
+    "n_ball": 763,
+    "avoid": 0.1927,
+    "avoid_ci95": [
+     0.1662,
+     0.2222
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 739,
+    "avoid": 0.2124,
+    "avoid_ci95": [
+     0.1845,
+     0.2434
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 768,
+    "avoid": 0.0365,
+    "avoid_ci95": [
+     0.0253,
+     0.0522
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 748,
+    "avoid": 0.0722,
+    "avoid_ci95": [
+     0.0557,
+     0.093
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "d6p4_off0p15": {
+    "n_ball": 750,
+    "avoid": 0.4507,
+    "avoid_ci95": [
+     0.4154,
+     0.4864
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 735,
+    "avoid": 0.532,
+    "avoid_ci95": [
+     0.4958,
+     0.5678
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.0665,
+    "avoid_ci95": [
+     0.0509,
+     0.0864
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 741,
+    "avoid": 0.2119,
+    "avoid_ci95": [
+     0.184,
+     0.2427
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s4": {
+   "d6p4_off0p15": {
+    "n_ball": 760,
+    "avoid": 0.2539,
+    "avoid_ci95": [
+     0.2243,
+     0.2861
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 740,
+    "avoid": 0.2784,
+    "avoid_ci95": [
+     0.2473,
+     0.3118
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 766,
+    "avoid": 0.0444,
+    "avoid_ci95": [
+     0.0319,
+     0.0614
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 745,
+    "avoid": 0.1181,
+    "avoid_ci95": [
+     0.0969,
+     0.1433
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s5": {
+   "d6p4_off0p15": {
+    "n_ball": 757,
+    "avoid": 0.3342,
+    "avoid_ci95": [
+     0.3015,
+     0.3686
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 737,
+    "avoid": 0.3772,
+    "avoid_ci95": [
+     0.3429,
+     0.4127
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.06,
+    "avoid_ci95": [
+     0.0453,
+     0.0791
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 745,
+    "avoid": 0.1718,
+    "avoid_ci95": [
+     0.1464,
+     0.2006
+    ]
+   }
+  },
+  "circuit_hemi_gf_s3": {
+   "d6p4_off0p15": {
+    "n_ball": 742,
+    "avoid": 0.7022,
+    "avoid_ci95": [
+     0.6683,
+     0.734
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 728,
+    "avoid": 0.75,
+    "avoid_ci95": [
+     0.7173,
+     0.7801
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 764,
+    "avoid": 0.178,
+    "avoid_ci95": [
+     0.1525,
+     0.2067
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 735,
+    "avoid": 0.3986,
+    "avoid_ci95": [
+     0.3639,
+     0.4345
+    ]
+   }
+  },
+  "circuit_hemi_gf_s2": {
+   "d6p4_off0p15": {
+    "n_ball": 742,
+    "avoid": 0.7035,
+    "avoid_ci95": [
+     0.6697,
+     0.7353
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 728,
+    "avoid": 0.7404,
+    "avoid_ci95": [
+     0.7073,
+     0.7709
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 760,
+    "avoid": 0.2105,
+    "avoid_ci95": [
+     0.183,
+     0.2409
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 736,
+    "avoid": 0.4185,
+    "avoid_ci95": [
+     0.3834,
+     0.4545
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "circuit_shuffled_gf_s1": {
+   "cell_mean": 0.2749,
+   "cell_mean_ci95": [
+    0.2527,
+    0.2967
+   ],
+   "pooled": 0.273,
+   "pooled_ci95": [
+    0.2509,
+    0.2949
+   ],
+   "n_a": 2965,
+   "n_b": 3002,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s2": {
+   "cell_mean": 0.406,
+   "cell_mean_ci95": [
+    0.3863,
+    0.4258
+   ],
+   "pooled": 0.4036,
+   "pooled_ci95": [
+    0.3839,
+    0.4234
+   ],
+   "n_a": 2965,
+   "n_b": 3018,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s3": {
+   "cell_mean": 0.2192,
+   "cell_mean_ci95": [
+    0.1967,
+    0.2408
+   ],
+   "pooled": 0.2185,
+   "pooled_ci95": [
+    0.196,
+    0.24
+   ],
+   "n_a": 2965,
+   "n_b": 2993,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s4": {
+   "cell_mean": 0.3607,
+   "cell_mean_ci95": [
+    0.34,
+    0.3815
+   ],
+   "pooled": 0.3585,
+   "pooled_ci95": [
+    0.3378,
+    0.3793
+   ],
+   "n_a": 2965,
+   "n_b": 3011,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s5": {
+   "cell_mean": 0.2986,
+   "cell_mean_ci95": [
+    0.2772,
+    0.3197
+   ],
+   "pooled": 0.297,
+   "pooled_ci95": [
+    0.2756,
+    0.3181
+   ],
+   "n_a": 2965,
+   "n_b": 3006,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_hemi_gf_s3": {
+   "cell_mean": 0.0272,
+   "cell_mean_ci95": [
+    0.0051,
+    0.0497
+   ],
+   "pooled": 0.0277,
+   "pooled_ci95": [
+    0.0057,
+    0.0499
+   ],
+   "n_a": 2965,
+   "n_b": 2969,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_hemi_gf_s2": {
+   "cell_mean": 0.0162,
+   "cell_mean_ci95": [
+    -0.0068,
+    0.039
+   ],
+   "pooled": 0.016,
+   "pooled_ci95": [
+    -0.0069,
+    0.039
+   ],
+   "n_a": 2965,
+   "n_b": 2966,
+   "cells": 4,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  }
+ },
+ "family_span": {
+  "global": {
+   "n": 5,
+   "min": 0.2192,
+   "min_readout": "circuit_shuffled_gf_s3",
+   "median": 0.2986,
+   "max": 0.406,
+   "max_readout": "circuit_shuffled_gf_s2"
+  },
+  "hemi_preserving": {
+   "n": 2,
+   "min": 0.0162,
+   "min_readout": "circuit_hemi_gf_s2",
+   "median": 0.0272,
+   "max": 0.0272,
+   "max_readout": "circuit_hemi_gf_s3"
+  }
+ },
+ "capture_fa": {
+  "status": "쟀다",
+  "gf_false_alarm_rate": 0.0885,
+  "threshold": 0.03,
+  "gaps": {
+   "circuit_shuffled_gf_s1": 0.0208,
+   "circuit_shuffled_gf_s2": 0.0195,
+   "circuit_shuffled_gf_s3": 0.0182,
+   "circuit_shuffled_gf_s4": 0.0195,
+   "circuit_shuffled_gf_s5": 0.0182,
+   "circuit_hemi_gf_s3": 0.0195,
+   "circuit_hemi_gf_s2": 0.0221
+  },
+  "flagged": [],
+  "rule": "D292 (2): 캡처 실현 헛경보 차가 0.03을 넘으면 그 짝 판정에 `[불확실]`을 붙인다 - 표시만 하고 판정에서 빼지 않는다",
+  "source": {
+   "gf_timing": "f3_alarm_timing_v5c_robot_fa010.json",
+   "readouts": "f3_gf_readouts_v5c_robot.json"
+  }
+ },
+ "quality_gate": {
+  "registered": "D296",
+  "rows": {
+   "circuit_shuffled_gf_s1": {
+    "direction_accuracy_min": 0.7381,
+    "gate": 0.7,
+    "mark": "",
+    "reason": ""
+   },
+   "circuit_shuffled_gf_s2": {
+    "direction_accuracy_min": 0.5714,
+    "gate": 0.7,
+    "mark": "[불확실]",
+    "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+   },
+   "circuit_shuffled_gf_s3": {
+    "direction_accuracy_min": 0.7202,
+    "gate": 0.7,
+    "mark": "",
+    "reason": ""
+   },
+   "circuit_shuffled_gf_s4": {
+    "direction_accuracy_min": 0.6429,
+    "gate": 0.7,
+    "mark": "[불확실]",
+    "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+   },
+   "circuit_shuffled_gf_s5": {
+    "direction_accuracy_min": 0.6667,
+    "gate": 0.7,
+    "mark": "[불확실]",
+    "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+   },
+   "circuit_hemi_gf_s3": {
+    "direction_accuracy_min": 0.9702,
+    "gate": 0.7,
+    "mark": "",
+    "reason": ""
+   },
+   "circuit_hemi_gf_s2": {
+    "direction_accuracy_min": 0.9643,
+    "gate": 0.7,
+    "mark": "",
+    "reason": ""
+   }
+  },
+  "note": "[확실] 떼어 둔 층의 방향 정답률이 문턱 밑이면 `[불확실]`을 붙이고 **판정은 한다**"
+ },
+ "verdict_da": {
+  "registered": "D327 · D201 (c) · D208",
+  "rows": {
+   "circuit_shuffled_gf_s1": {
+    "point": 0.2749,
+    "ci95": [
+     0.2527,
+     0.2967
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0208,
+    "quality": {
+     "direction_accuracy_min": 0.7381,
+     "gate": 0.7,
+     "mark": "",
+     "reason": ""
+    },
+    "mark": ""
+   },
+   "circuit_shuffled_gf_s2": {
+    "point": 0.406,
+    "ci95": [
+     0.3863,
+     0.4258
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0195,
+    "quality": {
+     "direction_accuracy_min": 0.5714,
+     "gate": 0.7,
+     "mark": "[불확실]",
+     "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+    },
+    "mark": "[불확실]"
+   },
+   "circuit_shuffled_gf_s3": {
+    "point": 0.2192,
+    "ci95": [
+     0.1967,
+     0.2408
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0182,
+    "quality": {
+     "direction_accuracy_min": 0.7202,
+     "gate": 0.7,
+     "mark": "",
+     "reason": ""
+    },
+    "mark": ""
+   },
+   "circuit_shuffled_gf_s4": {
+    "point": 0.3607,
+    "ci95": [
+     0.34,
+     0.3815
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0195,
+    "quality": {
+     "direction_accuracy_min": 0.6429,
+     "gate": 0.7,
+     "mark": "[불확실]",
+     "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+    },
+    "mark": "[불확실]"
+   },
+   "circuit_shuffled_gf_s5": {
+    "point": 0.2986,
+    "ci95": [
+     0.2772,
+     0.3197
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0182,
+    "quality": {
+     "direction_accuracy_min": 0.6667,
+     "gate": 0.7,
+     "mark": "[불확실]",
+     "reason": "떼어 둔 층의 방향 정답률이 0.70 미만이다 (D296)"
+    },
+    "mark": "[불확실]"
+   }
+  },
+  "measured": [
+   "circuit_shuffled_gf_s1",
+   "circuit_shuffled_gf_s2",
+   "circuit_shuffled_gf_s3",
+   "circuit_shuffled_gf_s4",
+   "circuit_shuffled_gf_s5"
+  ],
+  "failed": [],
+  "missing": [],
+  "verdict": "성립한다",
+  "wording": "**⑥이 전역 섞기 GF 실현 다섯 전부보다 높다** (각 짝 차이의 95 % 구간이 0을 포함하지 않는다) - 1차 (다)와 같은 방향이다. 단 3개 실현에 `[불확실]`이 붙는다 - circuit_shuffled_gf_s2(D296 관문 떼어 둔 방향 0.5714 < 0.7) · circuit_shuffled_gf_s4(D296 관문 떼어 둔 방향 0.6429 < 0.7) · circuit_shuffled_gf_s5(D296 관문 떼어 둔 방향 0.6667 < 0.7)",
+  "statistic": "독립 표본 부트스트랩 칸 평균 (D314·D327) · 퍼짐 조건 없음"
+ },
+ "verdict_e": {
+  "registered": "D218 · D229 · D234 · D327",
+  "rows": {
+   "circuit_hemi_gf_s3": {
+    "point": 0.0272,
+    "ci95": [
+     0.0051,
+     0.0497
+    ],
+    "excludes_zero": true,
+    "v1_point": -0.0468,
+    "same_sign_as_v1": false,
+    "gf_input_sum_ratio": 1.1499,
+    "capture_fa_gap": 0.0195,
+    "quality": {
+     "direction_accuracy_min": 0.9702,
+     "gate": 0.7,
+     "mark": "",
+     "reason": ""
+    },
+    "mark": ""
+   },
+   "circuit_hemi_gf_s2": {
+    "point": 0.0162,
+    "ci95": [
+     -0.0068,
+     0.039
+    ],
+    "excludes_zero": false,
+    "v1_point": -0.1152,
+    "same_sign_as_v1": false,
+    "gf_input_sum_ratio": 1.153,
+    "capture_fa_gap": 0.0221,
+    "quality": {
+     "direction_accuracy_min": 0.9643,
+     "gate": 0.7,
+     "mark": "",
+     "reason": ""
+    },
+    "mark": ""
+   }
+  },
+  "measured": [
+   "circuit_hemi_gf_s3",
+   "circuit_hemi_gf_s2"
+  ],
+  "verdict": "1차와 다르다",
+  "wording": "(e) v2: circuit_hemi_gf_s3 +0.0272 [0.0051, 0.0497] (1차 -0.0468) · circuit_hemi_gf_s2 +0.0162 [-0.0068, 0.039] (1차 -0.1152). **섞기 쪽 GF 입력 합이 늘어난 교란을 같이 읽는다** - 입력 합을 고정하지 않았으므로 '섞기가 더 좋다'로 읽지 않는다 (D231·D234)"
+ },
+ "marks_before_fix": {
+  "registered": "사후 변경 (D334) - 결과를 본 뒤에 고친 **표시 규칙**이다",
+  "calibration_before": {
+   "gf_timing": "f3_alarm_timing_v5c_pooled_fa010.json",
+   "readouts": "f3_gf_readouts_v5c.json"
+  },
+  "rows": {
+   "circuit_shuffled_gf_s1": {
+    "mark_before": "",
+    "mark_after": "",
+    "changed": false,
+    "fa_gap_before": 0.0104,
+    "fa_gap_after": 0.0208,
+    "d296_mark": "",
+    "d296_direction_min": 0.7381
+   },
+   "circuit_shuffled_gf_s2": {
+    "mark_before": "",
+    "mark_after": "[불확실]",
+    "changed": true,
+    "fa_gap_before": 0.0169,
+    "fa_gap_after": 0.0195,
+    "d296_mark": "[불확실]",
+    "d296_direction_min": 0.5714
+   },
+   "circuit_shuffled_gf_s3": {
+    "mark_before": "",
+    "mark_after": "",
+    "changed": false,
+    "fa_gap_before": 0.0235,
+    "fa_gap_after": 0.0182,
+    "d296_mark": "",
+    "d296_direction_min": 0.7202
+   },
+   "circuit_shuffled_gf_s4": {
+    "mark_before": "[불확실]",
+    "mark_after": "[불확실]",
+    "changed": false,
+    "fa_gap_before": 0.0377,
+    "fa_gap_after": 0.0195,
+    "d296_mark": "[불확실]",
+    "d296_direction_min": 0.6429
+   },
+   "circuit_shuffled_gf_s5": {
+    "mark_before": "",
+    "mark_after": "[불확실]",
+    "changed": true,
+    "fa_gap_before": 0.0234,
+    "fa_gap_after": 0.0182,
+    "d296_mark": "[불확실]",
+    "d296_direction_min": 0.6667
+   },
+   "circuit_hemi_gf_s3": {
+    "mark_before": "[불확실]",
+    "mark_after": "",
+    "changed": true,
+    "fa_gap_before": 0.0325,
+    "fa_gap_after": 0.0195,
+    "d296_mark": "",
+    "d296_direction_min": 0.9702
+   },
+   "circuit_hemi_gf_s2": {
+    "mark_before": "[불확실]",
+    "mark_after": "",
+    "changed": true,
+    "fa_gap_before": 0.0377,
+    "fa_gap_after": 0.0221,
+    "d296_mark": "",
+    "d296_direction_min": 0.9643
+   }
+  },
+  "changed": [
+   "circuit_hemi_gf_s2",
+   "circuit_hemi_gf_s3",
+   "circuit_shuffled_gf_s2",
+   "circuit_shuffled_gf_s5"
+  ],
+  "verdict_unchanged": "[확실] 판정 규칙(짝 차이의 95 % 구간이 0을 포함하는가)은 고치지 않았다 - 바뀐 것은 `[불확실]` 표시와 그 근거뿐이다",
+  "note": "[확실] 고치기 전 방식 = 주 판독의 dev 적합 보정으로 캡처 FA 차를 재고 D296 관문을 보지 않는다. 고친 뒤 = 판독의 **자기 보정**(보조는 로봇 적합)으로 FA 차를 재고 D296 관문을 함께 본다"
+ },
+ "skipped": [],
+ "note": "[확실] 구간은 독립 표본 부트스트랩이다 (D314·D327). 계획 번호를 ⑥에 맞췄어도 같은 공 계획에서 결과가 27~36 % 뒤집히므로 (D322) 짝 상관을 가정하지 않는다. 없는 칸은 0으로 메우지 않고 빼고 `skipped`에 적었다",
+ "readout_comparison": {
+  "cells": [
+   "d6p4_off0p15",
+   "d7p4_off0p15",
+   "d6p4_off0p00",
+   "d7p4_off0p00"
+  ],
+  "rows": {
+   "circuit_shuffled_gf_s1": {
+    "main": 0.2039,
+    "main_ci95": [
+     0.1823,
+     0.2247
+    ],
+    "secondary": 0.2749,
+    "secondary_ci95": [
+     0.2527,
+     0.2967
+    ],
+    "sign_flip": false,
+    "ratio_secondary_over_main": 1.348
+   },
+   "circuit_shuffled_gf_s2": {
+    "main": 0.1511,
+    "main_ci95": [
+     0.13,
+     0.1721
+    ],
+    "secondary": 0.406,
+    "secondary_ci95": [
+     0.3863,
+     0.4258
+    ],
+    "sign_flip": false,
+    "ratio_secondary_over_main": 2.687
+   },
+   "circuit_shuffled_gf_s3": {
+    "main": 0.2679,
+    "main_ci95": [
+     0.2475,
+     0.288
+    ],
+    "secondary": 0.2192,
+    "secondary_ci95": [
+     0.1967,
+     0.2408
+    ],
+    "sign_flip": false,
+    "ratio_secondary_over_main": 0.818
+   },
+   "circuit_shuffled_gf_s4": {
+    "main": 0.147,
+    "main_ci95": [
+     0.1252,
+     0.1682
+    ],
+    "secondary": 0.3607,
+    "secondary_ci95": [
+     0.34,
+     0.3815
+    ],
+    "sign_flip": false,
+    "ratio_secondary_over_main": 2.454
+   },
+   "circuit_shuffled_gf_s5": {
+    "main": 0.1424,
+    "main_ci95": [
+     0.1209,
+     0.1638
+    ],
+    "secondary": 0.2986,
+    "secondary_ci95": [
+     0.2772,
+     0.3197
+    ],
+    "sign_flip": false,
+    "ratio_secondary_over_main": 2.097
+   },
+   "circuit_hemi_gf_s3": {
+    "main": -0.0303,
+    "main_ci95": [
+     -0.0505,
+     -0.009
+    ],
+    "secondary": 0.0272,
+    "secondary_ci95": [
+     0.0051,
+     0.0497
+    ],
+    "sign_flip": true,
+    "ratio_secondary_over_main": -0.898
+   },
+   "circuit_hemi_gf_s2": {
+    "main": -0.0735,
+    "main_ci95": [
+     -0.0936,
+     -0.0531
+    ],
+    "secondary": 0.0162,
+    "secondary_ci95": [
+     -0.0068,
+     0.039
+    ],
+    "sign_flip": true,
+    "ratio_secondary_over_main": -0.22
+   }
+  },
+  "sign_flips": [
+   "circuit_hemi_gf_s2",
+   "circuit_hemi_gf_s3"
+  ],
+  "note": "[확실] 같은 4칸이다. 두 판독이 갈리면 D295·D327 등록대로 **주 판독을 판정으로 쓰고 차이를 한계로** 보고한다"
+ },
+ "gf_input_sums": {
+  "intact": 1601.0,
+  "ratio": {
+   "circuit_shuffled_gf_s1": 1.1699,
+   "circuit_shuffled_gf_s2": 1.1886,
+   "circuit_shuffled_gf_s3": 1.1874,
+   "circuit_shuffled_gf_s4": 1.2142,
+   "circuit_shuffled_gf_s5": 1.2167,
+   "circuit_hemi_gf_s3": 1.1499,
+   "circuit_hemi_gf_s2": 1.153
+  }
+ },
+ "_provenance": {
+  "source": "reports/f3_d327_tables_sec.json",
+  "script": "scripts/d327_tables.py --reading sec",
+  "run_id": "d327_tables",
+  "generating_commit_inferred": "dce9d4bd7ea2",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "28049d3c3c507a4d7b80ddef8392b8420b1d8b0f06a0cb429b72ab64db00a475",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "stage": "f3_circuit_cost",
+ "speed_m_s": 10.0,
+ "rows": [
+  {
+   "pilot_config": "F3_connectome.yaml",
+   "graph_version": "v0.3.0",
+   "n_neurons": 345,
+   "n_edges": 1160,
+   "n_output_neurons": 31,
+   "n_clips": 5,
+   "frames_per_clip": 45,
+   "encode_s_per_clip": 0.0161,
+   "circuit_s_per_clip": 0.2407,
+   "circuit_s_per_clip_sd": 0.1021,
+   "circuit_ms_per_frame": 5.348,
+   "episode_s": 0.856,
+   "closed_loop_eval_hours": 4.11
+  },
+  {
+   "pilot_config": "F3_connectome.yaml (ttc_integrator = ⑦ 후보)",
+   "graph_version": "v0.3.0 + ttc_integrator",
+   "n_neurons": 189,
+   "n_edges": 188,
+   "n_output_neurons": 1,
+   "n_clips": 5,
+   "frames_per_clip": 45,
+   "encode_s_per_clip": 0.016,
+   "circuit_s_per_clip": 0.1703,
+   "circuit_s_per_clip_sd": 0.0215,
+   "circuit_ms_per_frame": 3.784,
+   "episode_s": 0.605,
+   "closed_loop_eval_hours": 0.97,
+   "note": "입력 1줄(1/TTC) · 세포마다 같은 신호 · 반포화 64.0(E0 선택값). 평가 시간은 **입력 1종** 기준이다"
+  }
+ ],
+ "projection": {
+  "episode_steps": 160,
+  "circuit_inputs": 3,
+  "seeds": 5,
+  "conditions": 9,
+  "episodes_per_cell": 128,
+  "note": "환산은 **직렬 1환경 기준**이다 [추정]. 환경을 병렬로 돌려도 회로는 브라이언2 단일 프로세스이므로 이 시간이 그대로 들어간다. ①(정답)·⑤(하한)은 감지기가 없고 ④(공학식)는 인코더 비용만 든다"
+ },
+ "note": "[확실] 실측값. 같은 클립·같은 인코더(v3)로 그래프 버전만 바꿔 쟀다",
+ "_provenance": {
+  "source": "reports/f3_ttc_integrator_cost.json",
+  "script": "scripts/f3_circuit_cost.py",
+  "run_id": "f3_circuit_cost",
+  "generating_commit_inferred": "bb99c75e1781",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "bbf2e02acc95541b93d2a047a18e7eb8a734f23a02ab147e583838947969c6ba",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,2039 @@
+{
+ "stage": "f4_init_pose_d427",
+ "registered": "D427 (E-3 pose1 단독 진단)",
+ "registration": "reports/f4/f4_init_pose_d427_registration.json",
+ "applied_pose": {
+  "joint_pos_env0": {
+   "left_hip_pitch_joint": -0.163844869,
+   "left_hip_roll_joint": 0.10552723,
+   "left_hip_yaw_joint": 0.034400493,
+   "left_knee_joint": 0.397024661,
+   "left_ankle_pitch_joint": -0.180311561,
+   "left_ankle_roll_joint": -0.081440918,
+   "right_hip_pitch_joint": -0.163433388,
+   "right_hip_roll_joint": -0.133343264,
+   "right_hip_yaw_joint": 0.002677298,
+   "right_knee_joint": 0.408709377,
+   "right_ankle_pitch_joint": -0.195096642,
+   "right_ankle_roll_joint": 0.103531472,
+   "torso_joint": -0.051409435,
+   "left_shoulder_pitch_joint": 0.345648885,
+   "left_shoulder_roll_joint": 0.137341678,
+   "left_shoulder_yaw_joint": -0.057217851,
+   "left_elbow_pitch_joint": 0.847851276,
+   "left_elbow_roll_joint": 0.051603124,
+   "left_five_joint": 0.011388133,
+   "left_six_joint": -1.7886e-05,
+   "left_three_joint": -0.09272138,
+   "left_four_joint": -1.0323e-05,
+   "left_zero_joint": 0.025113737,
+   "left_one_joint": 1.199999928,
+   "left_two_joint": 0.540136456,
+   "right_shoulder_pitch_joint": 0.318490297,
+   "right_shoulder_roll_joint": -0.130306169,
+   "right_shoulder_yaw_joint": 0.038493786,
+   "right_elbow_pitch_joint": 0.836573064,
+   "right_elbow_roll_joint": 0.045996472,
+   "right_five_joint": -0.04595967,
+   "right_six_joint": 1.4697e-05,
+   "right_three_joint": -0.057259232,
+   "right_four_joint": 1.549e-05,
+   "right_zero_joint": -0.05445512,
+   "right_one_joint": -1.199999928,
+   "right_two_joint": -0.467598289
+  },
+  "root_z_m": [
+   0.719957
+  ],
+  "tilt_deg": {
+   "min": 2.769514799,
+   "max": 2.769868135
+  },
+  "foot_height_m": {
+   "min": 0.034405522,
+   "max": 0.034408286
+  },
+  "write_record": {
+   "write_api": "index",
+   "default_root_z_m": 0.74,
+   "scene_update_after_write": true,
+   "composition": "world (yaw ⊗ 기울기)",
+   "gate_problems": [],
+   "foot_height_ref_m": [
+    0.034405954,
+    0.034407888
+   ],
+   "min_foot_height_m": 0.034405522,
+   "max_foot_height_m": 0.034408286,
+   "n_envs": 512
+  },
+  "last_action_max_abs": 0.0
+ },
+ "conditions": {
+  "setup_differences": [],
+  "reset_draw_problems": [],
+  "offset_vs_base_default_max_abs": {
+   "default_joint_pos_env0": 0.092000008,
+   "action_offset_env0": 0.092000008
+  },
+  "registered_offset_check_passed": false,
+  "registered_offset_check_note": "[확실] 등록한 대조(오프셋 = base 리셋 직후 관절각)는 **잘못 적었다** - 리셋은 기본값을 연한 한계로 자르므로 D412 결함 관절 넷에서 0.092 rad 다르다. 결과를 보고 문턱을 바꾼 것이 아니라 비교 대상을 바로잡았다. 등록한 대조의 실패도 그대로 남긴다",
+  "offset_check_corrected": {
+   "offset_equals_default_max_abs": 0.0,
+   "default_vs_base_reset_differing_joints": [
+    "left_six_joint",
+    "left_four_joint",
+    "right_six_joint",
+    "right_four_joint"
+   ],
+   "differing_are_d412_defect_joints": true,
+   "differing_amount_rad": [
+    0.092
+   ],
+   "pre_write_joint_state_vs_base_post_reset_max_abs": 0.0,
+   "passed": true
+  },
+  "passed": true
+ },
+ "arms": {
+  "base": {
+   "w1_foot_disp_median_m": 0.05316369,
+   "w1_foot_disp_p95_m": 0.198876202,
+   "w1_lift_events": 2734,
+   "w1_lifted_envs": 407,
+   "w1_lift_longest_ms_median_lifted": 66.25,
+   "w1_both_contact_share_median": 0.973333359,
+   "w1_base_speed_median_m_s": 0.030731269,
+   "w1_base_ang_vel_rms_median_rad_s": 0.117045514,
+   "falls": 1,
+   "w1_lift_free_share": 0.205078,
+   "w1_width_change_m": 0.050454122,
+   "w1_both_contact_full_envs": 0,
+   "fall_rate": 0.001953,
+   "kick_lin_median_m_s": 0.482053311,
+   "w3_foot_disp_median_m": 0.01682276,
+   "n_envs": 512
+  },
+  "restore": {
+   "w1_foot_disp_median_m": 0.001775816,
+   "w1_foot_disp_p95_m": 0.006806216,
+   "w1_lift_events": 370,
+   "w1_lifted_envs": 169,
+   "w1_lift_longest_ms_median_lifted": 2.5,
+   "w1_both_contact_share_median": 1.0,
+   "w1_base_speed_median_m_s": 0.00253174,
+   "w1_base_ang_vel_rms_median_rad_s": 0.039744201,
+   "falls": 1,
+   "w1_lift_free_share": 0.669922,
+   "w1_width_change_m": 0.002715196,
+   "w1_both_contact_full_envs": 342,
+   "fall_rate": 0.001953,
+   "kick_lin_median_m_s": 0.000112604,
+   "w3_foot_disp_median_m": 0.009718857,
+   "n_envs": 512
+  },
+  "pose1": {
+   "w1_foot_disp_median_m": 0.017722665,
+   "w1_foot_disp_p95_m": 0.224208564,
+   "w1_lift_events": 2992,
+   "w1_lifted_envs": 361,
+   "w1_lift_longest_ms_median_lifted": 50.0,
+   "w1_both_contact_share_median": 0.985833347,
+   "w1_base_speed_median_m_s": 0.02586437,
+   "w1_base_ang_vel_rms_median_rad_s": 0.099275264,
+   "falls": 2,
+   "w1_lift_free_share": 0.294922,
+   "w1_width_change_m": 0.005544007,
+   "w1_both_contact_full_envs": 124,
+   "fall_rate": 0.003906,
+   "kick_lin_median_m_s": 0.482053311,
+   "w3_foot_disp_median_m": 0.009091282,
+   "n_envs": 512
+  }
+ },
+ "windows": {
+  "base": {
+   "W1": {
+    "foot_origin_max_disp_m": {
+     "median": 0.05316369,
+     "p5": 0.016832603,
+     "p95": 0.198876202,
+     "min": 0.006681273,
+     "max": 1.326124787,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 0.205078,
+    "lift_total": 2734,
+    "both_contact_share": {
+     "median": 0.973333359,
+     "p5": 0.895416677,
+     "p95": 0.990833342,
+     "min": 0.357500017,
+     "max": 0.994166672,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 0,
+    "contact_slip_rate_mm_s": {
+     "median": 2.712437,
+     "p5": 1.284525333,
+     "p95": 7.458738333,
+     "min": 0.889598,
+     "max": 32.426287667,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.008137311,
+     "p5": 0.003853576,
+     "p95": 0.022376215,
+     "min": 0.002668794,
+     "max": 0.097278863,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 0.030731269,
+     "p5": 0.011414099,
+     "p95": 0.076900244,
+     "min": 0.005187825,
+     "max": 0.539110661,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.117045514,
+     "p5": 0.063953375,
+     "p95": 0.222952199,
+     "min": 0.043664053,
+     "max": 1.760521524,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 0.0,
+     "p5": 0.0,
+     "p95": 0.04423466,
+     "min": 0.0,
+     "max": 0.05595291,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 3.263028264,
+     "p5": 2.607969999,
+     "p95": 4.066545486,
+     "min": 1.961841822,
+     "max": 98.310623169,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 373,
+     "converge_envs": 0,
+     "common_drift_envs": 139,
+     "unknown_envs": 0,
+     "both_outward_envs": 340,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.050454122,
+      "p5": 0.007852315,
+      "p95": 0.13130593,
+      "min": 9.8369e-05,
+      "max": 0.191231722,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.040575643,
+      "p5": 0.007575282,
+      "p95": 0.176736981,
+      "min": 0.000448272,
+      "max": 0.900266254,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.034605884,
+      "p5": 0.005718743,
+      "p95": 0.191020835,
+      "min": 0.000355403,
+      "max": 0.979928212,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.02355527,
+      "p5": -0.013731107,
+      "p95": 0.093569965,
+      "min": -0.510456253,
+      "max": 0.169113402,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.020499314,
+      "p5": -0.015944291,
+      "p95": 0.10129815,
+      "min": -0.048459388,
+      "max": 0.686950083,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.235760669,
+      "p5": 0.235735998,
+      "p95": 0.235790524,
+      "min": 0.235722761,
+      "max": 0.235808135,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.02769665,
+      "p5": 0.006351429,
+      "p95": 0.174270825,
+      "min": 0.000497863,
+      "max": 0.939181624,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.056711142,
+      "p5": 0.009350433,
+      "p95": 0.136104501,
+      "min": 0.002698373,
+      "max": 0.197583832,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W2": {
+    "foot_origin_max_disp_m": {
+     "median": 0.019264047,
+     "p5": 0.009496723,
+     "p95": 0.030390393,
+     "min": 0.003282432,
+     "max": 2.334360123,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 0.998047,
+    "lift_total": 48,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 510,
+    "contact_slip_rate_mm_s": {
+     "median": 0.5611646,
+     "p5": 0.291314433,
+     "p95": 0.731172033,
+     "min": 0.0,
+     "max": 2.140727633,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.016834938,
+     "p5": 0.008739433,
+     "p95": 0.021935161,
+     "min": 0.0,
+     "max": 0.064221829,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 0.000279207,
+     "p5": 0.000108494,
+     "p95": 0.000916195,
+     "min": 4.4741e-05,
+     "max": 0.420800537,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.000622142,
+     "p5": 0.000211032,
+     "p95": 0.001716408,
+     "min": 7.3172e-05,
+     "max": 1.494980153,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 3.262938023,
+     "p5": 2.607819796,
+     "p95": 4.066834927,
+     "min": 1.964035392,
+     "max": 98.325439453,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.976147056,
+     "p5": 2.424627781,
+     "p95": 3.661799669,
+     "min": 1.974668741,
+     "max": 99.463851929,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 510,
+     "converge_envs": 0,
+     "common_drift_envs": 2,
+     "unknown_envs": 0,
+     "both_outward_envs": 508,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.032714457,
+      "p5": 0.016961236,
+      "p95": 0.041243467,
+      "min": 0.004023177,
+      "max": 0.058265787,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.018785984,
+      "p5": 0.008644199,
+      "p95": 0.030390392,
+      "min": 0.002559677,
+      "max": 0.92592812,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.012909963,
+      "p5": 0.008679886,
+      "p95": 0.02006352,
+      "min": 0.002679471,
+      "max": 0.98282475,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.018452348,
+      "p5": 0.0073748,
+      "p95": 0.02996091,
+      "min": -0.88516503,
+      "max": 0.05161054,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.012120094,
+      "p5": 0.007308011,
+      "p95": 0.019227333,
+      "min": -0.008590155,
+      "max": 0.938589363,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.286217421,
+      "p5": 0.243633693,
+      "p95": 0.367061107,
+      "min": 0.235859398,
+      "max": 0.427007046,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.004728923,
+      "p5": 0.001977399,
+      "p95": 0.012295927,
+      "min": 0.000109063,
+      "max": 0.954375108,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.03284166,
+      "p5": 0.016967689,
+      "p95": 0.041395953,
+      "min": 0.00402689,
+      "max": 0.078685043,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W3": {
+    "foot_origin_max_disp_m": {
+     "median": 0.01682276,
+     "p5": 0.007699725,
+     "p95": 0.024449088,
+     "min": 0.001918737,
+     "max": 2.298205137,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 1.0,
+    "lift_total": 0,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 511,
+    "contact_slip_rate_mm_s": {
+     "median": 0.462221133,
+     "p5": 0.2342414,
+     "p95": 0.572550667,
+     "min": 0.0,
+     "max": 0.596367,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.013866634,
+     "p5": 0.007027242,
+     "p95": 0.01717652,
+     "min": 0.0,
+     "max": 0.01789101,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 0.000131636,
+     "p5": 5.1204e-05,
+     "p95": 0.000268746,
+     "min": 1.1148e-05,
+     "max": 0.413741052,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.000284263,
+     "p5": 0.000118156,
+     "p95": 0.001000731,
+     "min": 5.5028e-05,
+     "max": 1.494241224,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 3.0071944,
+     "p5": 2.439757109,
+     "p95": 3.710826397,
+     "min": 1.979815722,
+     "max": 98.5366745,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.762579441,
+     "p5": 2.306389809,
+     "p95": 3.348195791,
+     "min": 1.933303237,
+     "max": 98.727882385,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 511,
+     "converge_envs": 1,
+     "common_drift_envs": 0,
+     "unknown_envs": 0,
+     "both_outward_envs": 511,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.027653653,
+      "p5": 0.013997217,
+      "p95": 0.034557553,
+      "min": -0.019728822,
+      "max": 0.035843411,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.016791114,
+      "p5": 0.007649086,
+      "p95": 0.024449088,
+      "min": 0.001918737,
+      "max": 0.107013246,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.010929055,
+      "p5": 0.006648112,
+      "p95": 0.013861413,
+      "min": 0.001856062,
+      "max": 0.211011607,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.016545012,
+      "p5": 0.007430717,
+      "p95": 0.024027315,
+      "min": -0.106726908,
+      "max": 0.027437317,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.010380022,
+      "p5": 0.006090233,
+      "p95": 0.013591581,
+      "min": 0.001461554,
+      "max": 0.019836751,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.31558162,
+      "p5": 0.280951282,
+      "p95": 0.383855671,
+      "min": 0.27467437,
+      "max": 0.430627191,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.003819838,
+      "p5": 0.001406522,
+      "p95": 0.008009128,
+      "min": 0.000103431,
+      "max": 0.11718083,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.027781104,
+      "p5": 0.014032283,
+      "p95": 0.034591931,
+      "min": 0.003686184,
+      "max": 0.238809711,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   }
+  },
+  "restore": {
+   "W1": {
+    "foot_origin_max_disp_m": {
+     "median": 0.001775816,
+     "p5": 0.000885218,
+     "p95": 0.006806216,
+     "min": 0.000431626,
+     "max": 1.789494634,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 0.669922,
+    "lift_total": 370,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 0.995416701,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 342,
+    "contact_slip_rate_mm_s": {
+     "median": 0.529145,
+     "p5": 0.296180333,
+     "p95": 1.366563667,
+     "min": 0.0,
+     "max": 1.858257,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.001587435,
+     "p5": 0.000888541,
+     "p95": 0.004099691,
+     "min": 0.0,
+     "max": 0.005574771,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 0.00253174,
+     "p5": 0.00160219,
+     "p95": 0.004469827,
+     "min": 0.001194911,
+     "max": 0.409758776,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.039744201,
+     "p5": 0.026071113,
+     "p95": 0.064831177,
+     "min": 0.020573668,
+     "max": 1.536201603,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.762083411,
+     "p5": 2.305965424,
+     "p95": 3.347201586,
+     "min": 1.931986928,
+     "max": 98.685028076,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.739311576,
+     "p5": 2.29012394,
+     "p95": 3.312039137,
+     "min": 1.926508904,
+     "max": 98.443992615,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 501,
+     "converge_envs": 1,
+     "common_drift_envs": 10,
+     "unknown_envs": 0,
+     "both_outward_envs": 494,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.002715196,
+      "p5": 0.000925935,
+      "p95": 0.007224903,
+      "min": -0.000424309,
+      "max": 0.06421852,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.001328805,
+      "p5": 0.000482372,
+      "p95": 0.005877043,
+      "min": 5.5313e-05,
+      "max": 1.707000115,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.001295203,
+      "p5": 0.000487686,
+      "p95": 0.003887254,
+      "min": 0.000175102,
+      "max": 1.523059585,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.001222873,
+      "p5": 0.00022313,
+      "p95": 0.005819041,
+      "min": -1.146745097,
+      "max": 0.010732257,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.001203295,
+      "p5": 0.000344241,
+      "p95": 0.003847574,
+      "min": -0.000396741,
+      "max": 0.424908636,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.34376246,
+      "p5": 0.315407478,
+      "p95": 0.398149559,
+      "min": 0.30966228,
+      "max": 0.434233033,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.000658839,
+      "p5": 8.9159e-05,
+      "p95": 0.002789499,
+      "min": 6.68e-06,
+      "max": 1.573754423,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.00272793,
+      "p5": 0.000956244,
+      "p95": 0.007761988,
+      "min": 0.000193886,
+      "max": 0.748537135,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W2": {
+    "foot_origin_max_disp_m": {
+     "median": 0.01209183,
+     "p5": 0.005800084,
+     "p95": 0.015747031,
+     "min": 0.001564798,
+     "max": 2.303856134,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 1.0,
+    "lift_total": 0,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 511,
+    "contact_slip_rate_mm_s": {
+     "median": 0.358382567,
+     "p5": 0.1838613,
+     "p95": 0.446264733,
+     "min": 0.0,
+     "max": 0.4724426,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.010751477,
+     "p5": 0.005515839,
+     "p95": 0.013387942,
+     "min": 0.0,
+     "max": 0.014173278,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 8.2341e-05,
+     "p5": 4.148e-05,
+     "p95": 0.000120074,
+     "min": 1.6343e-05,
+     "max": 0.418596894,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.000189384,
+     "p5": 9.1428e-05,
+     "p95": 0.000614672,
+     "min": 4.5008e-05,
+     "max": 1.504186973,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.739382983,
+     "p5": 2.290209532,
+     "p95": 3.312157393,
+     "min": 1.926813483,
+     "max": 98.453582764,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.563648343,
+     "p5": 2.201582193,
+     "p95": 3.069372654,
+     "min": 1.888651729,
+     "max": 98.256202698,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 511,
+     "converge_envs": 0,
+     "common_drift_envs": 1,
+     "unknown_envs": 0,
+     "both_outward_envs": 511,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.021420301,
+      "p5": 0.010768407,
+      "p95": 0.02683218,
+      "min": -0.011865555,
+      "max": 0.028241611,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.01200791,
+      "p5": 0.00574043,
+      "p95": 0.015747032,
+      "min": 0.001464844,
+      "max": 0.586453107,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.009785221,
+      "p5": 0.005272365,
+      "p95": 0.012154297,
+      "min": 0.001564798,
+      "max": 0.439176618,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.011794642,
+      "p5": 0.005594752,
+      "p95": 0.015468468,
+      "min": -0.473275098,
+      "max": 0.016913192,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.00946226,
+      "p5": 0.005009154,
+      "p95": 0.011713386,
+      "min": 0.001001568,
+      "max": 0.411980226,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.346480697,
+      "p5": 0.320971657,
+      "p95": 0.400309017,
+      "min": 0.315299913,
+      "max": 0.434408054,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.002492629,
+      "p5": 0.001110716,
+      "p95": 0.003573097,
+      "min": 2.3647e-05,
+      "max": 0.507972899,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.021455069,
+      "p5": 0.010774124,
+      "p95": 0.026867675,
+      "min": 0.002875353,
+      "max": 0.203619334,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W3": {
+    "foot_origin_max_disp_m": {
+     "median": 0.009718857,
+     "p5": 0.004897045,
+     "p95": 0.012660556,
+     "min": 0.001261202,
+     "max": 2.328781366,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 1.0,
+    "lift_total": 0,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 511,
+    "contact_slip_rate_mm_s": {
+     "median": 0.29160325,
+     "p5": 0.156332267,
+     "p95": 0.367373867,
+     "min": 0.0,
+     "max": 0.3903436,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.008748097,
+     "p5": 0.004689968,
+     "p95": 0.011021216,
+     "min": 0.0,
+     "max": 0.011710308,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 5.9593e-05,
+     "p5": 3.1667e-05,
+     "p95": 8.0981e-05,
+     "min": 8.727e-06,
+     "max": 0.421350449,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.00013669,
+     "p5": 7.8839e-05,
+     "p95": 0.000433273,
+     "min": 5.0022e-05,
+     "max": 1.505626978,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.579253674,
+     "p5": 2.212224245,
+     "p95": 3.09129858,
+     "min": 1.891964793,
+     "max": 99.023361206,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.447646141,
+     "p5": 2.114981174,
+     "p95": 2.912284851,
+     "min": 1.86372149,
+     "max": 98.607315063,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 511,
+     "converge_envs": 0,
+     "common_drift_envs": 1,
+     "unknown_envs": 0,
+     "both_outward_envs": 511,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.017487961,
+      "p5": 0.009066789,
+      "p95": 0.022117928,
+      "min": -0.092842619,
+      "max": 0.023492545,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.009674713,
+      "p5": 0.004897045,
+      "p95": 0.012660556,
+      "min": 0.001260335,
+      "max": 0.85373697,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.008095721,
+      "p5": 0.004420106,
+      "p95": 0.01007719,
+      "min": 0.001261202,
+      "max": 0.743273775,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.009541443,
+      "p5": 0.004845281,
+      "p95": 0.012451128,
+      "min": -0.764071127,
+      "max": 0.013445586,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.007879402,
+      "p5": 0.004185601,
+      "p95": 0.009764772,
+      "min": 0.000845976,
+      "max": 0.164685666,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.366375062,
+      "p5": 0.344768855,
+      "p95": 0.408987778,
+      "min": 0.340326924,
+      "max": 0.462873614,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.001876459,
+      "p5": 0.000886169,
+      "p95": 0.002570926,
+      "min": 8.576e-06,
+      "max": 0.721992911,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.017516815,
+      "p5": 0.009129091,
+      "p95": 0.02216334,
+      "min": 0.002456666,
+      "max": 0.691050204,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   }
+  },
+  "pose1": {
+   "W1": {
+    "foot_origin_max_disp_m": {
+     "median": 0.017722665,
+     "p5": 0.001695247,
+     "p95": 0.224208564,
+     "min": 0.001224652,
+     "max": 3.536795855,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 0.294922,
+    "lift_total": 2992,
+    "both_contact_share": {
+     "median": 0.985833347,
+     "p5": 0.869166672,
+     "p95": 1.0,
+     "min": 0.487916678,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 124,
+    "contact_slip_rate_mm_s": {
+     "median": 1.779296667,
+     "p5": 0.499949667,
+     "p95": 8.313285333,
+     "min": 0.420723,
+     "max": 54.347217,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.00533789,
+     "p5": 0.001499849,
+     "p95": 0.024939856,
+     "min": 0.001262169,
+     "max": 0.163041651,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 0.02586437,
+     "p5": 0.006692705,
+     "p95": 0.091970265,
+     "min": 0.002100281,
+     "max": 1.165421844,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.099275264,
+     "p5": 0.052269185,
+     "p95": 0.281483024,
+     "min": 0.033470356,
+     "max": 2.224914869,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.765483141,
+     "p5": 2.731368303,
+     "p95": 2.799322367,
+     "min": 2.71987772,
+     "max": 2.813760042,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.72009325,
+     "p5": 2.333890915,
+     "p95": 3.352694988,
+     "min": 1.460185289,
+     "max": 87.309417725,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 330,
+     "converge_envs": 48,
+     "common_drift_envs": 134,
+     "unknown_envs": 0,
+     "both_outward_envs": 254,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.005544007,
+      "p5": -0.017259074,
+      "p95": 0.048216908,
+      "min": -0.072494018,
+      "max": 0.088514683,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.009225087,
+      "p5": 0.001050389,
+      "p95": 0.222484356,
+      "min": 0.000102913,
+      "max": 3.536795886,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.004799579,
+      "p5": 0.000674523,
+      "p95": 0.221704427,
+      "min": 5.9251e-05,
+      "max": 3.478644608,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.002587237,
+      "p5": -0.024268868,
+      "p95": 0.060979128,
+      "min": -0.378382444,
+      "max": 1.655515103,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.001408747,
+      "p5": -0.056069911,
+      "p95": 0.034501099,
+      "min": -1.671106497,
+      "max": 0.42433191,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.344633649,
+      "p5": 0.344599323,
+      "p95": 0.344721411,
+      "min": 0.344476096,
+      "max": 0.344831183,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.008716615,
+      "p5": 0.000350446,
+      "p95": 0.22121174,
+      "min": 8.5943e-05,
+      "max": 3.507634573,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.011906906,
+      "p5": 0.002185745,
+      "p95": 0.066712251,
+      "min": 0.000623473,
+      "max": 0.439869063,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W2": {
+    "foot_origin_max_disp_m": {
+     "median": 0.011200377,
+     "p5": 0.006753338,
+     "p95": 0.015197237,
+     "min": 0.003133901,
+     "max": 2.296246529,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 0.990234,
+    "lift_total": 328,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 507,
+    "contact_slip_rate_mm_s": {
+     "median": 0.3379522,
+     "p5": 0.214323567,
+     "p95": 0.4314134,
+     "min": 0.088982333,
+     "max": 14.4435366,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.010138566,
+     "p5": 0.006429707,
+     "p95": 0.012942402,
+     "min": 0.00266947,
+     "max": 0.433306098,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 9.0916e-05,
+     "p5": 6.0381e-05,
+     "p95": 0.000242798,
+     "min": 2.6682e-05,
+     "max": 0.414678514,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.000280812,
+     "p5": 0.000131215,
+     "p95": 0.001392129,
+     "min": 6.7836e-05,
+     "max": 1.760901037,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.719625592,
+     "p5": 2.3339746,
+     "p95": 3.352169514,
+     "min": 1.456965327,
+     "max": 87.397743225,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.558222771,
+     "p5": 2.219643354,
+     "p95": 3.01837182,
+     "min": 1.974767804,
+     "max": 98.455490112,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 507,
+     "converge_envs": 0,
+     "common_drift_envs": 5,
+     "unknown_envs": 0,
+     "both_outward_envs": 507,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.020113413,
+      "p5": 0.011754113,
+      "p95": 0.025332164,
+      "min": 0.002497632,
+      "max": 0.105858423,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.011195724,
+      "p5": 0.006153714,
+      "p95": 0.015197237,
+      "min": 0.000942467,
+      "max": 1.522119896,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.009462184,
+      "p5": 0.00622503,
+      "p95": 0.011589951,
+      "min": 0.002227428,
+      "max": 1.579558474,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.010996373,
+      "p5": 0.005391449,
+      "p95": 0.01505358,
+      "min": -0.01734337,
+      "max": 1.380018681,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.009118832,
+      "p5": 0.005600649,
+      "p95": 0.011006669,
+      "min": -1.307016881,
+      "max": 0.046293773,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.350197254,
+      "p5": 0.327297691,
+      "p95": 0.392934643,
+      "min": 0.272146917,
+      "max": 0.433186733,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.002381631,
+      "p5": 0.00129528,
+      "p95": 0.003840923,
+      "min": 0.000142486,
+      "max": 1.518915673,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.02017354,
+      "p5": 0.011818055,
+      "p95": 0.02575169,
+      "min": 0.003563136,
+      "max": 0.298751131,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   },
+   "W3": {
+    "foot_origin_max_disp_m": {
+     "median": 0.009091282,
+     "p5": 0.005304686,
+     "p95": 0.011975598,
+     "min": 0.001854124,
+     "max": 2.387858629,
+     "n": 512,
+     "n_missing": 0
+    },
+    "lift_free_share": 1.0,
+    "lift_total": 0,
+    "both_contact_share": {
+     "median": 1.0,
+     "p5": 1.0,
+     "p95": 1.0,
+     "min": 0.0,
+     "max": 1.0,
+     "n": 512,
+     "n_missing": 0
+    },
+    "both_contact_full_envs": 511,
+    "contact_slip_rate_mm_s": {
+     "median": 0.274786883,
+     "p5": 0.1670077,
+     "p95": 0.348258233,
+     "min": 0.0,
+     "max": 0.480002,
+     "n": 512,
+     "n_missing": 0
+    },
+    "contact_slip_path_m": {
+     "median": 0.008243607,
+     "p5": 0.005010231,
+     "p95": 0.010447747,
+     "min": 0.0,
+     "max": 0.01440006,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_speed_mean_m_s": {
+     "median": 5.4855e-05,
+     "p5": 3.3384e-05,
+     "p95": 8.7404e-05,
+     "min": 1.5344e-05,
+     "max": 0.421050161,
+     "n": 512,
+     "n_missing": 0
+    },
+    "base_ang_vel_rms_rad_s": {
+     "median": 0.000149058,
+     "p5": 7.9862e-05,
+     "p95": 0.000592234,
+     "min": 5.038e-05,
+     "max": 1.507386976,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_start_deg": {
+     "median": 2.572224617,
+     "p5": 2.229497433,
+     "p95": 3.036735296,
+     "min": 1.980705142,
+     "max": 99.926818848,
+     "n": 512,
+     "n_missing": 0
+    },
+    "tilt_end_deg": {
+     "median": 2.437268734,
+     "p5": 2.137715578,
+     "p95": 2.864437103,
+     "min": 1.93097353,
+     "max": 99.137382507,
+     "n": 512,
+     "n_missing": 0
+    },
+    "pair_geometry": {
+     "n": 512,
+     "spread_envs": 511,
+     "converge_envs": 0,
+     "common_drift_envs": 1,
+     "unknown_envs": 0,
+     "both_outward_envs": 511,
+     "outward_unknown_envs": 0,
+     "width_change_m": {
+      "median": 0.016434058,
+      "p5": 0.009772404,
+      "p95": 0.020478338,
+      "min": -0.055683512,
+      "max": 0.028715007,
+      "n": 512,
+      "n_missing": 0
+     },
+     "left_disp_m": {
+      "median": 0.009061413,
+      "p5": 0.005304686,
+      "p95": 0.011975598,
+      "min": 0.001464201,
+      "max": 0.468695462,
+      "n": 512,
+      "n_missing": 0
+     },
+     "right_disp_m": {
+      "median": 0.007724683,
+      "p5": 0.004680361,
+      "p95": 0.009452258,
+      "min": 0.001853787,
+      "max": 0.600130568,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_left_m": {
+      "median": 0.008952728,
+      "p5": 0.005180532,
+      "p95": 0.011553801,
+      "min": -0.375612528,
+      "max": 0.017776363,
+      "n": 512,
+      "n_missing": 0
+     },
+     "outward_right_m": {
+      "median": 0.00750127,
+      "p5": 0.004386454,
+      "p95": 0.009106488,
+      "min": 0.001422237,
+      "max": 0.243866764,
+      "n": 512,
+      "n_missing": 0
+     },
+     "stance_width_start_m": {
+      "median": 0.368885106,
+      "p5": 0.350046987,
+      "p95": 0.406658068,
+      "min": 0.303540463,
+      "max": 0.565882021,
+      "n": 512,
+      "n_missing": 0
+     },
+     "common_mode_m": {
+      "median": 0.001756266,
+      "p5": 0.001004011,
+      "p95": 0.002665463,
+      "min": 0.00013706,
+      "max": 0.517319798,
+      "n": 512,
+      "n_missing": 0
+     },
+     "differential_m": {
+      "median": 0.016462081,
+      "p5": 0.00983732,
+      "p95": 0.020606285,
+      "min": 0.003161,
+      "max": 0.298638872,
+      "n": 512,
+      "n_missing": 0
+     },
+     "note": "[확실] `unknown_envs`에는 '움직이지 않았다'와 '공통과 차가 같다'가 함께 들어간다 - 0으로 바꾸지 않고 분모에 남긴다"
+    }
+   }
+  }
+ },
+ "abc": {
+  "base": {
+   "A": {
+    "what": "초기부터 안정적으로 서 있는 능력",
+    "window": "W1+W2",
+    "passed": false,
+    "failed_rules": [
+     "접촉 중 발 변위 중앙값 0.05316369 > 0.015 m",
+     "발 변위 p95 0.198876202 > 0.03 m",
+     "발 들림이 없는 환경 비율 0.205078 < 1.0 (들림이 있었다)",
+     "몸통 속도 중앙값 0.030731269 > 0.03 m/s"
+    ],
+    "measured": {
+     "windows": [
+      "W1",
+      "W2"
+     ],
+     "slip_median_m": 0.05316369,
+     "slip_p95_m": 0.198876202,
+     "contact_slip_median_m": 0.017434024,
+     "lift_free_share": 0.205078,
+     "both_contact_envs": 0,
+     "n_envs": 512,
+     "base_speed_mean_median": 0.030731269,
+     "head_rate_rms_median": 0.117045514,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 과도응답을 **포함하는** 창으로 판정한다 - 초기부터 서 있는지는 초기를 포함해야 보인다"
+   },
+   "B": {
+    "what": "안정화 시간이 지난 뒤 정지를 유지하는 능력",
+    "window": "W3",
+    "passed": false,
+    "failed_rules": [
+     "접촉 중 발 변위 중앙값 0.01682276 > 0.015 m"
+    ],
+    "measured": {
+     "windows": [
+      "W3"
+     ],
+     "slip_median_m": 0.01682276,
+     "slip_p95_m": 0.024449088,
+     "contact_slip_median_m": 0.013866634,
+     "lift_free_share": 1.0,
+     "both_contact_envs": 511,
+     "n_envs": 512,
+     "base_speed_mean_median": 0.000131636,
+     "head_rate_rms_median": 0.000284263,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 30 s 안정화 뒤의 창이다. A와 **다른 능력**이고, 이 통과가 A의 통과를 뜻하지 않는다"
+   },
+   "C": {
+    "what": "회피 명령을 받으면 빠르게 출발할 수 있는 능력",
+    "window": null,
+    "passed": null,
+    "failed_rules": [],
+    "verdict": "[모름] - 이번 E-1에서 회피를 **측정하지 않았다**",
+    "why": "[확실] 기존 회피 성능이 유지된다고 **가정하지 않는다** - 지시서 3절이 그렇게 적었다. 판정하려면 회피 단계를 따로 돌려야 한다"
+   },
+   "overall": {
+    "initial_standstill_achieved": false,
+    "post_settle_standstill_achieved": false,
+    "dodge_unverified": true,
+    "forbidden_claim": "[확실] **30 s 기다려** B를 통과한 것을 '초기부터 완전 정지에 성공'으로 적지 않는다 - A와 B는 서로 다른 연구 목표다",
+    "summary": "A 미달 · B 미달"
+   }
+  },
+  "restore": {
+   "A": {
+    "what": "초기부터 안정적으로 서 있는 능력",
+    "window": "W1+W2",
+    "passed": false,
+    "failed_rules": [
+     "발 들림이 없는 환경 비율 0.669922 < 1.0 (들림이 있었다)"
+    ],
+    "measured": {
+     "windows": [
+      "W1",
+      "W2"
+     ],
+     "slip_median_m": 0.01209183,
+     "slip_p95_m": 0.015747031,
+     "contact_slip_median_m": 0.010751477,
+     "lift_free_share": 0.669922,
+     "both_contact_envs": 342,
+     "n_envs": 512,
+     "base_speed_mean_median": 0.00253174,
+     "head_rate_rms_median": 0.039744201,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 과도응답을 **포함하는** 창으로 판정한다 - 초기부터 서 있는지는 초기를 포함해야 보인다"
+   },
+   "B": {
+    "what": "안정화 시간이 지난 뒤 정지를 유지하는 능력",
+    "window": "W3",
+    "passed": true,
+    "failed_rules": [],
+    "measured": {
+     "windows": [
+      "W3"
+     ],
+     "slip_median_m": 0.009718857,
+     "slip_p95_m": 0.012660556,
+     "contact_slip_median_m": 0.008748097,
+     "lift_free_share": 1.0,
+     "both_contact_envs": 511,
+     "n_envs": 512,
+     "base_speed_mean_median": 5.9593e-05,
+     "head_rate_rms_median": 0.00013669,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 30 s 안정화 뒤의 창이다. A와 **다른 능력**이고, 이 통과가 A의 통과를 뜻하지 않는다"
+   },
+   "C": {
+    "what": "회피 명령을 받으면 빠르게 출발할 수 있는 능력",
+    "window": null,
+    "passed": null,
+    "failed_rules": [],
+    "verdict": "[모름] - 이번 E-1에서 회피를 **측정하지 않았다**",
+    "why": "[확실] 기존 회피 성능이 유지된다고 **가정하지 않는다** - 지시서 3절이 그렇게 적었다. 판정하려면 회피 단계를 따로 돌려야 한다"
+   },
+   "overall": {
+    "initial_standstill_achieved": false,
+    "post_settle_standstill_achieved": true,
+    "dodge_unverified": true,
+    "forbidden_claim": "[확실] **30 s 기다려** B를 통과한 것을 '초기부터 완전 정지에 성공'으로 적지 않는다 - A와 B는 서로 다른 연구 목표다",
+    "summary": "A 미달 · B 통과 - **안정화 뒤**의 정지만 기준을 채운다"
+   }
+  },
+  "pose1": {
+   "A": {
+    "what": "초기부터 안정적으로 서 있는 능력",
+    "window": "W1+W2",
+    "passed": false,
+    "failed_rules": [
+     "접촉 중 발 변위 중앙값 0.017722665 > 0.015 m",
+     "발 변위 p95 0.224208564 > 0.03 m",
+     "발 들림이 없는 환경 비율 0.294922 < 1.0 (들림이 있었다)"
+    ],
+    "measured": {
+     "windows": [
+      "W1",
+      "W2"
+     ],
+     "slip_median_m": 0.017722665,
+     "slip_p95_m": 0.224208564,
+     "contact_slip_median_m": 0.010517792,
+     "lift_free_share": 0.294922,
+     "both_contact_envs": 124,
+     "n_envs": 512,
+     "base_speed_mean_median": 0.02586437,
+     "head_rate_rms_median": 0.099275264,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 과도응답을 **포함하는** 창으로 판정한다 - 초기부터 서 있는지는 초기를 포함해야 보인다"
+   },
+   "B": {
+    "what": "안정화 시간이 지난 뒤 정지를 유지하는 능력",
+    "window": "W3",
+    "passed": true,
+    "failed_rules": [],
+    "measured": {
+     "windows": [
+      "W3"
+     ],
+     "slip_median_m": 0.009091282,
+     "slip_p95_m": 0.011975598,
+     "contact_slip_median_m": 0.008243607,
+     "lift_free_share": 1.0,
+     "both_contact_envs": 511,
+     "n_envs": 512,
+     "base_speed_mean_median": 5.4855e-05,
+     "head_rate_rms_median": 0.000149058,
+     "metric_note": "[확실] 판정에 쓰는 변위는 **발 원점의 창 시작점 대비 최대 변위**다 - D423·D424가 쓴 `foot_travel_m`과 같은 정의여서 견줄 수 있다. 접촉점 미끄러짐은 따로 적는다"
+    },
+    "why": "[확실] 30 s 안정화 뒤의 창이다. A와 **다른 능력**이고, 이 통과가 A의 통과를 뜻하지 않는다"
+   },
+   "C": {
+    "what": "회피 명령을 받으면 빠르게 출발할 수 있는 능력",
+    "window": null,
+    "passed": null,
+    "failed_rules": [],
+    "verdict": "[모름] - 이번 E-1에서 회피를 **측정하지 않았다**",
+    "why": "[확실] 기존 회피 성능이 유지된다고 **가정하지 않는다** - 지시서 3절이 그렇게 적었다. 판정하려면 회피 단계를 따로 돌려야 한다"
+   },
+   "overall": {
+    "initial_standstill_achieved": false,
+    "post_settle_standstill_achieved": true,
+    "dodge_unverified": true,
+    "forbidden_claim": "[확실] **30 s 기다려** B를 통과한 것을 '초기부터 완전 정지에 성공'으로 적지 않는다 - A와 B는 서로 다른 연구 목표다",
+    "summary": "A 미달 · B 통과 - **안정화 뒤**의 정지만 기준을 채운다"
+   }
+  }
+ },
+ "comparison": {
+  "arms": {
+   "base": {
+    "deployable": true,
+    "why": "[확실] D425 2차와 **같은 조건**이다. 스냅샷을 뜨는 실행이 곧 기준선이 되므로 팔이 하나 더 들지 않는다. D425와 견주어 재현성도 본다",
+    "w1_foot_disp_median_m": 0.05316369,
+    "w1_change_share": 0.0,
+    "w1_improved": false,
+    "w1_lift_free_share": 0.205078,
+    "lift_gone": false,
+    "meets_15mm": false,
+    "w1_both_contact_full_envs": 0,
+    "w1_width_change_m": 0.050454122,
+    "width_change_share": 0.0,
+    "outward_reduced": false,
+    "fall_rate": 0.001953,
+    "kick_lin_median_m_s": 0.482053311,
+    "w3_foot_disp_median_m": 0.01682276,
+    "verdict": "15 mm **미달** · 발 들림 **남음** (기준선 대비 같다)"
+   },
+   "restore": {
+    "deployable": false,
+    "why": "[확실] 환경마다 다른 상태를 쓰므로 **배치할 수 없다** - 자세 불일치가 원인인지 가리는 **진단용 상한**이다(지시서 5절). 복원은 리셋 속도 킥도 덮어쓰므로 '자세'와 '정지 출발'이 함께 들어간다",
+    "w1_foot_disp_median_m": 0.001775816,
+    "w1_change_share": -0.966597,
+    "w1_improved": true,
+    "w1_lift_free_share": 0.669922,
+    "lift_gone": false,
+    "meets_15mm": true,
+    "w1_both_contact_full_envs": 342,
+    "w1_width_change_m": 0.002715196,
+    "width_change_share": -0.946185,
+    "outward_reduced": true,
+    "fall_rate": 0.001953,
+    "kick_lin_median_m_s": 0.000112604,
+    "w3_foot_disp_median_m": 0.009718857,
+    "verdict": "발 들림 **남음** (기준선 대비 좋아졌다)"
+   },
+   "pose1": {
+    "deployable": true,
+    "why": "[확실] 환경 하나의 실현된 자세를 모든 환경의 기본 자세로 쓴다. 리셋 조건은 기준선과 **같게 두므로** 기준선과 직접 견줄 수 있고, 이것이 **실제로 배치 가능한** 유일한 팔이다",
+    "w1_foot_disp_median_m": 0.017722665,
+    "w1_change_share": -0.66664,
+    "w1_improved": true,
+    "w1_lift_free_share": 0.294922,
+    "lift_gone": false,
+    "meets_15mm": false,
+    "w1_both_contact_full_envs": 124,
+    "w1_width_change_m": 0.005544007,
+    "width_change_share": -0.890118,
+    "outward_reduced": true,
+    "fall_rate": 0.003906,
+    "kick_lin_median_m_s": 0.482053311,
+    "w3_foot_disp_median_m": 0.009091282,
+    "verdict": "15 mm **미달** · 발 들림 **남음** (기준선 대비 좋아졌다)"
+   }
+  },
+  "stop_after_restore": false,
+  "stop_reason": "[확실] `restore`가 W1을 -0.966597 만큼 바꿨고 들림 없는 환경 비율이 0.669922다 - 성공한 조건: W1 10 % 이상 감소. 멈출 조건이 걸리지 않았으므로 `pose1` **실행 자격이 있다**(실행 여부는 별도 승인)",
+  "stop_rule": {
+   "evaluated": true,
+   "w1_change_share": -0.966597,
+   "required_reduction_share": 0.1,
+   "c1_w1_reduced_10pct": true,
+   "c2_lift_gone": false,
+   "pose1_eligible": true,
+   "rule": "[확실] 등록(D426 §3): 둘 다 실패하면 멈추고 `pose1`을 돌리지 않는다 · 하나라도 성공하면 `pose1` 실행 자격이 있다"
+  },
+  "dodge": {
+   "passed": null,
+   "verdict": "[모름] - 이번 E-3에서 **회피를 재지 않았다**. 초기 정지가 좋아져도 회피 능력까지 개선됐다고 적지 않는다 (지시서 5절)"
+  },
+  "threshold_w1_m": 0.015,
+  "note": "[확실] W1(0~3 s)의 문턱은 D423이 등록한 0.015 m을 **그대로** 쓴다. 창이 3 s이므로 같은 문턱이 5 mm/s를 허용한다는 사실을 함께 적는다 (되풀이하지 말 것 ⑭)"
+ },
+ "d427_verdict": {
+  "checks": {
+   "w1_median": false,
+   "w1_p95": false,
+   "w1_lift_free": false,
+   "no_falls": false,
+   "w2_w3_stable": true
+  },
+  "passed": false,
+  "verdict": "등록 기준 가운데 미달이 있다 - '초기 정지 완성'이라 적지 않는다",
+  "A_vs_base": {
+   "what": "실제로 쓸 수 있는 단일 초기 설정의 개선 효과 (초기 기구학적 상태 변경 효과)",
+   "w1_median_change_share": -0.66664,
+   "w1_p95_change_share": 0.127378,
+   "lift_free_share": [
+    0.205078,
+    0.294922
+   ]
+  },
+  "B_vs_restore": {
+   "what": "환경별 복원이 준 개선 가운데 대표 초기 설정 하나로 재현되는 몫",
+   "w1_median_gap_reproduced_share": 0.689677,
+   "lift_free_gap_reproduced_share": 0.193278,
+   "note": "[확실] (base − pose1) / (base − restore). 1이면 환경별 복원의 개선을 대표 설정 하나로 전부 재현, 0이면 하나도 못 한다. 1을 넘으면 pose1이 restore보다 낫다. restore는 킥이 없으므로 둘의 차에는 킥 몫이 섞인다"
+  },
+  "interpretation": "[확실] 몸통 높이·발 높이는 관절각과 기울기가 정하므로 **자세만 바꿀 수 없다** - 자세를 바꾸면 발이 땅에 닿게 하려고 몸통 높이가 20 mm 내려가고 19 mm 낙하가 사라진다. 그래서 `pose1 − base`는 '자세 단독 효과'가 아니라 **'초기 기구학적 상태 변경 효과'**(관절각 + 기울기 + 몸통 높이 + 낙하 없음, 킥은 그대로)로 읽는다",
+  "not_claimed": [
+   "env 384는 같은 검증 시드·같은 환경 집합에서 골랐다 - **독립적인 일반화 검증이 아니다**",
+   "회피 즉시성·회피 뒤 복귀는 재지 않는다 - `[모름]`",
+   "모든 합격 기준을 넘지 못하면 '초기 정지 완성'이라 적지 않는다",
+   "60 s 자세를 평형이라 부르지 않는다"
+  ]
+ },
+ "lift_causes": {
+  "initial_impact": {
+   "kick_vs_w1_disp_spearman": {
+    "base": 0.397251,
+    "pose1": 0.539231
+   },
+   "kick_vs_lifted_spearman": {
+    "base": 0.233667,
+    "pose1": 0.175452
+   },
+   "ang_kick_vs_lifted_spearman_pose1": 0.058523,
+   "lift_rate_by_kick_quarter": {
+    "base": {
+     "lowest_quarter_kick_lift_rate": 0.710938,
+     "highest_quarter_kick_lift_rate": 0.9375,
+     "n_per_quarter": 128
+    },
+    "pose1": {
+     "lowest_quarter_kick_lift_rate": 0.65625,
+     "highest_quarter_kick_lift_rate": 0.875,
+     "n_per_quarter": 128
+    }
+   },
+   "note": "[확실] pose1과 base의 킥은 **같은 값**이다(리셋 추첨 대조). restore는 킥이 없다(60 s 속도 ~1e-4 m/s)"
+  },
+  "contact_state": {
+   "start_foot_height_m": {
+    "min": 0.034405522,
+    "max": 0.034408286
+   },
+   "base_start_foot_height_m": "0.0535 (19 mm 낙하)",
+   "restore_start_foot_height_m": "60 s 값 그대로 (접촉)"
+  },
+  "policy_control": {
+   "base": {
+    "n_envs": 512,
+    "lifted_envs": 407,
+    "lift_events": 2734,
+    "lift_events_per_lifted_env_median": 4,
+    "longest_ms_among_lifted": {
+     "median": 66.25,
+     "p5": 23.75,
+     "p95": 151.25,
+     "min": 17.5,
+     "max": 1463.75,
+     "n": 407,
+     "n_missing": 0
+    },
+    "envs_longest_ge_20ms": 507,
+    "envs_longest_ge_100ms": 127,
+    "physics_step_ms": 1.25,
+    "note": "[확실] 들림은 접촉 ‖force‖ > 1 N이 끊긴 사건이다. 한 물리 스텝은 1.25 ms이므로 2.5 ms 들림은 **두 스텝**짜리다"
+   },
+   "restore": {
+    "n_envs": 512,
+    "lifted_envs": 169,
+    "lift_events": 370,
+    "lift_events_per_lifted_env_median": 2,
+    "longest_ms_among_lifted": {
+     "median": 2.5,
+     "p5": 1.25,
+     "p95": 15.0,
+     "min": 1.25,
+     "max": 30.0,
+     "n": 169,
+     "n_missing": 0
+    },
+    "envs_longest_ge_20ms": 4,
+    "envs_longest_ge_100ms": 1,
+    "physics_step_ms": 1.25,
+    "note": "[확실] 들림은 접촉 ‖force‖ > 1 N이 끊긴 사건이다. 한 물리 스텝은 1.25 ms이므로 2.5 ms 들림은 **두 스텝**짜리다"
+   },
+   "pose1": {
+    "n_envs": 512,
+    "lifted_envs": 361,
+    "lift_events": 2992,
+    "lift_events_per_lifted_env_median": 5,
+    "longest_ms_among_lifted": {
+     "median": 50.0,
+     "p5": 1.25,
+     "p95": 197.5,
+     "min": 1.25,
+     "max": 530.0,
+     "n": 361,
+     "n_missing": 0
+    },
+    "envs_longest_ge_20ms": 274,
+    "envs_longest_ge_100ms": 96,
+    "physics_step_ms": 1.25,
+    "note": "[확실] 들림은 접촉 ‖force‖ > 1 N이 끊긴 사건이다. 한 물리 스텝은 1.25 ms이므로 2.5 ms 들림은 **두 스텝**짜리다"
+   }
+  },
+  "body_posture": {
+   "pose1": "대표 자세 하나 (env 384) + 킥",
+   "restore": "환경별 60 s 자세 + 킥 없음",
+   "note": "[확실] restore − pose1에는 '킥 없음'과 '환경별 맞춤'이 섞인다 - 킥 몫은 위의 킥 상관으로만 간접 추정한다"
+  }
+ },
+ "episode": {
+  "base": {
+   "total_s": 60.0,
+   "episode_length_s_effective": 65.0,
+   "episode_length_s_recorded": 6.0,
+   "covers_observation": true,
+   "reset_bins": [],
+   "usable_until_s": 60.0,
+   "problems": [],
+   "rule": "[확실] 관찰 + 여유 5 s를 에피소드가 덮어야 한다 - `f4_stand_e1.episode_problems`가 실행 전에 막는다"
+  },
+  "restore": {
+   "total_s": 60.0,
+   "episode_length_s_effective": 65.0,
+   "episode_length_s_recorded": 6.0,
+   "covers_observation": true,
+   "reset_bins": [],
+   "usable_until_s": 60.0,
+   "problems": [],
+   "rule": "[확실] 관찰 + 여유 5 s를 에피소드가 덮어야 한다 - `f4_stand_e1.episode_problems`가 실행 전에 막는다"
+  },
+  "pose1": {
+   "total_s": 60.0,
+   "episode_length_s_effective": 65.0,
+   "episode_length_s_recorded": 6.0,
+   "covers_observation": true,
+   "reset_bins": [],
+   "usable_until_s": 60.0,
+   "problems": [],
+   "rule": "[확실] 관찰 + 여유 5 s를 에피소드가 덮어야 한다 - `f4_stand_e1.episode_problems`가 실행 전에 막는다"
+  }
+ },
+ "dodge": "[모름] - 회피 즉시성·회피 뒤 복귀는 재지 않았다",
+ "training_runs": 0,
+ "_provenance": {
+  "source": "reports/f4/f4_init_pose_d427_report.json",
+  "script": "scripts/f4_init_pose_report.py",
+  "run_id": "f4_init_pose_d427",
+  "generating_commit_inferred": "916d8c5ace32",
+  "collected_at_commit": "916d8c5",
+  "collected_at": "2026-11-22T21:59:04+00:00",
+  "source_sha256": "6166afd1c89986a9e7af07fee22e1213cf52437ed5c9ae926ecb5b8c3ba7d2e9",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

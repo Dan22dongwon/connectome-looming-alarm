@@ -1,0 +1,267 @@
+{
+ "stage": "f3_policy_loop",
+ "registered": "D154 조건 4 · D178 · D193",
+ "signal": "surrogate_circuit_pattern",
+ "detector": "circuit_pattern",
+ "seed": 20271101,
+ "policy": {
+  "upper_checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20271101_stage2/valid_0.pt",
+  "selected_iteration": "0",
+  "collapsed": true,
+  "from_report": "f3_stage2_surrogate_circuit_pattern_seed20271101.json",
+  "stage2_surrogate_avoid_rate": 0.2095,
+  "stage2_surrogate_n_ball": 1074
+ },
+ "plan": {
+  "registered": "D178: 입력당 공 약 2,880건 (9조건 × 128 × 시드 5의 절반). 주 조건은 10 m/s · 6 m (D120 확정)",
+  "balls_per_input": 2880,
+  "n_seeds": 5,
+  "num_envs": 32,
+  "ball_fraction": 0.5,
+  "balls_per_slot": 1.0,
+  "balls_per_slot_basis": "[확실: 측정] 사람 규칙 1.12 (관문 3차) · 학습된 정책 1.00 (⑥ 시드 20271101 연기). 작은 쪽을 쓴다 (D196)",
+  "balls_per_seed": 576,
+  "episodes_per_env": 18,
+  "slots_per_seed": 576,
+  "expected_balls_per_seed": 576.0,
+  "rounding": "올림 - 등록된 규모보다 적게 돌지 않는다",
+  "note": "`episodes_per_env`는 에피소드가 아니라 **칸**이다 (칸 = 에피소드 길이 한 번). 실제 에피소드 수는 더 많다"
+ },
+ "episodes_per_env": 18,
+ "num_envs": 32,
+ "rows": {
+  "surrogate": {
+   "avoid_rate": 0.1846,
+   "ci95": [
+    0.1568,
+    0.2159
+   ],
+   "n_ball": 661,
+   "n_null": 662,
+   "command_sum_mean": 8.786,
+   "command_sum_mean_null": 0.545,
+   "metrics": {
+    "n_episodes": 1323,
+    "n_ball": 661,
+    "n_null": 662,
+    "avoid_rate": 0.1846,
+    "hit_rate": 0.8154,
+    "fall_rate": 0.0,
+    "command_sum_mean": 8.786,
+    "command_sum_mean_null": 0.545
+   },
+   "signal": "대리 (학습과 같은 표)",
+   "records": "./reports/f3_closed_loop_records.json",
+   "false_alarm_rate": {
+    "still": 0.034653465346534656,
+    "slow": 0.0,
+    "fast": 0.0
+   }
+  },
+  "closed_loop": {
+   "avoid_rate": 0.2143,
+   "ci95": [
+    0.1846,
+    0.2472
+   ],
+   "n_ball": 658,
+   "n_null": 675,
+   "command_sum_mean": 8.245,
+   "command_sum_mean_null": 0.433,
+   "metrics": {
+    "n_episodes": 1333,
+    "n_ball": 658,
+    "n_null": 675,
+    "avoid_rate": 0.2143,
+    "hit_rate": 0.7857,
+    "fall_rate": 0.0,
+    "command_sum_mean": 8.245,
+    "command_sum_mean_null": 0.433
+   },
+   "signal": "폐루프 (실제 감지기)",
+   "detector": "circuit_pattern",
+   "false_alarm_episodes": 22,
+   "false_alarm_rate_per_episode": 0.0326,
+   "signal_report": {
+    "detector": "circuit_pattern",
+    "threshold": 0.232542,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 최댓값",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 11040,
+     "n_edges": 37120,
+     "n_envs": 32,
+     "weights": {
+      "n_edges": 37120,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 37120,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 382784.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20271101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 2881
+    },
+    "calibration": {
+     "threshold": 0.232542,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.0769,
+     "source": "./reports/f3_alarm_timing.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "signal_stats": {
+     "n_episode_resets": 1333,
+     "alarm_rate_per_episode": 0.3991,
+     "pre_launch_share": 0.0902,
+     "lead_median_s": 0.34,
+     "lead_fraction_ge_0p43": 0.1632,
+     "n_leads": 484,
+     "side_flips_mean": 0.055,
+     "side_flips_share_positive": 0.0315,
+     "note": "대리 분포의 재료와 **같은 축**이다 - 결과가 아니라 신호를 맞대 본다"
+    },
+    "n_episode_rows": 1333,
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.232542,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.0769,
+    "source": "./reports/f3_alarm_timing.json"
+   }
+  }
+ },
+ "gap": 0.0297,
+ "gap_threshold": 0.05,
+ "recordings": null,
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 32,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "coupling": "coincide",
+   "limit_coupling": "independent",
+   "lead_window_s": 0.3,
+   "aim_noise_sigma_m": 0.05,
+   "zigzag_period_s": 0.4,
+   "frontal_bearing_deg": 5.0,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 42,
+   "base_obs_dim": 15,
+   "signal_history_s": 0.2,
+   "signal_history_steps": 10,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103",
+    "D120",
+    "D131"
+   ]
+  },
+  "camera": {
+   "width": 160,
+   "height": 120,
+   "fps": 50.0,
+   "mount": "매 정책 스텝 수동 포즈 (D96)"
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+  "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+  "symmetry": {
+   "weight": 0.01,
+   "form": "mse",
+   "data_augmentation": false,
+   "mirror_imitation": "on"
+  },
+  "obs_normalization": true,
+  "init_std": 0.3,
+  "entropy_coef": 0.002,
+  "upper_checkpoint": "./runs/f3_surrogate_circuit_pattern_seed20271101_stage2/valid_0.pt",
+  "upper_checkpoint_sha256": "60b0339b15d4dc58cdcd9392fe8e9e359861dcd24215e87ae7a6a6afd55c1d86",
+  "upper_selected_iteration": "0",
+  "upper_collapsed": true
+ },
+ "runtime_s": 812.0,
+ "split": "dev (규칙 11: test 분할은 열지 않는다)",
+ "note": "[확실] **학습된 정책**을 돌렸다 - 사람 규칙이 아니다. ⓐ·ⓑ는 같은 정책·같은 조건이고 신호 경로만 다르다",
+ "_provenance": {
+  "source": "reports/f3_loop_surrogate_circuit_pattern_seed20271101.json",
+  "script": "scripts/f3_policy_loop.py",
+  "run_id": "f3_surrogate_circuit_pattern_seed20271101",
+  "generating_commit_inferred": "24fdfbb839a4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "1bb8b2c76f084aafc2f7155a114158ad1c72f205de1abc6d0810730c766c0045",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

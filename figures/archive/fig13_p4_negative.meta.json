@@ -1,0 +1,29 @@
+{
+ "figure": "fig13_p4_negative",
+ "caption": "P-4 판정 단계(시드 B)의 조건별 넘어짐 비율. 사전 등록 기준(감소 + 구간 비중첩)을 만족하지 못했다 (D57)",
+ "note": "탐색(약한 외력) 결과는 results/f3_design/p4_explore.json",
+ "inputs": [
+  {
+   "path": "results/f3_design/p4_judge.json",
+   "run_id": "p4_judge",
+   "script": "scripts/p4_oracle.py",
+   "generating_commit_inferred": "8d227b52f222",
+   "sha256": "aea1c9eedccd04bfad11139f8431e4788a36eba57685b7f41e9b16ba01b8fdc4",
+   "source_sha256_12": "48713a9b2685"
+  },
+  {
+   "path": "results/f3_design/p4_explore.json",
+   "run_id": "p4_explore",
+   "script": "scripts/p4_oracle.py",
+   "generating_commit_inferred": "8d227b52f222",
+   "sha256": "93d0b1d9305c2b2a3442e78fb08776aad1728da32ffaf0a7e273eac44b15a2fa",
+   "source_sha256_12": "c416e79c4621"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig13*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:07+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

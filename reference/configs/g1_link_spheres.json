@@ -1,0 +1,455 @@
+{
+ "source_usd": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+ "n_spheres": 34,
+ "exact_box_links": [
+  "head_link",
+  "logo_link",
+  "pelvis",
+  "torso_link"
+ ],
+ "spheres": {
+  "left_hip_pitch_link": {
+   "offset_m": [
+    -0.0032,
+    0.0507,
+    -0.0
+   ],
+   "radius_m": 0.0892,
+   "collider_size_m": [
+    0.0925,
+    0.1014,
+    0.1138
+   ]
+  },
+  "left_hip_roll_link": {
+   "offset_m": [
+    0.0216,
+    -0.0009,
+    -0.039
+   ],
+   "radius_m": 0.1352,
+   "collider_size_m": [
+    0.1583,
+    0.0974,
+    0.1963
+   ]
+  },
+  "left_hip_yaw_link": {
+   "offset_m": [
+    -0.0375,
+    -0.0001,
+    -0.1134
+   ],
+   "radius_m": 0.1891,
+   "collider_size_m": [
+    0.246,
+    0.0874,
+    0.2736
+   ]
+  },
+  "left_knee_link": {
+   "offset_m": [
+    0.007,
+    0.005,
+    -0.15
+   ],
+   "radius_m": 0.0824,
+   "collider_size_m": [
+    0.0536,
+    0.03,
+    0.1529
+   ]
+  },
+  "left_ankle_roll_link": {
+   "offset_m": [
+    0.0359,
+    0.0,
+    -0.0252
+   ],
+   "radius_m": 0.1071,
+   "collider_size_m": [
+    0.2031,
+    0.0655,
+    0.0185
+   ]
+  },
+  "right_hip_pitch_link": {
+   "offset_m": [
+    -0.0032,
+    -0.0507,
+    -0.0
+   ],
+   "radius_m": 0.0892,
+   "collider_size_m": [
+    0.0925,
+    0.1014,
+    0.1138
+   ]
+  },
+  "right_hip_roll_link": {
+   "offset_m": [
+    0.0216,
+    0.0009,
+    -0.039
+   ],
+   "radius_m": 0.1352,
+   "collider_size_m": [
+    0.1583,
+    0.0974,
+    0.1963
+   ]
+  },
+  "right_hip_yaw_link": {
+   "offset_m": [
+    -0.0375,
+    0.0001,
+    -0.1134
+   ],
+   "radius_m": 0.1891,
+   "collider_size_m": [
+    0.246,
+    0.0874,
+    0.2736
+   ]
+  },
+  "right_knee_link": {
+   "offset_m": [
+    0.007,
+    -0.005,
+    -0.15
+   ],
+   "radius_m": 0.0824,
+   "collider_size_m": [
+    0.0536,
+    0.03,
+    0.1529
+   ]
+  },
+  "right_ankle_roll_link": {
+   "offset_m": [
+    0.0359,
+    0.0,
+    -0.0252
+   ],
+   "radius_m": 0.1071,
+   "collider_size_m": [
+    0.2031,
+    0.0655,
+    0.0185
+   ]
+  },
+  "left_shoulder_pitch_link": {
+   "offset_m": [
+    -0.0036,
+    0.0443,
+    0.0093
+   ],
+   "radius_m": 0.0849,
+   "collider_size_m": [
+    0.0631,
+    0.1104,
+    0.1125
+   ]
+  },
+  "left_shoulder_roll_link": {
+   "offset_m": [
+    -0.004,
+    0.006,
+    -0.053
+   ],
+   "radius_m": 0.045,
+   "collider_size_m": [
+    0.06,
+    0.06,
+    0.03
+   ]
+  },
+  "left_shoulder_yaw_link": {
+   "offset_m": [
+    -0.0,
+    -0.0012,
+    -0.0434
+   ],
+   "radius_m": 0.0889,
+   "collider_size_m": [
+    0.0661,
+    0.068,
+    0.1505
+   ]
+  },
+  "left_elbow_pitch_link": {
+   "offset_m": [
+    0.035,
+    0.0,
+    0.0
+   ],
+   "radius_m": 0.0802,
+   "collider_size_m": [
+    0.13,
+    0.066,
+    0.067
+   ]
+  },
+  "left_elbow_roll_link": {
+   "offset_m": [
+    0.0605,
+    -0.0002,
+    -0.0
+   ],
+   "radius_m": 0.074,
+   "collider_size_m": [
+    0.1211,
+    0.0603,
+    0.06
+   ]
+  },
+  "left_palm_link": {
+   "offset_m": [
+    0.0475,
+    -0.0003,
+    0.0
+   ],
+   "radius_m": 0.0649,
+   "collider_size_m": [
+    0.095,
+    0.0335,
+    0.082
+   ]
+  },
+  "left_five_link": {
+   "offset_m": [
+    0.0245,
+    -0.0018,
+    0.0001
+   ],
+   "radius_m": 0.0355,
+   "collider_size_m": [
+    0.0631,
+    0.0216,
+    0.0243
+   ]
+  },
+  "left_six_link": {
+   "offset_m": [
+    0.0196,
+    0.0,
+    0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.0532,
+    0.014,
+    0.0238
+   ]
+  },
+  "left_three_link": {
+   "offset_m": [
+    0.0245,
+    -0.0018,
+    0.0001
+   ],
+   "radius_m": 0.0355,
+   "collider_size_m": [
+    0.0631,
+    0.0216,
+    0.0243
+   ]
+  },
+  "left_four_link": {
+   "offset_m": [
+    0.0196,
+    0.0,
+    0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.0532,
+    0.014,
+    0.0238
+   ]
+  },
+  "left_one_link": {
+   "offset_m": [
+    -0.001,
+    -0.032,
+    0.0
+   ],
+   "radius_m": 0.0005,
+   "collider_size_m": [
+    0.0004,
+    0.0009,
+    0.0004
+   ]
+  },
+  "left_two_link": {
+   "offset_m": [
+    0.0,
+    -0.0196,
+    -0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.014,
+    0.0532,
+    0.0238
+   ]
+  },
+  "right_shoulder_pitch_link": {
+   "offset_m": [
+    -0.0036,
+    -0.0443,
+    0.0093
+   ],
+   "radius_m": 0.0849,
+   "collider_size_m": [
+    0.0631,
+    0.1104,
+    0.1125
+   ]
+  },
+  "right_shoulder_roll_link": {
+   "offset_m": [
+    -0.004,
+    -0.006,
+    -0.053
+   ],
+   "radius_m": 0.045,
+   "collider_size_m": [
+    0.06,
+    0.06,
+    0.03
+   ]
+  },
+  "right_shoulder_yaw_link": {
+   "offset_m": [
+    -0.0,
+    0.0012,
+    -0.0434
+   ],
+   "radius_m": 0.0889,
+   "collider_size_m": [
+    0.0661,
+    0.068,
+    0.1505
+   ]
+  },
+  "right_elbow_pitch_link": {
+   "offset_m": [
+    0.035,
+    -0.0,
+    0.0
+   ],
+   "radius_m": 0.0802,
+   "collider_size_m": [
+    0.13,
+    0.066,
+    0.067
+   ]
+  },
+  "right_elbow_roll_link": {
+   "offset_m": [
+    0.0605,
+    0.0002,
+    -0.0
+   ],
+   "radius_m": 0.074,
+   "collider_size_m": [
+    0.1211,
+    0.0603,
+    0.06
+   ]
+  },
+  "right_palm_link": {
+   "offset_m": [
+    0.0475,
+    0.0003,
+    0.0
+   ],
+   "radius_m": 0.0649,
+   "collider_size_m": [
+    0.095,
+    0.0335,
+    0.082
+   ]
+  },
+  "right_five_link": {
+   "offset_m": [
+    0.0245,
+    0.0018,
+    -0.0001
+   ],
+   "radius_m": 0.0355,
+   "collider_size_m": [
+    0.0631,
+    0.0216,
+    0.0243
+   ]
+  },
+  "right_six_link": {
+   "offset_m": [
+    0.0196,
+    0.0,
+    0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.0532,
+    0.014,
+    0.0238
+   ]
+  },
+  "right_three_link": {
+   "offset_m": [
+    0.0245,
+    0.0018,
+    -0.0001
+   ],
+   "radius_m": 0.0355,
+   "collider_size_m": [
+    0.0631,
+    0.0216,
+    0.0243
+   ]
+  },
+  "right_four_link": {
+   "offset_m": [
+    0.0196,
+    0.0,
+    0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.0532,
+    0.014,
+    0.0238
+   ]
+  },
+  "right_one_link": {
+   "offset_m": [
+    -0.001,
+    0.032,
+    0.0
+   ],
+   "radius_m": 0.0005,
+   "collider_size_m": [
+    0.0004,
+    0.0009,
+    0.0004
+   ]
+  },
+  "right_two_link": {
+   "offset_m": [
+    0.0,
+    0.0196,
+    -0.0001
+   ],
+   "radius_m": 0.03,
+   "collider_size_m": [
+    0.014,
+    0.0532,
+    0.0238
+   ]
+  }
+ },
+ "note": "offset_m은 **링크 좌표계**의 충돌체 중심(USD 안정 자세 변환으로 구함), radius_m은 충돌체 축정렬 경계의 외접 반지름이다. 회전된 충돌체에서는 외접 반지름이 과대평가되므로 보수적이다. 몸통·머리·골반·로고는 정확한 박스(D35)를 쓴다"
+}

@@ -1,0 +1,1720 @@
+{
+ "stage": "f4_pilot3b_comparison",
+ "registered": "D419 §4·§5",
+ "seed": 20261119,
+ "cells": {
+  "①": {
+   "cell": "①",
+   "weights": "R0",
+   "clip": false,
+   "source": "D417",
+   "available": true,
+   "segment_file": "f4_stand_dodge_R0_val20261119.json",
+   "n_envs": 512,
+   "seed": 20261119,
+   "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+   "hand_clip_setting": "off",
+   "action_term_clip_joints": null,
+   "action_term_clip_infinite_count": null,
+   "train_eval_clip_check": null,
+   "foot_travel_median_m": 0.01931737642735243,
+   "foot_travel_p95_m": 0.03028705306351185,
+   "foot_travel_mean_m": 0.01934902538323513,
+   "runaway_k": 0,
+   "runaway_n": 512,
+   "runaway_share": 0.0,
+   "runaway_interval": {
+    "k": 0,
+    "n": 512,
+    "share": 0.0,
+    "lower": 0.0,
+    "upper": 0.007179,
+    "confidence": 0.95
+   },
+   "runaway_envs": [],
+   "standstill_reached_fail_rate": 0.0,
+   "airborne_both_count": 27,
+   "airborne_share_of_samples": 2.197e-06,
+   "head_rate_rms_median": 0.0006874,
+   "base_speed_median": 0.0002866,
+   "first_command_to_2cm_s_median": 0.09,
+   "clear_0p22_s_median": 0.38375000000000004,
+   "clear_0p37_s_median": 0.5075000000000001,
+   "reversal_clear_0p22_s_median": 0.9575,
+   "recovery_to_standstill_s_median": 1.42,
+   "recovery_fail_rate": 0.0,
+   "fall_rate": 0.0009765625,
+   "command_step_gap_legs_rad": 0.7228370308876038,
+   "seg_hand_torque_max_nm": null,
+   "seg_hand_post_clip_excess_max_rad": null,
+   "seg_hand_clip_step_share": null,
+   "global_torque_max_nm": 300.0,
+   "chain_file": "f4_clip_audit_R0_s20261119.json",
+   "chain_clip_applied": false,
+   "chain_clip_source": null,
+   "hand_pre_clip_excess_max_rad": 7.88706,
+   "hand_post_clip_excess_max_rad": 7.88705969,
+   "hand_clip_step_share": 0.0,
+   "hand_clip_longest_run_ms": 0.0,
+   "hand_torque_abs_max_nm": 300.0,
+   "hand_saturated_step_share": 0.04616,
+   "hand_raw_action_abs_max": 15.77412,
+   "hand_actual_abs_deviation_max_rad": 1.02145,
+   "hand_non_finite_action_share": 0.0,
+   "ankle_saturated_step_share": 0.01857,
+   "ankle_pre_clip_excess_max_rad": 5.88582,
+   "delivery_ok": true
+  },
+  "②": {
+   "cell": "②",
+   "weights": "R0",
+   "clip": true,
+   "source": "D419",
+   "available": true,
+   "segment_file": "f4_stand_dodge_R0clip_val20261119.json",
+   "n_envs": 512,
+   "seed": 20261119,
+   "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+   "hand_clip_setting": "on",
+   "action_term_clip_joints": 14,
+   "action_term_clip_infinite_count": 23,
+   "train_eval_clip_check": {
+    "train_json": "runs/f4_pilot3_R0_seed20271101/train.json",
+    "train_clip_joints": 0,
+    "eval_clip_joints": 14,
+    "same_joint_set": false,
+    "differing": {
+     "left_five_joint": {
+      "train": null,
+      "eval": [
+       -1.839999794960022,
+       0.29999998211860657
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_four_joint": {
+      "train": null,
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_one_joint": {
+      "train": null,
+      "eval": [
+       -0.9999998807907104,
+       1.1999999284744263
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_six_joint": {
+      "train": null,
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_three_joint": {
+      "train": null,
+      "eval": [
+       -1.839999794960022,
+       0.29999998211860657
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_two_joint": {
+      "train": null,
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": null
+     },
+     "left_zero_joint": {
+      "train": null,
+      "eval": [
+       -0.5235978960990906,
+       0.5235978960990906
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_five_joint": {
+      "train": null,
+      "eval": [
+       -0.29999998211860657,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_four_joint": {
+      "train": null,
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_one_joint": {
+      "train": null,
+      "eval": [
+       -1.1999999284744263,
+       0.9999998807907104
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_six_joint": {
+      "train": null,
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_three_joint": {
+      "train": null,
+      "eval": [
+       -0.29999998211860657,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_two_joint": {
+      "train": null,
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": null
+     },
+     "right_zero_joint": {
+      "train": null,
+      "eval": [
+       -0.5235978960990906,
+       0.5235978960990906
+      ],
+      "max_abs_diff_rad": null
+     }
+    },
+    "max_abs_diff_rad": 0.0,
+    "note": "[확실] 학습 환경과 평가 환경의 `cfg.clip`을 맞댄다. R1은 D416의 **둥근** 경계로 배웠고 D419는 D418의 고친 경계로 재므로 손 관절마다 최대 2.03e-06 rad 어긋난다 - 숨기지 않고 적는다"
+   },
+   "foot_travel_median_m": 0.019287575036287308,
+   "foot_travel_p95_m": 0.029644707497209304,
+   "foot_travel_mean_m": 0.020070999332347128,
+   "runaway_k": 1,
+   "runaway_n": 512,
+   "runaway_share": 0.001953125,
+   "runaway_interval": {
+    "k": 1,
+    "n": 512,
+    "share": 0.001953,
+    "lower": 4.9e-05,
+    "upper": 0.010834,
+    "confidence": 0.95
+   },
+   "runaway_envs": [
+    11
+   ],
+   "standstill_reached_fail_rate": 0.001953,
+   "airborne_both_count": 161,
+   "airborne_share_of_samples": 1.3102e-05,
+   "head_rate_rms_median": 0.0006839,
+   "base_speed_median": 0.0002725,
+   "first_command_to_2cm_s_median": 0.08875,
+   "clear_0p22_s_median": 0.38375000000000004,
+   "clear_0p37_s_median": 0.50625,
+   "reversal_clear_0p22_s_median": 0.9525,
+   "recovery_to_standstill_s_median": 1.44,
+   "recovery_fail_rate": 0.0,
+   "fall_rate": 0.0,
+   "command_step_gap_legs_rad": 0.7229434251785278,
+   "seg_hand_torque_max_nm": 16.13963508605957,
+   "seg_hand_post_clip_excess_max_rad": 0.0,
+   "seg_hand_clip_step_share": 1.0,
+   "global_torque_max_nm": 229.66046142578125,
+   "chain_file": "f4_clip_audit_R0clip_s20261119.json",
+   "chain_clip_applied": true,
+   "chain_clip_source": "reports/f4/f4_joint_limits.json (D418 §1 고친 경계)",
+   "hand_pre_clip_excess_max_rad": 7.95147,
+   "hand_post_clip_excess_max_rad": 0.0,
+   "hand_clip_step_share": 0.99992,
+   "hand_clip_longest_run_ms": 13300.0,
+   "hand_torque_abs_max_nm": 80.0,
+   "hand_saturated_step_share": 0.0,
+   "hand_raw_action_abs_max": 15.90294,
+   "hand_actual_abs_deviation_max_rad": 1.21239,
+   "hand_non_finite_action_share": 0.0,
+   "ankle_saturated_step_share": 0.02138,
+   "ankle_pre_clip_excess_max_rad": 5.70755,
+   "delivery_ok": true
+  },
+  "③": {
+   "cell": "③",
+   "weights": "R1",
+   "clip": true,
+   "source": "D419(구간)·D417(사슬)",
+   "available": true,
+   "segment_file": "f4_stand_dodge_R1clip_val20261119.json",
+   "n_envs": 512,
+   "seed": 20261119,
+   "checkpoint_sha256": "d10683ddf03c64a056ee3fd252202a47aacd018d5b91f5b30f9230303e2fcd21",
+   "hand_clip_setting": "on",
+   "action_term_clip_joints": 14,
+   "action_term_clip_infinite_count": 23,
+   "train_eval_clip_check": {
+    "train_json": "runs/f4_pilot3_R1_seed20271101/train.json",
+    "train_clip_joints": 14,
+    "eval_clip_joints": 14,
+    "same_joint_set": true,
+    "differing": {
+     "left_five_joint": {
+      "train": [
+       -1.84,
+       0.3
+      ],
+      "eval": [
+       -1.839999794960022,
+       0.29999998211860657
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "left_four_joint": {
+      "train": [
+       -1.84,
+       0.0
+      ],
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "left_one_joint": {
+      "train": [
+       -1.0,
+       1.2
+      ],
+      "eval": [
+       -0.9999998807907104,
+       1.1999999284744263
+      ],
+      "max_abs_diff_rad": 1.1920928955078125e-07
+     },
+     "left_six_joint": {
+      "train": [
+       -1.84,
+       0.0
+      ],
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "left_three_joint": {
+      "train": [
+       -1.84,
+       0.3
+      ],
+      "eval": [
+       -1.839999794960022,
+       0.29999998211860657
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "left_two_joint": {
+      "train": [
+       0.0,
+       1.84
+      ],
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "left_zero_joint": {
+      "train": [
+       -0.5236,
+       0.5236
+      ],
+      "eval": [
+       -0.5235978960990906,
+       0.5235978960990906
+      ],
+      "max_abs_diff_rad": 2.1039009093781758e-06
+     },
+     "right_five_joint": {
+      "train": [
+       -0.3,
+       1.84
+      ],
+      "eval": [
+       -0.29999998211860657,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "right_four_joint": {
+      "train": [
+       0.0,
+       1.84
+      ],
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "right_one_joint": {
+      "train": [
+       -1.2,
+       1.0
+      ],
+      "eval": [
+       -1.1999999284744263,
+       0.9999998807907104
+      ],
+      "max_abs_diff_rad": 1.1920928955078125e-07
+     },
+     "right_six_joint": {
+      "train": [
+       0.0,
+       1.84
+      ],
+      "eval": [
+       0.0,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "right_three_joint": {
+      "train": [
+       -0.3,
+       1.84
+      ],
+      "eval": [
+       -0.29999998211860657,
+       1.839999794960022
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "right_two_joint": {
+      "train": [
+       -1.84,
+       0.0
+      ],
+      "eval": [
+       -1.839999794960022,
+       0.0
+      ],
+      "max_abs_diff_rad": 2.050399781072798e-07
+     },
+     "right_zero_joint": {
+      "train": [
+       -0.5236,
+       0.5236
+      ],
+      "eval": [
+       -0.5235978960990906,
+       0.5235978960990906
+      ],
+      "max_abs_diff_rad": 2.1039009093781758e-06
+     }
+    },
+    "max_abs_diff_rad": 2.1039009093781758e-06,
+    "note": "[확실] 학습 환경과 평가 환경의 `cfg.clip`을 맞댄다. R1은 D416의 **둥근** 경계로 배웠고 D419는 D418의 고친 경계로 재므로 손 관절마다 최대 2.03e-06 rad 어긋난다 - 숨기지 않고 적는다"
+   },
+   "foot_travel_median_m": 0.029403578490018845,
+   "foot_travel_p95_m": 0.04560890924185514,
+   "foot_travel_mean_m": 0.033505106475786306,
+   "runaway_k": 2,
+   "runaway_n": 512,
+   "runaway_share": 0.00390625,
+   "runaway_interval": {
+    "k": 2,
+    "n": 512,
+    "share": 0.003906,
+    "lower": 0.000473,
+    "upper": 0.014039,
+    "confidence": 0.95
+   },
+   "runaway_envs": [
+    291,
+    346
+   ],
+   "standstill_reached_fail_rate": 0.0,
+   "airborne_both_count": 504,
+   "airborne_share_of_samples": 4.1016e-05,
+   "head_rate_rms_median": 0.0010107,
+   "base_speed_median": 0.0004995,
+   "first_command_to_2cm_s_median": 0.08875,
+   "clear_0p22_s_median": 0.3775,
+   "clear_0p37_s_median": 0.4975,
+   "reversal_clear_0p22_s_median": 0.9812500000000001,
+   "recovery_to_standstill_s_median": 1.74,
+   "recovery_fail_rate": 0.0,
+   "fall_rate": 0.0,
+   "command_step_gap_legs_rad": 0.7642632126808167,
+   "seg_hand_torque_max_nm": 20.12628936767578,
+   "seg_hand_post_clip_excess_max_rad": 0.0,
+   "seg_hand_clip_step_share": 1.0,
+   "global_torque_max_nm": 218.18519592285156,
+   "chain_file": "f4_clip_audit_R1_s20261119.json",
+   "chain_clip_applied": true,
+   "chain_clip_source": null,
+   "hand_pre_clip_excess_max_rad": 7.76537,
+   "hand_post_clip_excess_max_rad": 2.03e-06,
+   "hand_clip_step_share": 0.99993,
+   "hand_clip_longest_run_ms": 13300.0,
+   "hand_torque_abs_max_nm": 73.7866,
+   "hand_saturated_step_share": 0.0,
+   "hand_raw_action_abs_max": 15.53074,
+   "hand_actual_abs_deviation_max_rad": 1.17831,
+   "hand_non_finite_action_share": 0.0,
+   "ankle_saturated_step_share": 0.02231,
+   "ankle_pre_clip_excess_max_rad": 5.56384,
+   "delivery_ok": true
+  },
+  "④": {
+   "cell": "④",
+   "weights": "R1",
+   "clip": false,
+   "source": "D417",
+   "available": true,
+   "segment_file": "f4_stand_dodge_R1_val20261119.json",
+   "n_envs": 512,
+   "seed": 20261119,
+   "checkpoint_sha256": "d10683ddf03c64a056ee3fd252202a47aacd018d5b91f5b30f9230303e2fcd21",
+   "hand_clip_setting": "off",
+   "action_term_clip_joints": null,
+   "action_term_clip_infinite_count": null,
+   "train_eval_clip_check": null,
+   "foot_travel_median_m": 0.029584404081106186,
+   "foot_travel_p95_m": 0.04636733550578355,
+   "foot_travel_mean_m": 0.03769820395245915,
+   "runaway_k": 5,
+   "runaway_n": 512,
+   "runaway_share": 0.009765625,
+   "runaway_interval": {
+    "k": 5,
+    "n": 512,
+    "share": 0.009766,
+    "lower": 0.003178,
+    "upper": 0.022642,
+    "confidence": 0.95
+   },
+   "runaway_envs": [
+    101,
+    291,
+    346,
+    350,
+    480
+   ],
+   "standstill_reached_fail_rate": 0.0,
+   "airborne_both_count": 1246,
+   "airborne_share_of_samples": 0.0001014,
+   "head_rate_rms_median": 0.0009908,
+   "base_speed_median": 0.0005219,
+   "first_command_to_2cm_s_median": 0.08875,
+   "clear_0p22_s_median": 0.37812500000000004,
+   "clear_0p37_s_median": 0.49812500000000004,
+   "reversal_clear_0p22_s_median": 0.98375,
+   "recovery_to_standstill_s_median": 1.7,
+   "recovery_fail_rate": 0.0,
+   "fall_rate": 0.0,
+   "command_step_gap_legs_rad": 0.7644727826118469,
+   "seg_hand_torque_max_nm": null,
+   "seg_hand_post_clip_excess_max_rad": null,
+   "seg_hand_clip_step_share": null,
+   "global_torque_max_nm": 300.0,
+   "chain_file": null,
+   "chain_clip_applied": null,
+   "chain_note": "[모름] 이 칸의 제어 사슬 감사는 없다 - 손 관절 수준의 값은 구간 평가가 재는 것만 있다"
+  }
+ },
+ "available_cells": [
+  "①",
+  "②",
+  "③",
+  "④"
+ ],
+ "clip_evidence": {
+  "①": {
+   "post_clip_excess_max_rad": 7.88705969,
+   "clip_step_share": 0.0,
+   "setting": "off",
+   "clip_joints": null,
+   "untouched_joints": null,
+   "measured_verdict": "OFF",
+   "evidence_source": "사슬 감사",
+   "chain_post_clip_excess_max_rad": 7.88705969,
+   "chain_clip_source": null,
+   "agrees_with_setting": true,
+   "rule": "자르기 뒤 초과량 == 0 **그리고** 발생 비율 > 0.5 이면 ON. 등록된 토크 상한 73.6 N·m은 쓰지 않는다 - 가동폭이 관절마다 41.89~88.00 N·m이고 감쇠항이 빠져 있다 (D419 실행 전 검증)"
+  },
+  "②": {
+   "post_clip_excess_max_rad": 0.0,
+   "clip_step_share": 1.0,
+   "setting": "on",
+   "clip_joints": 14,
+   "untouched_joints": 23,
+   "measured_verdict": "ON",
+   "evidence_source": "구간 평가 (그 칸의 등록된 실행)",
+   "chain_post_clip_excess_max_rad": 0.0,
+   "chain_clip_source": "reports/f4/f4_joint_limits.json (D418 §1 고친 경계)",
+   "agrees_with_setting": true,
+   "rule": "자르기 뒤 초과량 == 0 **그리고** 발생 비율 > 0.5 이면 ON. 등록된 토크 상한 73.6 N·m은 쓰지 않는다 - 가동폭이 관절마다 41.89~88.00 N·m이고 감쇠항이 빠져 있다 (D419 실행 전 검증)"
+  },
+  "③": {
+   "post_clip_excess_max_rad": 0.0,
+   "clip_step_share": 1.0,
+   "setting": "on",
+   "clip_joints": 14,
+   "untouched_joints": 23,
+   "measured_verdict": "ON",
+   "evidence_source": "구간 평가 (그 칸의 등록된 실행)",
+   "chain_post_clip_excess_max_rad": 2.03e-06,
+   "chain_clip_source": null,
+   "agrees_with_setting": true,
+   "rule": "자르기 뒤 초과량 == 0 **그리고** 발생 비율 > 0.5 이면 ON. 등록된 토크 상한 73.6 N·m은 쓰지 않는다 - 가동폭이 관절마다 41.89~88.00 N·m이고 감쇠항이 빠져 있다 (D419 실행 전 검증)"
+  },
+  "④": {
+   "post_clip_excess_max_rad": null,
+   "clip_step_share": null,
+   "setting": "off",
+   "clip_joints": null,
+   "untouched_joints": null,
+   "measured_verdict": null,
+   "evidence_source": "사슬 감사",
+   "chain_post_clip_excess_max_rad": null,
+   "chain_clip_source": null,
+   "agrees_with_setting": null,
+   "rule": "자르기 뒤 초과량 == 0 **그리고** 발생 비율 > 0.5 이면 ON. 등록된 토크 상한 73.6 N·m은 쓰지 않는다 - 가동폭이 관절마다 41.89~88.00 N·m이고 감쇠항이 빠져 있다 (D419 실행 전 검증)"
+  }
+ },
+ "clip_evidence_note": "[확실] 설정이 ON이라는 이유만으로 판정하지 않는다. 등록된 토크 상한 73.6 N·m은 **쓰지 않는다** - 실행 전 검증에서 가동폭이 관절마다 41.89~88.00 N·m이고 감쇠항(최대 530 N·m)이 빠져 있음을 확인했다",
+ "table": [
+  {
+   "what": "정지 발 이동 중앙값 (m)",
+   "metric": "foot_travel_median_m",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.01931737642735243,
+    "②": 0.019287575036287308,
+    "③": 0.029403578490018845,
+    "④": 0.029584404081106186
+   }
+  },
+  {
+   "what": "정지 발 이동 p95 (m)",
+   "metric": "foot_travel_p95_m",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.03028705306351185,
+    "②": 0.029644707497209304,
+    "③": 0.04560890924185514,
+    "④": 0.04636733550578355
+   }
+  },
+  {
+   "what": "정지 발 이동 평균 (m)",
+   "metric": "foot_travel_mean_m",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.01934902538323513,
+    "②": 0.020070999332347128,
+    "③": 0.033505106475786306,
+    "④": 0.03769820395245915
+   }
+  },
+  {
+   "what": "폭주 환경 수",
+   "metric": "runaway_k",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0,
+    "②": 1,
+    "③": 2,
+    "④": 5
+   }
+  },
+  {
+   "what": "폭주 비율",
+   "metric": "runaway_share",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0,
+    "②": 0.001953125,
+    "③": 0.00390625,
+    "④": 0.009765625
+   }
+  },
+  {
+   "what": "정지 도달 실패율",
+   "metric": "standstill_reached_fail_rate",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0,
+    "②": 0.001953,
+    "③": 0.0,
+    "④": 0.0
+   }
+  },
+  {
+   "what": "동시 공중 비율",
+   "metric": "airborne_share_of_samples",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 2.197e-06,
+    "②": 1.3102e-05,
+    "③": 4.1016e-05,
+    "④": 0.0001014
+   }
+  },
+  {
+   "what": "머리 흔들림 중앙값 (rad/s)",
+   "metric": "head_rate_rms_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0006874,
+    "②": 0.0006839,
+    "③": 0.0010107,
+    "④": 0.0009908
+   }
+  },
+  {
+   "what": "몸통 속도 중앙값 (m/s)",
+   "metric": "base_speed_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0002866,
+    "②": 0.0002725,
+    "③": 0.0004995,
+    "④": 0.0005219
+   }
+  },
+  {
+   "what": "첫 2 cm (s)",
+   "metric": "first_command_to_2cm_s_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.09,
+    "②": 0.08875,
+    "③": 0.08875,
+    "④": 0.08875
+   }
+  },
+  {
+   "what": "0.22 m 회피 (s)",
+   "metric": "clear_0p22_s_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.38375000000000004,
+    "②": 0.38375000000000004,
+    "③": 0.3775,
+    "④": 0.37812500000000004
+   }
+  },
+  {
+   "what": "0.37 m 회피 (s)",
+   "metric": "clear_0p37_s_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.5075000000000001,
+    "②": 0.50625,
+    "③": 0.4975,
+    "④": 0.49812500000000004
+   }
+  },
+  {
+   "what": "방향 반전 0.22 m (s)",
+   "metric": "reversal_clear_0p22_s_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.9575,
+    "②": 0.9525,
+    "③": 0.9812500000000001,
+    "④": 0.98375
+   }
+  },
+  {
+   "what": "정지 복귀 (s)",
+   "metric": "recovery_to_standstill_s_median",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 1.42,
+    "②": 1.44,
+    "③": 1.74,
+    "④": 1.7
+   }
+  },
+  {
+   "what": "복귀 실패율",
+   "metric": "recovery_fail_rate",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0,
+    "②": 0.0,
+    "③": 0.0,
+    "④": 0.0
+   }
+  },
+  {
+   "what": "낙상률",
+   "metric": "fall_rate",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0009765625,
+    "②": 0.0,
+    "③": 0.0,
+    "④": 0.0
+   }
+  },
+  {
+   "what": "다리 목표 급변 (rad)",
+   "metric": "command_step_gap_legs_rad",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.7228370308876038,
+    "②": 0.7229434251785278,
+    "③": 0.7642632126808167,
+    "④": 0.7644727826118469
+   }
+  },
+  {
+   "what": "손 토크 최대 (N·m)",
+   "metric": "hand_torque_abs_max_nm",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 300.0,
+    "②": 80.0,
+    "③": 73.7866,
+    "④": null
+   }
+  },
+  {
+   "what": "손 토크 포화율",
+   "metric": "hand_saturated_step_share",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.04616,
+    "②": 0.0,
+    "③": 0.0,
+    "④": null
+   }
+  },
+  {
+   "what": "손 자르기 발생 비율",
+   "metric": "hand_clip_step_share",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.0,
+    "②": 0.99992,
+    "③": 0.99993,
+    "④": null
+   }
+  },
+  {
+   "what": "손 자르기 연속 최장 (ms)",
+   "metric": "hand_clip_longest_run_ms",
+   "lower_is_better": false,
+   "by_cell": {
+    "①": 0.0,
+    "②": 13300.0,
+    "③": 13300.0,
+    "④": null
+   }
+  },
+  {
+   "what": "손 자르기 뒤 초과량 (rad)",
+   "metric": "hand_post_clip_excess_max_rad",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 7.88705969,
+    "②": 0.0,
+    "③": 2.03e-06,
+    "④": null
+   }
+  },
+  {
+   "what": "손 자르기 전 초과량 (rad)",
+   "metric": "hand_pre_clip_excess_max_rad",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 7.88706,
+    "②": 7.95147,
+    "③": 7.76537,
+    "④": null
+   }
+  },
+  {
+   "what": "손 |raw action| 최대",
+   "metric": "hand_raw_action_abs_max",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 15.77412,
+    "②": 15.90294,
+    "③": 15.53074,
+    "④": null
+   }
+  },
+  {
+   "what": "발목 포화율",
+   "metric": "ankle_saturated_step_share",
+   "lower_is_better": true,
+   "by_cell": {
+    "①": 0.01857,
+    "②": 0.02138,
+    "③": 0.02231,
+    "④": null
+   }
+  }
+ ],
+ "contrasts": {
+  "A_clip_only": {
+   "contrast": "② − ①",
+   "holds_fixed": "가중치 (R0)",
+   "isolates": "자르기 자체 (물리)",
+   "delta": {
+    "foot_travel_median_m": {
+     "what": "정지 발 이동 중앙값 (m)",
+     "left": 0.019287575036287308,
+     "right": 0.01931737642735243,
+     "delta": -2.98e-05,
+     "ratio": 0.99846,
+     "better": true
+    },
+    "foot_travel_p95_m": {
+     "what": "정지 발 이동 p95 (m)",
+     "left": 0.029644707497209304,
+     "right": 0.03028705306351185,
+     "delta": -0.00064235,
+     "ratio": 0.97879,
+     "better": true
+    },
+    "foot_travel_mean_m": {
+     "what": "정지 발 이동 평균 (m)",
+     "left": 0.020070999332347128,
+     "right": 0.01934902538323513,
+     "delta": 0.00072197,
+     "ratio": 1.03731,
+     "better": false
+    },
+    "runaway_k": {
+     "what": "폭주 환경 수",
+     "left": 1,
+     "right": 0,
+     "delta": 1.0,
+     "ratio": null,
+     "better": false
+    },
+    "runaway_share": {
+     "what": "폭주 비율",
+     "left": 0.001953125,
+     "right": 0.0,
+     "delta": 0.00195312,
+     "ratio": null,
+     "better": false
+    },
+    "standstill_reached_fail_rate": {
+     "what": "정지 도달 실패율",
+     "left": 0.001953,
+     "right": 0.0,
+     "delta": 0.001953,
+     "ratio": null,
+     "better": false
+    },
+    "airborne_share_of_samples": {
+     "what": "동시 공중 비율",
+     "left": 1.3102e-05,
+     "right": 2.197e-06,
+     "delta": 1.09e-05,
+     "ratio": 5.96359,
+     "better": false
+    },
+    "head_rate_rms_median": {
+     "what": "머리 흔들림 중앙값 (rad/s)",
+     "left": 0.0006839,
+     "right": 0.0006874,
+     "delta": -3.5e-06,
+     "ratio": 0.99491,
+     "better": true
+    },
+    "base_speed_median": {
+     "what": "몸통 속도 중앙값 (m/s)",
+     "left": 0.0002725,
+     "right": 0.0002866,
+     "delta": -1.41e-05,
+     "ratio": 0.9508,
+     "better": true
+    },
+    "first_command_to_2cm_s_median": {
+     "what": "첫 2 cm (s)",
+     "left": 0.08875,
+     "right": 0.09,
+     "delta": -0.00125,
+     "ratio": 0.98611,
+     "better": true
+    },
+    "clear_0p22_s_median": {
+     "what": "0.22 m 회피 (s)",
+     "left": 0.38375000000000004,
+     "right": 0.38375000000000004,
+     "delta": 0.0,
+     "ratio": 1.0,
+     "better": null
+    },
+    "clear_0p37_s_median": {
+     "what": "0.37 m 회피 (s)",
+     "left": 0.50625,
+     "right": 0.5075000000000001,
+     "delta": -0.00125,
+     "ratio": 0.99754,
+     "better": true
+    },
+    "reversal_clear_0p22_s_median": {
+     "what": "방향 반전 0.22 m (s)",
+     "left": 0.9525,
+     "right": 0.9575,
+     "delta": -0.005,
+     "ratio": 0.99478,
+     "better": true
+    },
+    "recovery_to_standstill_s_median": {
+     "what": "정지 복귀 (s)",
+     "left": 1.44,
+     "right": 1.42,
+     "delta": 0.02,
+     "ratio": 1.01408,
+     "better": false
+    },
+    "recovery_fail_rate": {
+     "what": "복귀 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "fall_rate": {
+     "what": "낙상률",
+     "left": 0.0,
+     "right": 0.0009765625,
+     "delta": -0.00097656,
+     "ratio": 0.0,
+     "better": true
+    },
+    "command_step_gap_legs_rad": {
+     "what": "다리 목표 급변 (rad)",
+     "left": 0.7229434251785278,
+     "right": 0.7228370308876038,
+     "delta": 0.00010639,
+     "ratio": 1.00015,
+     "better": false
+    },
+    "hand_torque_abs_max_nm": {
+     "what": "손 토크 최대 (N·m)",
+     "left": 80.0,
+     "right": 300.0,
+     "delta": -220.0,
+     "ratio": 0.26667,
+     "better": true
+    },
+    "hand_saturated_step_share": {
+     "what": "손 토크 포화율",
+     "left": 0.0,
+     "right": 0.04616,
+     "delta": -0.04616,
+     "ratio": 0.0,
+     "better": true
+    },
+    "hand_clip_step_share": {
+     "what": "손 자르기 발생 비율",
+     "left": 0.99992,
+     "right": 0.0,
+     "delta": 0.99992,
+     "ratio": null,
+     "better": false
+    },
+    "hand_clip_longest_run_ms": {
+     "what": "손 자르기 연속 최장 (ms)",
+     "left": 13300.0,
+     "right": 0.0,
+     "delta": 13300.0,
+     "ratio": null,
+     "better": true
+    },
+    "hand_post_clip_excess_max_rad": {
+     "what": "손 자르기 뒤 초과량 (rad)",
+     "left": 0.0,
+     "right": 7.88705969,
+     "delta": -7.88705969,
+     "ratio": 0.0,
+     "better": true
+    },
+    "hand_pre_clip_excess_max_rad": {
+     "what": "손 자르기 전 초과량 (rad)",
+     "left": 7.95147,
+     "right": 7.88706,
+     "delta": 0.06441,
+     "ratio": 1.00817,
+     "better": false
+    },
+    "hand_raw_action_abs_max": {
+     "what": "손 |raw action| 최대",
+     "left": 15.90294,
+     "right": 15.77412,
+     "delta": 0.12882,
+     "ratio": 1.00817,
+     "better": false
+    },
+    "ankle_saturated_step_share": {
+     "what": "발목 포화율",
+     "left": 0.02138,
+     "right": 0.01857,
+     "delta": 0.00281,
+     "ratio": 1.15132,
+     "better": false
+    }
+   }
+  },
+  "B_retrained": {
+   "contrast": "③ − ②",
+   "holds_fixed": "자르기 (ON)",
+   "isolates": "재학습된 정책 가중치",
+   "delta": {
+    "foot_travel_median_m": {
+     "what": "정지 발 이동 중앙값 (m)",
+     "left": 0.029403578490018845,
+     "right": 0.019287575036287308,
+     "delta": 0.010116,
+     "ratio": 1.52448,
+     "better": false
+    },
+    "foot_travel_p95_m": {
+     "what": "정지 발 이동 p95 (m)",
+     "left": 0.04560890924185514,
+     "right": 0.029644707497209304,
+     "delta": 0.0159642,
+     "ratio": 1.53852,
+     "better": false
+    },
+    "foot_travel_mean_m": {
+     "what": "정지 발 이동 평균 (m)",
+     "left": 0.033505106475786306,
+     "right": 0.020070999332347128,
+     "delta": 0.01343411,
+     "ratio": 1.66933,
+     "better": false
+    },
+    "runaway_k": {
+     "what": "폭주 환경 수",
+     "left": 2,
+     "right": 1,
+     "delta": 1.0,
+     "ratio": 2.0,
+     "better": false
+    },
+    "runaway_share": {
+     "what": "폭주 비율",
+     "left": 0.00390625,
+     "right": 0.001953125,
+     "delta": 0.00195312,
+     "ratio": 2.0,
+     "better": false
+    },
+    "standstill_reached_fail_rate": {
+     "what": "정지 도달 실패율",
+     "left": 0.0,
+     "right": 0.001953,
+     "delta": -0.001953,
+     "ratio": 0.0,
+     "better": true
+    },
+    "airborne_share_of_samples": {
+     "what": "동시 공중 비율",
+     "left": 4.1016e-05,
+     "right": 1.3102e-05,
+     "delta": 2.791e-05,
+     "ratio": 3.13051,
+     "better": false
+    },
+    "head_rate_rms_median": {
+     "what": "머리 흔들림 중앙값 (rad/s)",
+     "left": 0.0010107,
+     "right": 0.0006839,
+     "delta": 0.0003268,
+     "ratio": 1.47785,
+     "better": false
+    },
+    "base_speed_median": {
+     "what": "몸통 속도 중앙값 (m/s)",
+     "left": 0.0004995,
+     "right": 0.0002725,
+     "delta": 0.000227,
+     "ratio": 1.83303,
+     "better": false
+    },
+    "first_command_to_2cm_s_median": {
+     "what": "첫 2 cm (s)",
+     "left": 0.08875,
+     "right": 0.08875,
+     "delta": 0.0,
+     "ratio": 1.0,
+     "better": null
+    },
+    "clear_0p22_s_median": {
+     "what": "0.22 m 회피 (s)",
+     "left": 0.3775,
+     "right": 0.38375000000000004,
+     "delta": -0.00625,
+     "ratio": 0.98371,
+     "better": true
+    },
+    "clear_0p37_s_median": {
+     "what": "0.37 m 회피 (s)",
+     "left": 0.4975,
+     "right": 0.50625,
+     "delta": -0.00875,
+     "ratio": 0.98272,
+     "better": true
+    },
+    "reversal_clear_0p22_s_median": {
+     "what": "방향 반전 0.22 m (s)",
+     "left": 0.9812500000000001,
+     "right": 0.9525,
+     "delta": 0.02875,
+     "ratio": 1.03018,
+     "better": false
+    },
+    "recovery_to_standstill_s_median": {
+     "what": "정지 복귀 (s)",
+     "left": 1.74,
+     "right": 1.44,
+     "delta": 0.3,
+     "ratio": 1.20833,
+     "better": false
+    },
+    "recovery_fail_rate": {
+     "what": "복귀 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "fall_rate": {
+     "what": "낙상률",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "command_step_gap_legs_rad": {
+     "what": "다리 목표 급변 (rad)",
+     "left": 0.7642632126808167,
+     "right": 0.7229434251785278,
+     "delta": 0.04131979,
+     "ratio": 1.05715,
+     "better": false
+    },
+    "hand_torque_abs_max_nm": {
+     "what": "손 토크 최대 (N·m)",
+     "left": 73.7866,
+     "right": 80.0,
+     "delta": -6.2134,
+     "ratio": 0.92233,
+     "better": true
+    },
+    "hand_saturated_step_share": {
+     "what": "손 토크 포화율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "hand_clip_step_share": {
+     "what": "손 자르기 발생 비율",
+     "left": 0.99993,
+     "right": 0.99992,
+     "delta": 1e-05,
+     "ratio": 1.00001,
+     "better": false
+    },
+    "hand_clip_longest_run_ms": {
+     "what": "손 자르기 연속 최장 (ms)",
+     "left": 13300.0,
+     "right": 13300.0,
+     "delta": 0.0,
+     "ratio": 1.0,
+     "better": null
+    },
+    "hand_post_clip_excess_max_rad": {
+     "what": "손 자르기 뒤 초과량 (rad)",
+     "left": 2.03e-06,
+     "right": 0.0,
+     "delta": 2.03e-06,
+     "ratio": null,
+     "better": false
+    },
+    "hand_pre_clip_excess_max_rad": {
+     "what": "손 자르기 전 초과량 (rad)",
+     "left": 7.76537,
+     "right": 7.95147,
+     "delta": -0.1861,
+     "ratio": 0.9766,
+     "better": true
+    },
+    "hand_raw_action_abs_max": {
+     "what": "손 |raw action| 최대",
+     "left": 15.53074,
+     "right": 15.90294,
+     "delta": -0.3722,
+     "ratio": 0.9766,
+     "better": true
+    },
+    "ankle_saturated_step_share": {
+     "what": "발목 포화율",
+     "left": 0.02231,
+     "right": 0.02138,
+     "delta": 0.00093,
+     "ratio": 1.0435,
+     "better": false
+    }
+   }
+  },
+  "Q3_mismatch": {
+   "contrast": "③ − ④",
+   "holds_fixed": "가중치 (R1)",
+   "isolates": "평가 조건 불일치의 몫",
+   "delta": {
+    "foot_travel_median_m": {
+     "what": "정지 발 이동 중앙값 (m)",
+     "left": 0.029403578490018845,
+     "right": 0.029584404081106186,
+     "delta": -0.00018083,
+     "ratio": 0.99389,
+     "better": true
+    },
+    "foot_travel_p95_m": {
+     "what": "정지 발 이동 p95 (m)",
+     "left": 0.04560890924185514,
+     "right": 0.04636733550578355,
+     "delta": -0.00075843,
+     "ratio": 0.98364,
+     "better": true
+    },
+    "foot_travel_mean_m": {
+     "what": "정지 발 이동 평균 (m)",
+     "left": 0.033505106475786306,
+     "right": 0.03769820395245915,
+     "delta": -0.0041931,
+     "ratio": 0.88877,
+     "better": true
+    },
+    "runaway_k": {
+     "what": "폭주 환경 수",
+     "left": 2,
+     "right": 5,
+     "delta": -3.0,
+     "ratio": 0.4,
+     "better": true
+    },
+    "runaway_share": {
+     "what": "폭주 비율",
+     "left": 0.00390625,
+     "right": 0.009765625,
+     "delta": -0.00585938,
+     "ratio": 0.4,
+     "better": true
+    },
+    "standstill_reached_fail_rate": {
+     "what": "정지 도달 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "airborne_share_of_samples": {
+     "what": "동시 공중 비율",
+     "left": 4.1016e-05,
+     "right": 0.0001014,
+     "delta": -6.038e-05,
+     "ratio": 0.4045,
+     "better": true
+    },
+    "head_rate_rms_median": {
+     "what": "머리 흔들림 중앙값 (rad/s)",
+     "left": 0.0010107,
+     "right": 0.0009908,
+     "delta": 1.99e-05,
+     "ratio": 1.02008,
+     "better": false
+    },
+    "base_speed_median": {
+     "what": "몸통 속도 중앙값 (m/s)",
+     "left": 0.0004995,
+     "right": 0.0005219,
+     "delta": -2.24e-05,
+     "ratio": 0.95708,
+     "better": true
+    },
+    "first_command_to_2cm_s_median": {
+     "what": "첫 2 cm (s)",
+     "left": 0.08875,
+     "right": 0.08875,
+     "delta": 0.0,
+     "ratio": 1.0,
+     "better": null
+    },
+    "clear_0p22_s_median": {
+     "what": "0.22 m 회피 (s)",
+     "left": 0.3775,
+     "right": 0.37812500000000004,
+     "delta": -0.000625,
+     "ratio": 0.99835,
+     "better": true
+    },
+    "clear_0p37_s_median": {
+     "what": "0.37 m 회피 (s)",
+     "left": 0.4975,
+     "right": 0.49812500000000004,
+     "delta": -0.000625,
+     "ratio": 0.99875,
+     "better": true
+    },
+    "reversal_clear_0p22_s_median": {
+     "what": "방향 반전 0.22 m (s)",
+     "left": 0.9812500000000001,
+     "right": 0.98375,
+     "delta": -0.0025,
+     "ratio": 0.99746,
+     "better": true
+    },
+    "recovery_to_standstill_s_median": {
+     "what": "정지 복귀 (s)",
+     "left": 1.74,
+     "right": 1.7,
+     "delta": 0.04,
+     "ratio": 1.02353,
+     "better": false
+    },
+    "recovery_fail_rate": {
+     "what": "복귀 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "fall_rate": {
+     "what": "낙상률",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "command_step_gap_legs_rad": {
+     "what": "다리 목표 급변 (rad)",
+     "left": 0.7642632126808167,
+     "right": 0.7644727826118469,
+     "delta": -0.00020957,
+     "ratio": 0.99973,
+     "better": true
+    },
+    "hand_torque_abs_max_nm": {
+     "what": "손 토크 최대 (N·m)",
+     "left": 73.7866,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_saturated_step_share": {
+     "what": "손 토크 포화율",
+     "left": 0.0,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_clip_step_share": {
+     "what": "손 자르기 발생 비율",
+     "left": 0.99993,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_clip_longest_run_ms": {
+     "what": "손 자르기 연속 최장 (ms)",
+     "left": 13300.0,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_post_clip_excess_max_rad": {
+     "what": "손 자르기 뒤 초과량 (rad)",
+     "left": 2.03e-06,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_pre_clip_excess_max_rad": {
+     "what": "손 자르기 전 초과량 (rad)",
+     "left": 7.76537,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_raw_action_abs_max": {
+     "what": "손 |raw action| 최대",
+     "left": 15.53074,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "ankle_saturated_step_share": {
+     "what": "발목 포화율",
+     "left": 0.02231,
+     "right": null,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    }
+   }
+  },
+  "D417_saw": {
+   "contrast": "④ − ①",
+   "holds_fixed": "자르기 (OFF)",
+   "isolates": "D417이 실제로 본 차이",
+   "delta": {
+    "foot_travel_median_m": {
+     "what": "정지 발 이동 중앙값 (m)",
+     "left": 0.029584404081106186,
+     "right": 0.01931737642735243,
+     "delta": 0.01026703,
+     "ratio": 1.53149,
+     "better": false
+    },
+    "foot_travel_p95_m": {
+     "what": "정지 발 이동 p95 (m)",
+     "left": 0.04636733550578355,
+     "right": 0.03028705306351185,
+     "delta": 0.01608028,
+     "ratio": 1.53093,
+     "better": false
+    },
+    "foot_travel_mean_m": {
+     "what": "정지 발 이동 평균 (m)",
+     "left": 0.03769820395245915,
+     "right": 0.01934902538323513,
+     "delta": 0.01834918,
+     "ratio": 1.94833,
+     "better": false
+    },
+    "runaway_k": {
+     "what": "폭주 환경 수",
+     "left": 5,
+     "right": 0,
+     "delta": 5.0,
+     "ratio": null,
+     "better": false
+    },
+    "runaway_share": {
+     "what": "폭주 비율",
+     "left": 0.009765625,
+     "right": 0.0,
+     "delta": 0.00976562,
+     "ratio": null,
+     "better": false
+    },
+    "standstill_reached_fail_rate": {
+     "what": "정지 도달 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "airborne_share_of_samples": {
+     "what": "동시 공중 비율",
+     "left": 0.0001014,
+     "right": 2.197e-06,
+     "delta": 9.92e-05,
+     "ratio": 46.15385,
+     "better": false
+    },
+    "head_rate_rms_median": {
+     "what": "머리 흔들림 중앙값 (rad/s)",
+     "left": 0.0009908,
+     "right": 0.0006874,
+     "delta": 0.0003034,
+     "ratio": 1.44137,
+     "better": false
+    },
+    "base_speed_median": {
+     "what": "몸통 속도 중앙값 (m/s)",
+     "left": 0.0005219,
+     "right": 0.0002866,
+     "delta": 0.0002353,
+     "ratio": 1.821,
+     "better": false
+    },
+    "first_command_to_2cm_s_median": {
+     "what": "첫 2 cm (s)",
+     "left": 0.08875,
+     "right": 0.09,
+     "delta": -0.00125,
+     "ratio": 0.98611,
+     "better": true
+    },
+    "clear_0p22_s_median": {
+     "what": "0.22 m 회피 (s)",
+     "left": 0.37812500000000004,
+     "right": 0.38375000000000004,
+     "delta": -0.005625,
+     "ratio": 0.98534,
+     "better": true
+    },
+    "clear_0p37_s_median": {
+     "what": "0.37 m 회피 (s)",
+     "left": 0.49812500000000004,
+     "right": 0.5075000000000001,
+     "delta": -0.009375,
+     "ratio": 0.98153,
+     "better": true
+    },
+    "reversal_clear_0p22_s_median": {
+     "what": "방향 반전 0.22 m (s)",
+     "left": 0.98375,
+     "right": 0.9575,
+     "delta": 0.02625,
+     "ratio": 1.02742,
+     "better": false
+    },
+    "recovery_to_standstill_s_median": {
+     "what": "정지 복귀 (s)",
+     "left": 1.7,
+     "right": 1.42,
+     "delta": 0.28,
+     "ratio": 1.19718,
+     "better": false
+    },
+    "recovery_fail_rate": {
+     "what": "복귀 실패율",
+     "left": 0.0,
+     "right": 0.0,
+     "delta": 0.0,
+     "ratio": null,
+     "better": null
+    },
+    "fall_rate": {
+     "what": "낙상률",
+     "left": 0.0,
+     "right": 0.0009765625,
+     "delta": -0.00097656,
+     "ratio": 0.0,
+     "better": true
+    },
+    "command_step_gap_legs_rad": {
+     "what": "다리 목표 급변 (rad)",
+     "left": 0.7644727826118469,
+     "right": 0.7228370308876038,
+     "delta": 0.04163575,
+     "ratio": 1.0576,
+     "better": false
+    },
+    "hand_torque_abs_max_nm": {
+     "what": "손 토크 최대 (N·m)",
+     "left": null,
+     "right": 300.0,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_saturated_step_share": {
+     "what": "손 토크 포화율",
+     "left": null,
+     "right": 0.04616,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_clip_step_share": {
+     "what": "손 자르기 발생 비율",
+     "left": null,
+     "right": 0.0,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_clip_longest_run_ms": {
+     "what": "손 자르기 연속 최장 (ms)",
+     "left": null,
+     "right": 0.0,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_post_clip_excess_max_rad": {
+     "what": "손 자르기 뒤 초과량 (rad)",
+     "left": null,
+     "right": 7.88705969,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_pre_clip_excess_max_rad": {
+     "what": "손 자르기 전 초과량 (rad)",
+     "left": null,
+     "right": 7.88706,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "hand_raw_action_abs_max": {
+     "what": "손 |raw action| 최대",
+     "left": null,
+     "right": 15.77412,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    },
+    "ankle_saturated_step_share": {
+     "what": "발목 포화율",
+     "left": null,
+     "right": 0.01857,
+     "delta": null,
+     "ratio": null,
+     "better": null
+    }
+   }
+  }
+ },
+ "d417_preserved": "[확실] D417의 수치와 판정은 소급 변경하지 않았다. ①·④가 그 파일이고 ②·③이 D419의 새 측정이다. **기존 R1 평가(④)에 자르기가 적용되지 않았다**는 사실은 D418 ㄷ에 적었고 여기서도 `hand_clip_setting`과 `clip_evidence`로 드러난다",
+ "single_seed_note": "[확실] 학습 시드는 하나(20271101)다. 네 칸의 차이를 **일반적 성능 우월성으로 단정하지 않는다** - 원인 분리가 목적이다",
+ "note": "[확실] 측정을 읽기만 했다 - 새 평가도 학습도 돌리지 않았다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3b_comparison.json",
+  "script": "scripts/f4_pilot3b_compare.py",
+  "run_id": "f4_pilot3b_comparison",
+  "generating_commit_inferred": "78f34d63ee92",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "357afd3d740be8049fc7bf8ebbcbd3285751ae49e88f6adff04bee6600defe2d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

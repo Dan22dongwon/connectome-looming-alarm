@@ -1,0 +1,76 @@
+{
+ "stage": "fig15_engineered_pairs",
+ "registered": "D370",
+ "pair": [
+  "circuit_gf",
+  "engineered"
+ ],
+ "distances": {
+  "5.4": {
+   "run": "near_d5p4",
+   "shared_balls": 37,
+   "gf_avoided_engineered_hit": 11,
+   "gf_hit_engineered_avoided": 4,
+   "both_avoided": 7,
+   "both_hit": 15,
+   "recorded_pairs": 5,
+   "recorded_pairs_differing": 1,
+   "chosen_ball": [
+    1,
+    0
+   ],
+   "chosen_rule": "결과가 다른 짝의 (환경, 계획) 첫 번째",
+   "chosen": {
+    "circuit_gf": {
+     "file": "circuit_gf_hit_bearing_minus_1.mp4",
+     "hit": true,
+     "bearing_deg": -20.48
+    },
+    "engineered": {
+     "file": "engineered_avoid_bearing_minus_1.mp4",
+     "hit": false,
+     "bearing_deg": -20.48
+    }
+   }
+  },
+  "7.4": {
+   "run": "far_d7p4",
+   "shared_balls": 37,
+   "gf_avoided_engineered_hit": 2,
+   "gf_hit_engineered_avoided": 4,
+   "both_avoided": 30,
+   "both_hit": 1,
+   "recorded_pairs": 4,
+   "recorded_pairs_differing": 0,
+   "chosen_ball": [
+    0,
+    2
+   ],
+   "chosen_rule": "결과가 다른 짝이 없어 **첫 짝**(결과가 같다)",
+   "chosen": {
+    "circuit_gf": {
+     "file": "circuit_gf_avoid_bearing_minus_2.mp4",
+     "hit": false,
+     "bearing_deg": -21.2
+    },
+    "engineered": {
+     "file": "engineered_avoid_bearing_minus_2.mp4",
+     "hit": false,
+     "bearing_deg": -21.2
+    }
+   }
+  }
+ },
+ "note": "[확실] D370 규칙의 집행. 폐루프 기록에서 **같은 공**을 두 감지기가 모두 본 짝만 센다. ⑥ 대 ④의 칸은 전부 `[불확실]`이다(캡처 실현 헛경보 차 0.043 > 0.03, D331) - 장면은 예시이며 판정이 아니다.",
+ "_provenance": {
+  "source": "reports/f3_d370_engineered_pairs.json",
+  "script": "scripts/d370_engineered_pairs.py",
+  "run_id": "fig15_engineered_pairs",
+  "generating_commit_inferred": "9121526098dd",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "48c97a4ddb1805f66a10a445d8915e6ee359c4568ef431b945d516f2630cde36",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

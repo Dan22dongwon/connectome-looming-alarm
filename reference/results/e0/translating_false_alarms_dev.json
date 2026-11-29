@@ -1,0 +1,48 @@
+{
+ "split": "dev",
+ "stimulus": "translating",
+ "n_clips": 68,
+ "readout": {
+  "window_ms": 20.0,
+  "on_spikes": 2,
+  "off_spikes": 1,
+  "refractory_ms": 100.0
+ },
+ "triggered": {
+  "intact": 68,
+  "lc4_isolated": 23,
+  "lplc2_isolated": 68
+ },
+ "gf_rate_hz_median": {
+  "intact": 43.0,
+  "lc4_isolated": 1.0,
+  "lplc2_isolated": 36.33333333333333
+ },
+ "lc4_rate_hz_median": 25.189102564102566,
+ "lplc2_rate_hz_median": 3.56031746031746,
+ "trigger_s": {
+  "median": 0.3355,
+  "p25": 0.14825,
+  "p75": 0.45375
+ },
+ "delay_after_motion_s": {
+  "median": 0.04516666666666669,
+  "min": -0.36,
+  "max": 0.14366666666666666
+ },
+ "n_trigger_before_center_crossing": 68,
+ "n_center_crossing_defined": 68,
+ "expansion_max_rad_s_median": 0.35828907607144544,
+ "note": "[확실] 횡단 클립에는 카메라 회전이 없다. 자기 움직임 보정과 무관한 오경보다.",
+ "_provenance": {
+  "source": "reports/translating_false_alarms_dev.json",
+  "script": "src/eval/translating_analysis.py",
+  "run_id": "translating_false_alarms_dev",
+  "generating_commit_inferred": "3e82fea2f475",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "3fae9bbf5441b1e05f0121f3033971e90ada21197da6e5a92608eb2be84185b3",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

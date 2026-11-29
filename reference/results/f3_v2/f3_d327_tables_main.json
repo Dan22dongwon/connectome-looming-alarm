@@ -1,0 +1,795 @@
+{
+ "stage": "d327_tables",
+ "registered": "D327",
+ "reading": "main",
+ "cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "per_cell": {
+  "circuit_gf": {
+   "d4p4_off0p15": {
+    "n_ball": 811,
+    "avoid": 0.1443,
+    "avoid_ci95": [
+     0.1218,
+     0.1701
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 772,
+    "avoid": 0.4637,
+    "avoid_ci95": [
+     0.4288,
+     0.499
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 740,
+    "avoid": 0.7486,
+    "avoid_ci95": [
+     0.7162,
+     0.7786
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 727,
+    "avoid": 0.8418,
+    "avoid_ci95": [
+     0.8135,
+     0.8665
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 790,
+    "avoid": 0.0165,
+    "avoid_ci95": [
+     0.0096,
+     0.0279
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1486,
+    "avoid_ci95": [
+     0.1252,
+     0.1756
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 735,
+    "avoid": 0.3075,
+    "avoid_ci95": [
+     0.2752,
+     0.3418
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s1": {
+   "d4p4_off0p15": {
+    "n_ball": 812,
+    "avoid": 0.0751,
+    "avoid_ci95": [
+     0.0589,
+     0.0953
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.2953,
+    "avoid_ci95": [
+     0.2643,
+     0.3282
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 751,
+    "avoid": 0.486,
+    "avoid_ci95": [
+     0.4504,
+     0.5217
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 734,
+    "avoid": 0.5123,
+    "avoid_ci95": [
+     0.4761,
+     0.5483
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 793,
+    "avoid": 0.005,
+    "avoid_ci95": [
+     0.002,
+     0.0129
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 768,
+    "avoid": 0.0729,
+    "avoid_ci95": [
+     0.0566,
+     0.0935
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 744,
+    "avoid": 0.1599,
+    "avoid_ci95": [
+     0.1354,
+     0.188
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s2": {
+   "d4p4_off0p15": {
+    "n_ball": 813,
+    "avoid": 0.0947,
+    "avoid_ci95": [
+     0.0764,
+     0.1168
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.3068,
+    "avoid_ci95": [
+     0.2754,
+     0.3401
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 749,
+    "avoid": 0.514,
+    "avoid_ci95": [
+     0.4782,
+     0.5497
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.5648,
+    "avoid_ci95": [
+     0.5287,
+     0.6003
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 792,
+    "avoid": 0.0126,
+    "avoid_ci95": [
+     0.0069,
+     0.0231
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1108,
+    "avoid_ci95": [
+     0.0905,
+     0.135
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 741,
+    "avoid": 0.2524,
+    "avoid_ci95": [
+     0.2224,
+     0.2849
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "d4p4_off0p15": {
+    "n_ball": 816,
+    "avoid": 0.0355,
+    "avoid_ci95": [
+     0.0249,
+     0.0506
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 783,
+    "avoid": 0.1826,
+    "avoid_ci95": [
+     0.1571,
+     0.2112
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 754,
+    "avoid": 0.3607,
+    "avoid_ci95": [
+     0.3273,
+     0.3956
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 736,
+    "avoid": 0.447,
+    "avoid_ci95": [
+     0.4115,
+     0.4831
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 793,
+    "avoid": 0.0025,
+    "avoid_ci95": [
+     0.0007,
+     0.0091
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 771,
+    "avoid": 0.0389,
+    "avoid_ci95": [
+     0.0274,
+     0.055
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 747,
+    "avoid": 0.1285,
+    "avoid_ci95": [
+     0.1064,
+     0.1544
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s4": {
+   "d4p4_off0p15": {
+    "n_ball": 812,
+    "avoid": 0.0961,
+    "avoid_ci95": [
+     0.0777,
+     0.1183
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 779,
+    "avoid": 0.3453,
+    "avoid_ci95": [
+     0.3128,
+     0.3794
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 748,
+    "avoid": 0.5027,
+    "avoid_ci95": [
+     0.4669,
+     0.5384
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 734,
+    "avoid": 0.5695,
+    "avoid_ci95": [
+     0.5334,
+     0.6049
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 792,
+    "avoid": 0.0189,
+    "avoid_ci95": [
+     0.0115,
+     0.031
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1017,
+    "avoid_ci95": [
+     0.0823,
+     0.1251
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 741,
+    "avoid": 0.2848,
+    "avoid_ci95": [
+     0.2534,
+     0.3183
+    ]
+   }
+  },
+  "circuit_shuffled_gf_s5": {
+   "d4p4_off0p15": {
+    "n_ball": 813,
+    "avoid": 0.0984,
+    "avoid_ci95": [
+     0.0798,
+     0.1208
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 778,
+    "avoid": 0.3638,
+    "avoid_ci95": [
+     0.3307,
+     0.3982
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 749,
+    "avoid": 0.518,
+    "avoid_ci95": [
+     0.4822,
+     0.5536
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 733,
+    "avoid": 0.5744,
+    "avoid_ci95": [
+     0.5383,
+     0.6097
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 793,
+    "avoid": 0.0139,
+    "avoid_ci95": [
+     0.0078,
+     0.0247
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 767,
+    "avoid": 0.1239,
+    "avoid_ci95": [
+     0.1024,
+     0.1491
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 744,
+    "avoid": 0.2608,
+    "avoid_ci95": [
+     0.2305,
+     0.2935
+    ]
+   }
+  },
+  "circuit_hemi_gf_s3": {
+   "d4p4_off0p15": {
+    "n_ball": 808,
+    "avoid": 0.1535,
+    "avoid_ci95": [
+     0.1303,
+     0.18
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 770,
+    "avoid": 0.4494,
+    "avoid_ci95": [
+     0.4146,
+     0.4847
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 740,
+    "avoid": 0.75,
+    "avoid_ci95": [
+     0.7176,
+     0.7799
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 726,
+    "avoid": 0.8691,
+    "avoid_ci95": [
+     0.8427,
+     0.8917
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 789,
+    "avoid": 0.0304,
+    "avoid_ci95": [
+     0.0205,
+     0.0449
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 761,
+    "avoid": 0.1656,
+    "avoid_ci95": [
+     0.1409,
+     0.1936
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 736,
+    "avoid": 0.3832,
+    "avoid_ci95": [
+     0.3487,
+     0.4188
+    ]
+   }
+  },
+  "circuit_hemi_gf_s2": {
+   "d4p4_off0p15": {
+    "n_ball": 809,
+    "avoid": 0.1817,
+    "avoid_ci95": [
+     0.1567,
+     0.2098
+    ]
+   },
+   "d5p4_off0p15": {
+    "n_ball": 770,
+    "avoid": 0.4948,
+    "avoid_ci95": [
+     0.4596,
+     0.5301
+    ]
+   },
+   "d6p4_off0p15": {
+    "n_ball": 737,
+    "avoid": 0.8426,
+    "avoid_ci95": [
+     0.8145,
+     0.8671
+    ]
+   },
+   "d7p4_off0p15": {
+    "n_ball": 726,
+    "avoid": 0.9284,
+    "avoid_ci95": [
+     0.9073,
+     0.945
+    ]
+   },
+   "d5p4_off0p00": {
+    "n_ball": 789,
+    "avoid": 0.0241,
+    "avoid_ci95": [
+     0.0155,
+     0.0373
+    ]
+   },
+   "d6p4_off0p00": {
+    "n_ball": 764,
+    "avoid": 0.1662,
+    "avoid_ci95": [
+     0.1415,
+     0.1943
+    ]
+   },
+   "d7p4_off0p00": {
+    "n_ball": 736,
+    "avoid": 0.4035,
+    "avoid_ci95": [
+     0.3687,
+     0.4394
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "circuit_shuffled_gf_s1": {
+   "cell_mean": 0.1521,
+   "cell_mean_ci95": [
+    0.1379,
+    0.1667
+   ],
+   "pooled": 0.1482,
+   "pooled_ci95": [
+    0.1342,
+    0.1626
+   ],
+   "n_a": 5342,
+   "n_b": 5381,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s2": {
+   "cell_mean": 0.1164,
+   "cell_mean_ci95": [
+    0.1015,
+    0.131
+   ],
+   "pooled": 0.1133,
+   "pooled_ci95": [
+    0.0986,
+    0.1277
+   ],
+   "n_a": 5342,
+   "n_b": 5374,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s3": {
+   "cell_mean": 0.2107,
+   "cell_mean_ci95": [
+    0.197,
+    0.2245
+   ],
+   "pooled": 0.2064,
+   "pooled_ci95": [
+    0.1929,
+    0.22
+   ],
+   "n_a": 5342,
+   "n_b": 5400,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s4": {
+   "cell_mean": 0.1074,
+   "cell_mean_ci95": [
+    0.0924,
+    0.1224
+   ],
+   "pooled": 0.1043,
+   "pooled_ci95": [
+    0.0895,
+    0.1191
+   ],
+   "n_a": 5342,
+   "n_b": 5373,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_shuffled_gf_s5": {
+   "cell_mean": 0.1026,
+   "cell_mean_ci95": [
+    0.0876,
+    0.1174
+   ],
+   "pooled": 0.0995,
+   "pooled_ci95": [
+    0.0847,
+    0.1141
+   ],
+   "n_a": 5342,
+   "n_b": 5377,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_hemi_gf_s3": {
+   "cell_mean": -0.0186,
+   "cell_mean_ci95": [
+    -0.0332,
+    -0.0034
+   ],
+   "pooled": -0.0185,
+   "pooled_ci95": [
+    -0.0331,
+    -0.0033
+   ],
+   "n_a": 5342,
+   "n_b": 5330,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  },
+  "circuit_hemi_gf_s2": {
+   "cell_mean": -0.0529,
+   "cell_mean_ci95": [
+    -0.0674,
+    -0.0383
+   ],
+   "pooled": -0.0518,
+   "pooled_ci95": [
+    -0.0662,
+    -0.0374
+   ],
+   "n_a": 5342,
+   "n_b": 5331,
+   "cells": 7,
+   "iters": 10000,
+   "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+  }
+ },
+ "family_span": {
+  "global": {
+   "n": 5,
+   "min": 0.1026,
+   "min_readout": "circuit_shuffled_gf_s5",
+   "median": 0.1164,
+   "max": 0.2107,
+   "max_readout": "circuit_shuffled_gf_s3"
+  },
+  "hemi_preserving": {
+   "n": 2,
+   "min": -0.0529,
+   "min_readout": "circuit_hemi_gf_s2",
+   "median": -0.0186,
+   "max": -0.0186,
+   "max_readout": "circuit_hemi_gf_s3"
+  }
+ },
+ "capture_fa": {
+  "status": "쟀다",
+  "gf_false_alarm_rate": 0.043,
+  "threshold": 0.03,
+  "gaps": {
+   "circuit_shuffled_gf_s1": 0.0104,
+   "circuit_shuffled_gf_s2": 0.0169,
+   "circuit_shuffled_gf_s3": 0.0235,
+   "circuit_shuffled_gf_s4": 0.0377,
+   "circuit_shuffled_gf_s5": 0.0234,
+   "circuit_hemi_gf_s3": 0.0325,
+   "circuit_hemi_gf_s2": 0.0377
+  },
+  "flagged": [
+   "circuit_hemi_gf_s2",
+   "circuit_hemi_gf_s3",
+   "circuit_shuffled_gf_s4"
+  ],
+  "rule": "D292 (2): 캡처 실현 헛경보 차가 0.03을 넘으면 그 짝 판정에 `[불확실]`을 붙인다 - 표시만 하고 판정에서 빼지 않는다",
+  "source": {
+   "gf_timing": "f3_alarm_timing_v5c_pooled_fa010.json",
+   "readouts": "f3_gf_readouts_v5c.json"
+  }
+ },
+ "quality_gate": {
+  "registered": "D296",
+  "rows": {},
+  "note": "[확실] 떼어 둔 층의 방향 정답률이 문턱 밑이면 `[불확실]`을 붙이고 **판정은 한다**"
+ },
+ "verdict_da": {
+  "registered": "D327 · D201 (c) · D208",
+  "rows": {
+   "circuit_shuffled_gf_s1": {
+    "point": 0.1521,
+    "ci95": [
+     0.1379,
+     0.1667
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0104,
+    "quality": null,
+    "mark": ""
+   },
+   "circuit_shuffled_gf_s2": {
+    "point": 0.1164,
+    "ci95": [
+     0.1015,
+     0.131
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0169,
+    "quality": null,
+    "mark": ""
+   },
+   "circuit_shuffled_gf_s3": {
+    "point": 0.2107,
+    "ci95": [
+     0.197,
+     0.2245
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0235,
+    "quality": null,
+    "mark": ""
+   },
+   "circuit_shuffled_gf_s4": {
+    "point": 0.1074,
+    "ci95": [
+     0.0924,
+     0.1224
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0377,
+    "quality": null,
+    "mark": "[불확실]"
+   },
+   "circuit_shuffled_gf_s5": {
+    "point": 0.1026,
+    "ci95": [
+     0.0876,
+     0.1174
+    ],
+    "excludes_zero": true,
+    "gf_higher": true,
+    "holds": true,
+    "capture_fa_gap": 0.0234,
+    "quality": null,
+    "mark": ""
+   }
+  },
+  "measured": [
+   "circuit_shuffled_gf_s1",
+   "circuit_shuffled_gf_s2",
+   "circuit_shuffled_gf_s3",
+   "circuit_shuffled_gf_s4",
+   "circuit_shuffled_gf_s5"
+  ],
+  "failed": [],
+  "missing": [],
+  "verdict": "성립한다",
+  "wording": "**⑥이 전역 섞기 GF 실현 다섯 전부보다 높다** (각 짝 차이의 95 % 구간이 0을 포함하지 않는다) - 1차 (다)와 같은 방향이다. 단 1개 실현에 `[불확실]`이 붙는다 - circuit_shuffled_gf_s4(D292 (2) 캡처 FA 차 0.0377)",
+  "statistic": "독립 표본 부트스트랩 칸 평균 (D314·D327) · 퍼짐 조건 없음"
+ },
+ "verdict_e": {
+  "registered": "D218 · D229 · D234 · D327",
+  "rows": {
+   "circuit_hemi_gf_s3": {
+    "point": -0.0186,
+    "ci95": [
+     -0.0332,
+     -0.0034
+    ],
+    "excludes_zero": true,
+    "v1_point": -0.0468,
+    "same_sign_as_v1": true,
+    "gf_input_sum_ratio": 1.1499,
+    "capture_fa_gap": 0.0325,
+    "quality": null,
+    "mark": "[불확실]"
+   },
+   "circuit_hemi_gf_s2": {
+    "point": -0.0529,
+    "ci95": [
+     -0.0674,
+     -0.0383
+    ],
+    "excludes_zero": true,
+    "v1_point": -0.1152,
+    "same_sign_as_v1": true,
+    "gf_input_sum_ratio": 1.153,
+    "capture_fa_gap": 0.0377,
+    "quality": null,
+    "mark": "[불확실]"
+   }
+  },
+  "measured": [
+   "circuit_hemi_gf_s3",
+   "circuit_hemi_gf_s2"
+  ],
+  "verdict": "1차와 같다",
+  "wording": "(e) v2: circuit_hemi_gf_s3 -0.0186 [-0.0332, -0.0034] (1차 -0.0468) · circuit_hemi_gf_s2 -0.0529 [-0.0674, -0.0383] (1차 -0.1152). **섞기 쪽 GF 입력 합이 늘어난 교란을 같이 읽는다** - 입력 합을 고정하지 않았으므로 '섞기가 더 좋다'로 읽지 않는다 (D231·D234)"
+ },
+ "marks_before_fix": null,
+ "skipped": [],
+ "note": "[확실] 구간은 독립 표본 부트스트랩이다 (D314·D327). 계획 번호를 ⑥에 맞췄어도 같은 공 계획에서 결과가 27~36 % 뒤집히므로 (D322) 짝 상관을 가정하지 않는다. 없는 칸은 0으로 메우지 않고 빼고 `skipped`에 적었다",
+ "gf_input_sums": {
+  "intact": 1601.0,
+  "ratio": {
+   "circuit_shuffled_gf_s1": 1.1699,
+   "circuit_shuffled_gf_s2": 1.1886,
+   "circuit_shuffled_gf_s3": 1.1874,
+   "circuit_shuffled_gf_s4": 1.2142,
+   "circuit_shuffled_gf_s5": 1.2167,
+   "circuit_hemi_gf_s3": 1.1499,
+   "circuit_hemi_gf_s2": 1.153
+  }
+ },
+ "_provenance": {
+  "source": "reports/f3_d327_tables_main.json",
+  "script": "scripts/d327_tables.py",
+  "run_id": "d327_tables",
+  "generating_commit_inferred": "dce9d4bd7ea2",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "f3776b232d866b61bcdaec57ed9b4bd24bbb67448bfb93d334ff1420f6a42388",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

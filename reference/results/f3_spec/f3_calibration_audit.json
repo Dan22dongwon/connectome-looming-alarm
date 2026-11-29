@@ -1,0 +1,539 @@
+{
+ "stage": "f3_calibration_audit",
+ "registered_decision": "D206",
+ "registered": {
+  "timing": "f3_alarm_timing_coincide.json",
+  "capture": "f3_capture_coincide",
+  "why": "D111이 주 과제 결합을 `coincide`로 고정했고(평가·학습 모두 주 과제 정의를 쓴다) D121이 그 결합으로 캡처를 **다시 뜨도록** 등록했다 - 독립 결합 캡처 결과는 `[탐색]`으로 보존하라고 적혀 있다. 매니페스트도 재촬영본에만 `coupling: coincide`가 적혀 있다 `[확실]`"
+ },
+ "pre_reshoot": {
+  "timing": "f3_alarm_timing.json",
+  "capture": "f3_capture",
+  "mark": "재촬영 전 보정 하의 결과 (D203·D206)"
+ },
+ "readout_reports": {
+  "f3_gf_readouts.json": "f3_capture"
+ },
+ "totals": {
+  "재촬영 전": 51,
+  "등록": 8
+ },
+ "groups": [
+  {
+   "group": "주 폐루프 25회",
+   "why": "D196 학습된 정책의 폐루프 평가 - D178 간격 판정의 자료",
+   "n_files": 25,
+   "counts": {
+    "재촬영 전": 25
+   },
+   "files": [
+    {
+     "file": "f3_loop_surrogate_circuit_gf_seed20230907.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_gf_seed20240312.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_gf_seed20250615.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_gf_seed20261019.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_gf_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_pattern_seed20230907.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_pattern_seed20240312.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_pattern_seed20250615.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_pattern_seed20261019.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_pattern_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_shuffled_seed20230907.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_shuffled_seed20240312.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_shuffled_seed20250615.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_shuffled_seed20261019.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_circuit_shuffled_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_engineered_seed20230907.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_engineered_seed20240312.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_engineered_seed20250615.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_engineered_seed20261019.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_engineered_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_ttc_integrator_seed20230907.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_ttc_integrator_seed20240312.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_ttc_integrator_seed20250615.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_ttc_integrator_seed20261019.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_loop_surrogate_ttc_integrator_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    }
+   ]
+  },
+  {
+   "group": "GF 특이성 1단계",
+   "why": "D200·D201 판독별 사람 규칙 폐루프",
+   "n_files": 19,
+   "counts": {
+    "재촬영 전": 19
+   },
+   "files": [
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNg40.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp01.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp02.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp04.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp05.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp06.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp103.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp11.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp35.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNp71.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_dn_DNpe025.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_gf.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf_s1.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf_s2.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf_s3.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf_s4.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_shuffled_gf_s5.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    }
+   ]
+  },
+  {
+   "group": "D204 Q3 배선 대조",
+   "why": "D204 섞기 실현 5개",
+   "n_files": 5,
+   "counts": {
+    "재촬영 전": 5
+   },
+   "files": [
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2_s1.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2_s2.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2_s3.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2_s4.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_spec/f3_spec_circuit_pattern_hemi2_s5.json",
+     "sources": [
+      "f3_gf_readouts.json"
+     ],
+     "verdict": "재촬영 전"
+    }
+   ]
+  },
+  {
+   "group": "관문·대리 표",
+   "why": "D160 관문과 그 녹화 - 2단계 학습이 베낀 대리 표의 출처",
+   "n_files": 8,
+   "counts": {
+    "등록": 8
+   },
+   "files": [
+    {
+     "file": "f3_rule_gate.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_fa_scene.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_rebuilt.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_rebuilt_gf.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_record.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_record_nooutcome.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_smoke.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    },
+    {
+     "file": "f3_rule_gate_smoke2.json",
+     "sources": [
+      "f3_alarm_timing_coincide.json"
+     ],
+     "verdict": "등록"
+    }
+   ]
+  },
+  {
+   "group": "D179 녹화",
+   "why": "⑥·④ 같은 공 장면 녹화",
+   "n_files": 2,
+   "counts": {
+    "재촬영 전": 2
+   },
+   "files": [
+    {
+     "file": "f3_record_surrogate_circuit_gf_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    },
+    {
+     "file": "f3_record_surrogate_engineered_seed20271101.json",
+     "sources": [
+      "f3_alarm_timing.json"
+     ],
+     "verdict": "재촬영 전"
+    }
+   ]
+  }
+ ],
+ "thresholds": {
+  "reading": "해독기 확률 (D162의 주 판독)",
+  "rows": [
+   {
+    "detector": "circuit_gf",
+    "pre_reshoot": 0.191896,
+    "registered": 0.234718,
+    "diff": 0.042822,
+    "note": null
+   },
+   {
+    "detector": "circuit_pattern",
+    "pre_reshoot": 0.232542,
+    "registered": 0.234321,
+    "diff": 0.001779,
+    "note": null
+   },
+   {
+    "detector": "circuit_shuffled",
+    "pre_reshoot": 0.195802,
+    "registered": 0.254047,
+    "diff": 0.058245,
+    "note": null
+   },
+   {
+    "detector": "engineered",
+    "pre_reshoot": 0.208895,
+    "registered": 0.218598,
+    "diff": 0.009703,
+    "note": null
+   },
+   {
+    "detector": "ttc_integrator",
+    "pre_reshoot": null,
+    "registered": 0.26142,
+    "diff": null,
+    "note": "재촬영 전 보정에 **해독기 확률 줄이 없다** - 그 실행은 퇴화한 `보정 임계`(1e-06)로 돌았다"
+   }
+  ],
+  "fa_ceiling": 0.2
+ },
+ "note": "[확실] 측정만 - 아무것도 재실행하지 않았다. 판정은 보고서에 적힌 보정 출처를 그대로 센 것이고, 간접 출처(판독 적합 보고서)는 그 파일의 `capture_dir`로 따라갔다",
+ "_provenance": {
+  "source": "reports/f3_calibration_audit.json",
+  "script": "scripts/f3_calibration_audit.py",
+  "run_id": "f3_calibration_audit",
+  "generating_commit_inferred": "15be50a08e12",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "8e426db23c39aabc2e32aab70f7da4a398fbb3fe3de5b597d2f15d8eed68c6c7",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,880 @@
+{
+ "stage": "f3_hemi_table",
+ "registered": "D218 · D229 · D231",
+ "no_gpu": true,
+ "hemi_dir": "./reports/f3_spec_hemi",
+ "spec_dir": "./reports/f3_spec_coincide",
+ "calibration": "등록 보정 (D206) - f3_alarm_timing_coincide.json · 적합은 새 파일 f3_gf_readouts_hemi.json (D225)",
+ "run_to_run_spread": {
+  "value": 0.0273,
+  "mark": "[확실]",
+  "source": "등록 보정 묶음에서 직접 쟀다 (D220)"
+ },
+ "real": {
+  "circuit_gf": {
+   "avoid_rate": 0.3761,
+   "ci95": [
+    0.3487,
+    0.4043
+   ]
+  },
+  "circuit_pattern_hemi2": {
+   "avoid_rate": 0.4458,
+   "ci95": [
+    0.4173,
+    0.4746
+   ]
+  }
+ },
+ "arms": {
+  "gf_hemisphere_preserving": [
+   {
+    "readout": "circuit_hemi_gf_s1",
+    "shuffle_seed": 1,
+    "avoid_rate": 0.4314,
+    "ci95": [
+     -0.0973,
+     -0.0141
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.4314,
+    "point": -0.0553,
+    "excludes_zero": true,
+    "n_envs_same_direction": 19,
+    "direction_phrase": "19/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A < B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_gf_s2",
+    "shuffle_seed": 2,
+    "avoid_rate": 0.4912,
+    "ci95": [
+     -0.1694,
+     -0.061
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.4912,
+    "point": -0.1152,
+    "excludes_zero": true,
+    "n_envs_same_direction": 23,
+    "direction_phrase": "23/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A < B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_gf_s3",
+    "shuffle_seed": 3,
+    "avoid_rate": 0.4228,
+    "ci95": [
+     -0.0953,
+     0.0022
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.4228,
+    "point": -0.0468,
+    "excludes_zero": false,
+    "n_envs_same_direction": 20,
+    "direction_phrase": "20/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_gf_s4",
+    "shuffle_seed": 4,
+    "avoid_rate": 0.4873,
+    "ci95": [
+     -0.1585,
+     -0.0649
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.4873,
+    "point": -0.1113,
+    "excludes_zero": true,
+    "n_envs_same_direction": 26,
+    "direction_phrase": "26/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A < B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_gf_s5",
+    "shuffle_seed": 5,
+    "avoid_rate": 0.4337,
+    "ci95": [
+     -0.1092,
+     -0.01
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.4337,
+    "point": -0.0576,
+    "excludes_zero": true,
+    "n_envs_same_direction": 19,
+    "direction_phrase": "19/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A < B",
+    "n_without_outcome": 0
+   }
+  ],
+  "hemi2_hemisphere_preserving": [
+   {
+    "readout": "circuit_hemi_hemi2_s1",
+    "shuffle_seed": 1,
+    "avoid_rate": 0.4616,
+    "ci95": [
+     -0.0586,
+     0.028
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.4616,
+    "point": -0.0158,
+    "excludes_zero": false,
+    "n_envs_same_direction": 19,
+    "direction_phrase": "19/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": false,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_hemi2_s2",
+    "shuffle_seed": 2,
+    "avoid_rate": 0.4752,
+    "ci95": [
+     -0.0804,
+     0.0225
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.4752,
+    "point": -0.0294,
+    "excludes_zero": false,
+    "n_envs_same_direction": 17,
+    "direction_phrase": "17/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_hemi2_s3",
+    "shuffle_seed": 3,
+    "avoid_rate": 0.4556,
+    "ci95": [
+     -0.0565,
+     0.0382
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.4556,
+    "point": -0.0098,
+    "excludes_zero": false,
+    "n_envs_same_direction": 17,
+    "direction_phrase": "17/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": false,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_hemi2_s4",
+    "shuffle_seed": 4,
+    "avoid_rate": 0.4378,
+    "ci95": [
+     -0.0367,
+     0.0524
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.4378,
+    "point": 0.008,
+    "excludes_zero": false,
+    "n_envs_same_direction": 15,
+    "direction_phrase": "15/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": false,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_hemi_hemi2_s5",
+    "shuffle_seed": 5,
+    "avoid_rate": 0.4671,
+    "ci95": [
+     -0.0634,
+     0.0203
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.4671,
+    "point": -0.0213,
+    "excludes_zero": false,
+    "n_envs_same_direction": 17,
+    "direction_phrase": "17/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": false,
+    "order_claimable": false,
+    "direction": null,
+    "n_without_outcome": 0
+   }
+  ],
+  "gf_hemisphere_ignoring_legacy": [
+   {
+    "readout": "circuit_shuffled_gf",
+    "shuffle_seed": null,
+    "avoid_rate": 0.2517,
+    "ci95": [
+     0.0784,
+     0.1726
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2517,
+    "point": 0.1244,
+    "excludes_zero": true,
+    "n_envs_same_direction": 26,
+    "direction_phrase": "26/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_shuffled_gf_s1",
+    "shuffle_seed": 1,
+    "avoid_rate": 0.2451,
+    "ci95": [
+     0.0847,
+     0.1782
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2451,
+    "point": 0.131,
+    "excludes_zero": true,
+    "n_envs_same_direction": 26,
+    "direction_phrase": "26/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_shuffled_gf_s2",
+    "shuffle_seed": 2,
+    "avoid_rate": 0.2673,
+    "ci95": [
+     0.0794,
+     0.1392
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2673,
+    "point": 0.1088,
+    "excludes_zero": true,
+    "n_envs_same_direction": 28,
+    "direction_phrase": "28/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_shuffled_gf_s3",
+    "shuffle_seed": 3,
+    "avoid_rate": 0.2218,
+    "ci95": [
+     0.1187,
+     0.1903
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2218,
+    "point": 0.1542,
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_shuffled_gf_s4",
+    "shuffle_seed": 4,
+    "avoid_rate": 0.2774,
+    "ci95": [
+     0.0626,
+     0.1342
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2774,
+    "point": 0.0987,
+    "excludes_zero": true,
+    "n_envs_same_direction": 26,
+    "direction_phrase": "26/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_shuffled_gf_s5",
+    "shuffle_seed": 5,
+    "avoid_rate": 0.2567,
+    "ci95": [
+     0.0756,
+     0.163
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.3761,
+    "rate_b": 0.2567,
+    "point": 0.1194,
+    "excludes_zero": true,
+    "n_envs_same_direction": 27,
+    "direction_phrase": "27/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  ],
+  "hemi2_hemisphere_ignoring_legacy": [
+   {
+    "readout": "circuit_pattern_hemi2_s1",
+    "shuffle_seed": 1,
+    "avoid_rate": 0.2793,
+    "ci95": [
+     0.1233,
+     0.2083
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.2793,
+    "point": 0.1664,
+    "excludes_zero": true,
+    "n_envs_same_direction": 29,
+    "direction_phrase": "29/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_pattern_hemi2_s2",
+    "shuffle_seed": 2,
+    "avoid_rate": 0.2846,
+    "ci95": [
+     0.1195,
+     0.2041
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.2846,
+    "point": 0.1612,
+    "excludes_zero": true,
+    "n_envs_same_direction": 28,
+    "direction_phrase": "28/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_pattern_hemi2_s3",
+    "shuffle_seed": 3,
+    "avoid_rate": 0.2966,
+    "ci95": [
+     0.1092,
+     0.1872
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.2966,
+    "point": 0.1492,
+    "excludes_zero": true,
+    "n_envs_same_direction": 29,
+    "direction_phrase": "29/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_pattern_hemi2_s4",
+    "shuffle_seed": 4,
+    "avoid_rate": 0.2509,
+    "ci95": [
+     0.1511,
+     0.2377
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.2509,
+    "point": 0.1949,
+    "excludes_zero": true,
+    "n_envs_same_direction": 28,
+    "direction_phrase": "28/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   },
+   {
+    "readout": "circuit_pattern_hemi2_s5",
+    "shuffle_seed": 5,
+    "avoid_rate": 0.2453,
+    "ci95": [
+     0.1607,
+     0.2389
+    ],
+    "status": "측정",
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.4458,
+    "rate_b": 0.2453,
+    "point": 0.2005,
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0273,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  ]
+ },
+ "input_sums": {
+  "1": {
+   "gf_cells": {
+    "left": {
+     "real": 634,
+     "shuffled": 739,
+     "ratio": 1.1656
+    },
+    "right": {
+     "real": 967,
+     "shuffled": 1148,
+     "ratio": 1.1872
+    }
+   },
+   "hemisphere_totals": {
+    "left": {
+     "real": 6238,
+     "shuffled": 6238,
+     "ratio": 1.0
+    },
+    "right": {
+     "real": 5724,
+     "shuffled": 5724,
+     "ratio": 1.0
+    }
+   },
+   "hemisphere_totals_preserved": true
+  },
+  "2": {
+   "gf_cells": {
+    "left": {
+     "real": 634,
+     "shuffled": 773,
+     "ratio": 1.2192
+    },
+    "right": {
+     "real": 967,
+     "shuffled": 1073,
+     "ratio": 1.1096
+    }
+   },
+   "hemisphere_totals": {
+    "left": {
+     "real": 6238,
+     "shuffled": 6238,
+     "ratio": 1.0
+    },
+    "right": {
+     "real": 5724,
+     "shuffled": 5724,
+     "ratio": 1.0
+    }
+   },
+   "hemisphere_totals_preserved": true
+  },
+  "3": {
+   "gf_cells": {
+    "left": {
+     "real": 634,
+     "shuffled": 763,
+     "ratio": 1.2035
+    },
+    "right": {
+     "real": 967,
+     "shuffled": 1078,
+     "ratio": 1.1148
+    }
+   },
+   "hemisphere_totals": {
+    "left": {
+     "real": 6238,
+     "shuffled": 6238,
+     "ratio": 1.0
+    },
+    "right": {
+     "real": 5724,
+     "shuffled": 5724,
+     "ratio": 1.0
+    }
+   },
+   "hemisphere_totals_preserved": true
+  },
+  "4": {
+   "gf_cells": {
+    "left": {
+     "real": 634,
+     "shuffled": 824,
+     "ratio": 1.2997
+    },
+    "right": {
+     "real": 967,
+     "shuffled": 1005,
+     "ratio": 1.0393
+    }
+   },
+   "hemisphere_totals": {
+    "left": {
+     "real": 6238,
+     "shuffled": 6238,
+     "ratio": 1.0
+    },
+    "right": {
+     "real": 5724,
+     "shuffled": 5724,
+     "ratio": 1.0
+    }
+   },
+   "hemisphere_totals_preserved": true
+  },
+  "5": {
+   "gf_cells": {
+    "left": {
+     "real": 634,
+     "shuffled": 834,
+     "ratio": 1.3155
+    },
+    "right": {
+     "real": 967,
+     "shuffled": 1073,
+     "ratio": 1.1096
+    }
+   },
+   "hemisphere_totals": {
+    "left": {
+     "real": 6238,
+     "shuffled": 6238,
+     "ratio": 1.0
+    },
+    "right": {
+     "real": 5724,
+     "shuffled": 5724,
+     "ratio": 1.0
+    }
+   },
+   "hemisphere_totals_preserved": true
+  }
+ },
+ "reading_rule": {
+  "registered": "D231 (결과 전 커밋)",
+  "hemi2": "**주 시험** - 반구별 총 입력이 정확히 보존되므로 입력 양이 고정된 채 배선만 흩어진다. 교란 없이 읽는다",
+  "gf": "**보조** - 섞기 쪽 GF 입력 합이 **늘어난다**(104~132 %). 진짜가 높으면 '입력 합 감소' 대안이 배제되고, 진짜가 높지 않으면 그 상승분을 **입력 증가와 분리할 수 없다**",
+  "nonlinearity": "발화는 입력 합의 선형 함수가 아니다 - '양이 같으니 양의 효과가 0'이라고는 적지 않는다 `[추정]`"
+ },
+ "verdict": {
+  "hemi2_primary": {
+   "registered": "D218 (실행 전 커밋)",
+   "label": "hemi2 (주 시험)",
+   "n_realisations": 5,
+   "n_beaten": 0,
+   "n_not_beaten": 5,
+   "n_shuffle_higher": 0,
+   "n_missing": 0,
+   "holds": false,
+   "reading": "hemi2 (주 시험): 진짜가 실현 전부보다 높지 않다(5개 미달). → **기여하는 구조는 주로 좌우 분리다** (D218의 등록 문구)",
+   "criterion": "각 차이의 구간이 0을 빼고 **그리고** 차이 > 실행 간 퍼짐 0.0273 (D202·D220)",
+   "reason": "실현 전부를 보았다"
+  },
+  "gf_secondary": {
+   "registered": "D218 (실행 전 커밋)",
+   "label": "GF (보조)",
+   "n_realisations": 5,
+   "n_beaten": 0,
+   "n_not_beaten": 5,
+   "n_shuffle_higher": 4,
+   "n_missing": 0,
+   "holds": false,
+   "reading": "GF (보조): 진짜가 실현 전부보다 높지 않다(5개 미달). 그 가운데 **4개는 섞기가 더 높다** → **기여하는 구조는 주로 좌우 분리다** (D218의 등록 문구)",
+   "criterion": "각 차이의 구간이 0을 빼고 **그리고** 차이 > 실행 간 퍼짐 0.0273 (D202·D220)",
+   "reason": "실현 전부를 보았다"
+  },
+  "legacy_for_contrast": {
+   "gf": {
+    "registered": "D218 (실행 전 커밋)",
+    "label": "GF 대 **전역** 섞기 (대비용, 이미 (다)에서 판정)",
+    "n_realisations": 6,
+    "n_beaten": 6,
+    "n_not_beaten": 0,
+    "n_shuffle_higher": 0,
+    "n_missing": 0,
+    "holds": true,
+    "reading": "GF 대 **전역** 섞기 (대비용, 이미 (다)에서 판정): 진짜가 반구 보존 섞기 실현 6개 **전부**보다 높다 → **좌우 분리를 넘는 배선 구조도 기여한다** (D218의 등록 문구)",
+    "criterion": "각 차이의 구간이 0을 빼고 **그리고** 차이 > 실행 간 퍼짐 0.0273 (D202·D220)",
+    "reason": "실현 전부를 보았다"
+   },
+   "hemi2": {
+    "registered": "D218 (실행 전 커밋)",
+    "label": "hemi2 대 **전역** 섞기 (대비용, D204)",
+    "n_realisations": 5,
+    "n_beaten": 5,
+    "n_not_beaten": 0,
+    "n_shuffle_higher": 0,
+    "n_missing": 0,
+    "holds": true,
+    "reading": "hemi2 대 **전역** 섞기 (대비용, D204): 진짜가 반구 보존 섞기 실현 5개 **전부**보다 높다 → **좌우 분리를 넘는 배선 구조도 기여한다** (D218의 등록 문구)",
+    "criterion": "각 차이의 구간이 0을 빼고 **그리고** 차이 > 실행 간 퍼짐 0.0273 (D202·D220)",
+    "reason": "실현 전부를 보았다"
+   }
+  }
+ },
+ "note": "[확실] 학습 없음 · 판독마다 한 번 · 통계는 D202(군집 = 환경 32). 두 귀무 모형을 나란히 적었다 - 전역 섞기는 좌우 분리까지 없애고, 반구 보존 섞기는 좌우 분리를 남긴 채 반구 안 배선만 흩는다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_hemi_table.json",
+  "script": "scripts/f3_hemi_table.py",
+  "run_id": "f3_hemi_table",
+  "generating_commit_inferred": "bff9f1f1cf66",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "f21c398be26d162c0cf0692c0d4f8f6617430cd472b8a101ac1a39da3063b9c9",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

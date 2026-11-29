@@ -1,0 +1,37 @@
+{
+ "figure": "fig14_episode_frames",
+ "caption": "같은 공 한 짝 - 진짜 GF 배선은 피하고 섞인 GF(s3)는 맞았다(6.4 m · 방위 27.04°). 컷 시각은 각 장면의 타임라인 기록에서 나온다",
+ "note": "선택 규칙은 D369 - 같은 공을 두 감지기가 실은 짝 중 '진짜 피함 · s3 맞음'의 (환경, 계획) 첫 번째. 같은 공 37개에서 그 조합은 20번, 반대는 2번이다. **예시이며 통계가 아니다**. 프레임을 꺼낸 영상(숫자는 여기서 오지 않는다): media/08_second_study/01_wiring_6p4m/circuit_gf_avoid_bearing_plus_1.mp4 md5 cf79f505d95e · media/08_second_study/01_wiring_6p4m/circuit_shuffled_gf_s3_hit_bearing_plus_1.mp4 md5 78da524f0bac",
+ "inputs": [
+  {
+   "path": "results/f3_v2/f3_d336_video_pair_counts.json",
+   "run_id": "fig14_pair_counts",
+   "script": "scripts/d369_pair_counts.py",
+   "generating_commit_inferred": "2362cee0112b",
+   "sha256": "7e227aaae140f9c176d40dd6d6fc7efb71cc5f704c98b829aa71cfa5a4fedc96",
+   "source_sha256_12": "6b98548b9022"
+  },
+  {
+   "path": "results/f3_v2_frames/circuit_gf_avoid_bearing_plus_1_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "4ed15365ac7658f10ca2d79f4ce82ada5aeca76f1b8fd4a2c626b672bdcfbb15",
+   "source_sha256_12": "34c057479fe7"
+  },
+  {
+   "path": "results/f3_v2_frames/circuit_shuffled_gf_s3_hit_bearing_plus_1_timeline.json",
+   "run_id": "f3_timeline",
+   "script": "scripts/d336_video.sh",
+   "generating_commit_inferred": "e0e9c4ae477f",
+   "sha256": "38e15c220309c42855237807c0c94c290853be47a1aa35fcbd6bbdccaf1f9b75",
+   "source_sha256_12": "4180353aa0b6"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig14*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:09+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

@@ -1,0 +1,361 @@
+{
+ "stage": "f4_selection",
+ "registered": "D408 ㄹ (관문·점수·동점 규칙)",
+ "validation_seed": 20261118,
+ "final_seed": 20271231,
+ "baseline_label": "v5_val20261118",
+ "baseline_present": true,
+ "gates": [
+  {
+   "name": "정지 판정 통과율",
+   "rule": "정지/standstill_reached_s의 실패율이 0.0 (256/256 도달)"
+  },
+  {
+   "name": "넘어짐",
+   "rule": "균형/fall_rate와 균형/reversal_fall_rate의 평균이 모두 0.0"
+  },
+  {
+   "name": "복귀 실패",
+   "rule": "복귀/recovery_to_standstill_s의 실패율 ≤ 0.01"
+  },
+  {
+   "name": "자세 한계",
+   "rule": "안전/posture_problems가 비어 있다 (무릎 ≤ 0.6 rad · 높이 ≥ 0.70 m · 기울기 ≤ 45°, D247 등록 값)"
+  },
+  {
+   "name": "연한 관절 한계",
+   "rule": "안전/soft_limit_violation_share의 최댓값이 0.0"
+  }
+ ],
+ "score_spec": [
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "statistic": "median"
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_clear_0p22_s",
+   "statistic": "median"
+  },
+  {
+   "group": "정지",
+   "metric": "foot_travel_m",
+   "statistic": "p95"
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "statistic": "median"
+  }
+ ],
+ "per_seed": {
+  "20271101": {
+   "candidates": [
+    {
+     "seed": 20271101,
+     "iteration": 8000,
+     "checkpoint": "./runs/f4_main_phase3_seed20271101/rsl_rl/model_8000.pt",
+     "label": "f4m_s20271101_it8000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.5280 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6449 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.761067,
+     "ratios": {
+      "clear_0p22_s": 0.983974358974359,
+      "reversal_clear_0p22_s": 0.938063063063063,
+      "foot_travel_m": 1.1572114896829593,
+      "recovery_to_standstill_s": 0.6818181818181818
+     }
+    },
+    {
+     "seed": 20271101,
+     "iteration": 9000,
+     "checkpoint": "./runs/f4_main_phase3_seed20271101/rsl_rl/model_9000.pt",
+     "label": "f4m_s20271101_it9000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.5041 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6346 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.798214,
+     "ratios": {
+      "clear_0p22_s": 0.9935897435897436,
+      "reversal_clear_0p22_s": 0.992117117117117,
+      "foot_travel_m": 0.9375074796382079,
+      "recovery_to_standstill_s": 0.875
+     }
+    },
+    {
+     "seed": 20271101,
+     "iteration": 9998,
+     "checkpoint": "./runs/f4_main_phase3_seed20271101/rsl_rl/model_9998.pt",
+     "label": "f4m_s20271101_it9998_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.5842 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6453 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.592623,
+     "ratios": {
+      "clear_0p22_s": 1.0,
+      "reversal_clear_0p22_s": 0.8986486486486486,
+      "foot_travel_m": 0.9439748401880594,
+      "recovery_to_standstill_s": 0.75
+     }
+    }
+   ],
+   "pick": {
+    "chosen_iteration": null,
+    "chosen_score": null,
+    "n_candidates": 3,
+    "n_eligible": 0,
+    "rejected": [
+     {
+      "iteration": 8000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.5280 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6449 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.761067
+     },
+     {
+      "iteration": 9000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.5041 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6346 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.798214
+     },
+     {
+      "iteration": 9998,
+      "gates_broken": [
+       "자세 한계: 무릎 1.5842 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6453 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.592623
+     }
+    ],
+    "rule": "관문 다섯을 모두 넘은 후보 가운데 점수 최소, 동점이면 더 이른 반복. 넘은 후보가 없으면 **선택 없음**이고 관문을 낮추지 않는다 (D408)"
+   }
+  },
+  "20240312": {
+   "candidates": [
+    {
+     "seed": 20240312,
+     "iteration": 8000,
+     "checkpoint": "./runs/f4_main_phase3_seed20240312/rsl_rl/model_8000.pt",
+     "label": "f4m_s20240312_it8000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.5794 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6562 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.422708,
+     "ratios": {
+      "clear_0p22_s": 0.9967948717948717,
+      "reversal_clear_0p22_s": 0.9313063063063062,
+      "foot_travel_m": 0.6309702026126472,
+      "recovery_to_standstill_s": 0.8636363636363636
+     }
+    },
+    {
+     "seed": 20240312,
+     "iteration": 9000,
+     "checkpoint": "./runs/f4_main_phase3_seed20240312/rsl_rl/model_9000.pt",
+     "label": "f4m_s20240312_it9000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.6166 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6279 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.679179,
+     "ratios": {
+      "clear_0p22_s": 1.0,
+      "reversal_clear_0p22_s": 0.9493243243243242,
+      "foot_travel_m": 0.9457642013264291,
+      "recovery_to_standstill_s": 0.7840909090909092
+     }
+    },
+    {
+     "seed": 20240312,
+     "iteration": 9998,
+     "checkpoint": "./runs/f4_main_phase3_seed20240312/rsl_rl/model_9998.pt",
+     "label": "f4m_s20240312_it9998_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.6445 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6282 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.784447,
+     "ratios": {
+      "clear_0p22_s": 0.9775641025641026,
+      "reversal_clear_0p22_s": 0.9346846846846847,
+      "foot_travel_m": 0.9744707798130323,
+      "recovery_to_standstill_s": 0.8977272727272728
+     }
+    }
+   ],
+   "pick": {
+    "chosen_iteration": null,
+    "chosen_score": null,
+    "n_candidates": 3,
+    "n_eligible": 0,
+    "rejected": [
+     {
+      "iteration": 8000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.5794 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6562 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.422708
+     },
+     {
+      "iteration": 9000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.6166 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6279 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.679179
+     },
+     {
+      "iteration": 9998,
+      "gates_broken": [
+       "자세 한계: 무릎 1.6445 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6282 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.784447
+     }
+    ],
+    "rule": "관문 다섯을 모두 넘은 후보 가운데 점수 최소, 동점이면 더 이른 반복. 넘은 후보가 없으면 **선택 없음**이고 관문을 낮추지 않는다 (D408)"
+   }
+  },
+  "20250615": {
+   "candidates": [
+    {
+     "seed": 20250615,
+     "iteration": 8000,
+     "checkpoint": "./runs/f4_main_phase3_seed20250615/rsl_rl/model_8000.pt",
+     "label": "f4m_s20250615_it8000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.5007 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6455 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 4.012043,
+     "ratios": {
+      "clear_0p22_s": 0.9647435897435898,
+      "reversal_clear_0p22_s": 0.9504504504504503,
+      "foot_travel_m": 1.233212256620495,
+      "recovery_to_standstill_s": 0.8636363636363636
+     }
+    },
+    {
+     "seed": 20250615,
+     "iteration": 9000,
+     "checkpoint": "./runs/f4_main_phase3_seed20250615/rsl_rl/model_9000.pt",
+     "label": "f4m_s20250615_it9000_val",
+     "gates_broken": [
+      "자세 한계: 무릎 1.4698 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6550 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 3.925544,
+     "ratios": {
+      "clear_0p22_s": 0.9791666666666666,
+      "reversal_clear_0p22_s": 0.9493243243243242,
+      "foot_travel_m": 1.2129619899898674,
+      "recovery_to_standstill_s": 0.7840909090909092
+     }
+    },
+    {
+     "seed": 20250615,
+     "iteration": 9998,
+     "checkpoint": "./runs/f4_main_phase3_seed20250615/rsl_rl/model_9998.pt",
+     "label": "f4m_s20250615_it9998_val",
+     "gates_broken": [
+      "reversal_fall_rate 0.00390625 (관문: 0.0)",
+      "자세 한계: 무릎 1.4998 rad > 한계 0.6",
+      "자세 한계: 몸통 높이 0.6345 m < 한계 0.7",
+      "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+     ],
+     "score": 4.132515,
+     "ratios": {
+      "clear_0p22_s": 0.983974358974359,
+      "reversal_clear_0p22_s": 0.9324324324324322,
+      "foot_travel_m": 1.341108144850001,
+      "recovery_to_standstill_s": 0.875
+     }
+    }
+   ],
+   "pick": {
+    "chosen_iteration": null,
+    "chosen_score": null,
+    "n_candidates": 3,
+    "n_eligible": 0,
+    "rejected": [
+     {
+      "iteration": 8000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.5007 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6455 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 4.012043
+     },
+     {
+      "iteration": 9000,
+      "gates_broken": [
+       "자세 한계: 무릎 1.4698 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6550 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 3.925544
+     },
+     {
+      "iteration": 9998,
+      "gates_broken": [
+       "reversal_fall_rate 0.00390625 (관문: 0.0)",
+       "자세 한계: 무릎 1.4998 rad > 한계 0.6",
+       "자세 한계: 몸통 높이 0.6345 m < 한계 0.7",
+       "연한 관절 한계 위반 최대 1.0 (관문: 0.0)"
+      ],
+      "score": 4.132515
+     }
+    ],
+    "rule": "관문 다섯을 모두 넘은 후보 가운데 점수 최소, 동점이면 더 이른 반복. 넘은 후보가 없으면 **선택 없음**이고 관문을 낮추지 않는다 (D408)"
+   }
+  }
+ },
+ "chosen": {
+  "20271101": null,
+  "20240312": null,
+  "20250615": null
+ },
+ "n_seeds_with_a_choice": 0,
+ "final_labels": {
+  "20271101": "f4m_s20271101_final",
+  "20240312": "f4m_s20240312_final",
+  "20250615": "f4m_s20250615_final"
+ },
+ "note": "[확실] 선택은 **검증 시드 자료만** 봤다. 최종 보고는 평가 시드에서 따로 잰다 (D408 ㄷ). 관문을 넘은 후보가 없는 시드는 '선택 없음'이고 관문을 낮추지 않는다",
+ "_provenance": {
+  "source": "reports/f4/f4_selection.json",
+  "script": "scripts/f4_select.py",
+  "run_id": "f4_selection",
+  "generating_commit_inferred": "47d1d327c73e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "298c4c7987ac4cacdff555ba058535c1c0aa95f2a9e711441e6fc193e4bdbf2f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

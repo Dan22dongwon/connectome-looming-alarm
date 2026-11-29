@@ -1,0 +1,84 @@
+{
+ "stage": "f3_decoder_applied",
+ "rows": [
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_pattern",
+   "n_clips": 84,
+   "n_left": 42,
+   "majority_rate": 0.5,
+   "accuracy": 0.9643,
+   "ci95": [
+    0.9167,
+    1.0
+   ],
+   "fit_accuracy_on_dev": 0.95,
+   "cv_accuracy_on_dev": 0.925,
+   "n_features": 31
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_gf",
+   "n_clips": 84,
+   "n_left": 42,
+   "majority_rate": 0.5,
+   "accuracy": 0.9762,
+   "ci95": [
+    0.9405,
+    1.0
+   ],
+   "fit_accuracy_on_dev": 0.935,
+   "cv_accuracy_on_dev": 0.935,
+   "n_features": 2
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "circuit_shuffled",
+   "n_clips": 84,
+   "n_left": 42,
+   "majority_rate": 0.5,
+   "accuracy": 0.75,
+   "ci95": [
+    0.6548,
+    0.8452
+   ],
+   "fit_accuracy_on_dev": 0.8,
+   "cv_accuracy_on_dev": 0.725,
+   "n_features": 31
+  },
+  {
+   "speed_m_s": 10.0,
+   "detector": "engineered",
+   "n_clips": 84,
+   "n_left": 42,
+   "majority_rate": 0.5,
+   "accuracy": 0.9881,
+   "ci95": [
+    0.9643,
+    1.0
+   ],
+   "fit_accuracy_on_dev": 0.97,
+   "cv_accuracy_on_dev": 0.97,
+   "n_features": 1
+  }
+ ],
+ "graph_version": "v0.3.0",
+ "decoders": "./reports/f3_decoders.json",
+ "capture_dir": "data/derived/f3_capture_v1c",
+ "frontal_excluded_deg": 5.0,
+ "window_ms": 80.0,
+ "runtime_s": 55.485160942189395,
+ "label_frame": "영상 방위 틀 (+ = 화면 오른쪽). bearing_deg와 부호가 반대이므로 라벨을 그 틀로 옮겨 채점했다 (D119)",
+ "note": "[확실] 해독기를 **다시 적합하지 않고** dev에서 적합한 가중치를 로봇 캡처에 적용했다. 즉 자료 전이(합성 → 로봇) 성능이다. 캡처는 방위와 맞을 쪽을 독립으로 뽑은 클립이므로(D111 이전) 여기 숫자는 **방위** 판독만 말한다",
+ "_provenance": {
+  "source": "reports/f3_decoder_applied_v1c.json",
+  "script": "scripts/f3_decoder_apply.py",
+  "run_id": "f3_decoder_applied",
+  "generating_commit_inferred": "46d720dff4f4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "b6c01d9f9b69384a4aa3daa0714857d537f01aa91643f0a04e7af59a6ccf61e5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

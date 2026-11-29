@@ -1,0 +1,106 @@
+[
+  {
+    "id": "d450-avoid",
+    "title": "D450 \u00b7 Avoidance",
+    "caption": "G0 versus TTC: registered primary, p = 0.42616. G1sym: registered secondary. Exact per-arm CP 95% intervals; 256 paired trajectories in a fixed distribution.",
+    "file": "figures/d450-avoid.svg",
+    "png": "figures/d450-avoid.png",
+    "sources": [
+      "data/d450_episodes.csv",
+      "reference/results/f4/f4_d450_confirm.json"
+    ],
+    "aggregation": "recomputed from episode rows"
+  },
+  {
+    "id": "d450-counts",
+    "title": "Success and failure counts",
+    "caption": "No failures removed. Avoidance is absence of recorded ball contact, not a general safety claim.",
+    "file": "figures/d450-counts.svg",
+    "png": "figures/d450-counts.png",
+    "sources": [
+      "data/d450_episodes.csv"
+    ],
+    "aggregation": "recomputed from episode rows"
+  },
+  {
+    "id": "d450-paired",
+    "title": "D450 \u00b7 Paired differences",
+    "caption": "Intervals are conditional on the observed discordant-pair count, not unconditional population risk-difference intervals. Cluster dependence remains.",
+    "file": "figures/d450-paired.svg",
+    "png": "figures/d450-paired.png",
+    "sources": [
+      "data/d450_episodes.csv"
+    ],
+    "aggregation": "recomputed conditional CP intervals"
+  },
+  {
+    "id": "d450-lead",
+    "title": "Alarm lead distributions",
+    "caption": "Available recorded command lead values; missing lead values are not silently assigned zero. Timing was not independently randomised.",
+    "file": "figures/d450-lead.svg",
+    "png": "figures/d450-lead.png",
+    "sources": [
+      "data/d450_episodes.csv"
+    ],
+    "aggregation": "recomputed histogram, descriptive"
+  },
+  {
+    "id": "d452-side",
+    "title": "D452 \u00b7 Left and right",
+    "caption": "96 mirrored pairs. Side, environment index and asymmetric pose remain confounded. No real robot tested.",
+    "file": "figures/d452-side.svg",
+    "png": "figures/d452-side.png",
+    "sources": [
+      "data/d452_episodes.csv"
+    ],
+    "aggregation": "recomputed from episode rows"
+  },
+  {
+    "id": "d452-interaction",
+    "title": "D452 \u00b7 Interactions",
+    "caption": "Mirror-pair t intervals shown. Registered studentized sign flips use 200,000 draws and Holm(2); block sensitivity has only six units.",
+    "file": "figures/d452-interaction.svg",
+    "png": "figures/d452-interaction.png",
+    "sources": [
+      "data/d452_episodes.csv",
+      "validation/reproduction.json"
+    ],
+    "aggregation": "recomputed registered statistics"
+  },
+  {
+    "id": "factorial",
+    "title": "Alarm / direction 2 \u00d7 2",
+    "caption": "Archived cell means, not pooled episode rates. Parent calibration retained in source swaps. This is not a pure alarm-onset intervention.",
+    "file": "figures/factorial.svg",
+    "png": "figures/factorial.png",
+    "sources": [
+      "reference/results/p0/p0_5_factorial.json"
+    ],
+    "aggregation": "archived aggregate, not newly reaggregated"
+  },
+  {
+    "id": "rewiring",
+    "title": "Wiring contrasts and readout dependence",
+    "caption": "Archived cell-mean 95% intervals, not multiplicity-adjusted family verdicts. Wiring, input statistics and refitted decoders vary together. False-alarm/decoder quality qualifications remain in source files.",
+    "file": "figures/rewiring.svg",
+    "png": "figures/rewiring.png",
+    "sources": [
+      "reference/results/f3_v2/f3_d327_tables_main.json",
+      "reference/results/f3_v2/f3_d327_tables_sec.json",
+      "reference/results/f3_v2/f3_d376_tables.json"
+    ],
+    "aggregation": "archived aggregates; no independent wiring effect"
+  },
+  {
+    "id": "recorded-signals",
+    "title": "Recorded neural and command signals",
+    "caption": "First available GF hit recording in the media index. Example only; original 50 Hz timeline. Action is the recorded control variable, not an inferred force. Missing output keys are unavailable in other records. Here both GF channels are present.",
+    "file": "figures/recorded-signals.svg",
+    "png": "figures/recorded-signals.png",
+    "sources": [
+      "media/f3_d336_video_near_d5p4/circuit_gf_hit_bearing_minus_1.timeline.json",
+      "reference/results/f3_v2/f3_d336_video_near_d5p4.json"
+    ],
+    "aggregation": "existing recording timeline"
+  }
+]

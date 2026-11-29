@@ -1,0 +1,3601 @@
+{
+ "stage": "f3_gf_specificity",
+ "registered": "D200",
+ "split": "dev",
+ "form": "logistic",
+ "readouts": {
+  "circuit_gf": {
+   "spec": {
+    "name": "circuit_gf",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "⑥ GF 단독 (DNp01 2세포)",
+    "question": "등록",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.0048065283085528465,
+     0.284430540443419
+    ],
+    "bias": -1.2578279611752423,
+    "mean": [
+     1.5485853909465022,
+     1.419701646090535
+    ],
+    "std": [
+     2.337310445409962,
+     2.2053835909914157
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     3.479698129637549,
+     -4.173276813694702
+    ],
+    "bias": -1.811893913800129,
+    "mean": [
+     4.865,
+     4.19
+    ],
+    "std": [
+     3.030969316901772,
+     2.9023955622898834
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.935,
+    "cross_validation": {
+     "accuracy": 0.935,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8922,
+      0.9706
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.234718,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.8272,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.8806,
+     "n_late": 2,
+     "n": 67
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 69,
+    "accuracy": 0.9583,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2": {
+   "spec": {
+    "name": "circuit_pattern_hemi2",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "hemisphere",
+    "label": "Q3 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.29142661293669964,
+     0.015382447878511476
+    ],
+    "bias": -1.2612618500899562,
+    "mean": [
+     11.869881687242799,
+     7.6154320987654325
+    ],
+    "std": [
+     17.334112882706094,
+     11.745686911682895
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7753086419753087,
+    "cross_validation": {
+     "accuracy": 0.7754,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.735,
+      0.8135
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -3.3812729630811034,
+     2.7550449540416024
+    ],
+    "bias": -1.7112760836509355,
+    "mean": [
+     32.34,
+     24.73
+    ],
+    "std": [
+     20.949090672389573,
+     16.781451069558916
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.915,
+    "cross_validation": {
+     "accuracy": 0.915,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8719,
+      0.9529
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.231854,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9506,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.8961,
+     "n_late": 3,
+     "n": 77
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 67,
+    "accuracy": 0.9306,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s3",
+    "graph": "shuffled",
+    "graph_key": "shuffled:3",
+    "shuffle_seed": 3,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 3)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.9022068066997981,
+     -0.5957484241491793
+    ],
+    "bias": -1.2712462213061475,
+    "mean": [
+     1.8483024691358025,
+     1.5650205761316873
+    ],
+    "std": [
+     2.574143790504172,
+     2.2653320098389846
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7763374485596708,
+    "cross_validation": {
+     "accuracy": 0.776,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.736,
+      0.8138
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     0.7068209013903523,
+     -0.7457438160499633
+    ],
+    "bias": -0.8316881696801031,
+    "mean": [
+     5.555,
+     4.63
+    ],
+    "std": [
+     3.101124795940983,
+     2.7005740130572224
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.272498,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.8148,
+    "false_alarm_rate": 0.1532,
+    "lead_s": {
+     "median": 0.48,
+     "p25": 0.425,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.7424,
+     "n_late": 2,
+     "n": 66
+    },
+    "lead_median_plus_one_frame": 0.46,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s5": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s5",
+    "graph": "shuffled",
+    "graph_key": "shuffled:5",
+    "shuffle_seed": 5,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 5)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.004316974665574355,
+     0.31978237857310704
+    ],
+    "bias": -1.2633762239249586,
+    "mean": [
+     2.0539094650205763,
+     1.476440329218107
+    ],
+    "std": [
+     2.7700494610190622,
+     2.177196748723819
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.7752,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7347,
+      0.8132
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.0802966589448952,
+     -1.1310349691907133
+    ],
+    "bias": -0.8349448440829823,
+    "mean": [
+     5.815,
+     4.54
+    ],
+    "std": [
+     3.0283287470154234,
+     2.712637093309756
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.233905,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9259,
+    "false_alarm_rate": 0.1892,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.9067,
+     "n_late": 1,
+     "n": 75
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 49,
+    "accuracy": 0.6806,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2_s2": {
+   "spec": {
+    "name": "circuit_pattern_hemi2_s2",
+    "graph": "shuffled",
+    "graph_key": "shuffled:2",
+    "shuffle_seed": 2,
+    "reduce": "hemisphere",
+    "label": "Q3 섞은 회로(시드 2)의 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.7143546886522244,
+     -0.3764507793590619
+    ],
+    "bias": -1.2675089719604014,
+    "mean": [
+     9.2502829218107,
+     9.23940329218107
+    ],
+    "std": [
+     14.340912345286652,
+     13.613943048321621
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7815843621399177,
+    "cross_validation": {
+     "accuracy": 0.7784,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7389,
+      0.8159
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.244355724879902,
+     -1.2101422604163374
+    ],
+    "bias": -0.8334724064329688,
+    "mean": [
+     30.96,
+     28.255
+    ],
+    "std": [
+     20.02194795717939,
+     17.37383017644642
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.685,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.615,
+      0.7487
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.209381,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9877,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.95,
+     "n_late": 3,
+     "n": 80
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2_s3": {
+   "spec": {
+    "name": "circuit_pattern_hemi2_s3",
+    "graph": "shuffled",
+    "graph_key": "shuffled:3",
+    "shuffle_seed": 3,
+    "reduce": "hemisphere",
+    "label": "Q3 섞은 회로(시드 3)의 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.1391140784468823,
+     0.4609759691032991
+    ],
+    "bias": -1.264158251567522,
+    "mean": [
+     10.196167695473251,
+     9.016640946502058
+    ],
+    "std": [
+     15.496414384307217,
+     13.731265045349316
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7780349794238683,
+    "cross_validation": {
+     "accuracy": 0.7771,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7368,
+      0.815
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -1.0213356660985646,
+     1.029800758460475
+    ],
+    "bias": -0.8270783374797395,
+    "mean": [
+     31.97,
+     28.78
+    ],
+    "std": [
+     20.094006569124037,
+     18.599236543471346
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.225129,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.9747,
+     "n_late": 1,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp11": {
+   "spec": {
+    "name": "circuit_dn_DNp11",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp11 2세포",
+    "question": "Q1",
+    "cell_type": "DNp11",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940629777018",
+     "720575940620054694"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.3680221605489129,
+     0.3699787053884056
+    ],
+    "bias": -1.2564649086471074,
+    "mean": [
+     0.7792181069958848,
+     1.7574845679012345
+    ],
+    "std": [
+     1.4795485790257883,
+     2.734789218141873
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     2.1531418854496343,
+     -3.2451694834011913
+    ],
+    "bias": -1.3546827859621218,
+    "mean": [
+     2.33,
+     4.185
+    ],
+    "std": [
+     2.175109192661371,
+     3.662072500647683
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.735,
+    "cross_validation": {
+     "accuracy": 0.76,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6976,
+      0.8204
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.267371,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.6543,
+    "false_alarm_rate": 0.1351,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.8491,
+     "n_late": 1,
+     "n": 53
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 66,
+    "accuracy": 0.9167,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp04": {
+   "spec": {
+    "name": "circuit_dn_DNp04",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp04 2세포",
+    "question": "Q1",
+    "cell_type": "DNp04",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940604954289",
+     "720575940629757036"
+    ],
+    "sides": [
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.367999031467363,
+     -0.15877950993823722
+    ],
+    "bias": -1.2527579334860064,
+    "mean": [
+     3.19266975308642,
+     2.28613683127572
+    ],
+    "std": [
+     3.9523190530502994,
+     3.0443216374598605
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -4.188551210099697,
+     3.457721932360527
+    ],
+    "bias": -1.5773772181451575,
+    "mean": [
+     7.64,
+     6.165
+    ],
+    "std": [
+     3.9837670614633063,
+     3.247733825300342
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.89,
+    "cross_validation": {
+     "accuracy": 0.885,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8342,
+      0.9261
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.240222,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.8395,
+    "false_alarm_rate": 0.1892,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.8235,
+     "n_late": 8,
+     "n": 68
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 67,
+    "accuracy": 0.9306,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNg40": {
+   "spec": {
+    "name": "circuit_dn_DNg40",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNg40 2세포",
+    "question": "Q1",
+    "cell_type": "DNg40",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940626901136",
+     "720575940622996579"
+    ],
+    "sides": [
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.4691290522703379,
+     0.108981628441883
+    ],
+    "bias": -1.264880414505773,
+    "mean": [
+     0.17551440329218107,
+     0.10360082304526749
+    ],
+    "std": [
+     0.7606292356693382,
+     0.5436382893328221
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7885545267489712,
+    "cross_validation": {
+     "accuracy": 0.7875,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7511,
+      0.8215
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -1.4077339804248996,
+     2.2315794862612326
+    ],
+    "bias": -0.9532058284833703,
+    "mean": [
+     1.33,
+     0.99
+    ],
+    "std": [
+     2.027584770114435,
+     1.7971922546016044
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.84,
+    "cross_validation": {
+     "accuracy": 0.845,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7886,
+      0.8964
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.232646,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.3827,
+    "false_alarm_rate": 0.027,
+    "lead_s": {
+     "median": 0.34,
+     "p25": 0.29,
+     "p75": 0.44,
+     "fraction_ge_needed": 0.2581,
+     "n_late": 0,
+     "n": 31
+    },
+    "lead_median_plus_one_frame": 0.32,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 52,
+    "accuracy": 0.7222,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp01": {
+   "spec": {
+    "name": "circuit_dn_DNp01",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp01 2세포",
+    "question": "Q1",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.0048065283085528465,
+     0.284430540443419
+    ],
+    "bias": -1.2578279611752423,
+    "mean": [
+     1.5485853909465022,
+     1.419701646090535
+    ],
+    "std": [
+     2.337310445409962,
+     2.2053835909914157
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     3.479698129637549,
+     -4.173276813694702
+    ],
+    "bias": -1.811893913800129,
+    "mean": [
+     4.865,
+     4.19
+    ],
+    "std": [
+     3.030969316901772,
+     2.9023955622898834
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.935,
+    "cross_validation": {
+     "accuracy": 0.935,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8922,
+      0.9706
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.234718,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.8272,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.8806,
+     "n_late": 2,
+     "n": 67
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 69,
+    "accuracy": 0.9583,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp02": {
+   "spec": {
+    "name": "circuit_dn_DNp02",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp02 2세포",
+    "question": "Q1",
+    "cell_type": "DNp02",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940619654053",
+     "720575940620468718"
+    ],
+    "sides": [
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.4435100600937199,
+     -0.4365304317190776
+    ],
+    "bias": -1.258472154978517,
+    "mean": [
+     1.6536522633744857,
+     1.198559670781893
+    ],
+    "std": [
+     2.616838091904756,
+     2.0410720937059574
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.8129
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -4.087590763210509,
+     2.8031156193989837
+    ],
+    "bias": -1.5341519256867726,
+    "mean": [
+     3.825,
+     3.225
+    ],
+    "std": [
+     3.5671241918385705,
+     2.719260009634973
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.88,
+    "cross_validation": {
+     "accuracy": 0.875,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8223,
+      0.9204
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.271342,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.679,
+    "false_alarm_rate": 0.1802,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.44,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.7818,
+     "n_late": 1,
+     "n": 55
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 67,
+    "accuracy": 0.9306,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp05": {
+   "spec": {
+    "name": "circuit_dn_DNp05",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp05 2세포",
+    "question": "Q1",
+    "cell_type": "DNp05",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940626009852",
+     "720575940612203482"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.33153247661140456,
+     0.33399451075026987
+    ],
+    "bias": -1.2572626834357128,
+    "mean": [
+     0.6188014403292181,
+     1.0587705761316872
+    ],
+    "std": [
+     1.2562114820901673,
+     1.8415829350385293
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.8861122789932268,
+     -3.3284892950792413
+    ],
+    "bias": -1.5890579326630099,
+    "mean": [
+     1.945,
+     2.79
+    ],
+    "std": [
+     1.9266486446677271,
+     2.8750478256891694
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.825,
+    "cross_validation": {
+     "accuracy": 0.825,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7685,
+      0.875
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.267803,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.6667,
+    "false_alarm_rate": 0.1171,
+    "lead_s": {
+     "median": 0.48,
+     "p25": 0.44,
+     "p75": 0.515,
+     "fraction_ge_needed": 0.8519,
+     "n_late": 5,
+     "n": 54
+    },
+    "lead_median_plus_one_frame": 0.46,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 70,
+    "accuracy": 0.9722,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp06": {
+   "spec": {
+    "name": "circuit_dn_DNp06",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp06 2세포",
+    "question": "Q1",
+    "cell_type": "DNp06",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940611644529",
+     "720575940622673860"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.20856687222195866,
+     0.3935081749433521
+    ],
+    "bias": -1.270223858787806,
+    "mean": [
+     0.24578189300411524,
+     0.19315843621399176
+    ],
+    "std": [
+     0.9246747319123009,
+     0.8188145749991617
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7880144032921811,
+    "cross_validation": {
+     "accuracy": 0.7866,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7512,
+      0.8192
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     2.6735691233908594,
+     -1.9472499649664505
+    ],
+    "bias": -0.9877998109025365,
+    "mean": [
+     1.825,
+     1.44
+    ],
+    "std": [
+     2.616175643950538,
+     2.1740285186721917
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.855,
+    "cross_validation": {
+     "accuracy": 0.85,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.794,
+      0.8995
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.232735,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.5802,
+    "false_alarm_rate": 0.036,
+    "lead_s": {
+     "median": 0.44,
+     "p25": 0.36,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.5957,
+     "n_late": 0,
+     "n": 47
+    },
+    "lead_median_plus_one_frame": 0.42,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 61,
+    "accuracy": 0.8472,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp103": {
+   "spec": {
+    "name": "circuit_dn_DNp103",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp103 2세포",
+    "question": "Q1",
+    "cell_type": "DNp103",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940623781127",
+     "720575940610505006"
+    ],
+    "sides": [
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.6012923303555385,
+     0.026491678831429378
+    ],
+    "bias": -1.2972329322364822,
+    "mean": [
+     0.838014403292181,
+     0.737062757201646
+    ],
+    "std": [
+     2.0855532290974943,
+     1.9389007784231598
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7900462962962963,
+    "cross_validation": {
+     "accuracy": 0.7899,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7573,
+      0.8209
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -2.5454019762951035,
+     3.3348041094927807
+    ],
+    "bias": -1.0293389108771,
+    "mean": [
+     4.51,
+     4.155
+    ],
+    "std": [
+     4.147276214577465,
+     4.269774584214019
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.865,
+    "cross_validation": {
+     "accuracy": 0.865,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8119,
+      0.9133
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.223231,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9136,
+    "false_alarm_rate": 0.1081,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.46,
+     "p75": 0.535,
+     "fraction_ge_needed": 0.8514,
+     "n_late": 0,
+     "n": 74
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 62,
+    "accuracy": 0.8611,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp35": {
+   "spec": {
+    "name": "circuit_dn_DNp35",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp35 2세포",
+    "question": "Q1",
+    "cell_type": "DNp35",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940628437291",
+     "720575940623276168"
+    ],
+    "sides": [
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.23660973902884105,
+     0.2996905102217138
+    ],
+    "bias": -1.2667484893108187,
+    "mean": [
+     0.4664866255144033,
+     0.0805298353909465
+    ],
+    "std": [
+     1.027481589867217,
+     0.4473533591202704
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7839248971193415,
+    "cross_validation": {
+     "accuracy": 0.7819,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7448,
+      0.817
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -2.1454748576530123,
+     1.7144389648128457
+    ],
+    "bias": -1.7986826725738256,
+    "mean": [
+     1.97,
+     0.79
+    ],
+    "std": [
+     1.785805140545855,
+     1.525090161269162
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.845,
+    "cross_validation": {
+     "accuracy": 0.84,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7815,
+      0.8923
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.23186,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.8148,
+    "false_alarm_rate": 0.1712,
+    "lead_s": {
+     "median": 0.48,
+     "p25": 0.44,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.803,
+     "n_late": 4,
+     "n": 66
+    },
+    "lead_median_plus_one_frame": 0.46,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 55,
+    "accuracy": 0.7639,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNp71": {
+   "spec": {
+    "name": "circuit_dn_DNp71",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNp71 2세포",
+    "question": "Q1",
+    "cell_type": "DNp71",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940625673196"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.15492140339835764,
+     -0.004395060774075863
+    ],
+    "bias": -1.237990283824212,
+    "mean": [
+     0.00264917695473251,
+     0.0
+    ],
+    "std": [
+     0.05526012531596739,
+     1.0
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7766718106995885,
+    "cross_validation": {
+     "accuracy": 0.7767,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7367,
+      0.8146
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.6486409723997344,
+     -0.004395060774075863
+    ],
+    "bias": -0.6500431729598419,
+    "mean": [
+     0.08,
+     0.0
+    ],
+    "std": [
+     0.321869538788621,
+     1.0
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.76,
+    "cross_validation": {
+     "accuracy": 0.76,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6935,
+      0.8214
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.223495,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "lead_s": {
+     "median": null,
+     "p25": null,
+     "p75": null,
+     "fraction_ge_needed": null,
+     "n_late": 0,
+     "n": 0
+    },
+    "lead_median_plus_one_frame": null,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_dn_DNpe025": {
+   "spec": {
+    "name": "circuit_dn_DNpe025",
+    "graph": "intact",
+    "graph_key": "intact",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q1 DNpe025 2세포",
+    "question": "Q1",
+    "cell_type": "DNpe025",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940621401222",
+     "720575940611622826"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.2551278526935244,
+     -0.004395060774075863
+    ],
+    "bias": -1.241102735983665,
+    "mean": [
+     0.014506172839506172,
+     0.0
+    ],
+    "std": [
+     0.15826172182689913,
+     1.0
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.779783950617284,
+    "cross_validation": {
+     "accuracy": 0.7798,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7412,
+      0.8166
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.7372328248673288,
+     -0.004395060774075863
+    ],
+    "bias": -0.676886019212926,
+    "mean": [
+     0.255,
+     0.0
+    ],
+    "std": [
+     0.7416029935214681,
+     1.0
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.795,
+    "cross_validation": {
+     "accuracy": 0.795,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7317,
+      0.8534
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.220203,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.0,
+    "false_alarm_rate": 0.0,
+    "lead_s": {
+     "median": null,
+     "p25": null,
+     "p75": null,
+     "fraction_ge_needed": null,
+     "n_late": 0,
+     "n": 0
+    },
+    "lead_median_plus_one_frame": null,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf": {
+   "spec": {
+    "name": "circuit_shuffled_gf",
+    "graph": "shuffled",
+    "graph_key": "shuffled",
+    "shuffle_seed": null,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.15066307164686202,
+     0.19869015717030997
+    ],
+    "bias": -1.2683634745787977,
+    "mean": [
+     1.8470679012345679,
+     1.2017489711934157
+    ],
+    "std": [
+     2.567227100013663,
+     1.8823517125939464
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7762088477366255,
+    "cross_validation": {
+     "accuracy": 0.7765,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.736,
+      0.8145
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -0.298981253407115,
+     0.35729724839589705
+    ],
+    "bias": -0.8254780034799374,
+    "mean": [
+     5.5,
+     4.065
+    ],
+    "std": [
+     3.0215889859476257,
+     2.6173985176124814
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.235929,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1622,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.53,
+     "fraction_ge_needed": 0.962,
+     "n_late": 1,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s1": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s1",
+    "graph": "shuffled",
+    "graph_key": "shuffled:1",
+    "shuffle_seed": 1,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 1)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.3466906575066217,
+     -0.007784823342083869
+    ],
+    "bias": -1.2674458118366598,
+    "mean": [
+     1.8591820987654322,
+     1.3584876543209876
+    ],
+    "std": [
+     2.566983415954888,
+     2.0566400984867763
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7752314814814815,
+    "cross_validation": {
+     "accuracy": 0.7759,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7353,
+      0.814
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     2.9273105239322286,
+     -3.0074007394346163
+    ],
+    "bias": -0.9217428840922426,
+    "mean": [
+     5.535,
+     4.23
+    ],
+    "std": [
+     3.064110800868663,
+     2.6147848859896685
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.75,
+    "cross_validation": {
+     "accuracy": 0.735,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6683,
+      0.7981
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.246792,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1802,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.962,
+     "n_late": 2,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 50,
+    "accuracy": 0.6944,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s2": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s2",
+    "graph": "shuffled",
+    "graph_key": "shuffled:2",
+    "shuffle_seed": 2,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 2)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.1191554850102166,
+     0.43710620959556773
+    ],
+    "bias": -1.2644841351574694,
+    "mean": [
+     2.0608539094650205,
+     1.2842078189300412
+    ],
+    "std": [
+     2.7758883372644925,
+     1.9699615603872684
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7765946502057613,
+    "cross_validation": {
+     "accuracy": 0.7765,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.736,
+      0.8142
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -0.6317135883106884,
+     0.5961533558021642
+    ],
+    "bias": -0.8301516988343063,
+    "mean": [
+     5.82,
+     4.215
+    ],
+    "std": [
+     3.089919092791913,
+     2.634155462382584
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.225862,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.962,
+     "n_late": 1,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s4": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s4",
+    "graph": "shuffled",
+    "graph_key": "shuffled:4",
+    "shuffle_seed": 4,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 4)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.029401727894764043,
+     0.2847209057304375
+    ],
+    "bias": -1.262917298069139,
+    "mean": [
+     2.0506944444444444,
+     1.3821244855967079
+    ],
+    "std": [
+     2.769390491551871,
+     2.073642749365273
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7752314814814815,
+    "cross_validation": {
+     "accuracy": 0.7753,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7347,
+      0.8132
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -1.1108175623662007,
+     1.0731714615110128
+    ],
+    "bias": -0.8382980144491864,
+    "mean": [
+     5.81,
+     4.385
+    ],
+    "std": [
+     3.0941719409237756,
+     2.6714743120606643
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.69,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6214,
+      0.754
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.237216,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1802,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.9747,
+     "n_late": 1,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2_s1": {
+   "spec": {
+    "name": "circuit_pattern_hemi2_s1",
+    "graph": "shuffled",
+    "graph_key": "shuffled:1",
+    "shuffle_seed": 1,
+    "reduce": "hemisphere",
+    "label": "Q3 섞은 회로(시드 1)의 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.24850916366150713,
+     0.5951664240459168
+    ],
+    "bias": -1.268239129939889,
+    "mean": [
+     9.657536008230453,
+     8.682921810699588
+    ],
+    "std": [
+     14.706174947382076,
+     13.14238957757415
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7805041152263374,
+    "cross_validation": {
+     "accuracy": 0.7789,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7391,
+      0.8167
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     0.2307584030210084,
+     -0.1526373063941804
+    ],
+    "bias": -0.824909481295967,
+    "mean": [
+     31.09,
+     28.245
+    ],
+    "std": [
+     19.94396901321299,
+     18.13353178506603
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.224896,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.9494,
+     "n_late": 3,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2_s4": {
+   "spec": {
+    "name": "circuit_pattern_hemi2_s4",
+    "graph": "shuffled",
+    "graph_key": "shuffled:4",
+    "shuffle_seed": 4,
+    "reduce": "hemisphere",
+    "label": "Q3 섞은 회로(시드 4)의 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.4909501582424482,
+     -0.16823576861649317
+    ],
+    "bias": -1.2643751674903905,
+    "mean": [
+     9.22880658436214,
+     9.571424897119341
+    ],
+    "std": [
+     14.354782738328757,
+     14.254134167704484
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7779320987654321,
+    "cross_validation": {
+     "accuracy": 0.7771,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7367,
+      0.8148
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     0.8900822228405838,
+     -0.8720176026185988
+    ],
+    "bias": -0.827802281995474,
+    "mean": [
+     30.23,
+     29.29
+    ],
+    "std": [
+     19.49094918160735,
+     18.16854149347162
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.685,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.615,
+      0.75
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.220243,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.54,
+     "fraction_ge_needed": 0.9494,
+     "n_late": 2,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_pattern_hemi2_s5": {
+   "spec": {
+    "name": "circuit_pattern_hemi2_s5",
+    "graph": "shuffled",
+    "graph_key": "shuffled:5",
+    "shuffle_seed": 5,
+    "reduce": "hemisphere",
+    "label": "Q3 섞은 회로(시드 5)의 DN 31세포를 좌·우 반구 합 2차원으로",
+    "question": "Q3",
+    "cell_type": null,
+    "n_cells": 31,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940635872101",
+     "720575940619654053",
+     "720575940611644529",
+     "720575940626901136",
+     "720575940621401222",
+     "720575940627652358",
+     "720575940629777018",
+     "720575940620468718",
+     "720575940604954289",
+     "720575940643347616",
+     "720575940624349993",
+     "720575940625673196",
+     "720575940628437291",
+     "720575940611622826",
+     "720575940626009852",
+     "720575940617245652",
+     "720575940627645514",
+     "720575940612203482",
+     "720575940623276168",
+     "720575940623781127",
+     "720575940610505006",
+     "720575940606179686",
+     "720575940629757036",
+     "720575940632472850",
+     "720575940634458719",
+     "720575940622673860",
+     "720575940620054694",
+     "720575940632499757",
+     "720575940622838154",
+     "720575940622996579"
+    ],
+    "sides": [
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right",
+     "left",
+     "right",
+     "right",
+     "left",
+     "left",
+     "left",
+     "right",
+     "left",
+     "right"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.2701765570385689,
+     0.04605742677855672
+    ],
+    "bias": -1.263174521116824,
+    "mean": [
+     10.039248971193416,
+     9.457381687242798
+    ],
+    "std": [
+     15.297026683700592,
+     13.973732873801092
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7760545267489712,
+    "cross_validation": {
+     "accuracy": 0.7762,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7357,
+      0.814
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     0.9107306466496674,
+     -0.9153317862682964
+    ],
+    "bias": -0.8255898431996193,
+    "mean": [
+     31.76,
+     29.01
+    ],
+    "std": [
+     20.0462565083858,
+     18.066264140657303
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.224241,
+    "threshold_source": "이 자료에서 보정",
+    "n_ball": 81,
+    "n_null": 111,
+    "alarm_rate": 0.9753,
+    "false_alarm_rate": 0.1982,
+    "lead_s": {
+     "median": 0.5,
+     "p25": 0.48,
+     "p75": 0.52,
+     "fraction_ge_needed": 0.962,
+     "n_late": 2,
+     "n": 79
+    },
+    "lead_median_plus_one_frame": 0.48,
+    "ceiling_s": {
+     "median": 0.6
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.2,
+    "rule": "무공 클립 헛경보율 <= 0.20이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 72,
+    "correct": 48,
+    "accuracy": 0.6667,
+    "frontal_excluded_deg": 5.0
+   }
+  }
+ },
+ "type_listing": {
+  "included": [
+   {
+    "cell_type": "DNg40",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940626901136",
+     "720575940622996579"
+    ]
+   },
+   {
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ]
+   },
+   {
+    "cell_type": "DNp02",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940619654053",
+     "720575940620468718"
+    ]
+   },
+   {
+    "cell_type": "DNp04",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940604954289",
+     "720575940629757036"
+    ]
+   },
+   {
+    "cell_type": "DNp05",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940626009852",
+     "720575940612203482"
+    ]
+   },
+   {
+    "cell_type": "DNp06",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940611644529",
+     "720575940622673860"
+    ]
+   },
+   {
+    "cell_type": "DNp09",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940635872101",
+     "720575940627652358"
+    ]
+   },
+   {
+    "cell_type": "DNp103",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940623781127",
+     "720575940610505006"
+    ]
+   },
+   {
+    "cell_type": "DNp11",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940629777018",
+     "720575940620054694"
+    ]
+   },
+   {
+    "cell_type": "DNp35",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940628437291",
+     "720575940623276168"
+    ]
+   },
+   {
+    "cell_type": "DNp55",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940643347616",
+     "720575940617245652"
+    ]
+   },
+   {
+    "cell_type": "DNp71",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940625673196"
+    ]
+   },
+   {
+    "cell_type": "DNpe025",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940621401222",
+     "720575940611622826"
+    ]
+   },
+   {
+    "cell_type": "DNpe056",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940632472850",
+     "720575940634458719"
+    ]
+   }
+  ],
+  "excluded": [
+   {
+    "cell_type": "DNp03",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940627645514"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   },
+   {
+    "cell_type": "DNp70",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940624349993"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   },
+   {
+    "cell_type": "DNpe021",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940606179686"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   }
+  ]
+ },
+ "window_ms": 80.0,
+ "frontal_excluded_deg": 5.0,
+ "n_dev_clips": 432,
+ "n_dev_approach_clips": 119,
+ "n_direction_clips": 200,
+ "n_capture_ball": 81,
+ "n_capture_null": 111,
+ "capture_dir": "data/derived/f3_capture_coincide",
+ "capture_speed_m_s": 10.0,
+ "seed": 20271101,
+ "folds": 5,
+ "graph_version": "v0.3.0",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "pilot_config": "./configs/F3_connectome.yaml",
+ "shuffle_reports": {
+  "shuffled:2": {
+   "seed": 2,
+   "edges_changed_fraction": 0.75
+  },
+  "shuffled:3": {
+   "seed": 3,
+   "edges_changed_fraction": 0.7327586206896551
+  },
+  "shuffled:5": {
+   "seed": 5,
+   "edges_changed_fraction": 0.7482758620689656
+  }
+ },
+ "runtime_s": 1595.529106911039,
+ "note": "[확실] 학습 없음. 판독마다 **같은 형태·같은 절차**로 dev에서 적합하고 로봇 캡처에서 같은 규칙으로 임계값을 보정했다. 회로는 그래프마다 한 번만 돌리고 판독은 그 표에서 열을 골랐다(값은 따로 계산한 것과 같다). 적합할 수 없는 판독은 0으로 메우지 않고 사유와 함께 남겼다. test 분할은 열지 않았다",
+ "appended": {
+  "at": "[확실] 학습 없음. 판독마다 **같은 형태·같은 절차**로 dev에서 적합하고 로봇 캡처에서 같은 규칙으로 임계값을 보정했다. 회로는 그래프마다 한 번만 돌리고 판독은 그 표에서 열을 골랐다(값은 따로 계산한 것과 같다). 적합할 수 없는 판독은 0으로 메우지 않고 사유와 함께 남겼다. test 분할은 열지 않았다",
+  "added": [
+   "circuit_dn_DNg40",
+   "circuit_dn_DNp01",
+   "circuit_dn_DNp02",
+   "circuit_dn_DNp05",
+   "circuit_dn_DNp06",
+   "circuit_dn_DNp103",
+   "circuit_dn_DNp35",
+   "circuit_dn_DNp71",
+   "circuit_dn_DNpe025",
+   "circuit_pattern_hemi2_s1",
+   "circuit_pattern_hemi2_s4",
+   "circuit_pattern_hemi2_s5",
+   "circuit_shuffled_gf",
+   "circuit_shuffled_gf_s1",
+   "circuit_shuffled_gf_s2",
+   "circuit_shuffled_gf_s4"
+  ],
+  "registered": "D201",
+  "kept": 8
+ },
+ "shuffle_reports_appended": {
+  "shuffled": {
+   "seed": 101,
+   "edges_changed_fraction": 0.7706896551724138
+  },
+  "shuffled:1": {
+   "seed": 1,
+   "edges_changed_fraction": 0.7508620689655172
+  },
+  "shuffled:2": {
+   "seed": 2,
+   "edges_changed_fraction": 0.75
+  },
+  "shuffled:4": {
+   "seed": 4,
+   "edges_changed_fraction": 0.7525862068965518
+  },
+  "shuffled:5": {
+   "seed": 5,
+   "edges_changed_fraction": 0.7482758620689656
+  }
+ },
+ "_provenance": {
+  "source": "reports/f3_gf_readouts_coincide.json",
+  "script": "scripts/f3_gf_specificity.py",
+  "run_id": "f3_gf_specificity",
+  "generating_commit_inferred": "f83944fb75a9",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "0088a706057da8037cb17eff5af8ea53080dd230511e43607a8254fb9922dffc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

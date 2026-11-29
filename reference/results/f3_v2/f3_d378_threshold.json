@@ -1,0 +1,38 @@
+{
+ "stage": "f3_d378_threshold",
+ "registered": "D378 · D379",
+ "rule": "[확실] 보정 캡처에서 실현 FA <= 0.03이 되는 **가장 낮은 ⑥ 임계** + 확정 프레임 2. ④는 임계·설정 그대로 둔다 (④는 바닥 임계에서도 캡처 헛경보가 0.000이라 맞출 수 없다)",
+ "fa_target": 0.03,
+ "min_alarm_rate": 0.5,
+ "circuit_gf": {
+  "threshold_before": 0.210976,
+  "false_alarm_before": 0.043,
+  "alarm_rate_before": 0.9635,
+  "lead_fraction_ge_needed_before": 0.3257,
+  "threshold_after": 0.233244,
+  "false_alarm_after": 0.0221,
+  "alarm_rate_after": 0.8828,
+  "lead_fraction_ge_needed_after": 0.2257,
+  "min_frames": 2
+ },
+ "engineered": {
+  "threshold": 0.208895,
+  "false_alarm_rate": 0.0,
+  "changed": false
+ },
+ "gap_before": 0.043,
+ "gap_after": 0.0221,
+ "proceed": true,
+ "stop_reason": null,
+ "_provenance": {
+  "source": "reports/f3_d378_threshold.json",
+  "script": "scripts/d378_threshold.py",
+  "run_id": "f3_d378_threshold",
+  "generating_commit_inferred": "c07fd2c6b479",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "0164e37eb5f989762cd3977f47a64e53c20bf81fe32f934ebdbbc0e20244badc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

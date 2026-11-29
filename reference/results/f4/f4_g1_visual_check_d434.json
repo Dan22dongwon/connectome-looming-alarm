@@ -1,0 +1,143 @@
+{
+ "_provenance": {
+  "source": "reports/video_d434/d434_visual_check.json",
+  "script": "scripts/d434_g1_visual_check.py",
+  "run_id": "d434_g1_visual_check",
+  "generating_commit_inferred": "2ecc3d42d3a4",
+  "collected_at_commit": "2ecc3d42",
+  "collected_at": "2026-11-23T04:59:30+00:00",
+  "source_sha256": "dec5b49bb2db70d8ec0e9a58d0eb9abb70ff7f2410b40b0fe7c10f2bbee10ae2",
+  "trimmed_keys": [
+   "visual_vs_collision_bbox_center_m.per_link",
+   "d431_snapshot_fk.*.hand_joints_q"
+  ],
+  "note": "[확실] CPU 조사 기록 - GPU 실행 없음. 원본은 reports/video_d434/(git 제외)"
+ },
+ "registered": "D434",
+ "inputs": {
+  "usd": "data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "usd_sha256": "8a86fa451cfcf2743ec31e7dfaefe25b3d3583c891bc9f1813d7525f534252bf",
+  "d431_run": "reports/video_d431/f4_video_d431_P.json",
+  "env": 366
+ },
+ "structure": {
+  "links": 44,
+  "joints_revolute": 37,
+  "joints_fixed": 6,
+  "visual_links": 43,
+  "collision_links": 32,
+  "visual_triangles": 342824
+ },
+ "authored_pose_fk": {
+  "links_reached": 44,
+  "links_total": 44,
+  "max_pos_err_m": 1.2112598391617136e-07,
+  "max_rot_err_deg": 5.662006422524313e-05,
+  "unreached": []
+ },
+ "visual_vs_collision_bbox_center_m": {
+  "links_compared": 32,
+  "median": 0.0,
+  "max": 0.02068634887245914,
+  "max_link": "left_ankle_roll_link",
+  "links_visual_only": [
+   "left_ankle_pitch_link",
+   "left_knee_link",
+   "left_one_link",
+   "left_shoulder_roll_link",
+   "left_zero_link",
+   "pelvis_contour_link",
+   "right_ankle_pitch_link",
+   "right_knee_link",
+   "right_one_link",
+   "right_shoulder_roll_link",
+   "right_zero_link"
+  ],
+  "note": "충돌 형상은 단순화돼 있어 0이 아니다 - 큰 값(> 5 cm)만 '어긋남' 후보로 본다"
+ },
+ "d431_snapshot_fk": {
+  "left_post_reset": {
+   "t_s": 0.0,
+   "feet_vs_sim": [
+    {
+     "link": "left_ankle_roll_link",
+     "pos_err_m": 3.0897496860111184e-06,
+     "rot_err_deg": 1.2013660097101191e-05
+    },
+    {
+     "link": "right_ankle_roll_link",
+     "pos_err_m": 2.3498964895203556e-06,
+     "rot_err_deg": 5.533085616490783e-06
+    }
+   ],
+   "visual_foot_min_z_m": [
+    0.000450250250857695,
+    0.0004513831786129227
+   ],
+   "collision_foot_min_z_m": -2.4945588724420084e-05
+  },
+  "left_end": {
+   "t_s": 34.5,
+   "feet_vs_sim": [
+    {
+     "link": "left_ankle_roll_link",
+     "pos_err_m": 7.724154920398304e-07,
+     "rot_err_deg": 2.4148365394514667e-06
+    },
+    {
+     "link": "right_ankle_roll_link",
+     "pos_err_m": 1.255233266073912e-06,
+     "rot_err_deg": 1.2372355563799738e-05
+    }
+   ],
+   "visual_foot_min_z_m": [
+    0.00044493090183126555,
+    0.00044664567539524913
+   ],
+   "collision_foot_min_z_m": -3.1609731664916305e-05
+  },
+  "right_post_reset": {
+   "t_s": 0.0,
+   "feet_vs_sim": [
+    {
+     "link": "left_ankle_roll_link",
+     "pos_err_m": 1.347571764708452e-06,
+     "rot_err_deg": 2.091309789151873e-06
+    },
+    {
+     "link": "right_ankle_roll_link",
+     "pos_err_m": 1.6999674204900956e-06,
+     "rot_err_deg": 6.722620413208828e-06
+    }
+   ],
+   "visual_foot_min_z_m": [
+    0.00045025031393643167,
+    0.0004513831206978125
+   ],
+   "collision_foot_min_z_m": -2.4945526188747263e-05
+  },
+  "right_end": {
+   "t_s": 34.5,
+   "feet_vs_sim": [
+    {
+     "link": "left_ankle_roll_link",
+     "pos_err_m": 1.3972714795516416e-06,
+     "rot_err_deg": 4.182619578303747e-06
+    },
+    {
+     "link": "right_ankle_roll_link",
+     "pos_err_m": 1.2213243234417822e-06,
+     "rot_err_deg": 2.091309789151873e-06
+    }
+   ],
+   "visual_foot_min_z_m": [
+    0.0004450747443208239,
+    0.00044493588463132006
+   ],
+   "collision_foot_min_z_m": -3.147512397581702e-05
+  }
+ },
+ "max_foot_pos_err_m": 3.0897496860111184e-06,
+ "max_foot_rot_err_deg": 1.2372355563799738e-05,
+ "cpu_render_s_per_frame_960x720": 1.05
+}

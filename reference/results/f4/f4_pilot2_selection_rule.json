@@ -1,0 +1,35 @@
+{
+ "stage": "f4_pilot2_selection_rule",
+ "registered": "D412 §6",
+ "rule": {
+  "fixed_when": "파일럿 평가가 하나도 없는 때 (학습 중, 평가 보고 0건)",
+  "disclosure": "D412의 첫 등록 파일에 선정 점수를 적지 않은 것은 빠뜨림이다. 규칙은 어떤 파일럿 결과도 보기 전에 정했고, 그 사실을 적는다",
+  "steps": [
+   "① 자격: 등록 관문을 모두 통과 (절대 관문은 마진으로 완화하지 않는다, 상대 관문은 P0 대비 1.10)",
+   "② 순위: 자격을 갖춘 것 가운데 hand_target_excess_max_rad가 가장 작은 것",
+   "③ 동점: 0.22 m 회피 시간 중앙값이 짧은 것. 그래도 같으면 선택 없음"
+  ],
+  "eligibility_baseline": "P0",
+  "eligibility_baseline_why": "여섯 조건이 같은 추가 예산을 받았으므로 그 효과를 통제하는 기준선은 P0다. v5 대비도 함께 적되 자격에는 쓰지 않는다 (지시서 §5)",
+  "no_candidate": "자격을 갖춘 것이 없으면 선택 없음 - 관문을 낮추지 않는다"
+ },
+ "arms": [
+  "P0",
+  "P1",
+  "P2",
+  "P3",
+  "P4",
+  "P5"
+ ],
+ "_provenance": {
+  "source": "reports/f4/f4_pilot2_selection_rule.json",
+  "script": "scripts/f4_pilot2_*.py",
+  "run_id": "f4_pilot2_selection_rule",
+  "generating_commit_inferred": "d44904388fd7",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "56f28f6a76613693ca3d9197c97cb83092ca98af1e3db4ce8e6378e91cd547cc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

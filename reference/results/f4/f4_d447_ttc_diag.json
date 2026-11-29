@@ -1,0 +1,182 @@
+{
+ "_provenance": {
+  "source": "reports/d447/diag_main.json · reset_replay.json · block_replay.json",
+  "script": "scripts/f4_d447_ttc_diag.py · d447_reset_replay.py · d447_block_replay.py",
+  "run_id": "d447_main",
+  "generating_commit_inferred": "5ed7230a",
+  "collected_at_commit": "5ed7230a",
+  "collected_at": "2026-11-23T15:24:43+00:00"
+ },
+ "registered": "D447 (docs/d447_plan.md, 5ed7230a)",
+ "TTC_d321": {
+  "null_fa": 3,
+  "null_n": 32,
+  "null_fa_cp95": [
+   0.0198,
+   0.2502
+  ],
+  "null_fa_times_s": [
+   2.14,
+   3.54,
+   4.42
+  ],
+  "null_fa_in_first_1s": 0,
+  "null_fa_before_paired_launch": 0,
+  "ball_alarmed": 32,
+  "ball_n": 32,
+  "ball_prelaunch_alarm": 0,
+  "alarm_after_launch_median_s": 0.22,
+  "hits": 12
+ },
+ "G0": {
+  "null_fa": 0,
+  "null_n": 32,
+  "null_fa_cp95": [
+   0.0,
+   0.1089
+  ],
+  "null_fa_times_s": [],
+  "null_fa_in_first_1s": 0,
+  "null_fa_before_paired_launch": 0,
+  "ball_alarmed": 32,
+  "ball_n": 32,
+  "ball_prelaunch_alarm": 0,
+  "alarm_after_launch_median_s": 0.2,
+  "hits": 12
+ },
+ "reset_check": {
+  "window_s": 1.0,
+  "alarmed_envs": {
+   "G0": 0,
+   "TTC_d321": 1
+  },
+  "pass": false
+ },
+ "gate_contact": {
+  "aim0.15": {
+   "n": 32,
+   "hit_rate": 1.0,
+   "pass": true
+  },
+  "far0.80": {
+   "n": 32,
+   "hit_rate": 0.0,
+   "pass": true
+  },
+  "aim0.00": {
+   "n": 32,
+   "hit_rate": 1.0,
+   "pass": true
+  },
+  "pass": true,
+  "note": "D447: 조준 0.15 · 0.80 두 블록만 잼 (aim0.00 칸은 0.15 값 복사)"
+ },
+ "provenance": {
+  "ttc_timing": {
+   "path": "reports/f3_alarm_timing_v5c_pooled_fa010_d321.json",
+   "sha256": "e04942b67a92e3f962f9ce193e766525a8abe4b92e1749c25fd06a6b97257587"
+  },
+  "ttc_timing_refused": "reports/f3_alarm_timing_v5c_pooled_fa010.json",
+  "alarm_decoders": {
+   "path": "reports/f3_alarm_decoders.json",
+   "sha256": "39ff13f6724814fb5447015349b49e9ea01a8008409f4a2dd33d8dc86da93d02"
+  },
+  "g0_timing": {
+   "path": "reports/f3_alarm_timing_v5c_pooled_fa010.json",
+   "sha256": "2a0e6f0eeef9895826c9517396a2bcfe0c97b15b7276ea7922b5fd6123318e63"
+  },
+  "code_unchanged_vs_HEAD": [
+   "src/baselines/ttc_integrator.py",
+   "src/baselines/ttc_window.py",
+   "src/baselines/ttc.py",
+   "src/baselines/common.py",
+   "src/encoder/input_mapping.py",
+   "scripts/f3_closed_loop.py",
+   "scripts/f3_detector_worker.py",
+   "src/encoder/streaming.py",
+   "src/encoder/features.py"
+  ],
+  "head": "5ed7230afd2446940684b53afb90b215e4f66526"
+ },
+ "wall_s": 260,
+ "reset_replay": {
+  "crops_shape": [
+   51,
+   32,
+   55,
+   160
+  ],
+  "max_abs_frame_diff": 3.0,
+  "closed_loop_alarm_envs": [
+   3
+  ],
+  "replay_seed20261203": {
+   "threshold": 0.388309,
+   "alarmed": 1,
+   "of": 32,
+   "first_alarm_s": {
+    "min": 0.8,
+    "median": 0.8,
+    "max": 0.8
+   },
+   "frames_with_count_ge1": 0.09436274509803921,
+   "frames_with_count_ge2": 0.0012254901960784314,
+   "detected_share": 0.0,
+   "score_when_count0": 0.16482,
+   "alarm_envs": [
+    3
+   ],
+   "max_count": 2.0
+  },
+  "replay_seed20261204": {
+   "threshold": 0.388309,
+   "alarmed": 2,
+   "of": 32,
+   "first_alarm_s": {
+    "min": 0.14,
+    "median": 0.41,
+    "max": 0.68
+   },
+   "frames_with_count_ge1": 0.10477941176470588,
+   "frames_with_count_ge2": 0.0024509803921568627,
+   "detected_share": 0.0,
+   "score_when_count0": 0.16482,
+   "alarm_envs": [
+    9,
+    25
+   ],
+   "max_count": 2.0
+  },
+  "replay_seed20261205": {
+   "threshold": 0.388309,
+   "alarmed": 0,
+   "of": 32,
+   "first_alarm_s": {
+    "min": null,
+    "median": null,
+    "max": null
+   },
+   "frames_with_count_ge1": 0.0741421568627451,
+   "frames_with_count_ge2": 0.0,
+   "detected_share": 0.0,
+   "score_when_count0": 0.16482,
+   "alarm_envs": [],
+   "max_count": 1.0
+  }
+ },
+ "block_replay_null_alarm_envs_without_detection": [
+  "ep0:3",
+  "ep0:11",
+  "ep0:23",
+  "ep0:31",
+  "ep1:2",
+  "ep1:10",
+  "ep1:18"
+ ],
+ "registered_gate_TTC_d321": {
+  "null_fa_le_3": true,
+  "reset_zero": false,
+  "state_time_threshold": true,
+  "passed": false
+ }
+}

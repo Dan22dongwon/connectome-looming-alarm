@@ -1,0 +1,98 @@
+{
+ "stage": "f3_expA",
+ "registered": "D272",
+ "seed": 20281101,
+ "controller": "v5",
+ "checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+ "speed_m_s": 10.0,
+ "distance_m": 7.4,
+ "flight_steps": 37,
+ "leads_s": [
+  0.7
+ ],
+ "aim_offsets_m": [
+  0.15,
+  0.0
+ ],
+ "required_displacement_m": {
+  "0.15": 0.22,
+  "0.0": 0.37
+ },
+ "learning": false,
+ "cells": {
+  "lead0.70_off0.15": {
+   "lead_s": 0.7,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 720,
+   "n_cleared": 720,
+   "clear_share": 1.0,
+   "t50_s": 0.4,
+   "t90_s": 0.4,
+   "max_s": 0.44,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.88,
+    "p25_s": 0.88,
+    "min_s": 0.88,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 0,
+    "median_m": null,
+    "p90_m": null,
+    "share_above_half_target": null
+   },
+   "hit_rate": 0.0,
+   "fall_rate": 0.0
+  },
+  "lead0.70_off0.00": {
+   "lead_s": 0.7,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 720,
+   "n_cleared": 720,
+   "clear_share": 1.0,
+   "t50_s": 0.5,
+   "t90_s": 0.52,
+   "max_s": 0.6,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.88,
+    "p25_s": 0.88,
+    "min_s": 0.88,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 0,
+    "median_m": null,
+    "p90_m": null,
+    "share_above_half_target": null
+   },
+   "hit_rate": 0.0,
+   "fall_rate": 0.0
+  }
+ },
+ "sweep_cross_check_mean_s": {
+  "0.22": 0.4058,
+  "0.37": 0.5319
+ },
+ "t90_by_condition": {
+  "off0.15_need0.22": 0.4,
+  "off0.00_need0.37": 0.52
+ },
+ "t90_rule": "[확실] D300: 가장 긴 선행 칸의 T90을 쓴다. 그 값이 선행 − 0.05 s 이상이면 **하한**으로 표시하고 쓸기 p90을 병기한다",
+ "runtime_s": 370.6,
+ "note": "[확실] 학습 없음 - 오라클 경보(충돌 전 L초) + 사람 규칙이다. T90은 비운 공만으로 내고 비운 비율을 같이 적는다 (규칙 5). 조준은 칸마다 고정이고 쪽은 방위에 맞춘다(coincide). 쓸기 p90은 교차 확인으로 병기",
+ "_provenance": {
+  "source": "reports/f3_expA_t90.json",
+  "script": "scripts/f3_expA.py",
+  "run_id": "f3_expA",
+  "generating_commit_inferred": "d749779e8a09",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "c2849bb3e80271e9eeaf2e4fc5143e43596e8cc799f78c47848edbe3bd5e78b2",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

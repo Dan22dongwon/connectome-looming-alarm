@@ -1,0 +1,302 @@
+{
+ "stage": "d331_gf_eng_distance",
+ "status": "[탐색] 기록만 - 사전 등록되지 않았고 판정에 쓰지 않는다 (D233 (ㄹ))",
+ "registered_pair": "D233 표 2의 ⑥ − ④ (칸 평균 하나). 거리별 분해는 등록 밖이다",
+ "source": {
+  "gf": "f3_expC_records_*.json (실험 C 주 판독 원 실행)",
+  "eng": "f3_expC_d321_records_main_eng_*.json (D322 고친 재측정)",
+  "interval": "독립 표본 부트스트랩 (D314·D317 3) - 두 감지기는 다른 장면 묶음을 봤다"
+ },
+ "mark": {
+  "rule": "D292 (2)",
+  "capture_fa_gap": 0.043,
+  "applies_to": "칸 평균과 칸별 값 전부",
+  "mark": "[불확실]"
+ },
+ "cells": {
+  "d4p4_off0p15": {
+   "distance_m": 4.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "gf_avoid": 0.1443,
+   "eng_avoid": 0.0406,
+   "diff": 0.1036,
+   "diff_ci95": [
+    0.0765,
+    0.132
+   ],
+   "n_gf": 811,
+   "n_eng": 812,
+   "higher": "⑥",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  },
+  "d5p4_off0p15": {
+   "distance_m": 5.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "gf_avoid": 0.4637,
+   "eng_avoid": 0.2839,
+   "diff": 0.1799,
+   "diff_ci95": [
+    0.1332,
+    0.2278
+   ],
+   "n_gf": 772,
+   "n_eng": 775,
+   "higher": "⑥",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  },
+  "d6p4_off0p15": {
+   "distance_m": 6.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "gf_avoid": 0.7486,
+   "eng_avoid": 0.731,
+   "diff": 0.0177,
+   "diff_ci95": [
+    -0.0284,
+    0.0637
+   ],
+   "n_gf": 740,
+   "n_eng": 736,
+   "higher": "⑥",
+   "excludes_zero": false,
+   "mark": "[불확실]"
+  },
+  "d7p4_off0p15": {
+   "distance_m": 7.4,
+   "aim": "오프셋 0.15",
+   "floor_cell": false,
+   "gf_avoid": 0.8418,
+   "eng_avoid": 0.9176,
+   "diff": -0.0758,
+   "diff_ci95": [
+    -0.1103,
+    -0.0426
+   ],
+   "n_gf": 727,
+   "n_eng": 716,
+   "higher": "④",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  },
+  "d4p4_off0p00": {
+   "distance_m": 4.4,
+   "aim": "중앙 조준",
+   "floor_cell": true,
+   "gf_avoid": 0.0,
+   "eng_avoid": 0.0,
+   "diff": 0.0,
+   "diff_ci95": [
+    0.0,
+    0.0
+   ],
+   "n_gf": 276,
+   "n_eng": 277,
+   "higher": "같다",
+   "excludes_zero": false,
+   "mark": "[불확실]"
+  },
+  "d5p4_off0p00": {
+   "distance_m": 5.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "gf_avoid": 0.0165,
+   "eng_avoid": 0.0,
+   "diff": 0.0165,
+   "diff_ci95": [
+    0.0089,
+    0.0266
+   ],
+   "n_gf": 790,
+   "n_eng": 788,
+   "higher": "⑥",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  },
+  "d6p4_off0p00": {
+   "distance_m": 6.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "gf_avoid": 0.1486,
+   "eng_avoid": 0.0767,
+   "diff": 0.0719,
+   "diff_ci95": [
+    0.0404,
+    0.1035
+   ],
+   "n_gf": 767,
+   "n_eng": 756,
+   "higher": "⑥",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  },
+  "d7p4_off0p00": {
+   "distance_m": 7.4,
+   "aim": "중앙 조준",
+   "floor_cell": false,
+   "gf_avoid": 0.3075,
+   "eng_avoid": 0.4339,
+   "diff": -0.1264,
+   "diff_ci95": [
+    -0.1743,
+    -0.0771
+   ],
+   "n_gf": 735,
+   "n_eng": 726,
+   "higher": "④",
+   "excludes_zero": true,
+   "mark": "[불확실]"
+  }
+ },
+ "by_aim": {
+  "오프셋 0.15": {
+   "distances_m": [
+    4.4,
+    5.4,
+    6.4,
+    7.4
+   ],
+   "diff": [
+    0.1036,
+    0.1799,
+    0.0177,
+    -0.0758
+   ],
+   "higher": [
+    "⑥",
+    "⑥",
+    "⑥",
+    "④"
+   ],
+   "sign_flips": [
+    {
+     "from_m": 6.4,
+     "to_m": 7.4,
+     "from_higher": "⑥",
+     "to_higher": "④"
+    }
+   ],
+   "cells_excluding_zero": [
+    {
+     "distance_m": 4.4,
+     "diff": 0.1036,
+     "ci95": [
+      0.0765,
+      0.132
+     ],
+     "higher": "⑥"
+    },
+    {
+     "distance_m": 5.4,
+     "diff": 0.1799,
+     "ci95": [
+      0.1332,
+      0.2278
+     ],
+     "higher": "⑥"
+    },
+    {
+     "distance_m": 7.4,
+     "diff": -0.0758,
+     "ci95": [
+      -0.1103,
+      -0.0426
+     ],
+     "higher": "④"
+    }
+   ],
+   "n_cells": 4
+  },
+  "중앙 조준": {
+   "distances_m": [
+    4.4,
+    5.4,
+    6.4,
+    7.4
+   ],
+   "diff": [
+    0.0,
+    0.0165,
+    0.0719,
+    -0.1264
+   ],
+   "higher": [
+    "같다",
+    "⑥",
+    "⑥",
+    "④"
+   ],
+   "sign_flips": [
+    {
+     "from_m": 6.4,
+     "to_m": 7.4,
+     "from_higher": "⑥",
+     "to_higher": "④"
+    }
+   ],
+   "cells_excluding_zero": [
+    {
+     "distance_m": 5.4,
+     "diff": 0.0165,
+     "ci95": [
+      0.0089,
+      0.0266
+     ],
+     "higher": "⑥"
+    },
+    {
+     "distance_m": 6.4,
+     "diff": 0.0719,
+     "ci95": [
+      0.0404,
+      0.1035
+     ],
+     "higher": "⑥"
+    },
+    {
+     "distance_m": 7.4,
+     "diff": -0.1264,
+     "ci95": [
+      -0.1743,
+      -0.0771
+     ],
+     "higher": "④"
+    }
+   ],
+   "n_cells": 4
+  }
+ },
+ "judged_cells_mean": {
+  "cell_mean": 0.0268,
+  "cell_mean_ci95": [
+   0.013,
+   0.0409
+  ],
+  "pooled": 0.0303,
+  "pooled_ci95": [
+   0.0167,
+   0.0443
+  ],
+  "n_a": 5342,
+  "n_b": 5309,
+  "cells": 7,
+  "iters": 10000,
+  "method": "독립 표본 부트스트랩 (칸·감지기마다 공을 따로 재표집, D314)"
+ },
+ "missing": [],
+ "note": "[확실] 없는 칸은 0으로 메우지 않고 `missing`에 적었다(규칙 5). 바닥 칸(4.4 m · 중앙)은 `floor_cell`로 표시하고 칸 평균에서는 뺐다 - 판정 7칸과 같은 범위다",
+ "_provenance": {
+  "source": "reports/f3_d331_gf_eng_distance.json",
+  "script": "scripts/d331_gf_eng_distance.py",
+  "run_id": "d331_gf_eng_distance",
+  "generating_commit_inferred": "22d819dae33e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "6a7a98f1841a43dee737aed2f68affa73d974d4e608b7870383e4bff0636711a",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

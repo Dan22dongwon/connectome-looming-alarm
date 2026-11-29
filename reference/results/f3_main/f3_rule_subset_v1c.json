@@ -1,0 +1,119 @@
+{
+ "stage": "f3_rule_subset",
+ "source": "reports/f3_closed_loop_records_v1c.json",
+ "n_rows": 11861,
+ "budget_steps_per_env": 2560,
+ "detectors": {
+  "engineered": {
+   "n_episodes": 2397,
+   "n_ball": 1165,
+   "n_null": 1232,
+   "avoid_rate": 0.2489,
+   "alarm_rate": 0.9502,
+   "avoid_rate_when_alarmed": 0.262,
+   "avoid_rate_when_silent": 0.0,
+   "false_alarms": 0,
+   "false_alarm_rate": 0.0,
+   "same_budget": {
+    "limit_steps_per_env": 2560,
+    "n_ball": 592,
+    "avoid_rate": 0.2686
+   }
+  },
+  "circuit_gf": {
+   "n_episodes": 2296,
+   "n_ball": 1157,
+   "n_null": 1139,
+   "avoid_rate": 0.554,
+   "alarm_rate": 0.9758,
+   "avoid_rate_when_alarmed": 0.5678,
+   "avoid_rate_when_silent": 0.0,
+   "false_alarms": 8,
+   "false_alarm_rate": 0.007,
+   "same_budget": {
+    "limit_steps_per_env": 2560,
+    "n_ball": 597,
+    "avoid_rate": 0.526
+   }
+  },
+  "circuit_pattern": {
+   "n_episodes": 2397,
+   "n_ball": 1161,
+   "n_null": 1236,
+   "avoid_rate": 0.2394,
+   "alarm_rate": 0.8062,
+   "avoid_rate_when_alarmed": 0.297,
+   "avoid_rate_when_silent": 0.0,
+   "false_alarms": 17,
+   "false_alarm_rate": 0.0138,
+   "same_budget": {
+    "limit_steps_per_env": 2560,
+    "n_ball": 588,
+    "avoid_rate": 0.2313
+   }
+  },
+  "circuit_shuffled": {
+   "n_episodes": 2370,
+   "n_ball": 1163,
+   "n_null": 1207,
+   "avoid_rate": 0.3474,
+   "alarm_rate": 0.9888,
+   "avoid_rate_when_alarmed": 0.3513,
+   "avoid_rate_when_silent": 0.0,
+   "false_alarms": 112,
+   "false_alarm_rate": 0.0928,
+   "same_budget": {
+    "limit_steps_per_env": 2560,
+    "n_ball": 597,
+    "avoid_rate": 0.3216
+   }
+  },
+  "ttc_integrator": {
+   "n_episodes": 2401,
+   "n_ball": 1177,
+   "n_null": 1224,
+   "avoid_rate": 0.1385,
+   "alarm_rate": 0.9932,
+   "avoid_rate_when_alarmed": 0.1394,
+   "avoid_rate_when_silent": 0.0,
+   "false_alarms": 517,
+   "false_alarm_rate": 0.4224,
+   "same_budget": {
+    "limit_steps_per_env": 2560,
+    "n_ball": 597,
+    "avoid_rate": 0.1625
+   }
+  }
+ },
+ "pairable": {
+  "circuit_pattern-circuit_shuffled": {
+   "a": "circuit_pattern",
+   "b": "circuit_shuffled",
+   "common_cells": 2296,
+   "same_scene": 592,
+   "same_scene_with_ball": 0,
+   "note": "[확실] `same_scene_with_ball`이 0이면 그 두 감지기는 **같은 공을 하나도 공유하지 않는다** - 짝 차이를 짝으로 낼 수 없다 (D142)"
+  },
+  "circuit_gf-circuit_pattern": {
+   "a": "circuit_gf",
+   "b": "circuit_pattern",
+   "common_cells": 2246,
+   "same_scene": 567,
+   "same_scene_with_ball": 0,
+   "note": "[확실] `same_scene_with_ball`이 0이면 그 두 감지기는 **같은 공을 하나도 공유하지 않는다** - 짝 차이를 짝으로 낼 수 없다 (D142)"
+  }
+ },
+ "registered": "D288",
+ "note": "[확실] 새 실행 없음 - 폐루프 기록을 세기만 했다. 회피율은 공 있는 에피소드만 세므로 **헛경보를 벌하지 않는다** (D116·D289).",
+ "_provenance": {
+  "source": "reports/f3_rule_subset_v1c.json",
+  "script": "scripts/f3_rule_subset.py",
+  "run_id": "f3_rule_subset",
+  "generating_commit_inferred": "2283ace2e662",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "df72a2ea868571c081b26fcabd22dc34c142d4f61ad210002763b74f00208b8c",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

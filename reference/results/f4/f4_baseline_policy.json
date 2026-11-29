@@ -1,0 +1,292 @@
+{
+ "stage": "f4_baseline_policy",
+ "registered": "D421 (후속 운동 제어 연구의 기준 정책 지정)",
+ "name": "r0clip",
+ "label": "R0 + 손 관절 목표각 제한 ON (셀 ②)",
+ "designated_by": "지시서 2026-11-19 'D420 결과에 따른 후속 연구 결정' - **시뮬레이션 안에서의 기준 정책**이고 실물 적용 승인이 아니다",
+ "weights": {
+  "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+  "sha256_registered": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+  "sha256_now": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+  "sha256_matches": true,
+  "provenance": {
+   "start_checkpoint": "runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+   "start_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+   "train_run": "runs/f4_pilot3_R0_seed20271101",
+   "train_seed": 20271101,
+   "num_envs": 1024,
+   "iterations": 1000,
+   "phase": 3,
+   "command_plan": "rel_standing_envs 0.5 · lin_vel_y ±2.0 · lin_vel_x 0~1 · ang_vel_z ±1.0 · 재표집 1~3 s · 밀기·외력 없음",
+   "asset_train": "g1_minimal.usd",
+   "reward_change_vs_v5": "없음 - R0는 **보상을 바꾸지 않은** 추가 학습이다",
+   "registered": "D416 (사전등록) · D417 (결과)"
+  }
+ },
+ "joint_limit_setting": {
+  "what": "손 14관절의 목표각 제한 (`JointPositionActionCfg.clip`)",
+  "where": "`JointAction.process_actions`가 저울·기본각을 더한 **뒤** rad 단위 목표각을 `clamp_`한다 (`envs/mdp/actions/joint_actions.py:176-177`)",
+  "source": "reports/f4/f4_joint_limits.json (D418 §1)",
+  "rule": "USD 도 값 → 라디안 → float32 → `nextafter`로 한 눈금 **안쪽**. 경계가 정확히 0이면 당기지 않는다(네 관절의 기본각이 0이다)",
+  "n_clipped": 14,
+  "cfg": {
+   "left_five_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_four_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_one_joint": [
+    -0.9999998807907104,
+    1.1999999284744263
+   ],
+   "left_six_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_three_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_two_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "left_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ],
+   "right_five_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_four_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_one_joint": [
+    -1.1999999284744263,
+    0.9999998807907104
+   ],
+   "right_six_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_three_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_two_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "right_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ]
+  },
+  "n_untouched": 23,
+  "untouched_joints": [
+   "left_ankle_pitch_joint",
+   "left_ankle_roll_joint",
+   "left_elbow_pitch_joint",
+   "left_elbow_roll_joint",
+   "left_hip_pitch_joint",
+   "left_hip_roll_joint",
+   "left_hip_yaw_joint",
+   "left_knee_joint",
+   "left_shoulder_pitch_joint",
+   "left_shoulder_roll_joint",
+   "left_shoulder_yaw_joint",
+   "right_ankle_pitch_joint",
+   "right_ankle_roll_joint",
+   "right_elbow_pitch_joint",
+   "right_elbow_roll_joint",
+   "right_hip_pitch_joint",
+   "right_hip_roll_joint",
+   "right_hip_yaw_joint",
+   "right_knee_joint",
+   "right_shoulder_pitch_joint",
+   "right_shoulder_roll_joint",
+   "right_shoulder_yaw_joint",
+   "torso_joint"
+  ],
+  "residual_excess_rad": {
+   "left_five_joint": 0.0,
+   "left_four_joint": 0.0,
+   "left_one_joint": 0.0,
+   "left_six_joint": 0.0,
+   "left_three_joint": 0.0,
+   "left_two_joint": 0.0,
+   "left_zero_joint": 0.0,
+   "right_five_joint": 0.0,
+   "right_four_joint": 0.0,
+   "right_one_joint": 0.0,
+   "right_six_joint": 0.0,
+   "right_three_joint": 0.0,
+   "right_two_joint": 0.0,
+   "right_zero_joint": 0.0
+  },
+  "bound_problems": [],
+  "runtime_check": "평가·학습 스크립트가 `robot.data.joint_pos_limits`와 정확히 맞대고 밖이면 멈춘다 (`f4_joint_limits.clip_problems_against_sim`)",
+  "measured_evidence": "자르기 뒤 초과량 **0.0** · 자르기 발생 비율 **0.99992** · 무한 경계 관절 **23개** · PD 전달 검사 최대 차 **0.00e+00 rad** (D420 §1)"
+ },
+ "eval_env": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "mode": "play_mode=True (관측 잡음 꺼짐 · 평균 행동)",
+  "asset_eval": "g1.usd",
+  "obs_dim": 310,
+  "action_dim": 37,
+  "action_scale": 0.5,
+  "use_default_offset": true,
+  "segment_envs": 512,
+  "chain_envs": 128,
+  "validation_seed": 20261119,
+  "final_seed_unused": 20271119,
+  "max_vy_m_s": 2.0,
+  "stages": [
+   "settle",
+   "stand30",
+   "dodge",
+   "reversal"
+  ],
+  "clear_distances_m": [
+   0.22,
+   0.37
+  ],
+  "physics_dt_s": 0.00125,
+  "policy_dt_s": 0.02,
+  "mass_randomisation": "on (몸통 ×[0.8, 1.25] 로그균일 · startup)"
+ },
+ "measured": {
+  "foot_travel_median_m": 0.019287575036287308,
+  "foot_travel_p95_m": 0.029644707497209304,
+  "foot_travel_mean_m": 0.020070999332347128,
+  "runaway_k": 1,
+  "runaway_n": 512,
+  "runaway_share": 0.001953125,
+  "runaway_upper_95": 0.010826,
+  "standstill_reached_fail_rate": 0.001953,
+  "airborne_share_of_samples": 1.3102e-05,
+  "head_rate_rms_median": 0.0006839,
+  "base_speed_median": 0.0002725,
+  "first_command_to_2cm_s_median": 0.08875,
+  "clear_0p22_s_median": 0.38375,
+  "clear_0p37_s_median": 0.50625,
+  "reversal_clear_0p22_s_median": 0.9525,
+  "recovery_to_standstill_s_median": 1.44,
+  "recovery_fail_rate": 0.0,
+  "fall_rate": 0.0,
+  "command_step_gap_legs_rad": 0.7229434251785278,
+  "hand_torque_abs_max_nm": 80.0,
+  "hand_saturated_step_share": 0.0,
+  "hand_clip_step_share": 0.99992,
+  "hand_clip_longest_run_ms": 13300.0,
+  "hand_post_clip_excess_max_rad": 0.0,
+  "hand_pre_clip_excess_max_rad": 7.95147,
+  "hand_raw_action_abs_max": 15.9029,
+  "ankle_saturated_step_share": 0.02138,
+  "source": "reports/f4_stand_dodge_R0clip_val20261119.json · reports/f4_clip_audit_R0clip_s20261119.json"
+ },
+ "real_robot_limits": [
+  {
+   "claim": "손 관절 최대 토크 80 N·m",
+   "limit": "**실물 로봇의 안전 수준을 뜻하지 않는다.** 이것은 시뮬레이터 설정의 `joint_effort_limit`(300 N·m) 아래에서 PD가 낸 값이고, Unitree Dex3-1의 공식 이상 최대 토크는 0.76~1.498 N·m이다 - 즉 80 N·m은 공식 값의 **53~105배**다"
+  },
+  {
+   "claim": "자르기가 손 토크를 묶는다",
+   "limit": "**최악값은 묶지 못한다.** `τ = 40 × 오차 − 10 × 속도`이고 `actuator_velocity_limit`이 설정되지 않아 USD의 53.0 rad/s가 상한이므로 감쇠항만으로 530 N·m까지 간다. 80 N·m은 속도가 작을 때의 값이다 (D419 실행 전 검증)"
+  },
+  {
+   "claim": "손 토크 포화율 0",
+   "limit": "시뮬레이터 상한 300 N·m의 99 %에 닿지 않았다는 뜻이다. **실물 허용 토크는 확인하지 못했다** `[모름]`"
+  },
+  {
+   "claim": "정지·회피·복귀 수치",
+   "limit": "**1시드 · 검증 시드 하나**의 값이다. 시드 간 변동을 재지 않았으므로 일반적 성능 우월성을 뜻하지 않는다"
+  },
+  {
+   "claim": "자르기 뒤 목표 초과량 0",
+   "limit": "**구성상 당연한 결과**다. 정책의 원시 출력은 그대로이고 자르기 전 초과량은 7.95 rad, \\|raw action\\| 최대는 15.9다 - 정책은 여전히 한계 밖을 겨눈다"
+  },
+  {
+   "claim": "Sim-to-Real",
+   "limit": "**실물 G1 적용을 승인한 것이 아니다.** 실물 관절별 허용 토크·속도, 접촉 모형, 지연이 모두 확인되지 않았다 `[모름]`"
+  }
+ ],
+ "frozen": [
+  "R1 추가 PPO 학습 - 하지 않는다 (D420 ㅅ: 셀 ②가 같은 이득을 재학습 없이 준다)",
+  "R2~R5 추가 PPO 학습 - 하지 않는다",
+  "손 관절 보상(A1·B) 추가 조정 - 당장은 하지 않는다",
+  "3시드 본학습 - 승인되지 않았다",
+  "실물 로봇 실행·전송 - 하지 않는다"
+ ],
+ "next_goals": [
+  {
+   "goal": "안정 정지",
+   "metric": "foot_travel_median_m · 폭주 비율 · 낙상",
+   "now": "0.01929 m · 1/512 (상한 0.0108) · 0",
+   "why": "기준 정책의 가장 강한 자리다 - 지켜야 한다"
+  },
+  {
+   "goal": "빠른 측면 회피",
+   "metric": "clear_0p22_s · clear_0p37_s · 첫 2 cm",
+   "now": "0.38375 s · 0.50625 s · 0.08875 s",
+   "why": "연구 목표 0.35 s에 **미달**이다 - 가장 큰 숙제다"
+  },
+  {
+   "goal": "방향 반전",
+   "metric": "reversal_clear_0p22_s",
+   "now": "0.9525 s",
+   "why": "좌→우 전환 뒤 다시 0.22 m 도달까지"
+  },
+  {
+   "goal": "안정 복귀",
+   "metric": "recovery_to_standstill_s · 복귀 실패율",
+   "now": "1.44 s · 0",
+   "why": "명령을 끊은 뒤 정지 네 조건으로 돌아오기"
+  }
+ ],
+ "reproduce": [
+  {
+   "step": "① 관절 한계를 USD에서 뽑는다 (GPU 없음)",
+   "command": "env -u PYTHONPATH ~/miniforge3/envs/isaac_env/bin/python scripts/f4_joint_limits.py --write"
+  },
+  {
+   "step": "② 구간 평가 (정지·회피·반전·복귀 · 512환경)",
+   "command": "OMNI_KIT_ACCEPT_EULA=yes env -u PYTHONPATH ~/miniforge3/envs/isaac_env/bin/python scripts/f4_stand_dodge_eval.py --label R0clip_val20261119 --checkpoint runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt --max_vy 2.0 --seed 20261119 --num_envs 512 --stages settle,stand30,dodge,reversal --hand_clip on --train_json runs/f4_pilot3_R0_seed20271101/train.json"
+  },
+  {
+   "step": "③ 제어 사슬 감사 (손 관절 · 두 동작점 · 128환경)",
+   "command": "OMNI_KIT_ACCEPT_EULA=yes env -u PYTHONPATH ~/miniforge3/envs/isaac_env/bin/python scripts/f4_clip_audit.py --label R0clip --checkpoint runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt --seed 20261119 --num_envs 128 --hand_clip on"
+  },
+  {
+   "step": "④ 네 조건 비교 (GPU 없음)",
+   "command": "env -u PYTHONPATH .venv/bin/python scripts/f4_pilot3b_compare.py --write"
+  },
+  {
+   "step": "⑤ 기준 문서 다시 쓰기 (GPU 없음)",
+   "command": "env -u PYTHONPATH .venv/bin/python scripts/f4_baseline.py --write"
+  }
+ ],
+ "preserved": {
+  "d417_verdict": "소급 변경하지 않았다",
+  "d403_paper": "손대지 않았다",
+  "raw_results": "읽기만 했다 - `results/`에 사본이 있고 444로 잠겨 있다",
+  "final_seed": "20271119 미사용"
+ },
+ "note": "[확실] 이 파일을 쓰는 동안 시뮬레이션도 학습도 돌리지 않았다. 수치는 D419/D420이 잰 값을 그대로 옮긴 것이다",
+ "_provenance": {
+  "source": "reports/f4/f4_baseline_policy.json",
+  "script": "scripts/f4_baseline.py",
+  "run_id": "f4_baseline_policy",
+  "generating_commit_inferred": "d467020dc738",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "cb4dd55c7481eadb1eb1847e48a3dc78d7ad563123e153c7eacda1424fd6b81f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

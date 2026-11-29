@@ -1,0 +1,961 @@
+{
+ "_provenance": {
+  "source": "reports/d440/{gf_replay_e1,replay_kinematic,hit_geometry,hit_geometry_center}.json",
+  "script": "scripts/d440_gf_replay.py · scripts/d440_hit_geometry.py · scripts/d440_summary.py",
+  "run_id": "d440_cpu",
+  "generating_commit_inferred": "c3fab3a8",
+  "collected_at_commit": "c3fab3a8",
+  "collected_at": "2026-11-23T10:46:47+00:00",
+  "source_sha256": "5d8f37cf1e4813d424b1ff55f61f730b2b29a7bcb13c7f18376fff19e4c44252",
+  "note": "[확실] CPU만. 원본 reports/d440/(git 제외)"
+ },
+ "registered": "D440 (CPU 분석 · GPU 0 · 폐루프 0)",
+ "q1_three_times": {
+  "geometric_level_correction_deg": -2.58,
+  "config_deg": -2.6,
+  "gf_region_entry": {
+   "-4.0": {
+    "t0_in_gf_share": 1.0,
+    "gf_entry_remaining_s": {
+     "n": 128,
+     "median": 0.58,
+     "p05": 0.58,
+     "p95": 0.58,
+     "min": 0.58,
+     "max": 0.58
+    },
+    "centroid_in_gf_frame_share": 0.9364583333333333
+   },
+   "-3.4": {
+    "t0_in_gf_share": 0.953125,
+    "gf_entry_remaining_s": {
+     "n": 128,
+     "median": 0.58,
+     "p05": 0.58,
+     "p95": 0.58,
+     "min": 0.54,
+     "max": 0.58
+    },
+    "centroid_in_gf_frame_share": 0.9106770833333333
+   },
+   "-2.7": {
+    "t0_in_gf_share": 0.5390625,
+    "gf_entry_remaining_s": {
+     "n": 128,
+     "median": 0.58,
+     "p05": 0.54,
+     "p95": 0.58,
+     "min": 0.54,
+     "max": 0.58
+    },
+    "centroid_in_gf_frame_share": 0.88203125
+   },
+   "-2.0": {
+    "t0_in_gf_share": 0.0546875,
+    "gf_entry_remaining_s": {
+     "n": 128,
+     "median": 0.5599999999999999,
+     "p05": 0.52,
+     "p95": 0.5729999999999997,
+     "min": 0.52,
+     "max": 0.58
+    },
+    "centroid_in_gf_frame_share": 0.8388020833333333
+   },
+   "-1.0": {
+    "t0_in_gf_share": 0.0,
+    "gf_entry_remaining_s": {
+     "n": 128,
+     "median": 0.52,
+     "p05": 0.5,
+     "p95": 0.54,
+     "min": 0.5,
+     "max": 0.54
+    },
+    "centroid_in_gf_frame_share": 0.7919270833333333
+   }
+  },
+  "gf_alarm_replay": {
+   "-4.0": {
+    "clips": 16,
+    "alarm_in_time": 16,
+    "alarm_rate_ci95": [
+     0.8063865817272802,
+     1.0
+    ],
+    "pre_launch_alarms": 0,
+    "alarm_remaining_s": {
+     "n": 16,
+     "median": 0.4,
+     "p25": 0.355,
+     "p75": 0.46499999999999997,
+     "min": 0.25999999999999995,
+     "max": 0.52
+    },
+    "alarm_after_gf_entry_s": {
+     "n": 16,
+     "median": 0.18,
+     "p25": 0.11499999999999999,
+     "p75": 0.225,
+     "min": 0.06,
+     "max": 0.32
+    },
+    "direction_correct": 13,
+    "direction_judged": 13,
+    "lead_ge_clear_left": 11
+   },
+   "-3.4": {
+    "clips": 16,
+    "alarm_in_time": 16,
+    "alarm_rate_ci95": [
+     0.8063865817272802,
+     1.0
+    ],
+    "pre_launch_alarms": 0,
+    "alarm_remaining_s": {
+     "n": 16,
+     "median": 0.41999999999999993,
+     "p25": 0.35,
+     "p75": 0.44499999999999995,
+     "min": 0.19999999999999996,
+     "max": 0.5
+    },
+    "alarm_after_gf_entry_s": {
+     "n": 16,
+     "median": 0.16,
+     "p25": 0.135,
+     "p75": 0.23,
+     "min": 0.08,
+     "max": 0.38
+    },
+    "direction_correct": 13,
+    "direction_judged": 13,
+    "lead_ge_clear_left": 9
+   },
+   "-2.7": {
+    "clips": 16,
+    "alarm_in_time": 16,
+    "alarm_rate_ci95": [
+     0.8063865817272802,
+     1.0
+    ],
+    "pre_launch_alarms": 0,
+    "alarm_remaining_s": {
+     "n": 16,
+     "median": 0.42,
+     "p25": 0.36,
+     "p75": 0.45999999999999996,
+     "min": 0.27999999999999997,
+     "max": 0.45999999999999996
+    },
+    "alarm_after_gf_entry_s": {
+     "n": 16,
+     "median": 0.14,
+     "p25": 0.11499999999999999,
+     "p75": 0.19,
+     "min": 0.1,
+     "max": 0.28
+    },
+    "direction_correct": 12,
+    "direction_judged": 12,
+    "lead_ge_clear_left": 10
+   },
+   "-2.0": {
+    "clips": 16,
+    "alarm_in_time": 16,
+    "alarm_rate_ci95": [
+     0.8063865817272802,
+     1.0
+    ],
+    "pre_launch_alarms": 0,
+    "alarm_remaining_s": {
+     "n": 16,
+     "median": 0.39999999999999997,
+     "p25": 0.37,
+     "p75": 0.43999999999999995,
+     "min": 0.25999999999999995,
+     "max": 0.43999999999999995
+    },
+    "alarm_after_gf_entry_s": {
+     "n": 16,
+     "median": 0.13,
+     "p25": 0.11499999999999999,
+     "p75": 0.19,
+     "min": 0.1,
+     "max": 0.32
+    },
+    "direction_correct": 13,
+    "direction_judged": 13,
+    "lead_ge_clear_left": 12
+   },
+   "-1.0": {
+    "clips": 16,
+    "alarm_in_time": 16,
+    "alarm_rate_ci95": [
+     0.8063865817272802,
+     1.0
+    ],
+    "pre_launch_alarms": 0,
+    "alarm_remaining_s": {
+     "n": 16,
+     "median": 0.38,
+     "p25": 0.31999999999999995,
+     "p75": 0.40499999999999997,
+     "min": 0.21999999999999997,
+     "max": 0.43999999999999995
+    },
+    "alarm_after_gf_entry_s": {
+     "n": 16,
+     "median": 0.14,
+     "p25": 0.11499999999999999,
+     "p75": 0.20500000000000002,
+     "min": 0.08,
+     "max": 0.32
+    },
+    "direction_correct": 13,
+    "direction_judged": 13,
+    "lead_ge_clear_left": 9
+   }
+  },
+  "null_blocks": {
+   "-4.0": {
+    "clips": 128,
+    "frames_per_clip": 20,
+    "alarmed": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.02913799589810803
+    ],
+    "max_score_median": 0.19189
+   },
+   "-3.4": {
+    "clips": 128,
+    "frames_per_clip": 20,
+    "alarmed": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.02913799589810803
+    ],
+    "max_score_median": 0.19189
+   },
+   "-2.7": {
+    "clips": 128,
+    "frames_per_clip": 20,
+    "alarmed": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.02913799589810803
+    ],
+    "max_score_median": 0.19189
+   },
+   "-2.0": {
+    "clips": 128,
+    "frames_per_clip": 20,
+    "alarmed": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.02913799589810803
+    ],
+    "max_score_median": 0.19189
+   },
+   "-1.0": {
+    "clips": 128,
+    "frames_per_clip": 20,
+    "alarmed": 0,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.02913799589810803
+    ],
+    "max_score_median": 0.19189
+   }
+  },
+  "replay_calibration": {
+   "threshold": 0.210976,
+   "reading": "해독기 확률",
+   "false_alarm_rate": 0.043,
+   "source": "./reports/f3_alarm_timing_v5c_pooled_fa010.json"
+  },
+  "data_limits": "`[확실]`: E1은 공 판을 앞 8환경만 원영상으로 남겼다(후보마다 2판 × 8 = 16클립). 판마다 발사 전 프레임 5개\n(0.1 s)뿐이다(폐루프 에피소드는 정착 1.8 s). 공은 유령 공. 보정 −2.6°의 영상은 없다(−2.7°가 0.1° · 약 0.2행 차).\n무공 헛경보는 서 있기 블록(0.4 s = 20프레임, 64환경 × 블록 2개 × 후보)로만 볼 수 있다 - 에피소드 헛경보율이 아니다."
+ },
+ "q2_d439_numbers": {
+  "0.50_and_0.86": "[확실] **비율**(단위 없음)이다: 분자 = 공 에피소드 중 경보가 있고 remaining_s − 0.365 ≥ 0, 분모 = **공이 있는 모든 에피소드**(경보 없음 포함). 0.50 = 281/561 (f3_closed_loop_records.json), 0.86 = 991/1157 (_v1c). 우 0.37125 s도 같은 분자(기록이 0.02 s 격자라)",
+  "+0.015_+0.055": "[확실] 초 단위: 경보 있는 에피소드의 remaining_s 중앙값(0.38 / 0.42 s) − 0.365 s",
+  "records": {
+   "f3_closed_loop_records.json": {
+    "ball_episodes": 561,
+    "alarmed": 515,
+    "remaining_recorded": 514,
+    "by_required_lead_s": {
+     "0.365": {
+      "numerator": 281,
+      "denominator": 561,
+      "share": 0.5008912655971479
+     },
+     "0.371": {
+      "numerator": 281,
+      "denominator": 561,
+      "share": 0.5008912655971479
+     },
+     "0.380": {
+      "numerator": 281,
+      "denominator": 561,
+      "share": 0.5008912655971479
+     },
+     "0.400": {
+      "numerator": 222,
+      "denominator": 561,
+      "share": 0.39572192513368987
+     },
+     "0.440": {
+      "numerator": 127,
+      "denominator": 561,
+      "share": 0.22638146167557932
+     },
+     "0.460": {
+      "numerator": 88,
+      "denominator": 561,
+      "share": 0.1568627450980392
+     },
+     "0.520": {
+      "numerator": 9,
+      "denominator": 561,
+      "share": 0.016042780748663103
+     }
+    }
+   },
+   "f3_closed_loop_records_v1c.json": {
+    "ball_episodes": 1157,
+    "alarmed": 1129,
+    "remaining_recorded": 1120,
+    "by_required_lead_s": {
+     "0.365": {
+      "numerator": 991,
+      "denominator": 1157,
+      "share": 0.8565254969749352
+     },
+     "0.371": {
+      "numerator": 991,
+      "denominator": 1157,
+      "share": 0.8565254969749352
+     },
+     "0.380": {
+      "numerator": 991,
+      "denominator": 1157,
+      "share": 0.8565254969749352
+     },
+     "0.400": {
+      "numerator": 879,
+      "denominator": 1157,
+      "share": 0.759723422644771
+     },
+     "0.440": {
+      "numerator": 517,
+      "denominator": 1157,
+      "share": 0.44684528954191877
+     },
+     "0.460": {
+      "numerator": 370,
+      "denominator": 1157,
+      "share": 0.3197925669835782
+     },
+     "0.520": {
+      "numerator": 77,
+      "denominator": 1157,
+      "share": 0.0665514261019879
+     }
+    }
+   }
+  }
+ },
+ "q3_hit_geometry": {
+  "model": "`[확실: 정의]`\n- 로봇: D435 기록(env 366, R0clip · pose1 · 킥 OFF, STAND→DODGE 좌/우)의 프레임별 몸통 자세 + 관절 37개를\n  g1.usd FK로 펼친다(D435에서 시뮬레이터와 ≤ 6.2e-6 m 일치). 충돌 형상 = USD 충돌 메시 32개의 **볼록 껍질**\n  (`physics:approximation = convexHull`; MuJoCo/MJWarp도 메시 충돌을 볼록 껍질로 한다). 프레임 사이(20 ms)는\n  거리를 선형 보간한다.\n- 공: 반지름 0.12 m 구, f3 환경 `_launch`와 같은 궤적(머리 요 기준 방위 b · 6 m · 10 m/s · 같은 높이로 돌아오는 포물선 ·\n  조준 = 발사 순간 몸통 + 머리 요 기준 좌우 dy, 높이 몸통+0.147 m). 일치 결합: dy의 부호 = b의 부호.\n- 피격: 공 중심과 어느 껍질 사이 거리 < 0.12 m (접촉 여유 0, D433 설정). 공은 로봇에 반응하지 않는다(운동학).\n- 시간: 명령 계단 = 기록의 3.0 s. 경보 선행 L = 명령 작동 시작 → 공이 조준점에 닿을 예정 시각.\n  L3 규칙: b > 0 → 오른쪽(right 기록), b < 0 → 왼쪽, b = 0 → 왼쪽.",
+  "limits": "`[확실]`: 기록 한 환경(366) · 기본 토크",
+  "standing_offset_sweep": [
+   {
+    "bearing": 0.0,
+    "dy": 0.0,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.0,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.0,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.1,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.1,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.1,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.15,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.15,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.15,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.2,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.2,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.2,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.25,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.25,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.25,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.28,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.28,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.28,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.31,
+    "hit": true
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.31,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.31,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.34,
+    "hit": false
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.34,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.34,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.37,
+    "hit": false
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.37,
+    "hit": true
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.37,
+    "hit": true
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.4,
+    "hit": false
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.4,
+    "hit": false
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.4,
+    "hit": false
+   },
+   {
+    "bearing": 0.0,
+    "dy": 0.45,
+    "hit": false
+   },
+   {
+    "bearing": 25.0,
+    "dy": 0.45,
+    "hit": false
+   },
+   {
+    "bearing": -25.0,
+    "dy": 0.45,
+    "hit": false
+   }
+  ],
+  "lead_needed": [
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.1,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.44,
+    "lateral_at_arrival_for_needed_m": 0.31011
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.1,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.52,
+    "lateral_at_arrival_for_needed_m": -0.42429
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.15,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.38,
+    "lateral_at_arrival_for_needed_m": 0.23688
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.15,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.56,
+    "lateral_at_arrival_for_needed_m": -0.48722
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.2,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.36,
+    "lateral_at_arrival_for_needed_m": 0.21215
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": -0.2,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.6,
+    "lateral_at_arrival_for_needed_m": -0.55508
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.1,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.4,
+    "lateral_at_arrival_for_needed_m": 0.26134
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.1,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.52,
+    "lateral_at_arrival_for_needed_m": -0.42429
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.15,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.38,
+    "lateral_at_arrival_for_needed_m": 0.23688
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.15,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.56,
+    "lateral_at_arrival_for_needed_m": -0.48722
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.2,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.34,
+    "lateral_at_arrival_for_needed_m": 0.18735
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": -0.2,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.6,
+    "lateral_at_arrival_for_needed_m": -0.55508
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.1,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.54,
+    "lateral_at_arrival_for_needed_m": 0.44989
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.1,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.4,
+    "lateral_at_arrival_for_needed_m": -0.2562
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.1,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.4,
+    "lateral_at_arrival_for_needed_m": 0.26134
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.1,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.54,
+    "lateral_at_arrival_for_needed_m": -0.45533
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.15,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.58,
+    "lateral_at_arrival_for_needed_m": 0.51694
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.15,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.36,
+    "lateral_at_arrival_for_needed_m": -0.20446
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.15,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.36,
+    "lateral_at_arrival_for_needed_m": 0.21215
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.15,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.56,
+    "lateral_at_arrival_for_needed_m": -0.48722
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.2,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.6,
+    "lateral_at_arrival_for_needed_m": 0.55228
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.2,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.32,
+    "lateral_at_arrival_for_needed_m": -0.15488
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.2,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.32,
+    "lateral_at_arrival_for_needed_m": 0.16285
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": -0.2,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.6,
+    "lateral_at_arrival_for_needed_m": -0.55508
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.1,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.4,
+    "lateral_at_arrival_for_needed_m": -0.2562
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.1,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.54,
+    "lateral_at_arrival_for_needed_m": 0.44989
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.15,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.38,
+    "lateral_at_arrival_for_needed_m": -0.23042
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.15,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.56,
+    "lateral_at_arrival_for_needed_m": 0.48252
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.2,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.34,
+    "lateral_at_arrival_for_needed_m": -0.17887
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.2,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.6,
+    "lateral_at_arrival_for_needed_m": 0.55228
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.1,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.42,
+    "lateral_at_arrival_for_needed_m": -0.28257
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.1,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.52,
+    "lateral_at_arrival_for_needed_m": 0.41843
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.15,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.38,
+    "lateral_at_arrival_for_needed_m": -0.23042
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.15,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.56,
+    "lateral_at_arrival_for_needed_m": 0.48252
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.2,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.36,
+    "lateral_at_arrival_for_needed_m": -0.20446
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.2,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.58,
+    "lateral_at_arrival_for_needed_m": 0.51694
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": 0.0,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.52,
+    "lateral_at_arrival_for_needed_m": 0.41843
+   },
+   {
+    "bearing_deg": -25.0,
+    "aim_dy_m": 0.0,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.46,
+    "lateral_at_arrival_for_needed_m": -0.33571
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": 0.0,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.5,
+    "lateral_at_arrival_for_needed_m": 0.38936
+   },
+   {
+    "bearing_deg": -12.5,
+    "aim_dy_m": 0.0,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.46,
+    "lateral_at_arrival_for_needed_m": -0.33571
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.0,
+    "mode": "L3",
+    "dodge": "left",
+    "lead_needed_s": 0.46,
+    "lateral_at_arrival_for_needed_m": 0.33535
+   },
+   {
+    "bearing_deg": 0.0,
+    "aim_dy_m": 0.0,
+    "mode": "wrong_side",
+    "dodge": "right",
+    "lead_needed_s": 0.46,
+    "lateral_at_arrival_for_needed_m": -0.33571
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.0,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.48,
+    "lateral_at_arrival_for_needed_m": -0.36316
+   },
+   {
+    "bearing_deg": 12.5,
+    "aim_dy_m": 0.0,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.46,
+    "lateral_at_arrival_for_needed_m": 0.33535
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.0,
+    "mode": "L3",
+    "dodge": "right",
+    "lead_needed_s": 0.5,
+    "lateral_at_arrival_for_needed_m": -0.39316
+   },
+   {
+    "bearing_deg": 25.0,
+    "aim_dy_m": 0.0,
+    "mode": "wrong_side",
+    "dodge": "left",
+    "lead_needed_s": 0.44,
+    "lateral_at_arrival_for_needed_m": 0.31011
+   }
+  ],
+  "replay_kinematic": {
+   "-4.0": {
+    "clips": 16,
+    "kinematic_avoid": 9,
+    "rate": 0.5625
+   },
+   "-3.4": {
+    "clips": 16,
+    "kinematic_avoid": 10,
+    "rate": 0.625
+   },
+   "-2.7": {
+    "clips": 16,
+    "kinematic_avoid": 8,
+    "rate": 0.5
+   },
+   "-2.0": {
+    "clips": 16,
+    "kinematic_avoid": 11,
+    "rate": 0.6875
+   },
+   "-1.0": {
+    "clips": 16,
+    "kinematic_avoid": 6,
+    "rate": 0.375
+   }
+  }
+ },
+ "q4_l3": {
+  "fk_d439": "단순 규칙 대 전체 FK: |b| ≥ 5° 쪽 불일치 0, 오차 최대 3.0° (D439)",
+  "synthetic_band": {
+   "azimuth_plus_torso_wrong": [
+    393,
+    7056
+   ],
+   "max_abs_bearing_deg": 2.4,
+   "side_only_head_frame_wrong": [
+    2376,
+    7056
+   ],
+   "side_only_max_abs_bearing_deg": 4.9,
+   "grid": "허리 −6~6° · 머리 피치 −10~9.7° · 롤 ±3° · 거리 1~6 m · |b| < 5°"
+  },
+  "frontal_band_share_of_ball_episodes": 0.16233766233766234,
+  "tests": "tests/test_d440_geometry.py"
+ }
+}

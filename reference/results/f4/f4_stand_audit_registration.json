@@ -1,0 +1,80 @@
+{
+ "registered": "D424 (초기 STAND 미끄러짐 원인 분석)",
+ "policy": "r0clip (D421 기준 정책 · **변경하지 않는다**)",
+ "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+ "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+ "hand_clip": "on",
+ "command": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "settle_s": 3.0,
+ "stand_s": 30.0,
+ "num_envs": 512,
+ "seed": 20261119,
+ "final_seed_forbidden": 20271119,
+ "obs_dim": 310,
+ "action_dim": 37,
+ "runs": 1,
+ "training": 0,
+ "gpu_hours_budget": 0.07,
+ "result_paths": {
+  "audit": "reports/f4_stand_audit_R0clip_val20261119.json",
+  "report": "reports/f4/f4_stand_audit_report.json",
+  "registration": "reports/f4/f4_stand_audit_registration.json"
+ },
+ "instruments": [
+  "M-1",
+  "M-2",
+  "M-3",
+  "M-4"
+ ],
+ "contact_judgement": {
+  "sensor": "ContactSensorCfg(robot bodies vs ground) · history_length 1",
+  "field": "force_matrix_w",
+  "touch_rule": "‖force‖의 최대값 > 1.0 N",
+  "normal_force": "force_matrix_w 의 z 성분 합",
+  "sample_interval_s": 0.00125,
+  "note": "[확실] 접촉 판정에 쓴 센서·임계값·측정 간격을 등록에 못박는다 (지시서 §1). 기존 평가와 **같은 임계값**이어야 신규·기존 비교가 뜻을 가진다"
+ },
+ "invariance_check": [
+  "foot_travel_m",
+  "both_contact_share",
+  "base_speed_mean",
+  "head_rate_rms",
+  "airborne_both_count",
+  "measured_steps"
+ ],
+ "invariance_rule": "[확실] 계측은 텐서를 **읽기만** 하고 시뮬레이션·정책·난수에 손대지 않으므로 위 여섯 값은 **비트까지 같아야 한다**. 다르면 계측이 상태를 건드린 것이므로 결과를 쓰지 않고 배선을 고친다",
+ "criteria_source": "D423 PREREGISTER_STAGE1 (변경하지 않는다)",
+ "slip_threshold_m": 0.015,
+ "window_caveat": {
+  "window_a_s": 0.5,
+  "window_b_s": 30.0,
+  "threshold_m": 0.015,
+  "allowed_rate_a_mm_s": 30.0,
+  "allowed_rate_b_mm_s": 0.5,
+  "ratio": 60.0,
+  "note": "[확실] 같은 변위 문턱 0.015 m이라도 창이 0.5 s면 30.0 mm/s를, 30.0 s면 0.50 mm/s를 허용한다 - **60배** 차이다. 동일한 물리 기준으로 다루지 않는다"
+ },
+ "forbidden_claims": "[확실] ① 0.5 s 창의 문턱과 30 s 창의 문턱을 **같은 물리 기준으로 다루지 않는다**(60배 차이) ② 접촉점 미끄러짐과 발 원점 변위를 섞어 적지 않는다 ③ 1시드 결과를 일반적 우월성으로 단정하지 않는다 ④ 이번 단계에서 D·B를 적용하지 않고 PPO 학습을 돌리지 않는다",
+ "out_of_scope": [
+  "PPO 재학습",
+  "D 적용",
+  "B 적용",
+  "회피·복귀 평가",
+  "실물 전송"
+ ],
+ "_provenance": {
+  "source": "reports/f4/f4_stand_audit_registration.json",
+  "script": "scripts/f4_stand_audit_report.py",
+  "run_id": "f4_stand_audit_registration",
+  "generating_commit_inferred": "e6907230f094",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "ad95f474b0c1369f4bd738f758429cf354c071b1af0e8b2f94147094155cfcbf",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

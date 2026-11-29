@@ -1,0 +1,94 @@
+{
+ "stage": "f3_fit_alarm",
+ "split": "dev",
+ "form": "logistic",
+ "label_rule": "D129: 충돌 있는 클립의 접근 시작(pre-roll 이후)부터 끝까지 1",
+ "window_ms": 80.0,
+ "n_clips": 432,
+ "n_approach_clips": 119,
+ "models": {
+  "ttc_integrator": {
+   "form": "logistic",
+   "weights": [
+    0.7751238814500102
+   ],
+   "bias": -1.3131858467029933,
+   "mean": [
+    0.5299639917695473
+   ],
+   "std": [
+    1.3268659889426937
+   ],
+   "n_features": 1,
+   "n_samples": 38880,
+   "seed": 20271101,
+   "l2": 0.001,
+   "steps": 4000,
+   "detector": "ttc_integrator",
+   "fit_accuracy": 0.8131687242798354,
+   "n_frames": 38880,
+   "positive_share": 0.225,
+   "cross_validation": {
+    "accuracy": 0.8095,
+    "n_folds": 5,
+    "n_tested": 38880,
+    "n_folds_skipped": 0,
+    "k": 5,
+    "seed": 20271101,
+    "ci95": [
+     0.7792,
+     0.8388
+    ]
+   },
+   "n_groups": 387,
+   "dev_alarm_timing": {
+    "threshold": 0.671268,
+    "n_approach": 119,
+    "n_null": 313,
+    "alarm_rate": 0.8739,
+    "false_alarm_rate": 0.1821,
+    "lead_time_s": {
+     "median": 0.3583,
+     "p25": 0.2792,
+     "p75": 0.4542
+    },
+    "n_late_alarms": 0
+   }
+  }
+ },
+ "graph_version": "v0.3.0",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "pilot_config": "./configs/F3_connectome.yaml",
+ "n_output_neurons": 31,
+ "n_gf_neurons": 2,
+ "shuffle_report": {
+  "seed": 101,
+  "n_edges": 1160,
+  "n_swaps_attempted": 23200,
+  "n_swaps_applied": 13673,
+  "edges_changed": 894,
+  "edges_changed_fraction": 0.7706896551724138,
+  "weights_permuted": true,
+  "weight_positions_changed": 1051,
+  "degree_preserved": true,
+  "sign_multiset_preserved": true,
+  "weight_multiset_preserved": true,
+  "reaches_output": false,
+  "n_sources_reaching_output": 0,
+  "max_possible_rewirings": 1160,
+  "note": ""
+ },
+ "runtime_s": 185.23827979300404,
+ "note": "[확실] 적합까지만 했다. 경보 시각 적용은 D121의 재촬영 캡처에서 한다. ①·⑤는 감지기가 아니라 정의된 신호이므로 해독기가 없다",
+ "_provenance": {
+  "source": "reports/f3_alarm_decoders_ttc.json",
+  "script": "scripts/f3_fit_alarm.py",
+  "run_id": "f3_fit_alarm",
+  "generating_commit_inferred": "14a6ca925e27",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "dc55a501119b77d861f100156d882aef0d9671a56803a18be644bb6010b4c1ab",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

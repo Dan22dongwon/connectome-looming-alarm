@@ -1,0 +1,168 @@
+{
+ "stage": "f4_reward_check",
+ "note": "[확실] pytest 없이 도는 맞대 보기다 - `.venv`에 torch가 없고 Isaac 환경에 pytest가 없어 `tests/test_f4_rewards.py`가 어디서도 돌지 않는다. 같은 사례를 여기서 돌린다",
+ "tolerance": 1e-06,
+ "torch_version": "2.12.0+cu130",
+ "n_checks": 9,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "stand_still_head_rate",
+   "n_cases": 4,
+   "got": [
+    1.080399990081787,
+    0.002400000113993883,
+    0.0,
+    0.30000001192092896
+   ],
+   "want": [
+    1.0804,
+    0.0024,
+    0.0,
+    0.3
+   ],
+   "max_abs_diff": 1.1920928966180355e-08,
+   "passed": true,
+   "note": "v1 실측 1.0804 · v5 실측 0.0024 · 회피 중 0 · 문턱 아래 작은 명령"
+  },
+  {
+   "check": "stand_still_both_feet_contact",
+   "n_cases": 4,
+   "got": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "want": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "양 보상이고 제약이 아니다 - 발을 떼면 0일 뿐 음수가 아니다"
+  },
+  {
+   "check": "both_feet_contact_is_never_negative",
+   "n_cases": 4,
+   "got": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "want": [
+    ">= 0",
+    ">= 0",
+    ">= 0",
+    ">= 0"
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "음수면 접지가 절대 제약이 된다 (지시서 4절)"
+  },
+  {
+   "check": "dodge_reach · 명령 시작 - 기준점만 잡는다",
+   "n_cases": 2,
+   "got": [
+    0.0,
+    0.0
+   ],
+   "want": [
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "명령 방향 변위만 센다 · 에피소드에 한 번"
+  },
+  {
+   "check": "dodge_reach · 아직 모자라다",
+   "n_cases": 2,
+   "got": [
+    0.0,
+    0.0
+   ],
+   "want": [
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "명령 방향 변위만 센다 · 에피소드에 한 번"
+  },
+  {
+   "check": "dodge_reach · 목표에 닿았다",
+   "n_cases": 2,
+   "got": [
+    1.0,
+    1.0
+   ],
+   "want": [
+    1.0,
+    1.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "명령 방향 변위만 센다 · 에피소드에 한 번"
+  },
+  {
+   "check": "dodge_reach · 두 번은 주지 않는다",
+   "n_cases": 2,
+   "got": [
+    0.0,
+    0.0
+   ],
+   "want": [
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "명령 방향 변위만 센다 · 에피소드에 한 번"
+  },
+  {
+   "check": "dodge_reach · 반대 방향은 0",
+   "n_cases": 2,
+   "got": [
+    0.0,
+    0.0
+   ],
+   "want": [
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "왼쪽 명령인데 오른쪽으로 밀렸다"
+  },
+  {
+   "check": "dodge_reach · 정지 명령은 0",
+   "n_cases": 2,
+   "got": [
+    0.0,
+    0.0
+   ],
+   "want": [
+    0.0,
+    0.0
+   ],
+   "max_abs_diff": 0.0,
+   "passed": true,
+   "note": "게이트가 민첩성 항을 끈다"
+  }
+ ],
+ "_provenance": {
+  "source": "reports/f4/f4_reward_check.json",
+  "script": "scripts/f4_check_rewards.py",
+  "run_id": "f4_reward_check",
+  "generating_commit_inferred": "7f9ab9bcb340",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "87b937b9127ebdaf27184f56ab7b41a047a3269cbc8c06d86ada9fb3d0d5f72d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

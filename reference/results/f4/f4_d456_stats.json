@@ -1,0 +1,237 @@
+{
+ "_provenance": {
+  "source": "results/f4/f4_d452_confirm.json · data/derived/d450_main · d452_main (npz) · reports/d45x/confirm_main.json (계획)",
+  "script": "scripts/d456_stats.py",
+  "run_id": "d456_stats",
+  "generating_commit_inferred": "b127f3f0",
+  "collected_at_commit": "b127f3f0",
+  "collected_at": "2026-11-24T00:04:32+00:00"
+ },
+ "d452_mc": {
+  "H1": {
+   "mc_draws": 200000,
+   "exceedances": 0,
+   "p_hat": 4.9999750001249995e-06,
+   "resolution": 4.9999750001249995e-06,
+   "upper95_true_p": 1.4978549188193746e-05,
+   "holm_p_hat": 9.999950000249999e-06,
+   "holm_upper95": 2.9957098376387492e-05,
+   "exact_sum_signflip_p": 1.4182370555726465e-12,
+   "note": "MC 추정은 스튜던트화 통계량, 정확 검정은 합 통계량 - 서로 다른 검정이다. 둘 다 짝 안 좌우 교환가능성 모형을 가정한다"
+  },
+  "H2": {
+   "mc_draws": 200000,
+   "exceedances": 0,
+   "p_hat": 4.9999750001249995e-06,
+   "resolution": 4.9999750001249995e-06,
+   "upper95_true_p": 1.4978549188193746e-05,
+   "holm_p_hat": 9.999950000249999e-06,
+   "holm_upper95": 2.9957098376387492e-05,
+   "exact_sum_signflip_p": 1.582067810090848e-15,
+   "note": "MC 추정은 스튜던트화 통계량, 정확 검정은 합 통계량 - 서로 다른 검정이다. 둘 다 짝 안 좌우 교환가능성 모형을 가정한다"
+  }
+ },
+ "d452_block": {
+  "H1": {
+   "blocks": 6,
+   "block_exact_p": 0.03125,
+   "block_holm_p": 0.0625,
+   "all_blocks_positive": true
+  },
+  "H2": {
+   "blocks": 6,
+   "block_exact_p": 0.03125,
+   "block_holm_p": 0.0625,
+   "all_blocks_positive": true
+  }
+ },
+ "d452_t_intervals": {
+  "g0_lead_left_minus_right": {
+   "pairs": 95,
+   "mean_s": 0.10252631578947369,
+   "registered_mean_s": 0.10252631578947367,
+   "t975_df": 94,
+   "t975": 1.9855234417658298,
+   "ci95_exact_t": [
+    0.08642305131456685,
+    0.11862958026438053
+   ],
+   "registered_ci95": [
+    0.08663005503178284,
+    0.11842257654716451
+   ],
+   "registered_quantile_used": 1.96,
+   "note": "등록 코드의 분위수 표(T975)에 자유도 94가 없어 1.96(정규 근사)을 썼다. 평균은 같고 구간 폭만 1.3 % 좁았다"
+  },
+  "H1": {
+   "t975_df": 95,
+   "t975": 1.9852510034099262,
+   "ci95_exact_t": [
+    0.5339138362457377,
+    0.8619194970875955
+   ],
+   "registered_ci95": [
+    0.5339097886067041,
+    0.8619235447266291
+   ],
+   "same_at_3dp": true
+  },
+  "H2": {
+   "t975_df": 95,
+   "t975": 1.9852510034099262,
+   "ci95_exact_t": [
+    0.4572674869039519,
+    0.6677325130960481
+   ],
+   "registered_ci95": [
+    0.45726488973397306,
+    0.6677351102660269
+   ],
+   "same_at_3dp": true
+  },
+  "A_G0": {
+   "ci95_exact_t": [
+    0.47216420601118636,
+    0.6736691273221469
+   ],
+   "registered_ci95": [
+    0.4721617194102451,
+    0.6736716139230882
+   ],
+   "same_at_3dp": true
+  },
+  "A_G1sym": {
+   "ci95_exact_t": [
+    -0.025527079355780115,
+    0.046360412689113444
+   ],
+   "registered_ci95": [
+    -0.025527966458210267,
+    0.046361299791543596
+   ],
+   "same_at_3dp": true
+  },
+  "A_TTC_d321": {
+   "ci95_exact_t": [
+    -0.2539877210691013,
+    0.003987721069101308
+   ],
+   "registered_ci95": [
+    -0.2539909045247364,
+    0.003990904524736383
+   ],
+   "same_at_3dp": true
+  }
+ },
+ "s9_lead_040": {
+  "G0": {
+   "n_with_alarm_after_launch": 192,
+   "integer_steps_ge20": [
+    126,
+    129
+   ],
+   "float_ge_0.40": [
+    116,
+    119
+   ],
+   "exactly_20_steps": 18,
+   "float_misclassified_at_boundary": 10
+  },
+  "G1sym": {
+   "n_with_alarm_after_launch": 192,
+   "integer_steps_ge20": [
+    185,
+    189
+   ],
+   "float_ge_0.40": [
+    178,
+    182
+   ],
+   "exactly_20_steps": 9,
+   "float_misclassified_at_boundary": 7
+  },
+  "TTC_d321": {
+   "n_with_alarm_after_launch": 189,
+   "integer_steps_ge20": [
+    71,
+    71
+   ],
+   "float_ge_0.40": [
+    38,
+    38
+   ],
+   "exactly_20_steps": 45,
+   "float_misclassified_at_boundary": 33
+  }
+ },
+ "s9_lead_bins_all_arms": [
+  {
+   "steps": "[None, 15)",
+   "seconds": "[-inf, 0.3)",
+   "n": 21,
+   "avoid_rate": 0.0
+  },
+  {
+   "steps": "[15, 18)",
+   "seconds": "[0.3, 0.36)",
+   "n": 49,
+   "avoid_rate": 0.0
+  },
+  {
+   "steps": "[18, 20)",
+   "seconds": "[0.36, 0.4)",
+   "n": 114,
+   "avoid_rate": 0.7105263157894737
+  },
+  {
+   "steps": "[20, None)",
+   "seconds": "[0.4, inf)",
+   "n": 389,
+   "avoid_rate": 0.9820051413881749
+  }
+ ],
+ "s9_lead_curve": {
+  "float_as_D451": {
+   "expected_g1_from_g0_curve": 0.9964488636363636,
+   "obs_g0": 0.71875,
+   "obs_g1": 0.9791666666666666
+  },
+  "integer_steps": {
+   "expected_g1_from_g0_curve": 0.9910714285714285,
+   "obs_g0": 0.71875,
+   "obs_g1": 0.9791666666666666
+  }
+ },
+ "s9_lead_bins_float_D451": [
+  {
+   "lead": "[-9, 0.3)",
+   "n": 24,
+   "avoid_rate": 0.0
+  },
+  {
+   "lead": "[0.3, 0.36)",
+   "n": 72,
+   "avoid_rate": 0.139
+  },
+  {
+   "lead": "[0.36, 0.4)",
+   "n": 138,
+   "avoid_rate": 0.877
+  },
+  {
+   "lead": "[0.4, 0.43)",
+   "n": 107,
+   "avoid_rate": 0.972
+  },
+  {
+   "lead": "[0.43, 0.46)",
+   "n": 186,
+   "avoid_rate": 0.978
+  },
+  {
+   "lead": "[0.46, 9)",
+   "n": 46,
+   "avoid_rate": 1.0
+  }
+ ]
+}

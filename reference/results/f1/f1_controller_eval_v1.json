@@ -1,0 +1,1839 @@
+{
+ "stage": "f1_controller_eval",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 256,
+  "episode_length_s": 40.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.00125,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+  "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+  "checkpoint_source": "configs/F3_connectome.yaml (v1)",
+  "label": "v1",
+  "max_vy_command": 1.0,
+  "sweep_vy": [
+   0.5,
+   1.0,
+   1.5,
+   2.0,
+   2.5
+  ],
+  "sweep_is_registered": true,
+  "distances_m": [
+   0.22,
+   0.248,
+   0.27,
+   0.37
+  ],
+  "pass_distance_m": 0.248,
+  "registered": "D235 ②③④⑤ · D236 ③⑤⑥⑦ · D239",
+  "stages": [
+   "sweep",
+   "walking",
+   "stand",
+   "balance"
+  ],
+  "sensors": {
+   "feet": [
+    "left_ankle_roll_link",
+    "right_ankle_roll_link"
+   ],
+   "knee_joints": [
+    "left_knee_joint",
+    "right_knee_joint"
+   ],
+   "contact_tol_n": 1.0
+  }
+ },
+ "rows": [
+  {
+   "stage": "sweep_0.5_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      0.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.6011474609375,
+     "n_cleared": 256,
+     "ci95": [
+      0.598701171875,
+      0.60373046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.657451171875,
+     "n_cleared": 256,
+     "ci95": [
+      0.6550244140625,
+      0.6600830078125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.6992773437500001,
+     "n_cleared": 256,
+     "ci95": [
+      0.6967822265625,
+      0.7019921875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.90892578125,
+     "n_cleared": 256,
+     "ci95": [
+      0.9063134765625,
+      0.9118017578125001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.46938323974609375,
+    "max": 0.5386008024215698,
+    "max_single_env": 0.5708698630332947,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6325035691261292,
+    "knee_rad": 0.9937683939933777,
+    "tilt_deg": 7.644026756286621
+   }
+  },
+  {
+   "stage": "sweep_0.5_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -0.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.628974609375,
+     "n_cleared": 256,
+     "ci95": [
+      0.6258251953125,
+      0.6319580078125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.686708984375,
+     "n_cleared": 256,
+     "ci95": [
+      0.683779296875,
+      0.6895166015625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.7296435546875,
+     "n_cleared": 256,
+     "ci95": [
+      0.726875,
+      0.7322900390625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.9466748046875,
+     "n_cleared": 256,
+     "ci95": [
+      0.9438964843750001,
+      0.94931640625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.4684180450439453,
+    "max": 0.530463695526123,
+    "max_single_env": 0.5484060049057007,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6346147656440735,
+    "knee_rad": 0.9967633485794067,
+    "tilt_deg": 8.214302062988281
+   }
+  },
+  {
+   "stage": "sweep_1.0_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.40076171875,
+     "n_cleared": 256,
+     "ci95": [
+      0.3975341796875,
+      0.4040478515625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.43330078125,
+     "n_cleared": 256,
+     "ci95": [
+      0.430068359375,
+      0.4365966796875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4571337890625,
+     "n_cleared": 256,
+     "ci95": [
+      0.4539208984375,
+      0.4604248046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.5671484375,
+     "n_cleared": 256,
+     "ci95": [
+      0.563955078125,
+      0.5703564453125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9735975646972657,
+    "max": 1.0471336841583252,
+    "max_single_env": 1.0611242055892944,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6406545042991638,
+    "knee_rad": 1.010697603225708,
+    "tilt_deg": 4.058047771453857
+   }
+  },
+  {
+   "stage": "sweep_1.0_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4371875,
+     "n_cleared": 256,
+     "ci95": [
+      0.432841796875,
+      0.4415234375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.46993652343750003,
+     "n_cleared": 256,
+     "ci95": [
+      0.465634765625,
+      0.47421875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4940966796875,
+     "n_cleared": 256,
+     "ci95": [
+      0.48982910156250004,
+      0.498359375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.6062548828125001,
+     "n_cleared": 256,
+     "ci95": [
+      0.6018017578125,
+      0.61068359375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9606797790527344,
+    "max": 1.017808198928833,
+    "max_single_env": 1.0396629571914673,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.639568567276001,
+    "knee_rad": 1.0200265645980835,
+    "tilt_deg": 7.987422943115234
+   }
+  },
+  {
+   "stage": "sweep_1.5_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      1.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.34119140625,
+     "n_cleared": 256,
+     "ci95": [
+      0.338154296875,
+      0.344248046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.370048828125,
+     "n_cleared": 256,
+     "ci95": [
+      0.36693359375,
+      0.3731640625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.391416015625,
+     "n_cleared": 256,
+     "ci95": [
+      0.3883203125,
+      0.3944873046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4751318359375,
+     "n_cleared": 256,
+     "ci95": [
+      0.4724169921875,
+      0.4778173828125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 1.4194595336914062,
+    "max": 1.5332932472229004,
+    "max_single_env": 1.5698773860931396,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6593277454376221,
+    "knee_rad": 1.035580039024353,
+    "tilt_deg": 3.8074073791503906
+   }
+  },
+  {
+   "stage": "sweep_1.5_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -1.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3595751953125,
+     "n_cleared": 256,
+     "ci95": [
+      0.35616699218750003,
+      0.3629345703125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.39010253906250003,
+     "n_cleared": 256,
+     "ci95": [
+      0.38668457031250003,
+      0.3934375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4133642578125,
+     "n_cleared": 256,
+     "ci95": [
+      0.4098876953125,
+      0.4167578125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.5061962890625,
+     "n_cleared": 256,
+     "ci95": [
+      0.5027392578125001,
+      0.5095751953125001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 1.4541015625,
+    "max": 1.5415127277374268,
+    "max_single_env": 1.7154622077941895,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6523976922035217,
+    "knee_rad": 1.0626004934310913,
+    "tilt_deg": 6.389467716217041
+   }
+  },
+  {
+   "stage": "sweep_2.0_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      2.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3140625,
+     "n_cleared": 256,
+     "ci95": [
+      0.31106445312500003,
+      0.31709960937500004
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3409619140625,
+     "n_cleared": 256,
+     "ci95": [
+      0.337939453125,
+      0.34402343750000003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.359990234375,
+     "n_cleared": 256,
+     "ci95": [
+      0.3569482421875,
+      0.363046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4313232421875,
+     "n_cleared": 256,
+     "ci95": [
+      0.4287109375,
+      0.4339404296875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 1.9296934509277344,
+    "max": 2.1657867431640625,
+    "max_single_env": 2.223217010498047,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6738677620887756,
+    "knee_rad": 1.1148797273635864,
+    "tilt_deg": 5.892090797424316
+   }
+  },
+  {
+   "stage": "sweep_2.0_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -2.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.330439453125,
+     "n_cleared": 256,
+     "ci95": [
+      0.3270361328125,
+      0.3338232421875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3592236328125,
+     "n_cleared": 256,
+     "ci95": [
+      0.355732421875,
+      0.3626708984375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3801123046875,
+     "n_cleared": 256,
+     "ci95": [
+      0.3766015625,
+      0.38356933593750003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4589111328125,
+     "n_cleared": 256,
+     "ci95": [
+      0.4559521484375,
+      0.46181640625000003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 1.980582275390625,
+    "max": 2.118591547012329,
+    "max_single_env": 2.182751417160034,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.668809175491333,
+    "knee_rad": 1.1366842985153198,
+    "tilt_deg": 5.001939296722412
+   }
+  },
+  {
+   "stage": "sweep_2.5_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      2.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.297705078125,
+     "n_cleared": 256,
+     "ci95": [
+      0.2948583984375,
+      0.30052734375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3234814453125,
+     "n_cleared": 256,
+     "ci95": [
+      0.3205126953125,
+      0.3264306640625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.34234375,
+     "n_cleared": 256,
+     "ci95": [
+      0.3392822265625,
+      0.3453564453125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.411533203125,
+     "n_cleared": 256,
+     "ci95": [
+      0.4086865234375,
+      0.41433105468750003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 2.5172418212890624,
+    "max": 2.827528715133667,
+    "max_single_env": 2.91401743888855,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6800342202186584,
+    "knee_rad": 1.17001211643219,
+    "tilt_deg": 11.043136596679688
+   }
+  },
+  {
+   "stage": "sweep_2.5_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -2.5,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3100634765625,
+     "n_cleared": 256,
+     "ci95": [
+      0.3065869140625,
+      0.3134228515625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3379736328125,
+     "n_cleared": 256,
+     "ci95": [
+      0.3343701171875,
+      0.3414501953125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.3590478515625,
+     "n_cleared": 256,
+     "ci95": [
+      0.3553369140625,
+      0.36265625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4367822265625,
+     "n_cleared": 256,
+     "ci95": [
+      0.433330078125,
+      0.4401416015625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 2.4566891479492186,
+    "max": 2.6663386821746826,
+    "max_single_env": 2.724849224090576,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6697712540626526,
+    "knee_rad": 1.2056952714920044,
+    "tilt_deg": 6.103964805603027
+   }
+  },
+  {
+   "stage": "walking_1.0_left",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 2,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.42959472656250003,
+     "n_cleared": 256,
+     "ci95": [
+      0.42788085937500003,
+      0.43136230468750003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.46254882812500003,
+     "n_cleared": 256,
+     "ci95": [
+      0.4607568359375,
+      0.46438476562500003
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4883349609375,
+     "n_cleared": 256,
+     "ci95": [
+      0.48653808593750003,
+      0.4901708984375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.601259765625,
+     "n_cleared": 256,
+     "ci95": [
+      0.5995361328125,
+      0.603037109375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9777290344238281,
+    "max": 1.0687615871429443,
+    "max_single_env": 1.1128194332122803,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6349719166755676,
+    "knee_rad": 1.0352905988693237,
+    "tilt_deg": 3.621082067489624
+   }
+  },
+  {
+   "stage": "walking_1.0_right",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 2.0,
+     "command": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 2,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.42091796875000004,
+     "n_cleared": 256,
+     "ci95": [
+      0.4186474609375,
+      0.423193359375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4508837890625,
+     "n_cleared": 256,
+     "ci95": [
+      0.448671875,
+      0.4531005859375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.474462890625,
+     "n_cleared": 256,
+     "ci95": [
+      0.4722412109375,
+      0.4766796875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.5807568359375,
+     "n_cleared": 256,
+     "ci95": [
+      0.5786181640625,
+      0.5828759765625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9627079772949219,
+    "max": 1.0526924133300781,
+    "max_single_env": 1.0846468210220337,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6367539763450623,
+    "knee_rad": 1.0333279371261597,
+    "tilt_deg": 6.33038854598999
+   }
+  },
+  {
+   "stage": "stand_still",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 30.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 6.689541015625,
+     "n_cleared": 256,
+     "ci95": [
+      6.632529296875,
+      6.748046875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 7.1550439453125,
+     "n_cleared": 256,
+     "ci95": [
+      7.0938037109375,
+      7.216826171875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 7.5074707031250005,
+     "n_cleared": 256,
+     "ci95": [
+      7.444199218750001,
+      7.5719775390625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 8.9626123046875,
+     "n_cleared": 256,
+     "ci95": [
+      8.888134765625,
+      9.03775390625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000924,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.021065187454223634,
+    "max": 0.06973693519830704,
+    "max_single_env": 0.08214125782251358,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6313748359680176,
+    "knee_rad": 0.9743886590003967,
+    "tilt_deg": 8.731216430664062
+   },
+   "standing": {
+    "both_feet_airborne_count": 96610,
+    "foot_travel_m": 2.7078258991241455,
+    "foot_travel_max_env_m": 3.0766396522521973,
+    "head_shake_rms": 1.0671337287280418,
+    "window_s": 30.0,
+    "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다"
+   }
+  },
+  {
+   "stage": "balance_burst_start",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 1.5,
+     "command": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 1,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.39888671875000004,
+     "n_cleared": 256,
+     "ci95": [
+      0.39541503906250003,
+      0.4023388671875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4314013671875,
+     "n_cleared": 256,
+     "ci95": [
+      0.42794921875,
+      0.4348193359375
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.4551123046875,
+     "n_cleared": 256,
+     "ci95": [
+      0.4516552734375,
+      0.45853515625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.5651416015625,
+     "n_cleared": 256,
+     "ci95": [
+      0.5617333984375,
+      0.5685253906250001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9659577178955078,
+    "max": 1.0449202060699463,
+    "max_single_env": 1.0596227645874023,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.640512228012085,
+    "knee_rad": 1.0089733600616455,
+    "tilt_deg": 4.219265460968018
+   }
+  },
+  {
+   "stage": "balance_burst_stop",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 1.5,
+     "command": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 1.5,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 2,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 203,
+     "mean": 1.2502122641509434,
+     "n_cleared": 53,
+     "ci95": [
+      1.1978537735849055,
+      1.2958254716981135
+     ],
+     "usable_for_verdict": false,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": "203개 환경이 거리를 넘지 못했다 - 판정에 쓰지 않는다"
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 256,
+     "mean": null,
+     "ci95": null,
+     "usable_for_verdict": false,
+     "cluster": "환경",
+     "reason": "거리를 넘은 환경이 없다 - 0으로 메우지 않는다"
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 256,
+     "mean": null,
+     "ci95": null,
+     "usable_for_verdict": false,
+     "cluster": "환경",
+     "reason": "거리를 넘은 환경이 없다 - 0으로 메우지 않는다"
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 256,
+     "mean": null,
+     "ci95": null,
+     "usable_for_verdict": false,
+     "cluster": "환경",
+     "reason": "거리를 넘은 환경이 없다 - 0으로 메우지 않는다"
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": null,
+    "sample_s": 0.01,
+    "n_compared": 0,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.02502540111541748,
+    "max": 1.0022233724594116,
+    "max_single_env": 1.054819107055664,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6346882581710815,
+    "knee_rad": 1.0005199909210205,
+    "tilt_deg": 4.774771213531494
+   }
+  },
+  {
+   "stage": "balance_reversal",
+   "schedule": [
+    {
+     "seconds": 3.0,
+     "command": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 1.5,
+     "command": [
+      0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "seconds": 1.5,
+     "command": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    }
+   ],
+   "ref_segment": 2,
+   "n_envs": 256,
+   "clear_time_s": {
+    "0.22": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.7445507812500001,
+     "n_cleared": 256,
+     "ci95": [
+      0.7404443359375,
+      0.7484814453125
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.248": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.7723095703125,
+     "n_cleared": 256,
+     "ci95": [
+      0.76830078125,
+      0.7761669921875001
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.27": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.79388671875,
+     "n_cleared": 256,
+     "ci95": [
+      0.789892578125,
+      0.7977294921875
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    },
+    "0.37": {
+     "n_envs": 256,
+     "n_missing": 0,
+     "mean": 0.894052734375,
+     "n_cleared": 256,
+     "ci95": [
+      0.889921875,
+      0.8980712890625
+     ],
+     "usable_for_verdict": true,
+     "cluster": "환경",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "reason": null
+    }
+   },
+   "clear_time_cross_check": {
+    "max_diff_s": 0.008750000000000036,
+    "sample_s": 0.01,
+    "n_compared": 256,
+    "note": "표본 간격보다 작아야 한다 (같은 양을 두 길로 쟀다)"
+   },
+   "realised_vy": {
+    "steady_mean": 0.9691397094726563,
+    "max": 1.0526102781295776,
+    "max_single_env": 1.1029901504516602,
+    "steady_window_s": 1.0
+   },
+   "fall_rate": 0.0,
+   "posture": {
+    "root_z_m": 0.6442679166793823,
+    "knee_rad": 1.046898603439331,
+    "tilt_deg": 4.757986068725586
+   }
+  }
+ ],
+ "summary": {
+  "sweep_points": [
+   [
+    0.5,
+    0.4689006423950195
+   ],
+   [
+    1.0,
+    0.967138671875
+   ],
+   [
+    1.5,
+    1.4367805480957032
+   ],
+   [
+    2.0,
+    1.9551378631591798
+   ],
+   [
+    2.5,
+    2.4869654846191405
+   ]
+  ],
+  "saturation_command": null,
+  "saturation_tol_vy": 0.05,
+  "max_lateral_vy": 2.4869654846191405,
+  "per_side": {
+   "0.5": {
+    "left": 0.46938323974609375,
+    "right": 0.4684180450439453
+   },
+   "1.0": {
+    "left": 0.9735975646972657,
+    "right": 0.9606797790527344
+   },
+   "1.5": {
+    "left": 1.4194595336914062,
+    "right": 1.4541015625
+   },
+   "2.0": {
+    "left": 1.9296934509277344,
+    "right": 1.980582275390625
+   },
+   "2.5": {
+    "left": 2.5172418212890624,
+    "right": 2.4566891479492186
+   }
+  },
+  "measurements": {
+   "clear_time_s": {
+    "n_envs": 256,
+    "n_missing": 0,
+    "mean": 0.43330078125,
+    "n_cleared": 256,
+    "ci95": [
+     0.430068359375,
+     0.4365966796875
+    ],
+    "usable_for_verdict": true,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "reason": null
+   },
+   "standing": {
+    "both_feet_airborne_count": 96610,
+    "foot_travel_m": 2.7078258991241455,
+    "foot_travel_max_env_m": 3.0766396522521973,
+    "head_shake_rms": 1.0671337287280418,
+    "window_s": 30.0,
+    "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다"
+   },
+   "dodge_falls": {
+    "burst_start": 0.0,
+    "burst_stop": 0.0,
+    "reversal": 0.0
+   },
+   "max_lateral_vy": 2.4869654846191405,
+   "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다"
+  }
+ },
+ "runtime_s": 279.4,
+ "note": "[확실] 공·감지기·학습 없음. 거리는 명령 시점 몸체 y축 변위다(D236 ③). 기준 ①(T05)은 p1_env_check.py --stage stand가 따로 낸다",
+ "_provenance": {
+  "source": "reports/f1_controller_eval_v1.json",
+  "script": "scripts/f1_controller_eval.py",
+  "run_id": "f1_controller_eval",
+  "generating_commit_inferred": "86932a63c5f8",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "0f5af03e8200ec5b21723a33d9c8b52056012b6e4a09b768fc1b5bff83b2f484",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

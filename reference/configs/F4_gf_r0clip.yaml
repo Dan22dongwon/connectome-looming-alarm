@@ -1,0 +1,32 @@
+# D439 V2 - GF 카메라 경로용 R0clip 운동층 프로필 (별도 설정).
+#
+# [확실] D403 논문 실험의 설정(`configs/F3_connectome.yaml`)과 **분리**한다. 이 파일은 그 설정을
+# 읽지도 바꾸지도 않으며, 기존 f3 스크립트의 기본 경로는 `--profile`을 주지 않으면 그대로다.
+# 운동층 인터페이스는 D438에서 고정한 값이다 (관측 310 · 행동 37 · R0clip · pose1 · 킥 OFF).
+profile: f4_gf_r0clip_v2
+registered: D439
+motor_layer:
+  controller: r0clip
+  checkpoint: runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt
+  checkpoint_sha256: f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9
+  obs_dim: 310
+  action_dim: 37
+  hand_clip: "on"                       # [확실] D418 §1 경계 14개 (reports/f4/f4_joint_limits.json)
+  hand_clip_source_sha256: d9187615de0413bc7f19f285b7595907e477543be66e9ed4d5d8631ee010f5bc
+  reset_kick: "off"                     # [확실] D428
+  init_pose: reports/f4/f4_init_pose_single_reset.json     # [확실] pose1 = D427 single_reset
+  init_pose_sha256: 6a2a58395ce40907359517d9d197502b6863d1bad8014831bf91768b61962420
+  effort_limits: urdf2024               # [확실] D437 - unitree_ros 727e8f84 g1.urdf 관절별 한계
+  dodge_command_m_s: 2.0                # [확실] D430
+  policy_dt_s: 0.02
+  physics_dt_s: 0.00125
+camera:
+  mount_link: head_link
+  offset_m: [0.08, 0.0, 0.05]           # [확실] D96 · f3_capture
+  intrinsics: {width: 160, height: 120, focal_length_mm: 15.0, horizontal_aperture_mm: 20.0}
+  clipping_range_m: [0.05, 60.0]
+  # [확실] D438 금지: v1 +8.2° · v5 −3.4°를 그대로 쓰지 않는다. E1(D439)의 RTX 영상 측정으로
+  # 정하기 전에는 **비워 둔다** - 비어 있으면 캡처·폐루프 경로가 멈춘다 (E1 쓸기만 후보를 쓴다).
+  pitch_correction_deg: -2.6            # [확실: 실측] D439 E1 RTX 영상 - 측정 수평 보정 −2.58°(5후보 −2.574~−2.598)를 0.1° 단위로
+  pitch_correction_source: "D439 E1 reports/d439/e1_summary_main.json (규칙 선택 후보 −2.7°, 지평선 −0.24행)"
+  e1_candidates_deg: [-4.0, -3.4, -2.7, -2.0, -1.0]

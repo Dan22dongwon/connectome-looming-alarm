@@ -1,0 +1,1161 @@
+{
+ "stage": "f4_comparison",
+ "labels": [
+  "v5_final20271231",
+  "f4mlast_s20271101",
+  "f4mlast_s20240312",
+  "f4mlast_s20250615"
+ ],
+ "baseline": "v5_final20271231",
+ "setup": {
+  "v5_final20271231": {
+   "checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "f4mlast_s20271101": {
+   "checkpoint_sha256": "3633a77729ac2a7edf71546da7b2111cc7db51bc2ed3651ed403009cff3483fd",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "f4mlast_s20240312": {
+   "checkpoint_sha256": "77282dc41a126e4aab0e85b7b8f719b5def9879af6deab46d57eeadf1c7d7cf7",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "f4mlast_s20250615": {
+   "checkpoint_sha256": "89a957575254e3980ba4790051f829f79b3d2a5ef37a63f7bfa9316ea1c6d12c",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  }
+ },
+ "table": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.170546875,
+     "median": 1.07,
+     "p95": 2.0700000000000003,
+     "max": 4.66
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0130468750000001,
+     "median": 0.86,
+     "p95": 1.8050000000000002,
+     "max": 2.42
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.136171875,
+     "median": 1.04,
+     "p95": 1.94,
+     "max": 3.42
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 1,
+     "fail_rate": 0.003906,
+     "mean": 1.1746666666666667,
+     "median": 1.04,
+     "p95": 2.06,
+     "max": 3.0
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_contact_keep_rate",
+   "unit": "비율",
+   "lower_is_better": false,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.999451334355399,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.9984112954698503,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.03460951312263205,
+     "median": 0.024415881372988224,
+     "p95": 0.0338627602905035,
+     "max": 0.8733845949172974
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.028367961953335907,
+     "median": 0.028546573594212532,
+     "p95": 0.033067560754716396,
+     "max": 0.03844641521573067
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0253774726188567,
+     "median": 0.02473064325749874,
+     "p95": 0.034176262095570564,
+     "max": 0.04332900792360306
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.06912314276996767,
+     "median": 0.03660675324499607,
+     "p95": 0.046889713034033775,
+     "max": 5.882038593292236
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "base_speed_m_s",
+   "unit": "m/s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0007909205260414941,
+     "median": 0.00037393019596735635,
+     "p95": 0.0013774673541386922,
+     "max": 0.03009643300374349
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0003350060015218332,
+     "median": 0.0002955062389373779,
+     "p95": 0.0005865513881047566,
+     "max": 0.0019732197125752766
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.00042046734873050205,
+     "median": 0.0003742795586585999,
+     "p95": 0.0007968899011611939,
+     "max": 0.0018736882209777833
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0017417239419495066,
+     "median": 0.00039242311318715413,
+     "p95": 0.0012826547423998515,
+     "max": 0.22211576334635416
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "head_rate_rms_rad_s",
+   "unit": "rad/s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.004675771018955967,
+     "median": 0.0012922022134857804,
+     "p95": 0.0037197770272365534,
+     "max": 0.27091545229400754
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0010220316872941978,
+     "median": 0.0007335883088943199,
+     "p95": 0.00253409023341699,
+     "max": 0.007472235827825545
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0013872031056548601,
+     "median": 0.0012526879809352039,
+     "p95": 0.0023756887981802987,
+     "max": 0.0155349009295201
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.004546040805629668,
+     "median": 0.0010101778959151096,
+     "p95": 0.0024483287150090993,
+     "max": 0.49265900034912585
+    }
+   }
+  },
+  {
+   "group": "초기 이동",
+   "metric": "first_command_to_2cm_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09409179687500001,
+     "median": 0.0925,
+     "p95": 0.1075,
+     "max": 0.31125
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09297119140625,
+     "median": 0.0925,
+     "p95": 0.105,
+     "max": 0.12
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09356201171875,
+     "median": 0.095,
+     "p95": 0.10125,
+     "max": 0.10875
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09358886718750001,
+     "median": 0.09125,
+     "p95": 0.1075,
+     "max": 0.28625
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.3962353515625,
+     "median": 0.38875,
+     "p95": 0.4343125,
+     "max": 0.6950000000000001
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.388427734375,
+     "median": 0.38875,
+     "p95": 0.40875,
+     "max": 0.44875
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.39067626953125,
+     "median": 0.381875,
+     "p95": 0.4275,
+     "max": 0.86625
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.385966796875,
+     "median": 0.38375000000000004,
+     "p95": 0.4130625,
+     "max": 0.78125
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.51724609375,
+     "median": 0.51,
+     "p95": 0.56125,
+     "max": 0.805
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5097412109375,
+     "median": 0.51,
+     "p95": 0.5393125000000001,
+     "max": 0.5725
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5127392578125,
+     "median": 0.503125,
+     "p95": 0.55875,
+     "max": 0.96
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5069384765625,
+     "median": 0.505625,
+     "p95": 0.5425,
+     "max": 0.975
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.00390625,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 1.0
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.1005908203125,
+     "median": 1.118125,
+     "p95": 1.17625,
+     "max": 1.2725
+    },
+    "f4mlast_s20271101": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.021455078125,
+     "median": 1.0025,
+     "p95": 1.1675,
+     "max": 1.335
+    },
+    "f4mlast_s20240312": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.045419921875,
+     "median": 1.0462500000000001,
+     "p95": 1.1006250000000002,
+     "max": 1.26125
+    },
+    "f4mlast_s20250615": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0313037109375,
+     "median": 1.0375,
+     "p95": 1.0665624999999999,
+     "max": 1.08
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "airborne_longest_ms",
+   "unit": "ms",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 131.48193359375,
+     "median": 126.875,
+     "p95": 160.0,
+     "max": 163.75
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 117.3583984375,
+     "median": 123.75,
+     "p95": 136.8125,
+     "max": 146.25
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 112.89306640625,
+     "median": 117.50000000000001,
+     "p95": 143.75000000000003,
+     "max": 150.0
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 115.009765625,
+     "median": 117.50000000000001,
+     "p95": 133.75,
+     "max": 151.25
+    }
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.8240625000000001,
+     "median": 1.77,
+     "p95": 2.2,
+     "max": 2.2600000000000002
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.3351171875,
+     "median": 1.34,
+     "p95": 1.62,
+     "max": 1.76
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.589140625,
+     "median": 1.6,
+     "p95": 1.8,
+     "max": 1.92
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.461640625,
+     "median": 1.56,
+     "p95": 1.82,
+     "max": 2.0
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "false_alarm_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.259080678690225,
+     "median": 2.2696768045425415,
+     "p95": 2.3347378969192505,
+     "max": 2.4513792991638184
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.272164533380419,
+     "median": 2.2723653316497803,
+     "p95": 2.339382457733154,
+     "max": 2.472038507461548
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.2559504667297006,
+     "median": 2.272660732269287,
+     "p95": 2.332701086997986,
+     "max": 2.4895448684692383
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.2622534837573767,
+     "median": 2.266743302345276,
+     "p95": 2.342848467826843,
+     "max": 2.4513368606567383
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "coast_after_release_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5751111307181418,
+     "median": 0.5743149518966675,
+     "p95": 0.6473487734794616,
+     "max": 0.6598403453826904
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5545581467449665,
+     "median": 0.5601205825805664,
+     "p95": 0.620178496837616,
+     "max": 0.6608130931854248
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5771255765575916,
+     "median": 0.5795581340789795,
+     "p95": 0.6402970671653747,
+     "max": 0.6543934345245361
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5080761266872287,
+     "median": 0.520599365234375,
+     "p95": 0.5820458412170411,
+     "max": 0.6038122177124023
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "command_step_gap_legs_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 2,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.7467871606349945,
+     "median": 0.7467871606349945,
+     "p95": 0.789934167265892,
+     "max": 0.7947282791137695
+    },
+    "f4mlast_s20271101": {
+     "n": 2,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.8069721758365631,
+     "median": 0.8069721758365631,
+     "p95": 0.8390135496854783,
+     "max": 0.8425737023353577
+    },
+    "f4mlast_s20240312": {
+     "n": 2,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.9120977520942688,
+     "median": 0.9120977520942688,
+     "p95": 0.9873309791088105,
+     "max": 0.9956902265548706
+    },
+    "f4mlast_s20250615": {
+     "n": 2,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.806626558303833,
+     "median": 0.806626558303833,
+     "p95": 0.8190759778022766,
+     "max": 0.820459246635437
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "torque_abs_max_nm",
+   "unit": "N·m",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 235.92520758509636,
+     "median": 236.9494857788086,
+     "p95": 241.03078536987306,
+     "max": 260.8134460449219
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 300.0,
+     "median": 300.0,
+     "p95": 300.0,
+     "max": 300.0
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 300.0,
+     "median": 300.0,
+     "p95": 300.0,
+     "max": 300.0
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 300.0,
+     "median": 300.0,
+     "p95": 300.0,
+     "max": 300.0
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "knee_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.3379574723076075,
+     "median": 1.3398171067237854,
+     "p95": 1.3831354558467863,
+     "max": 1.5676499605178833
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.4781026793643832,
+     "median": 1.4974095821380615,
+     "p95": 1.5658950924873352,
+     "max": 1.5801538228988647
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.495252680266276,
+     "median": 1.4963786602020264,
+     "p95": 1.6293901443481444,
+     "max": 1.645872950553894
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.446454908233136,
+     "median": 1.4402583241462708,
+     "p95": 1.490683525800705,
+     "max": 1.9122581481933594
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "ankle_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.46427884174045175,
+     "median": 0.4684913903474808,
+     "p95": 0.49781922101974485,
+     "max": 0.6519796848297119
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5099347186624072,
+     "median": 0.5228690505027771,
+     "p95": 0.5427469879388809,
+     "max": 0.6116847395896912
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5240470817661844,
+     "median": 0.5264837443828583,
+     "p95": 0.56309215426445,
+     "max": 0.5845248103141785
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5081692653475329,
+     "median": 0.5103974938392639,
+     "p95": 0.5247287958860397,
+     "max": 0.7981498837471008
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "root_z_min_m",
+   "unit": "m",
+   "lower_is_better": false,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.6695254473015666,
+     "median": 0.6712757050991058,
+     "p95": 0.677412086725235,
+     "max": 0.6798259019851685
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.6644752813735977,
+     "median": 0.6656416058540344,
+     "p95": 0.6717779844999314,
+     "max": 0.6747294068336487
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.6535325534641743,
+     "median": 0.65788334608078,
+     "p95": 0.6640481293201447,
+     "max": 0.6690365076065063
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.6596139898756519,
+     "median": 0.6611131727695465,
+     "p95": 0.6726318448781967,
+     "max": 0.6774294972419739
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "tilt_max_deg",
+   "unit": "°",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 12.896127762272954,
+     "median": 12.843763828277588,
+     "p95": 14.246138668060302,
+     "max": 34.299278259277344
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 11.330796092748642,
+     "median": 11.113375663757324,
+     "p95": 13.538500261306762,
+     "max": 29.63185691833496
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 9.630824347026646,
+     "median": 9.429995059967041,
+     "p95": 11.3337571144104,
+     "max": 14.54540729522705
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 11.116280326619744,
+     "median": 10.958925247192383,
+     "p95": 12.704647445678711,
+     "max": 43.52713394165039
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "soft_limit_violation_share",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v5_final20271231": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20271101": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20240312": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4mlast_s20250615": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    }
+   }
+  }
+ ],
+ "metric_direction": {
+  "lower_is_better": [
+   "standstill_reached_s",
+   "foot_travel_m",
+   "base_speed_m_s",
+   "head_rate_rms_rad_s",
+   "first_command_to_2cm_s",
+   "clear_0p22_s",
+   "clear_0p37_s",
+   "fall_rate",
+   "reversal_fall_rate",
+   "reversal_clear_0p22_s",
+   "airborne_longest_ms",
+   "recovery_to_standstill_s",
+   "false_alarm_travel_m",
+   "coast_after_release_m",
+   "command_step_gap_legs_rad",
+   "torque_abs_max_nm",
+   "knee_abs_max_rad",
+   "ankle_abs_max_rad",
+   "tilt_max_deg",
+   "soft_limit_violation_share"
+  ],
+  "higher_is_better": [
+   "foot_contact_keep_rate",
+   "root_z_min_m"
+  ]
+ },
+ "regressions_vs_baseline": {
+  "f4mlast_s20271101": [
+   "ankle_abs_max_rad: 0.4684913903474808 → 0.5228690505027771 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 0.7467871606349945 → 0.8069721758365631 (낮을수록 좋다 - 퇴화)",
+   "false_alarm_travel_m: 2.2696768045425415 → 2.2723653316497803 (낮을수록 좋다 - 퇴화)",
+   "foot_travel_m: 0.024415881372988224 → 0.028546573594212532 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 1.3398171067237854 → 1.4974095821380615 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 0.6712757050991058 → 0.6656416058540344 (높을수록 좋다 - 퇴화)",
+   "torque_abs_max_nm: 236.9494857788086 → 300.0 (낮을수록 좋다 - 퇴화)"
+  ],
+  "f4mlast_s20240312": [
+   "ankle_abs_max_rad: 0.4684913903474808 → 0.5264837443828583 (낮을수록 좋다 - 퇴화)",
+   "base_speed_m_s: 0.00037393019596735635 → 0.0003742795586585999 (낮을수록 좋다 - 퇴화)",
+   "coast_after_release_m: 0.5743149518966675 → 0.5795581340789795 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 0.7467871606349945 → 0.9120977520942688 (낮을수록 좋다 - 퇴화)",
+   "false_alarm_travel_m: 2.2696768045425415 → 2.272660732269287 (낮을수록 좋다 - 퇴화)",
+   "first_command_to_2cm_s: 0.0925 → 0.095 (낮을수록 좋다 - 퇴화)",
+   "foot_travel_m: 0.024415881372988224 → 0.02473064325749874 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 1.3398171067237854 → 1.4963786602020264 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 0.6712757050991058 → 0.65788334608078 (높을수록 좋다 - 퇴화)",
+   "torque_abs_max_nm: 236.9494857788086 → 300.0 (낮을수록 좋다 - 퇴화)"
+  ],
+  "f4mlast_s20250615": [
+   "ankle_abs_max_rad: 0.4684913903474808 → 0.5103974938392639 (낮을수록 좋다 - 퇴화)",
+   "base_speed_m_s: 0.00037393019596735635 → 0.00039242311318715413 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 0.7467871606349945 → 0.806626558303833 (낮을수록 좋다 - 퇴화)",
+   "foot_travel_m: 0.024415881372988224 → 0.03660675324499607 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 1.3398171067237854 → 1.4402583241462708 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 0.6712757050991058 → 0.6611131727695465 (높을수록 좋다 - 퇴화)",
+   "torque_abs_max_nm: 236.9494857788086 → 300.0 (낮을수록 좋다 - 퇴화)"
+  ]
+ },
+ "relative_change_vs_baseline": {
+  "f4mlast_s20271101": {
+   "standstill_reached_s": 0.1962616822429907,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.16918054925488682,
+   "base_speed_m_s": 0.20972886885236927,
+   "head_rate_rms_rad_s": 0.4322960437318641,
+   "first_command_to_2cm_s": 0.0,
+   "clear_0p22_s": 0.0,
+   "clear_0p37_s": 0.0,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.10340972610396877,
+   "airborne_longest_ms": 0.024630541871921183,
+   "recovery_to_standstill_s": 0.2429378531073446,
+   "false_alarm_travel_m": 0.0011845418263331322,
+   "coast_after_release_m": 0.024715305198348674,
+   "command_step_gap_legs_rad": 0.08059192548301604,
+   "torque_abs_max_nm": 0.26609264001547067,
+   "knee_abs_max_rad": 0.11762237892277125,
+   "ankle_abs_max_rad": 0.11606971072609111,
+   "root_z_min_m": 0.008393122531135852,
+   "tilt_max_deg": 0.1347259407488122,
+   "soft_limit_violation_share": 0.0
+  },
+  "f4mlast_s20240312": {
+   "standstill_reached_s": 0.028037383177570117,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.012891686345541655,
+   "base_speed_m_s": 0.0009342992221843443,
+   "head_rate_rms_rad_s": 0.03057898534625232,
+   "first_command_to_2cm_s": 0.027027027027027053,
+   "clear_0p22_s": 0.017684887459806984,
+   "clear_0p37_s": 0.013480392156862675,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.06428172163219667,
+   "airborne_longest_ms": 0.07389162561576343,
+   "recovery_to_standstill_s": 0.09604519774011296,
+   "false_alarm_travel_m": 0.0013146927883183892,
+   "coast_after_release_m": 0.00912945443087712,
+   "command_step_gap_legs_rad": 0.22136239101742242,
+   "torque_abs_max_nm": 0.26609264001547067,
+   "knee_abs_max_rad": 0.11685292917409917,
+   "ankle_abs_max_rad": 0.12378531437336444,
+   "root_z_min_m": 0.019950608843125918,
+   "tilt_max_deg": 0.2657919293715595,
+   "soft_limit_violation_share": 0.0
+  },
+  "f4mlast_s20250615": {
+   "standstill_reached_s": 0.028037383177570117,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.49930091344131655,
+   "base_speed_m_s": 0.049455533196394195,
+   "head_rate_rms_rad_s": 0.21825091663470847,
+   "first_command_to_2cm_s": 0.013513513513513526,
+   "clear_0p22_s": 0.012861736334405014,
+   "clear_0p37_s": 0.008578431372549055,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.0721073225265511,
+   "airborne_longest_ms": 0.07389162561576343,
+   "recovery_to_standstill_s": 0.11864406779661014,
+   "false_alarm_travel_m": 0.0012924757354855548,
+   "coast_after_release_m": 0.09352984191844121,
+   "command_step_gap_legs_rad": 0.08012911954452584,
+   "torque_abs_max_nm": 0.26609264001547067,
+   "knee_abs_max_rad": 0.07496636437796443,
+   "ankle_abs_max_rad": 0.08944903653555153,
+   "root_z_min_m": 0.015139133224043836,
+   "tilt_max_deg": 0.14675126437122998,
+   "soft_limit_violation_share": 0.0
+  }
+ },
+ "notable_threshold": 0.02,
+ "note": "[확실] 퇴화는 **중앙값**으로 견준다 - 30 s 정지 창의 평균은 멀리 걸어가 버린 환경 몇 개에 끌린다. 한쪽 값이 없으면 '견줄 수 없다'로 적고 좋아진 것으로 세지 않는다 (규칙 5)",
+ "_provenance": {
+  "source": "reports/f4/f4_main_comparison.json",
+  "script": "scripts/f4_compare.py",
+  "run_id": "f4_comparison",
+  "generating_commit_inferred": "47d1d327c73e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "be2129085bce59bc774c9113742450453a74f945fe1563176e4fae1718857ebc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

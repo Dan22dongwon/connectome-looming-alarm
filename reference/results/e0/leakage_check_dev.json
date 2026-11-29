@@ -1,0 +1,61 @@
+{
+ "note": "[확실] 수치 보고만 한다. 허용 오차·합격 판정 없음.",
+ "split": "dev",
+ "n_clips": 432,
+ "n_approaching": 144,
+ "n_non_approaching": 288,
+ "majority_rate": 0.6666666666666667,
+ "features": {
+  "max_size_deg": {
+   "accuracy": 0.6782407407407407,
+   "threshold": 68.95021472233827,
+   "polarity": "above",
+   "auc": 0.5216049382716049,
+   "gain_over_majority": 0.011574074074073959,
+   "group": "size_only",
+   "approaching_median": 18.978686658151936,
+   "non_approaching_median": 17.407784646405307
+  },
+  "final_size_deg": {
+   "accuracy": 0.6782407407407407,
+   "threshold": 65.49119817637558,
+   "polarity": "above",
+   "auc": 0.6375144675925926,
+   "gain_over_majority": 0.011574074074073959,
+   "group": "size_only",
+   "approaching_median": 18.978686658151936,
+   "non_approaching_median": 11.31069306364576
+  },
+  "onset_s": {
+   "accuracy": 0.6666666666666667,
+   "threshold": null,
+   "polarity": "constant",
+   "auc": 0.5285976080246914,
+   "gain_over_majority": 0.0,
+   "group": "time_only",
+   "approaching_median": 0.3,
+   "non_approaching_median": 0.2833333333333333
+  },
+  "clip_length_s": {
+   "accuracy": 0.6666666666666667,
+   "threshold": null,
+   "polarity": "constant",
+   "auc": 0.5069444444444444,
+   "gain_over_majority": 0.0,
+   "group": "time_only",
+   "approaching_median": 1.5,
+   "non_approaching_median": 1.5
+  }
+ },
+ "_provenance": {
+  "source": "reports/leakage_check_dev.json",
+  "script": "src/eval/leakage.py",
+  "run_id": "leakage_check_dev",
+  "generating_commit_inferred": "f9dffec27436",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "bd21ebb0b2241723aeefd59076c43b40de45f21c7b63181a24a808602394578f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "stage": "video_coverage",
+ "registered": "D336·D337·D341(녹화) · D372(이 표)",
+ "sections": {
+  "01_push_p1b_p4": {
+   "(other)": 2
+  },
+  "02_f1_dodge": {
+   "(5) lower bound": 1,
+   "(other)": 5
+  },
+  "03_gate_rule": {
+   "(2) DN population": 2,
+   "(3) shuffled circuit": 2,
+   "(4) engineered": 2,
+   "(6) GF readout": 1,
+   "(7) TTC integrator": 2
+  },
+  "04_false_alarm": {
+   "(2) DN population": 3
+  },
+  "05_learned_d179": {
+   "(4) engineered": 4,
+   "(6) GF readout": 4
+  },
+  "06_wiring": {
+   "(6) GF readout": 14,
+   "global shuffle GF s3": 13
+  },
+  "07_controller": {
+   "(other)": 7
+  },
+  "08_second_study": {
+   "(4) engineered": 10,
+   "(6) GF readout": 16,
+   "global shuffle GF s3": 6,
+   "global shuffle GF s5": 5
+  },
+  "09_second_study_all_envs": {
+   "(4) engineered": 20,
+   "(6) GF readout": 33,
+   "global shuffle GF s3": 11,
+   "global shuffle GF s5": 9
+  }
+ },
+ "totals": {
+  "(2) DN population": 5,
+  "(3) shuffled circuit": 2,
+  "(4) engineered": 36,
+  "(5) lower bound": 1,
+  "(6) GF readout": 68,
+  "(7) TTC integrator": 2,
+  "(other)": 14,
+  "global shuffle GF s3": 30,
+  "global shuffle GF s5": 14
+ },
+ "section_totals": {
+  "01_push_p1b_p4": 2,
+  "02_f1_dodge": 6,
+  "03_gate_rule": 9,
+  "04_false_alarm": 3,
+  "05_learned_d179": 8,
+  "06_wiring": 27,
+  "07_controller": 7,
+  "08_second_study": 37,
+  "09_second_study_all_envs": 73
+ },
+ "no_video": {
+  "global shuffle GF s1": "not a recording condition: D336 rule 5 recorded s3 and s5 only",
+  "global shuffle GF s2": "not a recording condition: D336 rule 5 recorded s3 and s5 only",
+  "global shuffle GF s4": "not a recording condition: D336 rule 5 recorded s3 and s5 only",
+  "hemisphere-preserving GF": "not a recording condition: the second-study recordings cover the intact wiring, two global shuffles and the engineered detector"
+ },
+ "note": "[확실] `media` 브랜치의 원본 mp4만 센다(0.25배속 판 제외). 영상이 없는 대상은 **재녹화하지 않고** 이유를 적는다(규칙 5).",
+ "_provenance": {
+  "source": "reports/f3_video_coverage.json",
+  "script": "scripts/d372_video_coverage.py",
+  "run_id": "video_coverage",
+  "generating_commit_inferred": "9121526098dd",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "dd31567ac1d4ace6634ff630722a4d621921a29bd628a0090f3054dea7ebc8e4",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

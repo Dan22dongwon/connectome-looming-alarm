@@ -1,0 +1,130 @@
+{
+ "stage": "f4_reward_check2",
+ "registered": "D412 (A1 구현 검증)",
+ "n_checks": 14,
+ "n_failures": 0,
+ "max_abs_diff": 2.8533935569896585e-07,
+ "checks": [
+  {
+   "check": "right_six 새 정책 실측",
+   "kernel": 10.840800285339355,
+   "pure_rule": 10.8408,
+   "expected": 10.8408,
+   "diff": 2.8533935569896585e-07,
+   "ok": true
+  },
+  {
+   "check": "right_six v5 실측",
+   "kernel": 4.7855000495910645,
+   "pure_rule": 4.7855,
+   "expected": 4.7855,
+   "diff": 4.959106458812812e-08,
+   "ok": true
+  },
+  {
+   "check": "right_six 기본 자세 (한계에 정확히 걸린다 - 벌점 0)",
+   "kernel": 0.0,
+   "pure_rule": 0.0,
+   "expected": 0.0,
+   "diff": 0.0,
+   "ok": true
+  },
+  {
+   "check": "무릎 실측 (범위 안)",
+   "kernel": 0.0,
+   "pure_rule": 0.0,
+   "expected": 0.0,
+   "diff": 0.0,
+   "ok": true
+  },
+  {
+   "check": "상한 초과",
+   "kernel": 0.6599999666213989,
+   "pure_rule": 0.6599999999999999,
+   "expected": 0.66,
+   "diff": 3.3378601105304995e-08,
+   "ok": true
+  },
+  {
+   "check": "상한에 정확히",
+   "kernel": 0.0,
+   "pure_rule": 0.0,
+   "expected": 0.0,
+   "diff": 0.0,
+   "ok": true
+  },
+  {
+   "check": "한계 안쪽 한가운데",
+   "kernel": 0.0,
+   "pure_rule": 0.0,
+   "expected": 0.0,
+   "diff": 0.0,
+   "ok": true
+  },
+  {
+   "check": "발목 범위 안",
+   "kernel": 0.0,
+   "pure_rule": 0.0,
+   "expected": 0.0,
+   "diff": 0.0,
+   "ok": true
+  },
+  {
+   "check": "관절 셋의 합",
+   "kernel": 11.500800132751465,
+   "pure_rule": 11.500800251960754,
+   "diff": 1.1920928955078125e-07,
+   "ok": true
+  },
+  {
+   "check": "환경 셋이 각각",
+   "kernel": [
+    10.840800285339355,
+    0.0,
+    0.6599999666213989
+   ],
+   "expected": [
+    10.8408,
+    0.0,
+    0.66
+   ],
+   "diff": 2.8533935569896585e-07,
+   "ok": true
+  },
+  {
+   "check": "NaN는 고정 벌점 10.0",
+   "kernel": 10.0,
+   "non_finite": 1.0,
+   "ok": true
+  },
+  {
+   "check": "+Inf는 고정 벌점 10.0",
+   "kernel": 10.0,
+   "non_finite": 1.0,
+   "ok": true
+  },
+  {
+   "check": "−Inf는 고정 벌점 10.0",
+   "kernel": 10.0,
+   "non_finite": 1.0,
+   "ok": true
+  },
+  {
+   "check": "제곱 꼴은 실측 초과량에서 100을 넘는다 (선형을 기본으로 둔 까닭)",
+   "kernel": 117.52294921875,
+   "ok": true
+  }
+ ],
+ "note": "[확실] 커널을 `f4_reward_plan2.target_outside_limits`의 순수 규칙과 맞댄다. pytest가 없는 환경에서 돌도록 만든 판이다",
+ "_provenance": {
+  "source": "reports/f4/f4_reward_check2.json",
+  "script": "scripts/f4_pilot2_*.py",
+  "run_id": "f4_reward_check2",
+  "generating_commit_inferred": "a7c429031edb",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "4854d61f1df2704209026e5dbd36131bea81cd35e26b25d1e6fd3fb98e84b404",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

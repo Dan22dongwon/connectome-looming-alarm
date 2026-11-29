@@ -1,0 +1,29 @@
+{
+ "figure": "fig09_wiring",
+ "caption": "배선 비교: ⑥ − 섞기 GF의 칸 평균과 95 % 구간. 왼쪽 주 판독(판정 7칸) · 오른쪽 보조 판독(4칸). 0 세로선 오른쪽이 '⑥이 높다'다",
+ "note": "¹ D292 (2): ⑥과의 캡처 실현 헛경보 차 > 0.03 · ² D296 관문: 로봇 적합의 떼어 둔 층 방향 정답률 < 0.70. 보조 판독의 표시는 **사후 변경**(D334)으로 낸 것이고 고치기 전 표시는 결과 파일의 `marks_before_fix`에 있다. 반구 보존 짝은 섞은 쪽의 GF 입력 합이 1.1499·1.153배로 늘어난 교란이 있어 부호를 구조 효과로 읽지 않는다(D231 · D234). 두 패널은 **다른 해독기**로 읽은 같은 과제다",
+ "inputs": [
+  {
+   "path": "results/f3_v2/f3_d327_tables_main.json",
+   "run_id": "d327_tables",
+   "script": "scripts/d327_tables.py",
+   "generating_commit_inferred": "dce9d4bd7ea2",
+   "sha256": "2b3bc1d2545d064fbbbafda0aeb74bed4814b8eaab099cbb60ca2ac20a07cc7a",
+   "source_sha256_12": "f3776b232d86"
+  },
+  {
+   "path": "results/f3_v2/f3_d327_tables_sec.json",
+   "run_id": "d327_tables",
+   "script": "scripts/d327_tables.py --reading sec",
+   "generating_commit_inferred": "dce9d4bd7ea2",
+   "sha256": "fe5561cc459201120d17e2ad7d36d4b78f83a1284a0af7d6ccad2b6b0f667036",
+   "source_sha256_12": "28049d3c3c50"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig09*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:04+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

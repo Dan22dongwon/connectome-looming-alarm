@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Cite the research title and artifact baseline. No public DOI has been assigned."
+title: "A connectome-derived looming alarm in a humanoid dodging loop: alarm source, decoder symmetry, and the limits of a hemisphere-level input model"
+authors:
+  - family-names: Park
+    given-names: Dongwon
+    affiliation: EMSYS Robotics
+type: software
+version: "0.1.0-prepublication"
+license: MIT

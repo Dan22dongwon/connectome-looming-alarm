@@ -1,0 +1,2184 @@
+{
+ "split": "val",
+ "scope": {
+  "models": [
+   "ttc_window",
+   "ttc_integrator",
+   "connectome",
+   "connectome_lc4_output_block"
+  ],
+  "extra_mode_runs": [
+   [
+    "connectome",
+    "FUSED"
+   ]
+  ],
+  "primary_fa": 0.2
+ },
+ "pre_registration": "D32 (docs/decisions.md)",
+ "frozen_settings": {
+  "ttc_window": {
+   "half_saturation": 10.0,
+   "gain": 1.0
+  },
+  "ttc_integrator": {
+   "half_saturation": 64.0
+  },
+  "roc_fixed_settings": {
+   "ttc": {
+    "min_frames": 2
+   },
+   "lplc2_functional": {
+    "alpha": 6.0,
+    "min_frames": 2
+   },
+   "learned": {
+    "l2": 0.001
+   }
+  },
+  "source": "reports/roc_dev.json",
+  "encoder_version": "e0_encoder_v2",
+  "input_mapping_version": "e0_feature_rate_v1"
+ },
+ "encoder_version": "e0_encoder_v2",
+ "input_mapping_version": "e0_feature_rate_v1",
+ "n_clips": 144,
+ "n_approach": 53,
+ "auc_envelope": {
+  "ttc_window|NONE": 0.8641915094339623,
+  "ttc_integrator|NONE": 0.8850264150943397,
+  "connectome|NONE": 0.7773150943396228,
+  "connectome_lc4_output_block|NONE": 0.7563773584905661,
+  "connectome|FUSED": 0.6823556603773584
+ },
+ "fixed_fa": [
+  {
+   "model": "ttc_window|NONE",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 4
+   },
+   "hit": "40/53",
+   "hit_rate": 0.7547169811320755,
+   "false_alarm": "9/91",
+   "false_alarm_rate": 0.0989010989010989,
+   "lead_median_s": 0.26149999999999995,
+   "n_lead_defined": 30,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 9,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 18,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.648,
+    0.86
+   ],
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_window|NONE",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 3
+   },
+   "hit": "42/53",
+   "hit_rate": 0.7924528301886793,
+   "false_alarm": "16/91",
+   "false_alarm_rate": 0.17582417582417584,
+   "lead_median_s": 0.33866666666666656,
+   "n_lead_defined": 31,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 13,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 20,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 2,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.691,
+    0.885
+   ],
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_window|NONE",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 2
+   },
+   "hit": "45/53",
+   "hit_rate": 0.8490566037735849,
+   "false_alarm": "25/91",
+   "false_alarm_rate": 0.27472527472527475,
+   "lead_median_s": 0.3476666666666667,
+   "n_lead_defined": 33,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 15,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 23,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 4,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.755,
+    0.941
+   ],
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_window|NONE",
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 6
+   },
+   "hit": "36/53",
+   "hit_rate": 0.6792452830188679,
+   "false_alarm": "5/91",
+   "false_alarm_rate": 0.054945054945054944,
+   "lead_median_s": 0.21199999999999997,
+   "n_lead_defined": 27,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 14,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.545,
+    0.8
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "5/63",
+     "lead_median_s": 0.2023333333333333,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "0/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "14/29",
+     "false_alarm": null,
+     "lead_median_s": 0.32199999999999995,
+     "n_lead_defined": 9,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "ttc_window|NONE",
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 4
+   },
+   "hit": "42/53",
+   "hit_rate": 0.7924528301886793,
+   "false_alarm": "12/91",
+   "false_alarm_rate": 0.13186813186813187,
+   "lead_median_s": 0.2796666666666665,
+   "n_lead_defined": 31,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 10,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 20,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 1,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.691,
+    0.885
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "11/63",
+     "lead_median_s": 0.25766666666666654,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "1/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "20/29",
+     "false_alarm": null,
+     "lead_median_s": 0.33999999999999997,
+     "n_lead_defined": 13,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "ttc_window|NONE",
+   "model_name": "ttc_window",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 2
+   },
+   "hit": "45/53",
+   "hit_rate": 0.8490566037735849,
+   "false_alarm": "25/91",
+   "false_alarm_rate": 0.27472527472527475,
+   "lead_median_s": 0.3476666666666667,
+   "n_lead_defined": 33,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 15,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 23,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 4,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.755,
+    0.941
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "24/63",
+     "lead_median_s": 0.3083333333333333,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "1/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "23/29",
+     "false_alarm": null,
+     "lead_median_s": 0.5476666666666666,
+     "n_lead_defined": 15,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 8
+   },
+   "hit": "36/53",
+   "hit_rate": 0.6792452830188679,
+   "false_alarm": "9/91",
+   "false_alarm_rate": 0.0989010989010989,
+   "lead_median_s": 0.22266666666666657,
+   "n_lead_defined": 25,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 9,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 14,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.547,
+    0.804
+   ],
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 3
+   },
+   "hit": "44/53",
+   "hit_rate": 0.8301886792452831,
+   "false_alarm": "18/91",
+   "false_alarm_rate": 0.1978021978021978,
+   "lead_median_s": 0.4056666666666666,
+   "n_lead_defined": 32,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 2,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.727,
+    0.926
+   ],
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 3
+   },
+   "hit": "46/53",
+   "hit_rate": 0.8679245283018868,
+   "false_alarm": "26/91",
+   "false_alarm_rate": 0.2857142857142857,
+   "lead_median_s": 0.45199999999999996,
+   "n_lead_defined": 34,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 4,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 24,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 4,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.769,
+    0.949
+   ],
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 9
+   },
+   "hit": "36/53",
+   "hit_rate": 0.6792452830188679,
+   "false_alarm": "7/91",
+   "false_alarm_rate": 0.07692307692307693,
+   "lead_median_s": 0.20166666666666655,
+   "n_lead_defined": 25,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 14,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.547,
+    0.804
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "7/63",
+     "lead_median_s": 0.19866666666666666,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "0/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "14/29",
+     "false_alarm": null,
+     "lead_median_s": 0.22166666666666668,
+     "n_lead_defined": 7,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 2
+   },
+   "hit": "44/53",
+   "hit_rate": 0.8301886792452831,
+   "false_alarm": "19/91",
+   "false_alarm_rate": 0.2087912087912088,
+   "lead_median_s": 0.4218333333333333,
+   "n_lead_defined": 32,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 2,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.725,
+    0.926
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "17/63",
+     "lead_median_s": 0.40249999999999997,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "2/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "22/29",
+     "false_alarm": null,
+     "lead_median_s": 0.453,
+     "n_lead_defined": 14,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "ttc_integrator|NONE",
+   "model_name": "ttc_integrator",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 2
+   },
+   "hit": "46/53",
+   "hit_rate": 0.8679245283018868,
+   "false_alarm": "26/91",
+   "false_alarm_rate": 0.2857142857142857,
+   "lead_median_s": 0.4356666666666667,
+   "n_lead_defined": 34,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 4,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 24,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 3,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.778,
+    0.961
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "22/63",
+     "lead_median_s": 0.40249999999999997,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "4/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "24/29",
+     "false_alarm": null,
+     "lead_median_s": 0.5358333333333334,
+     "n_lead_defined": 16,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|NONE",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8
+   },
+   "hit": "33/53",
+   "hit_rate": 0.6226415094339622,
+   "false_alarm": "7/91",
+   "false_alarm_rate": 0.07692307692307693,
+   "lead_median_s": 0.06766666666666676,
+   "n_lead_defined": 23,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 18,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 15,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.482,
+    0.75
+   ],
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|NONE",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8
+   },
+   "hit": "33/53",
+   "hit_rate": 0.6226415094339622,
+   "false_alarm": "7/91",
+   "false_alarm_rate": 0.07692307692307693,
+   "lead_median_s": 0.06766666666666676,
+   "n_lead_defined": 23,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 18,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 15,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.482,
+    0.75
+   ],
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|NONE",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 13
+   },
+   "hit": "37/53",
+   "hit_rate": 0.6981132075471698,
+   "false_alarm": "19/91",
+   "false_alarm_rate": 0.2087912087912088,
+   "lead_median_s": 0.1136666666666668,
+   "n_lead_defined": 27,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 10,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 18,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 1,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.569,
+    0.825
+   ],
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|NONE",
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8
+   },
+   "hit": "33/53",
+   "hit_rate": 0.6226415094339622,
+   "false_alarm": "7/91",
+   "false_alarm_rate": 0.07692307692307693,
+   "lead_median_s": 0.06766666666666676,
+   "n_lead_defined": 23,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 18,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 15,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.482,
+    0.75
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "18/24",
+     "false_alarm": "4/63",
+     "lead_median_s": 0.05066666666666664,
+     "n_lead_defined": 15,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "3/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "15/29",
+     "false_alarm": null,
+     "lead_median_s": 0.3318333333333333,
+     "n_lead_defined": 8,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|NONE",
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 5
+   },
+   "hit": "31/53",
+   "hit_rate": 0.5849056603773585,
+   "false_alarm": "5/91",
+   "false_alarm_rate": 0.054945054945054944,
+   "lead_median_s": 0.06699999999999995,
+   "n_lead_defined": 21,
+   "n_late_trigger": 2,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 17,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 2,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 14,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 1,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.451,
+    0.717
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "17/24",
+     "false_alarm": "4/63",
+     "lead_median_s": 0.03483333333333333,
+     "n_lead_defined": 14,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "1/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "14/29",
+     "false_alarm": null,
+     "lead_median_s": 0.22866666666666663,
+     "n_lead_defined": 7,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|NONE",
+   "model_name": "connectome",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 10.0,
+    "on_spikes": 3
+   },
+   "hit": "33/53",
+   "hit_rate": 0.6226415094339622,
+   "false_alarm": "20/91",
+   "false_alarm_rate": 0.21978021978021978,
+   "lead_median_s": 0.12366666666666659,
+   "n_lead_defined": 23,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 4,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 17,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 16,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 8,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.49,
+    0.759
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "17/24",
+     "false_alarm": "16/63",
+     "lead_median_s": 0.060833333333333295,
+     "n_lead_defined": 14,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "4/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "16/29",
+     "false_alarm": null,
+     "lead_median_s": 0.40800000000000014,
+     "n_lead_defined": 9,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 11
+   },
+   "hit": "32/53",
+   "hit_rate": 0.6037735849056604,
+   "false_alarm": "9/91",
+   "false_alarm_rate": 0.0989010989010989,
+   "lead_median_s": 0.1316666666666666,
+   "n_lead_defined": 23,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 20,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 12,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 1,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.47,
+    0.736
+   ],
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 5
+   },
+   "hit": "37/53",
+   "hit_rate": 0.6981132075471698,
+   "false_alarm": "17/91",
+   "false_alarm_rate": 0.18681318681318682,
+   "lead_median_s": 0.21733333333333332,
+   "n_lead_defined": 26,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 12,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 15,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 2,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.574,
+    0.811
+   ],
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 2
+   },
+   "hit": "39/53",
+   "hit_rate": 0.7358490566037735,
+   "false_alarm": "25/91",
+   "false_alarm_rate": 0.27472527472527475,
+   "lead_median_s": 0.3153333333333333,
+   "n_lead_defined": 28,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 17,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 3,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.618,
+    0.849
+   ],
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 11
+   },
+   "hit": "32/53",
+   "hit_rate": 0.6037735849056604,
+   "false_alarm": "9/91",
+   "false_alarm_rate": 0.0989010989010989,
+   "lead_median_s": 0.1316666666666666,
+   "n_lead_defined": 23,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 20,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 12,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 1,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.47,
+    0.736
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "20/24",
+     "false_alarm": "8/63",
+     "lead_median_s": 0.10266666666666668,
+     "n_lead_defined": 16,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "1/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "12/29",
+     "false_alarm": null,
+     "lead_median_s": 0.20366666666666666,
+     "n_lead_defined": 7,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 160.0,
+    "on_spikes": 3
+   },
+   "hit": "39/53",
+   "hit_rate": 0.7358490566037735,
+   "false_alarm": "27/91",
+   "false_alarm_rate": 0.2967032967032967,
+   "lead_median_s": 0.31416666666666665,
+   "n_lead_defined": 28,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 17,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 5,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.618,
+    0.849
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "22/63",
+     "lead_median_s": 0.27099999999999996,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "5/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "17/29",
+     "false_alarm": null,
+     "lead_median_s": 0.398,
+     "n_lead_defined": 10,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome_lc4_output_block|NONE",
+   "model_name": "connectome_lc4_output_block",
+   "ego_mode": "NONE",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 2
+   },
+   "hit": "39/53",
+   "hit_rate": 0.7358490566037735,
+   "false_alarm": "29/91",
+   "false_alarm_rate": 0.31868131868131866,
+   "lead_median_s": 0.332,
+   "n_lead_defined": 28,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 6,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 22,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 17,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 17,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 5,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.618,
+    0.849
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "22/24",
+     "false_alarm": "23/63",
+     "lead_median_s": 0.31899999999999995,
+     "n_lead_defined": 18,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "6/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "17/29",
+     "false_alarm": null,
+     "lead_median_s": 0.4265,
+     "n_lead_defined": 10,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|FUSED",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8
+   },
+   "hit": "23/53",
+   "hit_rate": 0.4339622641509434,
+   "false_alarm": "5/91",
+   "false_alarm_rate": 0.054945054945054944,
+   "lead_median_s": 0.05499999999999994,
+   "n_lead_defined": 19,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 4,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.296,
+    0.577
+   ],
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|FUSED",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 13
+   },
+   "hit": "27/53",
+   "hit_rate": 0.5094339622641509,
+   "false_alarm": "12/91",
+   "false_alarm_rate": 0.13186813186813187,
+   "lead_median_s": 0.06166666666666665,
+   "n_lead_defined": 21,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 2,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 6,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 8,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 3,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.37,
+    0.647
+   ],
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|FUSED",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 12
+   },
+   "hit": "28/53",
+   "hit_rate": 0.5283018867924528,
+   "false_alarm": "25/91",
+   "false_alarm_rate": 0.27472527472527475,
+   "lead_median_s": 0.07600000000000007,
+   "n_lead_defined": 21,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 4,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 9,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 9,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 11,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.382,
+    0.673
+   ],
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "val_recalibrated"
+  },
+  {
+   "model": "connectome|FUSED",
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.1,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8
+   },
+   "hit": "23/53",
+   "hit_rate": 0.4339622641509434,
+   "false_alarm": "5/91",
+   "false_alarm_rate": 0.054945054945054944,
+   "lead_median_s": 0.05499999999999994,
+   "n_lead_defined": 19,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 3,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 4,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 0,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.296,
+    0.577
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "19/24",
+     "false_alarm": "4/63",
+     "lead_median_s": 0.043166666666666687,
+     "n_lead_defined": 16,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "1/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "4/29",
+     "false_alarm": null,
+     "lead_median_s": 0.07800000000000007,
+     "n_lead_defined": 3,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|FUSED",
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.2,
+   "available": true,
+   "params": {
+    "window_ms": 80.0,
+    "on_spikes": 13
+   },
+   "hit": "27/53",
+   "hit_rate": 0.5094339622641509,
+   "false_alarm": "12/91",
+   "false_alarm_rate": 0.13186813186813187,
+   "lead_median_s": 0.06166666666666665,
+   "n_lead_defined": 21,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 2,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 6,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 8,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 3,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.37,
+    0.647
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "19/24",
+     "false_alarm": "10/63",
+     "lead_median_s": 0.05233333333333334,
+     "n_lead_defined": 16,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "2/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "8/29",
+     "false_alarm": null,
+     "lead_median_s": 0.06666666666666665,
+     "n_lead_defined": 5,
+     "n_not_scored": 0
+    }
+   }
+  },
+  {
+   "model": "connectome|FUSED",
+   "model_name": "connectome",
+   "ego_mode": "FUSED",
+   "operating_point": "dev_frozen",
+   "fa_target": 0.3,
+   "available": true,
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 7
+   },
+   "hit": "29/53",
+   "hit_rate": 0.5471698113207547,
+   "false_alarm": "31/91",
+   "false_alarm_rate": 0.34065934065934067,
+   "lead_median_s": 0.07600000000000007,
+   "n_lead_defined": 21,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 28,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 24,
+     "triggered": 19,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 21,
+     "triggered": 11,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 20,
+     "triggered": 1,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 29,
+     "triggered": 10,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 22,
+     "triggered": 14,
+     "is_approach": false
+    }
+   },
+   "hit_rate_ci95": [
+    0.4,
+    0.691
+   ],
+   "conditions": {
+    "static": {
+     "n_clips": 87,
+     "hit": "19/24",
+     "false_alarm": "26/63",
+     "lead_median_s": 0.06933333333333336,
+     "n_lead_defined": 16,
+     "n_not_scored": 0
+    },
+    "rotating": {
+     "n_clips": 28,
+     "hit": null,
+     "false_alarm": "5/28",
+     "lead_median_s": null,
+     "n_lead_defined": 0,
+     "n_not_scored": 0
+    },
+    "rotating_approach": {
+     "n_clips": 29,
+     "hit": "10/29",
+     "false_alarm": null,
+     "lead_median_s": 0.14000000000000012,
+     "n_lead_defined": 5,
+     "n_not_scored": 0
+    }
+   }
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "①",
+   "label": "ttc_window − connectome, FA≤0.20 적중률",
+   "kind": "hit_rate",
+   "dev_delta_preregistered": 0.236,
+   "dev_delta_recomputed": 0.23611111111111116,
+   "n_clips": 53,
+   "n_not_scored": 0,
+   "not_scored_clips": [],
+   "rate_a": 0.7924528301886793,
+   "rate_b": 0.5849056603773585,
+   "n_a": 42,
+   "n_b": 31,
+   "delta": 0.20754716981132082,
+   "low": 0.09999999999999998,
+   "high": 0.30909090909090914,
+   "draws": 1000,
+   "verdict": "유지"
+  },
+  {
+   "id": "②",
+   "label": "connectome −LC4 − intact, FA≤0.20 적중률",
+   "kind": "hit_rate",
+   "dev_delta_preregistered": 0.278,
+   "dev_delta_recomputed": 0.2777777777777778,
+   "n_clips": 53,
+   "n_not_scored": 0,
+   "not_scored_clips": [],
+   "rate_a": 0.7358490566037735,
+   "rate_b": 0.5849056603773585,
+   "n_a": 39,
+   "n_b": 31,
+   "delta": 0.15094339622641506,
+   "low": 0.05882352941176472,
+   "high": 0.2549019607843137,
+   "draws": 1000,
+   "verdict": "유지"
+  },
+  {
+   "id": "③",
+   "label": "ttc_integrator − ttc_window, AUC 포락선",
+   "kind": "auc",
+   "dev_delta_preregistered": 0.023,
+   "dev_delta_recomputed": 0.02280833333333354,
+   "auc_a": 0.8850264150943397,
+   "auc_b": 0.8641915094339623,
+   "delta": 0.02083490566037738,
+   "low": -0.012801553001519618,
+   "high": 0.05403357886904751,
+   "draws": 1000,
+   "verdict": "불확정"
+  },
+  {
+   "id": "④",
+   "label": "connectome FUSED − NONE, 회전 중 접근 적중률 (FA≤0.20)",
+   "kind": "hit_rate",
+   "dev_delta_preregistered": -0.38,
+   "dev_delta_recomputed": -0.38028169014084506,
+   "n_clips": 29,
+   "n_not_scored": 0,
+   "not_scored_clips": [],
+   "rate_a": 0.27586206896551724,
+   "rate_b": 0.4827586206896552,
+   "n_a": 8,
+   "n_b": 14,
+   "delta": -0.20689655172413796,
+   "low": -0.37037037037037035,
+   "high": -0.07136699507389165,
+   "draws": 1000,
+   "verdict": "유지"
+  }
+ ],
+ "bootstrap_draws": 1000,
+ "bootstrap_seed": 20261019,
+ "runtime_s": 51.653562624,
+ "note": "[확실] 설정은 dev에서 동결했고 val에서 아무것도 다시 고르지 않았다. test 분할은 열지 않았다. 판정은 방향 일치 판정이며 합격 판정이 아니다.",
+ "_provenance": {
+  "source": "reports/val_check_val.json",
+  "script": "src/eval/val_check.py",
+  "run_id": "val_check_val",
+  "generating_commit_inferred": "d6c4179a4fe7",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "feef91b7ecbbe4727040da0bfc51424399becf4e3810b2d6a8bc41a457d3dba0",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

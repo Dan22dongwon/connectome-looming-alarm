@@ -1,0 +1,29 @@
+{
+ "figure": "fig16_p0_axes",
+ "caption": "1차 심사 뒤의 비교 — 같은 공에서 잰 네 축과 효과 크기. ⑧ 좌우 전용 기준선은 좌우를 ⑥보다 더 정확히 알고 헛경보도 적지만 경보가 늦고 회피율이 낮다. 신규 대조군 (g)는 GF 입력 합을 정확히 보존하며 좌우를 교차시킨 것으로, 방향 정확도가 크게 떨어지는데도 회피율은 조금만 내려가고 효과 크기의 실현 단위 구간이 0을 포함한다.",
+ "note": "[확실] 왼쪽 네 칸: 막대는 그 팔, 검은 눈금은 **그 팔과 같은 공을 본** ⑥의 값이다. 방향 정확도·선행은 경보가 켜진 공이 분모이고 헛경보는 공 없는 에피소드가 분모다. 오른쪽 칸: 효과 크기는 짝 **칸 평균**(D311 가중)이고 양수면 ⑥이 더 피한다 — 구간은 실현이 하나인 팔은 **공 단위** 부트스트랩, 테두리를 두른 (g)는 **실현 단위** t 구간(자유도 4)이며 0을 포함한다. 두 구간은 폭의 뜻이 달라 서로 비교하지 않는다. 재계산 없음",
+ "inputs": [
+  {
+   "path": "results/p0/new_arms_table.json",
+   "run_id": "p0_new_arms_table",
+   "script": "scripts/p0_new_arms_table.py",
+   "generating_commit_inferred": "46d32faaf987",
+   "sha256": "6589afa4176d5d55105b798b5a7cf010b29fa006c830ed75914ac2a6cfd341b7",
+   "source_sha256_12": "1951d8fa0624"
+  },
+  {
+   "path": "results/p0/comparison_table.json",
+   "run_id": "p0_comparison_table",
+   "script": "scripts/p0_comparison_table.py",
+   "generating_commit_inferred": "46d32faaf987",
+   "sha256": "d3968e78b21eda1387169722b110b11a40fac9f0410734851bd12cedc81fb5cf",
+   "source_sha256_12": "68af4660a5a8"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig16*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:14+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

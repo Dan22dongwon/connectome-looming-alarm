@@ -1,0 +1,235 @@
+{
+ "stage": "f3_lead_table",
+ "registered": "D193",
+ "records": "./reports/f3_closed_loop_records.json",
+ "threshold_s": 0.43,
+ "per_detector": {
+  "circuit_gf": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 514,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 514,
+    "median": 0.38,
+    "p25": 0.34,
+    "p75": 0.42,
+    "min": 0.14,
+    "max": 0.52,
+    "mean": 0.3805
+   },
+   "share_at_or_above": 0.2471,
+   "share_ci95": [
+    0.2118,
+    0.2862
+   ],
+   "early": {
+    "n": 127,
+    "avoid_rate": 0.7244,
+    "ci95": [
+     0.641,
+     0.7947
+    ]
+   },
+   "late": {
+    "n": 387,
+    "avoid_rate": 0.2997,
+    "ci95": [
+     0.2562,
+     0.3472
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "circuit_pattern": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 434,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 434,
+    "median": 0.32,
+    "p25": 0.24,
+    "p75": 0.4,
+    "min": 0.08,
+    "max": 0.58,
+    "mean": 0.3178
+   },
+   "share_at_or_above": 0.1544,
+   "share_ci95": [
+    0.1234,
+    0.1914
+   ],
+   "early": {
+    "n": 67,
+    "avoid_rate": 0.7761,
+    "ci95": [
+     0.6629,
+     0.8594
+    ]
+   },
+   "late": {
+    "n": 367,
+    "avoid_rate": 0.158,
+    "ci95": [
+     0.1243,
+     0.1989
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "engineered": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 539,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 539,
+    "median": 0.38,
+    "p25": 0.34,
+    "p75": 0.4,
+    "min": 0.24,
+    "max": 0.56,
+    "mean": 0.3782
+   },
+   "share_at_or_above": 0.1224,
+   "share_ci95": [
+    0.0974,
+    0.1528
+   ],
+   "early": {
+    "n": 66,
+    "avoid_rate": 0.4242,
+    "ci95": [
+     0.3124,
+     0.5444
+    ]
+   },
+   "late": {
+    "n": 473,
+    "avoid_rate": 0.1755,
+    "ci95": [
+     0.1438,
+     0.2123
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "circuit_shuffled": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 512,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 512,
+    "median": 0.3,
+    "p25": 0.24,
+    "p75": 0.36,
+    "min": 0.02,
+    "max": 0.52,
+    "mean": 0.299
+   },
+   "share_at_or_above": 0.0957,
+   "share_ci95": [
+    0.0731,
+    0.1243
+   ],
+   "early": {
+    "n": 49,
+    "avoid_rate": 0.551,
+    "ci95": [
+     0.4131,
+     0.6815
+    ]
+   },
+   "late": {
+    "n": 463,
+    "avoid_rate": 0.1533,
+    "ci95": [
+     0.1234,
+     0.189
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "ttc_integrator": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 526,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 526,
+    "median": 0.34,
+    "p25": 0.3,
+    "p75": 0.36,
+    "min": 0.14,
+    "max": 0.48,
+    "mean": 0.3376
+   },
+   "share_at_or_above": 0.0304,
+   "share_ci95": [
+    0.0188,
+    0.0488
+   ],
+   "early": {
+    "n": 16,
+    "avoid_rate": 0.6875,
+    "ci95": [
+     0.444,
+     0.8584
+    ]
+   },
+   "late": {
+    "n": 510,
+    "avoid_rate": 0.1294,
+    "ci95": [
+     0.103,
+     0.1613
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  }
+ },
+ "order_by_lead_share": [
+  "circuit_gf",
+  "circuit_pattern",
+  "engineered",
+  "circuit_shuffled",
+  "ttc_integrator"
+ ],
+ "order_offline_capture": [
+  "circuit_gf",
+  "engineered",
+  "circuit_pattern",
+  "ttc_integrator"
+ ],
+ "offline_share": {
+  "circuit_gf": 0.677,
+  "engineered": 0.397,
+  "circuit_pattern": 0.304,
+  "ttc_integrator": 0.27
+ },
+ "lead_share_matches_offline": false,
+ "note": "[확실] 새로 돌린 것이 없다 - 관문의 폐루프 기록을 다시 읽었다. 사람 규칙 정책 아래의 값이다",
+ "order_by_closed_loop_avoid": [
+  "circuit_gf",
+  "circuit_pattern",
+  "engineered",
+  "circuit_shuffled",
+  "ttc_integrator"
+ ],
+ "lead_share_matches_closed_loop_order": true,
+ "closed_loop_avoid": {
+  "circuit_pattern": 0.2045,
+  "circuit_gf": 0.3708,
+  "circuit_shuffled": 0.1722,
+  "engineered": 0.1924,
+  "ttc_integrator": 0.1312
+ },
+ "_provenance": {
+  "source": "reports/f3_lead_table.json",
+  "script": "scripts/f3_lead_table.py",
+  "run_id": "f3_lead_table",
+  "generating_commit_inferred": "96e3788c1295",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "6033a6580ee5f40a074b6534bf5b655c43e81fab93b7c06262a4ebf34088e7e5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

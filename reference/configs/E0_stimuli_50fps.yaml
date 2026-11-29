@@ -1,0 +1,142 @@
+# E0 자극 설정 - **50 fps 확인 실험 전용** (D51)
+#
+# [확실] 원본 `E0_stimuli.yaml`(60 fps)은 건드리지 않는다. dev 분할만 이 설정으로 다시
+# 렌더해 감지기 ROC를 60 fps 결과와 비교한다. test·val은 쓰지 않는다.
+# 바뀐 것은 셋뿐이다: camera.fps 60 -> 50, output.clips_dir, output.oracle_dir.
+# 카메라 내부 파라미터(fx·fy·해상도)는 그대로라 FOV와 각크기 변환이 같다.
+schema_version: 0.1.0
+doc_reference: implementation_spec.md ch.3, ch.8; guide Step 4
+seed: 101
+camera:
+  width: 160
+  height: 120
+  fps: 50
+  fx: 120.0
+  fy: 120.0
+  cx: 79.5
+  cy: 59.5
+  frame_name: robot_camera_optical
+clip:
+  duration_s: 1.5
+  object_size_m: 0.15
+  collision_time_s_range:
+  - 0.55
+  - 1.4
+  pre_roll_s_range:
+  - 0.0
+  - 0.6
+  collision_fraction: 0.8
+  start_distance_m: 3.0
+  size_margin: 0.9
+  static_angular_size_deg_range:
+  - 5.0
+  - 73.0
+  static_angular_size_deg: 12.0
+  max_angular_size_deg_range:
+  - 5.0
+  - 73.0
+  background_luminance: 0.55
+  object_luminance: 0.12
+stimuli:
+- looming
+- receding
+- translating
+- luminance
+- ego_rotation
+- rotation_with_approach
+timescales:
+- name: ts10
+  l_over_v_s: 0.01
+- name: ts20
+  l_over_v_s: 0.02
+- name: ts40
+  l_over_v_s: 0.04
+- name: ts80
+  l_over_v_s: 0.08
+positions:
+- name: center
+  azimuth_deg: 0.0
+  elevation_deg: 0.0
+- name: left
+  azimuth_deg: -18.0
+  elevation_deg: 0.0
+- name: upper_right
+  azimuth_deg: 14.0
+  elevation_deg: -10.0
+variants:
+- name: v00
+  shape: disc
+  background: uniform
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v01
+  shape: disc
+  background: uniform
+  texture: speckle
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v02
+  shape: disc
+  background: gradient
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v03
+  shape: square
+  background: uniform
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v04
+  shape: square
+  background: two_tone
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v05
+  shape: bar
+  background: uniform
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v06
+  shape: bar
+  background: gradient
+  texture: speckle
+  polarity: dark_on_light
+  stop_after_approach: false
+- name: v07
+  shape: disc
+  background: two_tone
+  texture: plain
+  polarity: light_on_dark
+  stop_after_approach: false
+- name: v08
+  shape: disc
+  background: uniform
+  texture: plain
+  polarity: dark_on_light
+  stop_after_approach: true
+- name: v09
+  shape: square
+  background: gradient
+  texture: speckle
+  polarity: dark_on_light
+  stop_after_approach: true
+ego:
+  yaw_rate_deg_s: 45.0
+  imu_noise_deg_s: 1.5
+  imu_bias_deg_s: 0.4
+  command_lead_ms: 10.0
+output:
+  clips_dir: stimuli_50fps
+  oracle_dir: oracle_50fps
+  format: npz
+split:
+  ratios:
+    dev: 0.6
+    val: 0.2
+    test: 0.2
+  group_key: scenario_family
+  test_locked: true

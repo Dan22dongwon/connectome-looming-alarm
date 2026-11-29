@@ -1,0 +1,77 @@
+{
+ "registered": "D430 (STAND → DODGE → STAND 통합 - R 대 P)",
+ "approved": "사용자 승인 2026-11-23 - R(기존 초기 자세 + 킥 ON) · P(pose1 + 킥 OFF) 두 조건 · 좌·우 · ≈0.09 GPU h · PPO 0 · GF 회로 연결 없음 · 시드 20271119 금지 · D403·원시 자료·체크포인트 불변",
+ "base_commit": "abf5187",
+ "arms": {
+  "R": "자산 기본 자세(19 mm 낙하) + 리셋 킥 ON",
+  "P": "pose1(single_reset, env 384) + 리셋 킥 OFF"
+ },
+ "arm_note": "[확실] 두 조건은 초기 자세와 킥이 **함께** 다르다 - 차이는 '초기화 방식 전체'의 비교이고 자세 효과가 아니다",
+ "seed": 20261119,
+ "num_envs": 512,
+ "max_vy_m_s": 2.0,
+ "schedule_s": {
+  "stand": [
+   0.0,
+   3.0
+  ],
+  "dodge": [
+   3.0,
+   4.5
+  ],
+  "stand_after": [
+   4.5,
+   34.5
+  ]
+ },
+ "windows": {
+  "PRE": [
+   0.0,
+   3.0
+  ],
+  "DRIVE": [
+   3.0,
+   4.5
+  ],
+  "POST": [
+   7.5,
+   34.5
+  ]
+ },
+ "post_reference": "[확실] 복귀 뒤 정지의 기준 위치는 **회피 뒤 정지 위치** - POST 창의 시작(명령 해제 3.0 s 뒤)의 발 위치다. 원래 출발점으로 돌아오는 것을 보지 않는다",
+ "episode_rule": "에피소드 ≥ 34.5 + 5 s · `episode_length_buf` 감소로 중간 리셋을 세고 0이어야 한다",
+ "criteria": {
+  "I_initial_stand": "PRE 창: 발 최대 변위 중앙값 ≤ 15 mm · p95 ≤ 30 mm · 들림 없는 환경 1.0 (D427과 같은 수치) · PRE 안 폭주(> 1 m) 0",
+  "II_dodge_not_degraded": "P 대 R (같은 환경 짝): 첫 2 cm · 0.22 m · 0.37 m 시간의 짝 차 중앙값 ≤ +0.02 s(정책 한 스텝) · 0.22 m를 회피 명령 1.5 s 안에 못 넘은 비율 P ≤ R + 0.01 · 방향 정확도(해제 순간 명령 방향 변위 > 0) P ≥ 0.99",
+  "III_stand_after_dodge": "명령 해제 뒤 3.0 s 안에 정지 판정(0.5 s 창 네 조건) 도달 - 실패 0 · POST 창(7.5~34.5 s, 기준 = 회피 뒤 정지 위치): 들림 없는 환경 1.0(추가 걸음 없음) · 발 최대 변위 중앙값 ≤ 15 mm · p95 ≤ 30 mm",
+  "IV_whole_run": "낙상 0 · 중간 리셋 0 · POST 폭주(> 1 m) 0",
+  "integrated": "P가 I·II·III·IV를 좌·우 **모두**에서 통과해야 통합 성공. 처음 3 s가 통과해도 회피 뒤 추가 걸음이 있으면 **미완성**"
+ },
+ "report_only": [
+  "D421 기준값(0.08875 · 0.38375 · 0.50625 · 1.44 s)과의 차 - 다른 일정이므로 참고만",
+  "실현 횡속도(명령 구간 평균, 명령 방향 +) · 해제 순간 횡변위 - 명령 2.0 m/s는 목표일 뿐",
+  "토크·무릎·발목 각·연한 한계 위반 비율·자세 문제 (명령 시점부터 끝까지)",
+  "양발 접촉 회복 · POST 미끄러짐 · 해제 뒤 관성 이동"
+ ],
+ "forbidden_claims": [
+  "R과 P의 차를 순수한 자세 효과로 적지 않는다",
+  "0.38375 s가 P에서 유지된다고 가정하지 않는다",
+  "킥 OFF의 결과를 킥 ON의 충격 복원으로 적지 않는다",
+  "GF 경보 지연은 이 실험에 없다 - GF 폐루프 성능을 말하지 않는다",
+  "1시드 · 512환경 - 보편적 안전성 아님"
+ ],
+ "runs": 2,
+ "training": 0,
+ "gpu_budget_h": 0.09,
+ "_provenance": {
+  "source": "reports/f4/f4_sds_registration.json",
+  "script": "scripts/f4_init_pose_report.py",
+  "run_id": "f4_sds_registration",
+  "generating_commit_inferred": "abf5187db314",
+  "collected_at_commit": "abf5187",
+  "collected_at": "2026-11-23T02:16:29+00:00",
+  "source_sha256": "176b0c99b7d542dab751f3460e17fc1899fc336b3ee8dfa8906d30497a28afbf",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

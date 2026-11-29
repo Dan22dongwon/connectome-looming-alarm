@@ -1,0 +1,513 @@
+{
+ "stage": "f3_obs_check",
+ "passed": true,
+ "thresholds": {
+  "sign_agreement": 1.0,
+  "cv_accuracy": 0.95,
+  "normalised_separation": 1.0
+ },
+ "sign_agreement_dir_y": 1.0,
+ "normalised_separation_dir_y": 1.7792,
+ "classifiers": {
+  "주 결과 (정면 띠 제외) / 관측 전체": {
+   "n_features": 42,
+   "n_samples": 5021,
+   "fit_accuracy": 1.0,
+   "cv_accuracy": 1.0,
+   "majority": 0.5047
+  },
+  "주 결과 (정면 띠 제외) / 방향 칸만": {
+   "n_features": 2,
+   "n_samples": 5021,
+   "fit_accuracy": 1.0,
+   "cv_accuracy": 1.0,
+   "majority": 0.5047
+  },
+  "주 결과 (정면 띠 제외) / 신호 칸 제외": {
+   "n_features": 22,
+   "n_samples": 5021,
+   "fit_accuracy": 0.5606452897829117,
+   "cv_accuracy": 0.53,
+   "majority": 0.5047
+  },
+  "정면 띠 / 관측 전체": {
+   "n_features": 42,
+   "n_samples": 743,
+   "fit_accuracy": 0.7402422611036339,
+   "cv_accuracy": 0.5707,
+   "majority": 0.5007
+  },
+  "정면 띠 / 방향 칸만": {
+   "n_features": 2,
+   "n_samples": 743,
+   "fit_accuracy": 0.6191117092866757,
+   "cv_accuracy": 0.4643,
+   "majority": 0.5007
+  },
+  "정면 띠 / 신호 칸 제외": {
+   "n_features": 22,
+   "n_samples": 743,
+   "fit_accuracy": 0.693135935397039,
+   "cv_accuracy": 0.6245,
+   "majority": 0.5007
+  },
+  "전체 (정면 포함) / 관측 전체": {
+   "n_features": 42,
+   "n_samples": 5764,
+   "fit_accuracy": 0.945176960444136,
+   "cv_accuracy": 0.9351,
+   "majority": 0.5042
+  },
+  "전체 (정면 포함) / 방향 칸만": {
+   "n_features": 2,
+   "n_samples": 5764,
+   "fit_accuracy": 0.9306037473976405,
+   "cv_accuracy": 0.9205,
+   "majority": 0.5042
+  },
+  "전체 (정면 포함) / 신호 칸 제외": {
+   "n_features": 22,
+   "n_samples": 5764,
+   "fit_accuracy": 0.5648854961832062,
+   "cv_accuracy": 0.5272,
+   "majority": 0.5042
+  }
+ },
+ "distributions": {
+  "경보 후": [
+   {
+    "channel": "dir_x(현재)",
+    "n": 5764,
+    "mean": 0.95045,
+    "std": 0.04023,
+    "mean_bearing_plus": 0.95188,
+    "mean_bearing_minus": 0.94893,
+    "separation_in_std_units": 0.0733,
+    "sign_agreement_with_bearing": 0.5142
+   },
+   {
+    "channel": "dir_y(현재)",
+    "n": 5764,
+    "mean": 0.00098,
+    "std": 0.30826,
+    "mean_bearing_plus": 0.26741,
+    "mean_bearing_minus": -0.28106,
+    "separation_in_std_units": 1.7792,
+    "sign_agreement_with_bearing": 1.0
+   },
+   {
+    "channel": "dir_y(이력 0)",
+    "n": 5764,
+    "mean": 0.00031,
+    "std": 0.2544,
+    "mean_bearing_plus": 0.1815,
+    "mean_bearing_minus": -0.19149,
+    "separation_in_std_units": 1.4662,
+    "sign_agreement_with_bearing": 0.6787
+   },
+   {
+    "channel": "dir_y(이력 1)",
+    "n": 5764,
+    "mean": 0.00036,
+    "std": 0.26091,
+    "mean_bearing_plus": 0.19097,
+    "mean_bearing_minus": -0.20141,
+    "separation_in_std_units": 1.5039,
+    "sign_agreement_with_bearing": 0.7141
+   },
+   {
+    "channel": "dir_y(이력 2)",
+    "n": 5764,
+    "mean": 0.00044,
+    "std": 0.26729,
+    "mean_bearing_plus": 0.20052,
+    "mean_bearing_minus": -0.21136,
+    "separation_in_std_units": 1.541,
+    "sign_agreement_with_bearing": 0.7498
+   },
+   {
+    "channel": "dir_y(이력 3)",
+    "n": 5764,
+    "mean": 0.00052,
+    "std": 0.27352,
+    "mean_bearing_plus": 0.21008,
+    "mean_bearing_minus": -0.22132,
+    "separation_in_std_units": 1.5772,
+    "sign_agreement_with_bearing": 0.7856
+   },
+   {
+    "channel": "dir_y(이력 4)",
+    "n": 5764,
+    "mean": 0.00059,
+    "std": 0.27961,
+    "mean_bearing_plus": 0.21963,
+    "mean_bearing_minus": -0.23128,
+    "separation_in_std_units": 1.6126,
+    "sign_agreement_with_bearing": 0.8213
+   },
+   {
+    "channel": "dir_y(이력 5)",
+    "n": 5764,
+    "mean": 0.00067,
+    "std": 0.28557,
+    "mean_bearing_plus": 0.22919,
+    "mean_bearing_minus": -0.24123,
+    "separation_in_std_units": 1.6473,
+    "sign_agreement_with_bearing": 0.857
+   },
+   {
+    "channel": "dir_y(이력 6)",
+    "n": 5764,
+    "mean": 0.00075,
+    "std": 0.29141,
+    "mean_bearing_plus": 0.23875,
+    "mean_bearing_minus": -0.25119,
+    "separation_in_std_units": 1.6813,
+    "sign_agreement_with_bearing": 0.8928
+   },
+   {
+    "channel": "dir_y(이력 7)",
+    "n": 5764,
+    "mean": 0.00083,
+    "std": 0.29713,
+    "mean_bearing_plus": 0.2483,
+    "mean_bearing_minus": -0.26115,
+    "separation_in_std_units": 1.7146,
+    "sign_agreement_with_bearing": 0.9285
+   },
+   {
+    "channel": "dir_y(이력 8)",
+    "n": 5764,
+    "mean": 0.0009,
+    "std": 0.30275,
+    "mean_bearing_plus": 0.25786,
+    "mean_bearing_minus": -0.2711,
+    "separation_in_std_units": 1.7472,
+    "sign_agreement_with_bearing": 0.9643
+   }
+  ],
+  "경보 전": [
+   {
+    "channel": "dir_x(현재)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(현재)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 0)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 1)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 2)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 3)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 4)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 5)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 6)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 7)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   },
+   {
+    "channel": "dir_y(이력 8)",
+    "n": 16750,
+    "mean": 0.0,
+    "std": 0.0,
+    "mean_bearing_plus": 0.0,
+    "mean_bearing_minus": 0.0,
+    "separation_in_std_units": 0.0,
+    "sign_agreement_with_bearing": 0.0
+   }
+  ],
+  "경보 후 (정규화)": [
+   {
+    "channel": "dir_x(현재)",
+    "n": 5764,
+    "mean": 2.07849,
+    "std": 0.1083,
+    "mean_bearing_plus": 2.08234,
+    "mean_bearing_minus": 2.0744,
+    "separation_in_std_units": 0.0733,
+    "sign_agreement_with_bearing": 0.5142
+   },
+   {
+    "channel": "dir_y(현재)",
+    "n": 5764,
+    "mean": 0.00596,
+    "std": 2.30859,
+    "mean_bearing_plus": 2.00131,
+    "mean_bearing_minus": -2.10625,
+    "separation_in_std_units": 1.7792,
+    "sign_agreement_with_bearing": 1.0
+   },
+   {
+    "channel": "dir_y(이력 0)",
+    "n": 5764,
+    "mean": 0.00228,
+    "std": 2.3086,
+    "mean_bearing_plus": 1.64651,
+    "mean_bearing_minus": -1.73825,
+    "separation_in_std_units": 1.4662,
+    "sign_agreement_with_bearing": 0.8347
+   },
+   {
+    "channel": "dir_y(이력 1)",
+    "n": 5764,
+    "mean": 0.0026,
+    "std": 2.3086,
+    "mean_bearing_plus": 1.68911,
+    "mean_bearing_minus": -1.78269,
+    "separation_in_std_units": 1.5039,
+    "sign_agreement_with_bearing": 0.8529
+   },
+   {
+    "channel": "dir_y(이력 2)",
+    "n": 5764,
+    "mean": 0.00308,
+    "std": 2.3086,
+    "mean_bearing_plus": 1.73121,
+    "mean_bearing_minus": -1.82627,
+    "separation_in_std_units": 1.541,
+    "sign_agreement_with_bearing": 0.8713
+   },
+   {
+    "channel": "dir_y(이력 3)",
+    "n": 5764,
+    "mean": 0.00354,
+    "std": 2.3086,
+    "mean_bearing_plus": 1.77232,
+    "mean_bearing_minus": -1.86884,
+    "separation_in_std_units": 1.5772,
+    "sign_agreement_with_bearing": 0.8897
+   },
+   {
+    "channel": "dir_y(이력 4)",
+    "n": 5764,
+    "mean": 0.00398,
+    "std": 2.3086,
+    "mean_bearing_plus": 1.81249,
+    "mean_bearing_minus": -1.91046,
+    "separation_in_std_units": 1.6126,
+    "sign_agreement_with_bearing": 0.908
+   },
+   {
+    "channel": "dir_y(이력 5)",
+    "n": 5764,
+    "mean": 0.00441,
+    "std": 2.30859,
+    "mean_bearing_plus": 1.8518,
+    "mean_bearing_minus": -1.95119,
+    "separation_in_std_units": 1.6473,
+    "sign_agreement_with_bearing": 0.9264
+   },
+   {
+    "channel": "dir_y(이력 6)",
+    "n": 5764,
+    "mean": 0.00482,
+    "std": 2.30859,
+    "mean_bearing_plus": 1.89028,
+    "mean_bearing_minus": -1.99109,
+    "separation_in_std_units": 1.6813,
+    "sign_agreement_with_bearing": 0.9448
+   },
+   {
+    "channel": "dir_y(이력 7)",
+    "n": 5764,
+    "mean": 0.00521,
+    "std": 2.30859,
+    "mean_bearing_plus": 1.928,
+    "mean_bearing_minus": -2.0302,
+    "separation_in_std_units": 1.7146,
+    "sign_agreement_with_bearing": 0.9632
+   },
+   {
+    "channel": "dir_y(이력 8)",
+    "n": 5764,
+    "mean": 0.00559,
+    "std": 2.30859,
+    "mean_bearing_plus": 1.965,
+    "mean_bearing_minus": -2.06857,
+    "separation_in_std_units": 1.7472,
+    "sign_agreement_with_bearing": 0.9816
+   }
+  ]
+ },
+ "frontal_band_deg": 5.0,
+ "frontal_share": 0.1289,
+ "n_frames": 30720,
+ "n_alarm_frames": 5764,
+ "signal": "oracle",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 64,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "coupling": "coincide",
+   "limit_coupling": "independent",
+   "lead_window_s": 0.3,
+   "aim_noise_sigma_m": 0.05,
+   "zigzag_period_s": 0.4,
+   "frontal_bearing_deg": 5.0,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 42,
+   "base_obs_dim": 15,
+   "signal_history_s": 0.2,
+   "signal_history_steps": 10,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103",
+    "D120",
+    "D131"
+   ]
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt"
+ },
+ "runtime_s": 31.618667586008087,
+ "note": "[확실] 정책을 돌리지 않고(행동 0) 관측만 봤다. 분류기는 '맞을 쪽 = 조준 오프셋 부호'를 라벨로 쓴다. 판정은 **정면 띠를 뺀 주 결과**로 한다(D112: 띠 안에서는 맞을 쪽이 방위와 독립으로 뽑혀 원리적으로 맞힐 수 없다)",
+ "_provenance": {
+  "source": "reports/f3_obs_check.json",
+  "script": "scripts/f3_obs_check.py",
+  "run_id": "f3_obs_check",
+  "generating_commit_inferred": "3d0c4c8100a7",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "052df2f29496d3c1343d03b9184f6ff7624c056cd28d29ed317e13125260dd26",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

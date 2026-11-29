@@ -1,0 +1,528 @@
+{
+ "stage": "f3_c1_table",
+ "registered": "D375 · D379",
+ "labels": {
+  "constant_alarm": "⑤a 항상 경보",
+  "constant_silent": "⑤b 항상 침묵",
+  "oracle_lead": "① 정답 경보 (선행 0.54 s)"
+ },
+ "cells": {
+  "d4p4_off0p15": {
+   "floor": false,
+   "distance_m": 4.4,
+   "aim_offset_m": 0.15,
+   "oracle_lead_clamped_to_launch": true,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0047
+     ],
+     "n_ball": 816,
+     "n_null": 840,
+     "command_sum_mean": 183.563,
+     "command_sum_mean_null": 46.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0047
+     ],
+     "n_ball": 816,
+     "n_null": 840,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.8357,
+     "ci95": [
+      0.8079,
+      0.8602
+     ],
+     "n_ball": 773,
+     "n_null": 805,
+     "command_sum_mean": 30.461,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d5p4_off0p15": {
+   "floor": false,
+   "distance_m": 5.4,
+   "aim_offset_m": 0.15,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0048
+     ],
+     "n_ball": 790,
+     "n_null": 832,
+     "command_sum_mean": 191.964,
+     "command_sum_mean_null": 56.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0048
+     ],
+     "n_ball": 790,
+     "n_null": 832,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.9349,
+     "ci95": [
+      0.915,
+      0.9504
+     ],
+     "n_ball": 753,
+     "n_null": 793,
+     "command_sum_mean": 34.448,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d6p4_off0p15": {
+   "floor": false,
+   "distance_m": 6.4,
+   "aim_offset_m": 0.15,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.005
+     ],
+     "n_ball": 768,
+     "n_null": 806,
+     "command_sum_mean": 202.307,
+     "command_sum_mean_null": 66.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.005
+     ],
+     "n_ball": 768,
+     "n_null": 806,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.9254,
+     "ci95": [
+      0.9041,
+      0.9422
+     ],
+     "n_ball": 737,
+     "n_null": 773,
+     "command_sum_mean": 34.623,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d7p4_off0p15": {
+   "floor": false,
+   "distance_m": 7.4,
+   "aim_offset_m": 0.15,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0051
+     ],
+     "n_ball": 746,
+     "n_null": 782,
+     "command_sum_mean": 211.952,
+     "command_sum_mean_null": 76.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0051
+     ],
+     "n_ball": 747,
+     "n_null": 782,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.9252,
+     "ci95": [
+      0.9037,
+      0.9422
+     ],
+     "n_ball": 722,
+     "n_null": 741,
+     "command_sum_mean": 34.882,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d4p4_off0p00": {
+   "floor": true,
+   "distance_m": 4.4,
+   "aim_offset_m": 0.0,
+   "oracle_lead_clamped_to_launch": true,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0138
+     ],
+     "n_ball": 274,
+     "n_null": 309,
+     "command_sum_mean": 177.743,
+     "command_sum_mean_null": 46.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0138
+     ],
+     "n_ball": 274,
+     "n_null": 309,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.0696,
+     "ci95": [
+      0.045,
+      0.1061
+     ],
+     "n_ball": 273,
+     "n_null": 309,
+     "command_sum_mean": 20.574,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d5p4_off0p00": {
+   "floor": false,
+   "distance_m": 5.4,
+   "aim_offset_m": 0.0,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0048
+     ],
+     "n_ball": 789,
+     "n_null": 836,
+     "command_sum_mean": 191.515,
+     "command_sum_mean_null": 56.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0048
+     ],
+     "n_ball": 790,
+     "n_null": 836,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.8325,
+     "ci95": [
+      0.8042,
+      0.8574
+     ],
+     "n_ball": 758,
+     "n_null": 793,
+     "command_sum_mean": 33.689,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d6p4_off0p00": {
+   "floor": false,
+   "distance_m": 6.4,
+   "aim_offset_m": 0.0,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.005
+     ],
+     "n_ball": 770,
+     "n_null": 812,
+     "command_sum_mean": 201.578,
+     "command_sum_mean_null": 66.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.005
+     ],
+     "n_ball": 771,
+     "n_null": 813,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.9212,
+     "ci95": [
+      0.8995,
+      0.9385
+     ],
+     "n_ball": 736,
+     "n_null": 776,
+     "command_sum_mean": 34.554,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  },
+  "d7p4_off0p00": {
+   "floor": false,
+   "distance_m": 7.4,
+   "aim_offset_m": 0.0,
+   "oracle_lead_clamped_to_launch": false,
+   "arms": {
+    "constant_alarm": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0051
+     ],
+     "n_ball": 747,
+     "n_null": 782,
+     "command_sum_mean": 211.942,
+     "command_sum_mean_null": 76.0
+    },
+    "constant_silent": {
+     "avoid_rate": 0.0,
+     "ci95": [
+      0.0,
+      0.0051
+     ],
+     "n_ball": 748,
+     "n_null": 782,
+     "command_sum_mean": 0.0,
+     "command_sum_mean_null": 0.0
+    },
+    "oracle_lead": {
+     "avoid_rate": 0.8712,
+     "ci95": [
+      0.8448,
+      0.8937
+     ],
+     "n_ball": 722,
+     "n_null": 744,
+     "command_sum_mean": 34.389,
+     "command_sum_mean_null": 0.0
+    }
+   }
+  }
+ },
+ "judged_cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "cell_mean_band": {
+  "constant_alarm": {
+   "n_cells": 7,
+   "min": 0.0,
+   "max": 0.0,
+   "cell_mean": 0.0
+  },
+  "constant_silent": {
+   "n_cells": 7,
+   "min": 0.0,
+   "max": 0.0,
+   "cell_mean": 0.0
+  },
+  "oracle_lead": {
+   "n_cells": 7,
+   "min": 0.8325,
+   "max": 0.9349,
+   "cell_mean": 0.8923
+  }
+ },
+ "reference": {
+  "d4p4_off0p15": {
+   "circuit_gf": {
+    "avoid": 0.1443,
+    "ci95": [
+     0.1218,
+     0.1701
+    ],
+    "n_ball": 811
+   },
+   "engineered": {
+    "avoid": 0.0406,
+    "ci95": [
+     0.0291,
+     0.0565
+    ],
+    "n_ball": 812
+   }
+  },
+  "d5p4_off0p15": {
+   "circuit_gf": {
+    "avoid": 0.4637,
+    "ci95": [
+     0.4288,
+     0.499
+    ],
+    "n_ball": 772
+   },
+   "engineered": {
+    "avoid": 0.2839,
+    "ci95": [
+     0.2533,
+     0.3166
+    ],
+    "n_ball": 775
+   }
+  },
+  "d6p4_off0p15": {
+   "circuit_gf": {
+    "avoid": 0.7486,
+    "ci95": [
+     0.7162,
+     0.7786
+    ],
+    "n_ball": 740
+   },
+   "engineered": {
+    "avoid": 0.731,
+    "ci95": [
+     0.6978,
+     0.7618
+    ],
+    "n_ball": 736
+   }
+  },
+  "d7p4_off0p15": {
+   "circuit_gf": {
+    "avoid": 0.8418,
+    "ci95": [
+     0.8135,
+     0.8665
+    ],
+    "n_ball": 727
+   },
+   "engineered": {
+    "avoid": 0.9176,
+    "ci95": [
+     0.8952,
+     0.9356
+    ],
+    "n_ball": 716
+   }
+  },
+  "d4p4_off0p00": {
+   "circuit_gf": {
+    "avoid": 0.0,
+    "ci95": [
+     0.0,
+     0.0137
+    ],
+    "n_ball": 276
+   },
+   "engineered": {
+    "avoid": 0.0,
+    "ci95": [
+     0.0,
+     0.0137
+    ],
+    "n_ball": 277
+   }
+  },
+  "d5p4_off0p00": {
+   "circuit_gf": {
+    "avoid": 0.0165,
+    "ci95": [
+     0.0096,
+     0.0279
+    ],
+    "n_ball": 790
+   },
+   "engineered": {
+    "avoid": 0.0,
+    "ci95": [
+     0.0,
+     0.0049
+    ],
+    "n_ball": 788
+   }
+  },
+  "d6p4_off0p00": {
+   "circuit_gf": {
+    "avoid": 0.1486,
+    "ci95": [
+     0.1252,
+     0.1756
+    ],
+    "n_ball": 767
+   },
+   "engineered": {
+    "avoid": 0.0767,
+    "ci95": [
+     0.0598,
+     0.0979
+    ],
+    "n_ball": 756
+   }
+  },
+  "d7p4_off0p00": {
+   "circuit_gf": {
+    "avoid": 0.3075,
+    "ci95": [
+     0.2752,
+     0.3418
+    ],
+    "n_ball": 735
+   },
+   "engineered": {
+    "avoid": 0.4339,
+    "ci95": [
+     0.3983,
+     0.4702
+    ],
+    "n_ball": 726
+   }
+  }
+ },
+ "missing": [],
+ "use": "[확실] 바닥선·천장선 서술에만 쓴다 - 가설 판정에 쓰지 않는다 (D375)",
+ "note": "[확실] 감지기 없는 세 팔이다(보정·해독기·학습 없음). ⑤a의 쪽은 1차 구현 그대로 고정 쪽이다(D379). 4.4 m에서는 선행 0.54 s가 비행 0.44 s 보다 길어 경보가 **발사 순간**으로 깎인다 - 그 칸의 천장은 몸이 아니라 발사 시각이 정한다. 없는 칸은 빼고 적는다(규칙 5)",
+ "_provenance": {
+  "source": "reports/f3_c1_table.json",
+  "script": "scripts/c1_table.py",
+  "run_id": "f3_c1_table",
+  "generating_commit_inferred": "c07fd2c6b479",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "46936d6e25c64cc86ac7fc24ca2517f744f303daa073ef08c14e525e2c95182e",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

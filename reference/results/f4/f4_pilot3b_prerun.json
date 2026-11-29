@@ -1,0 +1,247 @@
+{
+ "stage": "f4_pilot3b_prerun",
+ "registered": "D419 §2 (실행 전 검증 - GPU를 쓰지 않았다)",
+ "question": "등록한 손 토크 상한 73.6 N·m이 PD 감쇠항까지 고려해 타당한가",
+ "verdict": "타당하지 않다",
+ "reasons": [
+  "① 가동폭이 관절마다 다르다. 73.6 = 40 × 1.84는 `four`·`six`·`two`의 폭이고, `one_joint`은 2.2 rad이라 위치항만 88.0 N·m이다. 위치항 상한은 관절마다 41.89~88.00 N·m다",
+  "② 감쇠항을 빼먹었다. `τ = 40 × 오차 − 10 × 속도`이고 `actuator_velocity_limit`이 설정되지 않아 USD의 3036.7 °/s = 53.0 rad/s가 상한이다. 감쇠항만 530 N·m까지 가고 전체는 토크 상한 300 N·m에서 잘린다 - **자르기는 손 토크의 최악값을 묶지 못한다**"
+ ],
+ "torque_bounds": {
+  "max_joint_velocity_deg_s": 3036.67626953125,
+  "max_joint_velocity_rad_s": 53.0,
+  "actuator_velocity_limit_set": false,
+  "per_joint": [
+   {
+    "name": "left_one_joint",
+    "range_rad": 2.2,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 88.0,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_one_joint",
+    "range_rad": 2.2,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 88.0,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_five_joint",
+    "range_rad": 2.14,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 85.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_three_joint",
+    "range_rad": 2.14,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 85.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_five_joint",
+    "range_rad": 2.14,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 85.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_three_joint",
+    "range_rad": 2.14,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 85.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_four_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_six_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_two_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_four_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_six_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_two_joint",
+    "range_rad": 1.84,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 73.6,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "left_zero_joint",
+    "range_rad": 1.047196,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 41.888,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   },
+   {
+    "name": "right_zero_joint",
+    "range_rad": 1.047196,
+    "stiffness": 40.0,
+    "damping": 10.0,
+    "effort_limit_nm": 300.0,
+    "position_term_max_nm": 41.888,
+    "damping_term_max_nm": 530.0,
+    "analytic_max_nm": 300.0
+   }
+  ],
+  "position_term_min_nm": 41.888,
+  "position_term_max_nm": 88.0,
+  "damping_term_max_nm": 530.0,
+  "analytic_worst_case_nm": 300.0
+ },
+ "measured_counterexamples": {
+  "available": true,
+  "source": "reports/f4_clip_audit_R1_s20261119.json",
+  "clip_applied": true,
+  "by_mode": {
+   "det": [
+    {
+     "name": "right_six_joint",
+     "measured_nm": 73.7866,
+     "position_term_max_nm": 73.6,
+     "over_registered_73p6": true,
+     "over_position_term": 0.187
+    },
+    {
+     "name": "left_four_joint",
+     "measured_nm": 73.7352,
+     "position_term_max_nm": 73.6,
+     "over_registered_73p6": true,
+     "over_position_term": 0.135
+    },
+    {
+     "name": "left_five_joint",
+     "measured_nm": 64.6641,
+     "position_term_max_nm": 85.6,
+     "over_registered_73p6": false,
+     "over_position_term": -20.936
+    }
+   ],
+   "stoch": [
+    {
+     "name": "left_one_joint",
+     "measured_nm": 88.3924,
+     "position_term_max_nm": 88.0,
+     "over_registered_73p6": true,
+     "over_position_term": 0.392
+    },
+    {
+     "name": "right_one_joint",
+     "measured_nm": 88.2511,
+     "position_term_max_nm": 88.0,
+     "over_registered_73p6": true,
+     "over_position_term": 0.251
+    },
+    {
+     "name": "right_five_joint",
+     "measured_nm": 85.9495,
+     "position_term_max_nm": 85.6,
+     "over_registered_73p6": true,
+     "over_position_term": 0.35
+    }
+   ]
+  }
+ },
+ "registered_rules": {
+  "post_clip_excess_max_rad": 0.0,
+  "post_clip_excess_rule": "자르기 뒤 손 목표 초과량이 **정확히 0**이어야 한다",
+  "hand_torque_ceiling_nm": 73.6,
+  "hand_torque_rule": "손 토크 최대가 **40 × 1.84 = 73.6 N·m 이하**여야 한다. 자르기가 없으면 300 N·m에 닿는다",
+  "clip_step_share_min": 0.5,
+  "clip_step_share_rule": "자르기 발생 비율이 0.5를 넘어야 한다 - 정책이 한계 밖을 계속 겨누므로 켜져 있으면 거의 매 걸음 걸린다",
+  "off_rule": "자르기 OFF 조건에서는 발생 비율이 **정확히 0**이고 손 토크가 73.6 N·m를 넘어야 한다 (D417에서 300.00이었다)"
+ },
+ "already_violated_by_existing_data": [
+  "det/right_six_joint=73.7866 N·m",
+  "det/left_four_joint=73.7352 N·m",
+  "stoch/left_one_joint=88.3924 N·m",
+  "stoch/right_one_joint=88.2511 N·m",
+  "stoch/right_five_joint=85.9495 N·m"
+ ],
+ "action": [
+  "등록된 73.6은 **그대로 둔다** - 결과를 보고 기준을 바꾸지 않는다",
+  "자르기 ON 판정은 속도와 무관한 두 증거로 한다: ① 자르기 뒤 손 목표 초과량이 **정확히 0** ② 자르기 발생 비율 > 0.5. 둘 다 등록되어 있다",
+  "토크는 **관절별 위치항 상한 + 감쇠 몫**과 견주어 보고한다"
+ ],
+ "note": "[확실] 이 검증은 기록과 설정만 읽었다 - 시뮬레이터도 GPU도 쓰지 않았고 아무 평가도 돌리지 않았다. 등록 파일은 바꾸지 않았다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3b_prerun.json",
+  "script": "scripts/f4_pilot3b_prerun.py",
+  "run_id": "f4_pilot3b_prerun",
+  "generating_commit_inferred": "072c675d5367",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "8258be1cf88217ae66eb0dac9daf025cdc81608c7fe1071edb99f7e53370e73e",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

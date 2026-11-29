@@ -1,0 +1,596 @@
+{
+ "stage": "p0_4_graph_check",
+ "registered": "D396 (P0-4)",
+ "date": "2026-11-16",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "graph_version": "v0.3.0",
+ "n_edges": 1160,
+ "gf_ids": [
+  "720575940622838154",
+  "720575940632499757"
+ ],
+ "intact_gf_input_sum": 1601.0,
+ "intact_gf_per_cell": {
+  "720575940622838154": 634.0,
+  "720575940632499757": 967.0
+ },
+ "intact_gf_input_structure": {
+  "n_gf_in_edges": 188,
+  "n_by_post_side": {
+   "right": 111,
+   "left": 77
+  },
+  "n_crossing_edges": 0,
+  "ipsilateral_fraction": 1.0
+ },
+ "input_sums_corrected": {
+  "global": {
+   "1": {
+    "gf_input_sum": 1873.0,
+    "ratio": 1.1699,
+    "per_cell": {
+     "720575940622838154": 726.0,
+     "720575940632499757": 1147.0
+    }
+   },
+   "2": {
+    "gf_input_sum": 1903.0,
+    "ratio": 1.1886,
+    "per_cell": {
+     "720575940622838154": 742.0,
+     "720575940632499757": 1161.0
+    }
+   },
+   "3": {
+    "gf_input_sum": 1901.0,
+    "ratio": 1.1874,
+    "per_cell": {
+     "720575940622838154": 812.0,
+     "720575940632499757": 1089.0
+    }
+   },
+   "4": {
+    "gf_input_sum": 1944.0,
+    "ratio": 1.2142,
+    "per_cell": {
+     "720575940622838154": 789.0,
+     "720575940632499757": 1155.0
+    }
+   },
+   "5": {
+    "gf_input_sum": 1948.0,
+    "ratio": 1.2167,
+    "per_cell": {
+     "720575940622838154": 785.0,
+     "720575940632499757": 1163.0
+    }
+   }
+  },
+  "keepw": {
+   "1": {
+    "gf_input_sum": 1953.0,
+    "ratio": 1.2199,
+    "per_cell": {
+     "720575940622838154": 844.0,
+     "720575940632499757": 1109.0
+    }
+   },
+   "2": {
+    "gf_input_sum": 1932.0,
+    "ratio": 1.2067,
+    "per_cell": {
+     "720575940622838154": 840.0,
+     "720575940632499757": 1092.0
+    }
+   },
+   "3": {
+    "gf_input_sum": 1907.0,
+    "ratio": 1.1911,
+    "per_cell": {
+     "720575940622838154": 826.0,
+     "720575940632499757": 1081.0
+    }
+   },
+   "4": {
+    "gf_input_sum": 1897.0,
+    "ratio": 1.1849,
+    "per_cell": {
+     "720575940622838154": 807.0,
+     "720575940632499757": 1090.0
+    }
+   },
+   "5": {
+    "gf_input_sum": 1929.0,
+    "ratio": 1.2049,
+    "per_cell": {
+     "720575940622838154": 830.0,
+     "720575940632499757": 1099.0
+    }
+   }
+  },
+  "hemi": {
+   "1": {
+    "gf_input_sum": 1887.0,
+    "ratio": 1.1786,
+    "per_cell": {
+     "720575940622838154": 739.0,
+     "720575940632499757": 1148.0
+    }
+   },
+   "2": {
+    "gf_input_sum": 1846.0,
+    "ratio": 1.153,
+    "per_cell": {
+     "720575940622838154": 773.0,
+     "720575940632499757": 1073.0
+    }
+   },
+   "3": {
+    "gf_input_sum": 1841.0,
+    "ratio": 1.1499,
+    "per_cell": {
+     "720575940622838154": 763.0,
+     "720575940632499757": 1078.0
+    }
+   },
+   "4": {
+    "gf_input_sum": 1829.0,
+    "ratio": 1.1424,
+    "per_cell": {
+     "720575940622838154": 824.0,
+     "720575940632499757": 1005.0
+    }
+   },
+   "5": {
+    "gf_input_sum": 1907.0,
+    "ratio": 1.1911,
+    "per_cell": {
+     "720575940622838154": 834.0,
+     "720575940632499757": 1073.0
+    }
+   }
+  },
+  "gfio": {
+   "1": {
+    "gf_input_sum": 1601.0,
+    "ratio": 1.0,
+    "per_cell": {
+     "720575940622838154": 634.0,
+     "720575940632499757": 967.0
+    }
+   },
+   "2": {
+    "gf_input_sum": 1601.0,
+    "ratio": 1.0,
+    "per_cell": {
+     "720575940622838154": 634.0,
+     "720575940632499757": 967.0
+    }
+   },
+   "3": {
+    "gf_input_sum": 1601.0,
+    "ratio": 1.0,
+    "per_cell": {
+     "720575940622838154": 634.0,
+     "720575940632499757": 967.0
+    }
+   },
+   "4": {
+    "gf_input_sum": 1601.0,
+    "ratio": 1.0,
+    "per_cell": {
+     "720575940622838154": 634.0,
+     "720575940632499757": 967.0
+    }
+   },
+   "5": {
+    "gf_input_sum": 1601.0,
+    "ratio": 1.0,
+    "per_cell": {
+     "720575940622838154": 634.0,
+     "720575940632499757": 967.0
+    }
+   }
+  }
+ },
+ "a1_defect": {
+  "what": "scripts/d327_tables.py:gf_input_sums가 이름이 hemi가 아닌 팔을 모두 전역 섞기 그래프로 계산한다 - 가중치 보존 팔(D388)의 입력합이 **다른 그래프**의 값으로 results/f3_v2/f3_d388_tables.json에 실렸다",
+  "published_keepw_ratio": {
+   "s1": 1.1699,
+   "s2": 1.1886,
+   "s3": 1.1874,
+   "s4": 1.2142,
+   "s5": 1.2167
+  },
+  "correct_keepw_ratio": {
+   "s1": 1.2199,
+   "s2": 1.2067,
+   "s3": 1.1911,
+   "s4": 1.1849,
+   "s5": 1.2049
+  },
+  "note": "[확실] 실린 값은 전역 섞기 계열의 값과 같다. 결론(입력합이 늘었다)은 바뀌지 않지만 출처가 틀렸으므로 논문의 수치를 이 파일의 값으로 바꾼다. 기존 결과 파일은 지우지 않는다"
+ },
+ "gfio_checks": {
+  "1": {
+   "n_edges_same": true,
+   "no_duplicate_edges": true,
+   "gf_in_sum_exact": true,
+   "gf_in_degree_exact": true,
+   "pre_out_degree_exact": true,
+   "pre_out_sum_exact": true,
+   "weight_multiset_exact": true,
+   "edge_weight_pairing_exact": true,
+   "non_gf_edges_untouched": true,
+   "no_self_loops": true,
+   "gf_cells_unchanged": true
+  },
+  "2": {
+   "n_edges_same": true,
+   "no_duplicate_edges": true,
+   "gf_in_sum_exact": true,
+   "gf_in_degree_exact": true,
+   "pre_out_degree_exact": true,
+   "pre_out_sum_exact": true,
+   "weight_multiset_exact": true,
+   "edge_weight_pairing_exact": true,
+   "non_gf_edges_untouched": true,
+   "no_self_loops": true,
+   "gf_cells_unchanged": true
+  },
+  "3": {
+   "n_edges_same": true,
+   "no_duplicate_edges": true,
+   "gf_in_sum_exact": true,
+   "gf_in_degree_exact": true,
+   "pre_out_degree_exact": true,
+   "pre_out_sum_exact": true,
+   "weight_multiset_exact": true,
+   "edge_weight_pairing_exact": true,
+   "non_gf_edges_untouched": true,
+   "no_self_loops": true,
+   "gf_cells_unchanged": true
+  },
+  "4": {
+   "n_edges_same": true,
+   "no_duplicate_edges": true,
+   "gf_in_sum_exact": true,
+   "gf_in_degree_exact": true,
+   "pre_out_degree_exact": true,
+   "pre_out_sum_exact": true,
+   "weight_multiset_exact": true,
+   "edge_weight_pairing_exact": true,
+   "non_gf_edges_untouched": true,
+   "no_self_loops": true,
+   "gf_cells_unchanged": true
+  },
+  "5": {
+   "n_edges_same": true,
+   "no_duplicate_edges": true,
+   "gf_in_sum_exact": true,
+   "gf_in_degree_exact": true,
+   "pre_out_degree_exact": true,
+   "pre_out_sum_exact": true,
+   "weight_multiset_exact": true,
+   "edge_weight_pairing_exact": true,
+   "non_gf_edges_untouched": true,
+   "no_self_loops": true,
+   "gf_cells_unchanged": true
+  }
+ },
+ "gfio_all_checks_passed": true,
+ "gfio_reports": {
+  "1": {
+   "seed": 1,
+   "n_edges": 1160,
+   "gf_ids": [
+    "720575940622838154",
+    "720575940632499757"
+   ],
+   "n_gf_in_edges": 188,
+   "n_pairs_available": 69,
+   "n_swaps_applied": 69,
+   "n_swaps_skipped_duplicate": 0,
+   "edges_changed": 138,
+   "edges_changed_fraction": 0.118966,
+   "gf_edges_changed_fraction": 0.734043,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 0.881034,
+   "gf_ipsilateral_fraction_before": 1.0,
+   "gf_ipsilateral_fraction_after": 0.265957,
+   "gf_in_sum_before": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_after": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_preserved": true,
+   "gf_in_degree_preserved": true,
+   "pre_out_degree_preserved": true,
+   "pre_out_sum_preserved": true,
+   "weight_multiset_preserved": true,
+   "edge_weight_pairing_preserved": true,
+   "duplicate_edges_created": 0,
+   "non_gf_edges_untouched": true,
+   "pre_type_mix_before": {
+    "720575940622838154": {
+     "LC4": 40,
+     "LPLC2": 37
+    },
+    "720575940632499757": {
+     "LPLC2": 62,
+     "LC4": 49
+    }
+   },
+   "pre_type_mix_after": {
+    "720575940622838154": {
+     "LPLC2": 50,
+     "LC4": 27
+    },
+    "720575940632499757": {
+     "LC4": 62,
+     "LPLC2": 49
+    }
+   },
+   "note": "[확실] 가중치가 같은 좌·우 쌍의 뒤 끝만 맞바꿨다. GF 입력 합·차수, 전시냅스 출력 차수·합, 가중치 다중집합과 간선-가중치 짝이 **정확히** 보존된다. 달라진 것은 어느 세포가 어느 쪽 GF에 가느냐 하나다"
+  },
+  "2": {
+   "seed": 2,
+   "n_edges": 1160,
+   "gf_ids": [
+    "720575940622838154",
+    "720575940632499757"
+   ],
+   "n_gf_in_edges": 188,
+   "n_pairs_available": 69,
+   "n_swaps_applied": 69,
+   "n_swaps_skipped_duplicate": 0,
+   "edges_changed": 138,
+   "edges_changed_fraction": 0.118966,
+   "gf_edges_changed_fraction": 0.734043,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 0.881034,
+   "gf_ipsilateral_fraction_before": 1.0,
+   "gf_ipsilateral_fraction_after": 0.265957,
+   "gf_in_sum_before": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_after": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_preserved": true,
+   "gf_in_degree_preserved": true,
+   "pre_out_degree_preserved": true,
+   "pre_out_sum_preserved": true,
+   "weight_multiset_preserved": true,
+   "edge_weight_pairing_preserved": true,
+   "duplicate_edges_created": 0,
+   "non_gf_edges_untouched": true,
+   "pre_type_mix_before": {
+    "720575940622838154": {
+     "LC4": 40,
+     "LPLC2": 37
+    },
+    "720575940632499757": {
+     "LPLC2": 62,
+     "LC4": 49
+    }
+   },
+   "pre_type_mix_after": {
+    "720575940622838154": {
+     "LPLC2": 43,
+     "LC4": 34
+    },
+    "720575940632499757": {
+     "LPLC2": 56,
+     "LC4": 55
+    }
+   },
+   "note": "[확실] 가중치가 같은 좌·우 쌍의 뒤 끝만 맞바꿨다. GF 입력 합·차수, 전시냅스 출력 차수·합, 가중치 다중집합과 간선-가중치 짝이 **정확히** 보존된다. 달라진 것은 어느 세포가 어느 쪽 GF에 가느냐 하나다"
+  },
+  "3": {
+   "seed": 3,
+   "n_edges": 1160,
+   "gf_ids": [
+    "720575940622838154",
+    "720575940632499757"
+   ],
+   "n_gf_in_edges": 188,
+   "n_pairs_available": 69,
+   "n_swaps_applied": 69,
+   "n_swaps_skipped_duplicate": 0,
+   "edges_changed": 138,
+   "edges_changed_fraction": 0.118966,
+   "gf_edges_changed_fraction": 0.734043,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 0.881034,
+   "gf_ipsilateral_fraction_before": 1.0,
+   "gf_ipsilateral_fraction_after": 0.265957,
+   "gf_in_sum_before": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_after": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_preserved": true,
+   "gf_in_degree_preserved": true,
+   "pre_out_degree_preserved": true,
+   "pre_out_sum_preserved": true,
+   "weight_multiset_preserved": true,
+   "edge_weight_pairing_preserved": true,
+   "duplicate_edges_created": 0,
+   "non_gf_edges_untouched": true,
+   "pre_type_mix_before": {
+    "720575940622838154": {
+     "LC4": 40,
+     "LPLC2": 37
+    },
+    "720575940632499757": {
+     "LPLC2": 62,
+     "LC4": 49
+    }
+   },
+   "pre_type_mix_after": {
+    "720575940622838154": {
+     "LPLC2": 44,
+     "LC4": 33
+    },
+    "720575940632499757": {
+     "LC4": 56,
+     "LPLC2": 55
+    }
+   },
+   "note": "[확실] 가중치가 같은 좌·우 쌍의 뒤 끝만 맞바꿨다. GF 입력 합·차수, 전시냅스 출력 차수·합, 가중치 다중집합과 간선-가중치 짝이 **정확히** 보존된다. 달라진 것은 어느 세포가 어느 쪽 GF에 가느냐 하나다"
+  },
+  "4": {
+   "seed": 4,
+   "n_edges": 1160,
+   "gf_ids": [
+    "720575940622838154",
+    "720575940632499757"
+   ],
+   "n_gf_in_edges": 188,
+   "n_pairs_available": 69,
+   "n_swaps_applied": 69,
+   "n_swaps_skipped_duplicate": 0,
+   "edges_changed": 138,
+   "edges_changed_fraction": 0.118966,
+   "gf_edges_changed_fraction": 0.734043,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 0.881034,
+   "gf_ipsilateral_fraction_before": 1.0,
+   "gf_ipsilateral_fraction_after": 0.265957,
+   "gf_in_sum_before": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_after": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_preserved": true,
+   "gf_in_degree_preserved": true,
+   "pre_out_degree_preserved": true,
+   "pre_out_sum_preserved": true,
+   "weight_multiset_preserved": true,
+   "edge_weight_pairing_preserved": true,
+   "duplicate_edges_created": 0,
+   "non_gf_edges_untouched": true,
+   "pre_type_mix_before": {
+    "720575940622838154": {
+     "LC4": 40,
+     "LPLC2": 37
+    },
+    "720575940632499757": {
+     "LPLC2": 62,
+     "LC4": 49
+    }
+   },
+   "pre_type_mix_after": {
+    "720575940622838154": {
+     "LPLC2": 44,
+     "LC4": 33
+    },
+    "720575940632499757": {
+     "LC4": 56,
+     "LPLC2": 55
+    }
+   },
+   "note": "[확실] 가중치가 같은 좌·우 쌍의 뒤 끝만 맞바꿨다. GF 입력 합·차수, 전시냅스 출력 차수·합, 가중치 다중집합과 간선-가중치 짝이 **정확히** 보존된다. 달라진 것은 어느 세포가 어느 쪽 GF에 가느냐 하나다"
+  },
+  "5": {
+   "seed": 5,
+   "n_edges": 1160,
+   "gf_ids": [
+    "720575940622838154",
+    "720575940632499757"
+   ],
+   "n_gf_in_edges": 188,
+   "n_pairs_available": 69,
+   "n_swaps_applied": 69,
+   "n_swaps_skipped_duplicate": 0,
+   "edges_changed": 138,
+   "edges_changed_fraction": 0.118966,
+   "gf_edges_changed_fraction": 0.734043,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 0.881034,
+   "gf_ipsilateral_fraction_before": 1.0,
+   "gf_ipsilateral_fraction_after": 0.265957,
+   "gf_in_sum_before": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_after": {
+    "720575940622838154": 634.0,
+    "720575940632499757": 967.0
+   },
+   "gf_in_sum_preserved": true,
+   "gf_in_degree_preserved": true,
+   "pre_out_degree_preserved": true,
+   "pre_out_sum_preserved": true,
+   "weight_multiset_preserved": true,
+   "edge_weight_pairing_preserved": true,
+   "duplicate_edges_created": 0,
+   "non_gf_edges_untouched": true,
+   "pre_type_mix_before": {
+    "720575940622838154": {
+     "LC4": 40,
+     "LPLC2": 37
+    },
+    "720575940632499757": {
+     "LPLC2": 62,
+     "LC4": 49
+    }
+   },
+   "pre_type_mix_after": {
+    "720575940622838154": {
+     "LPLC2": 49,
+     "LC4": 28
+    },
+    "720575940632499757": {
+     "LC4": 61,
+     "LPLC2": 50
+    }
+   },
+   "note": "[확실] 가중치가 같은 좌·우 쌍의 뒤 끝만 맞바꿨다. GF 입력 합·차수, 전시냅스 출력 차수·합, 가중치 다중집합과 간선-가중치 짝이 **정확히** 보존된다. 달라진 것은 어느 세포가 어느 쪽 GF에 가느냐 하나다"
+  }
+ },
+ "realisation_edge_differences": {
+  "s1-s2": 38,
+  "s1-s3": 44,
+  "s1-s4": 48,
+  "s1-s5": 44,
+  "s2-s3": 48,
+  "s2-s4": 42,
+  "s2-s5": 46,
+  "s3-s4": 44,
+  "s3-s5": 36,
+  "s4-s5": 46
+ },
+ "what_else_changed": {
+  "rewiring_scope": "[확실] GF로 들어가는 간선만 바뀐다. 그래프 전체 간선 1160개 가운데 바뀌는 것은 138개 (0.119)이고, GF 입력 간선 188개로 보면 0.734이다. 전역·가중치보존·반구보존 섞기는 그래프 **전체**를 재배선하므로 개입의 범위가 다르다 - 이 대조는 '전역 섞기의 입력 통제판'이 아니라 '좌우 교차만 가하는 최소 개입'이다",
+  "pre_type_mix": "[확실] GF마다 들어오는 전시냅스 세포의 유형 구성이 달라진다 (gfio_reports.<seed>.pre_type_mix_before/after). 좌우를 바꾸면 그쪽 세포 유형 비율도 따라오기 때문이다",
+  "cell_identity": "[확실] 어느 세포가 어느 쪽 GF에 가는가 - 이것이 개입의 목적이다",
+  "not_changed": "[확실] GF 세포별 입력 합·차수, 전시냅스 세포의 출력 차수·합, 가중치 다중집합, 간선-가중치 짝, GF가 아닌 간선 전부"
+ },
+ "note": "[확실] 새 측정 없음 - 그래프만 만들어 센다. 폐루프 실행 전에 돈다",
+ "realisation_edge_difference_min": 36,
+ "realisation_edge_difference_max": 48,
+ "_provenance": {
+  "source": "reports/p0/gfio_graph_check.json",
+  "script": "scripts/p0_4_graph_check.py",
+  "run_id": "p0_4_graph_check",
+  "generating_commit_inferred": "134b9cb70ee5",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "fde8ff5a2cfb67d96808b2f21030dfd1e5df248a07e311ba1d3894dab2b235e4",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,1396 @@
+{
+ "stage": "p0_5_factorial",
+ "status": "완료",
+ "registered": "D399 (실행 전 등록 · 판정 규칙 포함)",
+ "date": "2026-11-17",
+ "cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "cells_pending": [],
+ "arms": {
+  "gf_gf": {
+   "label": "⑥ 원래 GF 배선",
+   "detector": "circuit_gf",
+   "alarm_from": "GF",
+   "direction_from": "GF",
+   "cell_mean_dodge": 0.3819,
+   "cell_mean_ci95": [
+    0.3715,
+    0.3924
+   ],
+   "cell_mean_ci95_cluster_env": [
+    0.3709,
+    0.3933
+   ],
+   "pooled_dodge": 0.3737,
+   "axes": {
+    "direction_accuracy": 0.9071,
+    "lead_median_s": 0.4514,
+    "lead_q25_s": 0.4029,
+    "lead_q75_s": 0.4914,
+    "no_alarm_rate": 0.0261,
+    "false_alarm_rate": 0.0039,
+    "side_flips_mean": 0.2807,
+    "hit_rate": 0.6181,
+    "fell_rate": 0.0,
+    "accuracy_at_alarm": 0.9124,
+    "accuracy_valid_only": 0.9124,
+    "side_valid_rate": 1.0,
+    "pre_launch_alarm_share": 0.0058,
+    "n_judged_at_alarm": 5160,
+    "still_at_alarm_share": 1.0
+   }
+  },
+  "gf_side": {
+   "label": "X2 경보 ⑥ · 방향 ⑧",
+   "detector": "x2_gf_alarm_side_dir",
+   "alarm_from": "GF",
+   "direction_from": "좌우",
+   "cell_mean_dodge": 0.386,
+   "cell_mean_ci95": [
+    0.376,
+    0.3961
+   ],
+   "cell_mean_ci95_cluster_env": [
+    0.3761,
+    0.3958
+   ],
+   "pooled_dodge": 0.3772,
+   "axes": {
+    "direction_accuracy": 0.9305,
+    "lead_median_s": 0.4514,
+    "lead_q25_s": 0.4057,
+    "lead_q75_s": 0.4914,
+    "no_alarm_rate": 0.024,
+    "false_alarm_rate": 0.0029,
+    "side_flips_mean": 0.0182,
+    "hit_rate": 0.614,
+    "fell_rate": 0.0,
+    "accuracy_at_alarm": 0.9336,
+    "accuracy_valid_only": 0.9336,
+    "side_valid_rate": 1.0,
+    "pre_launch_alarm_share": 0.0032,
+    "n_judged_at_alarm": 5184,
+    "still_at_alarm_share": 1.0
+   }
+  },
+  "side_gf": {
+   "label": "X3 경보 ⑧ · 방향 ⑥",
+   "detector": "x3_side_alarm_gf_dir",
+   "alarm_from": "좌우",
+   "direction_from": "GF",
+   "cell_mean_dodge": 0.0212,
+   "cell_mean_ci95": [
+    0.0174,
+    0.0251
+   ],
+   "cell_mean_ci95_cluster_env": [
+    0.0178,
+    0.0247
+   ],
+   "pooled_dodge": 0.0212,
+   "axes": {
+    "direction_accuracy": 0.9354,
+    "lead_median_s": 0.22,
+    "lead_q25_s": 0.2,
+    "lead_q75_s": 0.24,
+    "no_alarm_rate": 0.0146,
+    "false_alarm_rate": 0.0007,
+    "side_flips_mean": 0.0622,
+    "hit_rate": 0.9788,
+    "fell_rate": 0.0,
+    "accuracy_at_alarm": 0.9362,
+    "accuracy_valid_only": 0.9362,
+    "side_valid_rate": 1.0,
+    "pre_launch_alarm_share": 0.0008,
+    "n_judged_at_alarm": 5250,
+    "still_at_alarm_share": 1.0
+   }
+  },
+  "side_side": {
+   "label": "⑧ 좌우 전용 기준선",
+   "detector": "camera_side",
+   "alarm_from": "좌우",
+   "direction_from": "좌우",
+   "cell_mean_dodge": 0.0198,
+   "cell_mean_ci95": [
+    0.0162,
+    0.0236
+   ],
+   "cell_mean_ci95_cluster_env": [
+    0.0156,
+    0.0242
+   ],
+   "pooled_dodge": 0.0197,
+   "axes": {
+    "direction_accuracy": 0.9467,
+    "lead_median_s": 0.22,
+    "lead_q25_s": 0.2,
+    "lead_q75_s": 0.24,
+    "no_alarm_rate": 0.0193,
+    "false_alarm_rate": 0.0012,
+    "side_flips_mean": 0.009,
+    "hit_rate": 0.9802,
+    "fell_rate": 0.0,
+    "accuracy_at_alarm": 0.9469,
+    "accuracy_valid_only": 0.9469,
+    "side_valid_rate": 1.0,
+    "pre_launch_alarm_share": 0.0002,
+    "n_judged_at_alarm": 5228,
+    "still_at_alarm_share": 1.0
+   }
+  }
+ },
+ "effects": {
+  "alarm_effect": {
+   "cell_mean": 0.3635,
+   "ci95": [
+    0.3551,
+    0.3718
+   ],
+   "excludes_zero": true,
+   "ci95_cluster_env": [
+    0.3553,
+    0.3718
+   ],
+   "excludes_zero_cluster_env": true
+  },
+  "direction_effect": {
+   "cell_mean": -0.0014,
+   "ci95": [
+    -0.0086,
+    0.0058
+   ],
+   "excludes_zero": false,
+   "ci95_cluster_env": [
+    -0.0086,
+    0.0061
+   ],
+   "excludes_zero_cluster_env": false
+  },
+  "interaction": {
+   "cell_mean": -0.0055,
+   "ci95": [
+    -0.0197,
+    0.0084
+   ],
+   "excludes_zero": false,
+   "ci95_cluster_env": [
+    -0.0202,
+    0.0095
+   ],
+   "excludes_zero_cluster_env": false
+  },
+  "gf_minus_side_baseline": {
+   "cell_mean": 0.3621,
+   "ci95": [
+    0.3511,
+    0.3734
+   ],
+   "excludes_zero": true,
+   "ci95_cluster_env": [
+    0.3505,
+    0.3743
+   ],
+   "excludes_zero_cluster_env": true
+  }
+ },
+ "per_cell": {
+  "d4p4_off0p15": {
+   "n_paired_balls": 808,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 808,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 25.0,
+    "balls_per_env_min": 23,
+    "balls_per_env_max": 27,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.1448,
+    "gf_side": 0.1337,
+    "side_gf": 0.0334,
+    "side_side": 0.0322
+   },
+   "effects": {
+    "alarm_effect": 0.1064,
+    "direction_effect": 0.0062,
+    "interaction": 0.0099,
+    "gf_minus_side_baseline": 0.1126
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 808,
+     "dodge": 0.1448,
+     "alarm_rate": 0.9431,
+     "no_alarm_rate": 0.0569,
+     "direction_accuracy": 0.9147,
+     "n_direction_judged": 762,
+     "lead_median_s": 0.34,
+     "lead_q25_s": 0.26,
+     "lead_q75_s": 0.36,
+     "n_lead": 758,
+     "false_alarm_rate": 0.0012,
+     "n_null": 836,
+     "side_flips_mean": 0.2376,
+     "at_alarm": {
+      "n_alarmed": 762,
+      "n_judged": 758,
+      "accuracy_at_alarm": 0.9195,
+      "accuracy_valid_only": 0.9195,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 758,
+      "pre_launch_alarm_share": 0.0052
+     },
+     "movement_at_alarm": {
+      "n": 762,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.8552,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 808,
+     "dodge": 0.1337,
+     "alarm_rate": 0.9468,
+     "no_alarm_rate": 0.0532,
+     "direction_accuracy": 0.9255,
+     "n_direction_judged": 765,
+     "lead_median_s": 0.34,
+     "lead_q25_s": 0.28,
+     "lead_q75_s": 0.36,
+     "n_lead": 762,
+     "false_alarm_rate": 0.0024,
+     "n_null": 835,
+     "side_flips_mean": 0.0087,
+     "at_alarm": {
+      "n_alarmed": 765,
+      "n_judged": 762,
+      "accuracy_at_alarm": 0.9291,
+      "accuracy_valid_only": 0.9291,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 762,
+      "pre_launch_alarm_share": 0.0039
+     },
+     "movement_at_alarm": {
+      "n": 765,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.8663,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 808,
+     "dodge": 0.0334,
+     "alarm_rate": 0.9802,
+     "no_alarm_rate": 0.0198,
+     "direction_accuracy": 0.9141,
+     "n_direction_judged": 792,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 792,
+     "false_alarm_rate": 0.0,
+     "n_null": 837,
+     "side_flips_mean": 0.0421,
+     "at_alarm": {
+      "n_alarmed": 792,
+      "n_judged": 792,
+      "accuracy_at_alarm": 0.9141,
+      "accuracy_valid_only": 0.9141,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 792,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 792,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9666,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 808,
+     "dodge": 0.0322,
+     "alarm_rate": 0.9765,
+     "no_alarm_rate": 0.0235,
+     "direction_accuracy": 0.9404,
+     "n_direction_judged": 789,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 789,
+     "false_alarm_rate": 0.0036,
+     "n_null": 838,
+     "side_flips_mean": 0.0099,
+     "at_alarm": {
+      "n_alarmed": 789,
+      "n_judged": 789,
+      "accuracy_at_alarm": 0.9404,
+      "accuracy_valid_only": 0.9404,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 789,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 789,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9678,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d5p4_off0p15": {
+   "n_paired_balls": 770,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 770,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 24.0,
+    "balls_per_env_min": 21,
+    "balls_per_env_max": 26,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.4649,
+    "gf_side": 0.4545,
+    "side_gf": 0.0519,
+    "side_side": 0.0325
+   },
+   "effects": {
+    "alarm_effect": 0.4175,
+    "direction_effect": 0.0149,
+    "interaction": -0.0091,
+    "gf_minus_side_baseline": 0.4325
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 770,
+     "dodge": 0.4649,
+     "alarm_rate": 0.9584,
+     "no_alarm_rate": 0.0416,
+     "direction_accuracy": 0.9119,
+     "n_direction_judged": 738,
+     "lead_median_s": 0.42,
+     "lead_q25_s": 0.36,
+     "lead_q75_s": 0.44,
+     "n_lead": 730,
+     "false_alarm_rate": 0.0074,
+     "n_null": 814,
+     "side_flips_mean": 0.2117,
+     "at_alarm": {
+      "n_alarmed": 738,
+      "n_judged": 730,
+      "accuracy_at_alarm": 0.9219,
+      "accuracy_valid_only": 0.9219,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 730,
+      "pre_launch_alarm_share": 0.0108
+     },
+     "movement_at_alarm": {
+      "n": 738,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.5351,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 770,
+     "dodge": 0.4545,
+     "alarm_rate": 0.9597,
+     "no_alarm_rate": 0.0403,
+     "direction_accuracy": 0.9242,
+     "n_direction_judged": 739,
+     "lead_median_s": 0.42,
+     "lead_q25_s": 0.36,
+     "lead_q75_s": 0.44,
+     "n_lead": 733,
+     "false_alarm_rate": 0.0037,
+     "n_null": 815,
+     "side_flips_mean": 0.0182,
+     "at_alarm": {
+      "n_alarmed": 739,
+      "n_judged": 733,
+      "accuracy_at_alarm": 0.9318,
+      "accuracy_valid_only": 0.9318,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 733,
+      "pre_launch_alarm_share": 0.0081
+     },
+     "movement_at_alarm": {
+      "n": 739,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.5455,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 770,
+     "dodge": 0.0519,
+     "alarm_rate": 0.9844,
+     "no_alarm_rate": 0.0156,
+     "direction_accuracy": 0.942,
+     "n_direction_judged": 758,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 758,
+     "false_alarm_rate": 0.0,
+     "n_null": 832,
+     "side_flips_mean": 0.0597,
+     "at_alarm": {
+      "n_alarmed": 758,
+      "n_judged": 758,
+      "accuracy_at_alarm": 0.942,
+      "accuracy_valid_only": 0.942,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 758,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 758,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9481,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 770,
+     "dodge": 0.0325,
+     "alarm_rate": 0.9714,
+     "no_alarm_rate": 0.0286,
+     "direction_accuracy": 0.9385,
+     "n_direction_judged": 748,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 748,
+     "false_alarm_rate": 0.0,
+     "n_null": 833,
+     "side_flips_mean": 0.0091,
+     "at_alarm": {
+      "n_alarmed": 748,
+      "n_judged": 748,
+      "accuracy_at_alarm": 0.9385,
+      "accuracy_valid_only": 0.9385,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 748,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 748,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9675,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d6p4_off0p15": {
+   "n_paired_balls": 740,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 740,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 23.0,
+    "balls_per_env_min": 20,
+    "balls_per_env_max": 25,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.7486,
+    "gf_side": 0.7676,
+    "side_gf": 0.027,
+    "side_side": 0.0311
+   },
+   "effects": {
+    "alarm_effect": 0.7291,
+    "direction_effect": -0.0115,
+    "interaction": -0.0149,
+    "gf_minus_side_baseline": 0.7176
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 740,
+     "dodge": 0.7486,
+     "alarm_rate": 0.9649,
+     "no_alarm_rate": 0.0351,
+     "direction_accuracy": 0.9048,
+     "n_direction_judged": 714,
+     "lead_median_s": 0.48,
+     "lead_q25_s": 0.44,
+     "lead_q75_s": 0.52,
+     "n_lead": 708,
+     "false_alarm_rate": 0.0051,
+     "n_null": 779,
+     "side_flips_mean": 0.2324,
+     "at_alarm": {
+      "n_alarmed": 714,
+      "n_judged": 708,
+      "accuracy_at_alarm": 0.9124,
+      "accuracy_valid_only": 0.9124,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 708,
+      "pre_launch_alarm_share": 0.0084
+     },
+     "movement_at_alarm": {
+      "n": 714,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.2514,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 740,
+     "dodge": 0.7676,
+     "alarm_rate": 0.9757,
+     "no_alarm_rate": 0.0243,
+     "direction_accuracy": 0.9377,
+     "n_direction_judged": 722,
+     "lead_median_s": 0.48,
+     "lead_q25_s": 0.44,
+     "lead_q75_s": 0.52,
+     "n_lead": 722,
+     "false_alarm_rate": 0.0039,
+     "n_null": 779,
+     "side_flips_mean": 0.0203,
+     "at_alarm": {
+      "n_alarmed": 722,
+      "n_judged": 722,
+      "accuracy_at_alarm": 0.9377,
+      "accuracy_valid_only": 0.9377,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 722,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 722,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.2324,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 740,
+     "dodge": 0.027,
+     "alarm_rate": 0.9716,
+     "no_alarm_rate": 0.0284,
+     "direction_accuracy": 0.9318,
+     "n_direction_judged": 719,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 719,
+     "false_alarm_rate": 0.0025,
+     "n_null": 805,
+     "side_flips_mean": 0.0392,
+     "at_alarm": {
+      "n_alarmed": 719,
+      "n_judged": 719,
+      "accuracy_at_alarm": 0.9318,
+      "accuracy_valid_only": 0.9318,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 719,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 719,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.973,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 740,
+     "dodge": 0.0311,
+     "alarm_rate": 0.9608,
+     "no_alarm_rate": 0.0392,
+     "direction_accuracy": 0.9437,
+     "n_direction_judged": 711,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 711,
+     "false_alarm_rate": 0.0012,
+     "n_null": 806,
+     "side_flips_mean": 0.0135,
+     "at_alarm": {
+      "n_alarmed": 711,
+      "n_judged": 711,
+      "accuracy_at_alarm": 0.9437,
+      "accuracy_valid_only": 0.9437,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 711,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 711,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9689,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d7p4_off0p15": {
+   "n_paired_balls": 725,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 725,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 23.0,
+    "balls_per_env_min": 19,
+    "balls_per_env_max": 25,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.8428,
+    "gf_side": 0.891,
+    "side_gf": 0.0359,
+    "side_side": 0.0428
+   },
+   "effects": {
+    "alarm_effect": 0.8276,
+    "direction_effect": -0.0276,
+    "interaction": -0.0414,
+    "gf_minus_side_baseline": 0.8
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 725,
+     "dodge": 0.8428,
+     "alarm_rate": 0.9821,
+     "no_alarm_rate": 0.0179,
+     "direction_accuracy": 0.9031,
+     "n_direction_judged": 712,
+     "lead_median_s": 0.52,
+     "lead_q25_s": 0.48,
+     "lead_q75_s": 0.58,
+     "n_lead": 711,
+     "false_alarm_rate": 0.0027,
+     "n_null": 752,
+     "side_flips_mean": 0.2759,
+     "at_alarm": {
+      "n_alarmed": 712,
+      "n_judged": 711,
+      "accuracy_at_alarm": 0.9044,
+      "accuracy_valid_only": 0.9044,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 711,
+      "pre_launch_alarm_share": 0.0014
+     },
+     "movement_at_alarm": {
+      "n": 712,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.1572,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 725,
+     "dodge": 0.891,
+     "alarm_rate": 0.9821,
+     "no_alarm_rate": 0.0179,
+     "direction_accuracy": 0.9354,
+     "n_direction_judged": 712,
+     "lead_median_s": 0.52,
+     "lead_q25_s": 0.48,
+     "lead_q75_s": 0.58,
+     "n_lead": 711,
+     "false_alarm_rate": 0.0027,
+     "n_null": 747,
+     "side_flips_mean": 0.0124,
+     "at_alarm": {
+      "n_alarmed": 712,
+      "n_judged": 711,
+      "accuracy_at_alarm": 0.9367,
+      "accuracy_valid_only": 0.9367,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 711,
+      "pre_launch_alarm_share": 0.0014
+     },
+     "movement_at_alarm": {
+      "n": 712,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.109,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 725,
+     "dodge": 0.0359,
+     "alarm_rate": 0.971,
+     "no_alarm_rate": 0.029,
+     "direction_accuracy": 0.9347,
+     "n_direction_judged": 704,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 702,
+     "false_alarm_rate": 0.0026,
+     "n_null": 782,
+     "side_flips_mean": 0.0345,
+     "at_alarm": {
+      "n_alarmed": 704,
+      "n_judged": 702,
+      "accuracy_at_alarm": 0.9373,
+      "accuracy_valid_only": 0.9373,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 702,
+      "pre_launch_alarm_share": 0.0028
+     },
+     "movement_at_alarm": {
+      "n": 704,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9641,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 725,
+     "dodge": 0.0428,
+     "alarm_rate": 0.9614,
+     "no_alarm_rate": 0.0386,
+     "direction_accuracy": 0.9354,
+     "n_direction_judged": 697,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 696,
+     "false_alarm_rate": 0.0038,
+     "n_null": 782,
+     "side_flips_mean": 0.0028,
+     "at_alarm": {
+      "n_alarmed": 697,
+      "n_judged": 696,
+      "accuracy_at_alarm": 0.9368,
+      "accuracy_valid_only": 0.9368,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 696,
+      "pre_launch_alarm_share": 0.0014
+     },
+     "movement_at_alarm": {
+      "n": 697,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9572,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d5p4_off0p00": {
+   "n_paired_balls": 790,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 790,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 25.0,
+    "balls_per_env_min": 22,
+    "balls_per_env_max": 27,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.0165,
+    "gf_side": 0.0165,
+    "side_gf": 0.0,
+    "side_side": 0.0
+   },
+   "effects": {
+    "alarm_effect": 0.0165,
+    "direction_effect": 0.0,
+    "interaction": 0.0,
+    "gf_minus_side_baseline": 0.0165
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 790,
+     "dodge": 0.0165,
+     "alarm_rate": 0.9873,
+     "no_alarm_rate": 0.0127,
+     "direction_accuracy": 0.9038,
+     "n_direction_judged": 780,
+     "lead_median_s": 0.4,
+     "lead_q25_s": 0.36,
+     "lead_q75_s": 0.44,
+     "n_lead": 776,
+     "false_alarm_rate": 0.0048,
+     "n_null": 836,
+     "side_flips_mean": 0.3354,
+     "at_alarm": {
+      "n_alarmed": 780,
+      "n_judged": 776,
+      "accuracy_at_alarm": 0.9085,
+      "accuracy_valid_only": 0.9085,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 776,
+      "pre_launch_alarm_share": 0.0051
+     },
+     "movement_at_alarm": {
+      "n": 780,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9835,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 790,
+     "dodge": 0.0165,
+     "alarm_rate": 0.9861,
+     "no_alarm_rate": 0.0139,
+     "direction_accuracy": 0.9217,
+     "n_direction_judged": 779,
+     "lead_median_s": 0.4,
+     "lead_q25_s": 0.36,
+     "lead_q75_s": 0.44,
+     "n_lead": 775,
+     "false_alarm_rate": 0.0024,
+     "n_null": 836,
+     "side_flips_mean": 0.0266,
+     "at_alarm": {
+      "n_alarmed": 779,
+      "n_judged": 775,
+      "accuracy_at_alarm": 0.9265,
+      "accuracy_valid_only": 0.9265,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 775,
+      "pre_launch_alarm_share": 0.0051
+     },
+     "movement_at_alarm": {
+      "n": 779,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.9835,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 790,
+     "dodge": 0.0,
+     "alarm_rate": 0.9987,
+     "no_alarm_rate": 0.0013,
+     "direction_accuracy": 0.9442,
+     "n_direction_judged": 789,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 789,
+     "false_alarm_rate": 0.0,
+     "n_null": 837,
+     "side_flips_mean": 0.0962,
+     "at_alarm": {
+      "n_alarmed": 789,
+      "n_judged": 789,
+      "accuracy_at_alarm": 0.9442,
+      "accuracy_valid_only": 0.9442,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 789,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 789,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 790,
+     "dodge": 0.0,
+     "alarm_rate": 1.0,
+     "no_alarm_rate": 0.0,
+     "direction_accuracy": 0.9557,
+     "n_direction_judged": 790,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 790,
+     "false_alarm_rate": 0.0,
+     "n_null": 837,
+     "side_flips_mean": 0.0089,
+     "at_alarm": {
+      "n_alarmed": 790,
+      "n_judged": 790,
+      "accuracy_at_alarm": 0.9557,
+      "accuracy_valid_only": 0.9557,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 790,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 790,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d6p4_off0p00": {
+   "n_paired_balls": 763,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 763,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 24.0,
+    "balls_per_env_min": 20,
+    "balls_per_env_max": 26,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.1481,
+    "gf_side": 0.1271,
+    "side_gf": 0.0,
+    "side_side": 0.0
+   },
+   "effects": {
+    "alarm_effect": 0.1376,
+    "direction_effect": 0.0105,
+    "interaction": 0.021,
+    "gf_minus_side_baseline": 0.1481
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 763,
+     "dodge": 0.1481,
+     "alarm_rate": 0.9882,
+     "no_alarm_rate": 0.0118,
+     "direction_accuracy": 0.8966,
+     "n_direction_judged": 754,
+     "lead_median_s": 0.48,
+     "lead_q25_s": 0.44,
+     "lead_q75_s": 0.52,
+     "n_lead": 751,
+     "false_alarm_rate": 0.0012,
+     "n_null": 806,
+     "side_flips_mean": 0.329,
+     "at_alarm": {
+      "n_alarmed": 754,
+      "n_judged": 751,
+      "accuracy_at_alarm": 0.9001,
+      "accuracy_valid_only": 0.9001,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 751,
+      "pre_launch_alarm_share": 0.004
+     },
+     "movement_at_alarm": {
+      "n": 754,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.8519,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 763,
+     "dodge": 0.1271,
+     "alarm_rate": 0.9869,
+     "no_alarm_rate": 0.0131,
+     "direction_accuracy": 0.9349,
+     "n_direction_judged": 753,
+     "lead_median_s": 0.48,
+     "lead_q25_s": 0.44,
+     "lead_q75_s": 0.52,
+     "n_lead": 752,
+     "false_alarm_rate": 0.0012,
+     "n_null": 809,
+     "side_flips_mean": 0.021,
+     "at_alarm": {
+      "n_alarmed": 753,
+      "n_judged": 752,
+      "accuracy_at_alarm": 0.9362,
+      "accuracy_valid_only": 0.9362,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 752,
+      "pre_launch_alarm_share": 0.0013
+     },
+     "movement_at_alarm": {
+      "n": 753,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.8729,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 763,
+     "dodge": 0.0,
+     "alarm_rate": 1.0,
+     "no_alarm_rate": 0.0,
+     "direction_accuracy": 0.9332,
+     "n_direction_judged": 763,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 763,
+     "false_alarm_rate": 0.0,
+     "n_null": 814,
+     "side_flips_mean": 0.0904,
+     "at_alarm": {
+      "n_alarmed": 763,
+      "n_judged": 763,
+      "accuracy_at_alarm": 0.9332,
+      "accuracy_valid_only": 0.9332,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 763,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 763,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 763,
+     "dodge": 0.0,
+     "alarm_rate": 0.9987,
+     "no_alarm_rate": 0.0013,
+     "direction_accuracy": 0.9567,
+     "n_direction_judged": 762,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 762,
+     "false_alarm_rate": 0.0,
+     "n_null": 814,
+     "side_flips_mean": 0.0144,
+     "at_alarm": {
+      "n_alarmed": 762,
+      "n_judged": 762,
+      "accuracy_at_alarm": 0.9567,
+      "accuracy_valid_only": 0.9567,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 762,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 762,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    }
+   }
+  },
+  "d7p4_off0p00": {
+   "n_paired_balls": 735,
+   "plan_mismatch": 0,
+   "sampling": {
+    "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+    "n_balls": 735,
+    "n_env_clusters": 32,
+    "balls_per_env_median": 23.0,
+    "balls_per_env_min": 19,
+    "balls_per_env_max": 25,
+    "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다"
+   },
+   "dodge": {
+    "gf_gf": 0.3075,
+    "gf_side": 0.3116,
+    "side_gf": 0.0,
+    "side_side": 0.0
+   },
+   "effects": {
+    "alarm_effect": 0.3095,
+    "direction_effect": -0.002,
+    "interaction": -0.0041,
+    "gf_minus_side_baseline": 0.3075
+   },
+   "arms": {
+    "gf_gf": {
+     "n_ball": 735,
+     "dodge": 0.3075,
+     "alarm_rate": 0.9932,
+     "no_alarm_rate": 0.0068,
+     "direction_accuracy": 0.9151,
+     "n_direction_judged": 730,
+     "lead_median_s": 0.52,
+     "lead_q25_s": 0.48,
+     "lead_q75_s": 0.58,
+     "n_lead": 726,
+     "false_alarm_rate": 0.0052,
+     "n_null": 772,
+     "side_flips_mean": 0.3429,
+     "at_alarm": {
+      "n_alarmed": 730,
+      "n_judged": 726,
+      "accuracy_at_alarm": 0.9201,
+      "accuracy_valid_only": 0.9201,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 726,
+      "pre_launch_alarm_share": 0.0055
+     },
+     "movement_at_alarm": {
+      "n": 730,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.6925,
+     "fell_rate": 0.0
+    },
+    "gf_side": {
+     "n_ball": 735,
+     "dodge": 0.3116,
+     "alarm_rate": 0.9946,
+     "no_alarm_rate": 0.0054,
+     "direction_accuracy": 0.9343,
+     "n_direction_judged": 731,
+     "lead_median_s": 0.52,
+     "lead_q25_s": 0.48,
+     "lead_q75_s": 0.58,
+     "n_lead": 729,
+     "false_alarm_rate": 0.0039,
+     "n_null": 771,
+     "side_flips_mean": 0.0204,
+     "at_alarm": {
+      "n_alarmed": 731,
+      "n_judged": 729,
+      "accuracy_at_alarm": 0.9369,
+      "accuracy_valid_only": 0.9369,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 729,
+      "pre_launch_alarm_share": 0.0027
+     },
+     "movement_at_alarm": {
+      "n": 731,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 0.6884,
+     "fell_rate": 0.0
+    },
+    "side_gf": {
+     "n_ball": 735,
+     "dodge": 0.0,
+     "alarm_rate": 0.9918,
+     "no_alarm_rate": 0.0082,
+     "direction_accuracy": 0.9479,
+     "n_direction_judged": 729,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 727,
+     "false_alarm_rate": 0.0,
+     "n_null": 785,
+     "side_flips_mean": 0.0735,
+     "at_alarm": {
+      "n_alarmed": 729,
+      "n_judged": 727,
+      "accuracy_at_alarm": 0.9505,
+      "accuracy_valid_only": 0.9505,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 727,
+      "pre_launch_alarm_share": 0.0027
+     },
+     "movement_at_alarm": {
+      "n": 729,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    },
+    "side_side": {
+     "n_ball": 735,
+     "dodge": 0.0,
+     "alarm_rate": 0.9959,
+     "no_alarm_rate": 0.0041,
+     "direction_accuracy": 0.9563,
+     "n_direction_judged": 732,
+     "lead_median_s": 0.22,
+     "lead_q25_s": 0.2,
+     "lead_q75_s": 0.24,
+     "n_lead": 732,
+     "false_alarm_rate": 0.0,
+     "n_null": 785,
+     "side_flips_mean": 0.0041,
+     "at_alarm": {
+      "n_alarmed": 732,
+      "n_judged": 732,
+      "accuracy_at_alarm": 0.9563,
+      "accuracy_valid_only": 0.9563,
+      "side_valid_rate": 1.0,
+      "n_side_valid": 732,
+      "pre_launch_alarm_share": 0.0
+     },
+     "movement_at_alarm": {
+      "n": 732,
+      "shares": {
+       "still": 1.0
+      }
+     },
+     "hit_rate": 1.0,
+     "fell_rate": 0.0
+    }
+   }
+  }
+ },
+ "boot": {
+  "iterations": 10000,
+  "seed": 20291101,
+  "unit": "칸 안에서 공을 짝으로 재표집 (네 팔이 같은 공을 본 묶음)",
+  "post_hoc_cluster": "환경(env_id) 군집 재표집 - 같은 반복 수·같은 씨, 등록 뒤에 더한 **사후 민감도**다"
+ },
+ "sampling": {
+  "unit": "공(에피소드) 하나 - `(env_id, episode_index)`",
+  "n_balls": 5331,
+  "n_env_clusters": 32,
+  "balls_per_env_median": 166.5,
+  "balls_per_env_min": 144,
+  "balls_per_env_max": 180,
+  "independence_note": "[확실] 공은 **독립 표본이 아니다** - 한 환경의 에피소드는 차례로 돌고 로봇 상태를 이어 받는다. 등록된 구간은 공 단위 짝 부트스트랩이고(D399), 환경을 군집으로 둔 구간을 **사후 민감도**로 함께 싣는다",
+  "cells": 7,
+  "episodes_per_env_setting": "칸마다 `--episodes` 20(바닥 칸 7) · 환경 32 - 공 없는 에피소드가 절반이라 칸마다 공은 그 절반쯤이다",
+  "per_cell": {
+   "d4p4_off0p15": 808,
+   "d5p4_off0p15": 770,
+   "d6p4_off0p15": 740,
+   "d7p4_off0p15": 725,
+   "d5p4_off0p00": 790,
+   "d6p4_off0p00": 763,
+   "d7p4_off0p00": 735
+  }
+ },
+ "timing_chain": {
+  "stages": [
+   {
+    "stage": "최초 감지",
+    "definition": "판독값이 임계를 처음 넘은 프레임",
+    "measured_in_p0_5": false,
+    "source": "걸음별로 남기지 않는다 - 기록은 **래치 줄**만 담는다",
+    "structural": "[확실: 코드] 래치는 임계를 넘은 프레임이 `min_frames`개 이어져야 켜진다. 네 팔의 두 경보 출처 모두 `min_frames = 2`이므로 최초 감지는 래치보다 **적어도 한 걸음(0.02 s) 앞**이고, 그 하한은 팔마다 같다"
+   },
+   {
+    "stage": "경보 래치",
+    "definition": "경보가 켜진 걸음 (D129·D164 규칙 2 - 켜지면 끝까지)",
+    "measured_in_p0_5": true,
+    "source": "네 팔 모두 기록의 `remaining_s`(그 순간 남은 비행 시간) - 칸마다 중앙값·사분위를 싣는다",
+    "structural": ""
+   },
+   {
+    "stage": "첫 회피 명령",
+    "definition": "규칙이 처음 0이 아닌 횡속도를 낸 걸음",
+    "measured_in_p0_5": false,
+    "source": "환경은 `first_cmd_step`을 만들지만 `f3_rule_gate`가 그 칸을 신호 줄에 합치지 않아 기록에 **없다**",
+    "structural": "[확실: 코드] 규칙은 기억이 없다 - `rule_targets(alarm, dir_y)`가 **그 걸음의 관측**으로 명령을 낸다. 실험 A에서 경보 → 첫 명령이 1,440 에피소드 전부 **0.00 s**였다(같은 규칙·다른 제어기 조건). 래치 걸음의 이동 상태가 `still`이라는 것도 같은 쪽 증거다"
+   },
+   {
+    "stage": "실제 이동 시작",
+    "definition": "몸통이 횡으로 2 cm 움직인 걸음",
+    "measured_in_p0_5": false,
+    "source": "환경의 `move2cm_step`도 같은 이유로 기록에 없다",
+    "structural": "[추정] 실험 A(제어기 v5 · 명령 2.0 m/s · 오라클 경보)에서 첫 명령 → 첫 2 cm가 중앙값 0.10 s였다. 2 × 2 팔은 설정 기본값(v1 · 1.0 m/s)으로 돌았으므로 **그 값을 그대로 옮기지 않는다**"
+   }
+  ],
+  "downstream_measured_elsewhere": {
+   "n_ball_alarmed": 1440,
+   "alarm_to_first_command_s": {
+    "n": 1440,
+    "median": 0.0,
+    "p90": 0.0,
+    "max": 0.0
+   },
+   "first_command_to_move2cm_s": {
+    "n": 1440,
+    "median": 0.1,
+    "p90": 0.1,
+    "max": 0.12
+   },
+   "no_move2cm_share": 0.0,
+   "source_file": "reports/f3_expA_episodes_t90.json",
+   "condition": "[확실] 오라클 경보(선행 0.7 s) · 제어기 v5 · 회피 명령 2.0 m/s · 시드 20281101 - **2 × 2 팔과 같은 조건이 아니다**(팔은 설정 기본값 v1 · 1.0 m/s)"
+  },
+  "note": "[확실] 이번 2 × 2에서 **팔마다 직접 잰 시각은 래치 하나**다. 나머지 세 칸은 구조적으로 정해지거나(최초 감지 하한 · 첫 명령 같은 걸음) 다른 조건의 실행에서만 측정됐다. 팔 사이의 시간 차이를 사슬 전체로 확장하지 않는다"
+ },
+ "causal_scope": {
+  "identified": "[확실] 각 효과는 '이 폐루프에서 그 축의 **신호 출처**를 바꿨을 때 생기는 회피율 차이'다 - 같은 공·같은 로봇·같은 규칙·같은 제어기 아래에서 **출처를 바꾼 것 전체의 효과**(경로를 가르지 않은 총효과)다",
+  "not_identified": [
+   "[확실] **기제를 가르지 않는다** - 출처를 바꾸면 경보 시점과 방향 정확도가 함께 바뀌고, 행동이 바뀌면 그 뒤의 로봇 상태(자세·속도·남은 거리)와 다음 프레임까지 바뀐다. '시점이 몇, 정확도가 몇'으로 쪼갠 값은 이 설계에서 나오지 않는다",
+   "[확실] **두 수준뿐이다** - GF와 좌우 전용 둘 사이의 차이이고, 시점을 연속으로 미는 실험이 아니다. 효과 크기를 '0.1 s당 얼마'로 환산하지 않는다",
+   "[확실] **판독 계수는 팔마다 자기 것**이다(P0-1-A 미해결) - 배선·입력과 계수 재적합이 묶여 있다"
+  ],
+  "interaction_rule": "[확실] 상호작용 구간이 0을 제외하면 두 주효과를 **따로 더해** 읽지 않는다. 그때는 칸 네 개를 그대로 보고한다 (D399)"
+ },
+ "reading_rule": "[확실] 구간이 0을 포함하면 **결정적이지 않다**고 적는다 - 효과가 없다는 증거로 쓰지 않는다 (D399). 상호작용 구간이 0을 제외하면 두 주효과를 따로 더해 읽지 않는다",
+ "not_measured": [
+  "최초 감지 시각",
+  "경보 후 첫 명령까지의 지연",
+  "최초 회피 이동까지의 지연"
+ ],
+ "not_measured_note": "[확실] 환경은 `first_cmd_step`·`move2cm_step`을 만들지만 `f3_rule_gate`의 `on_step`이 그 칸을 신호 줄에 합치지 않아 네 팔의 기록에 **없다**(코드 자리: 끝난 에피소드에서 `has_ball·hit·fell·bearing_deg·episode_steps`만 가져온다). 돌고 있는 회차의 칸들을 같은 방식으로 재려면 그 자리를 고친 뒤 **전 팔을 다시** 돌려야 하므로 이번 회차에서는 재지 않는다. 사슬의 구조적 칸과 실험 A 실측은 `timing_chain`에 적는다",
+ "interpretation_guard": "[확실] 신호를 바꾸면 경보 분포뿐 아니라 그 뒤의 로봇 상태(자세·속도·남은 거리)까지 달라진다. 칸 차이는 '그 축을 바꿨을 때 이 과제에서 생기는 차이'이고 '그 축이 회피를 만든다'가 아니다",
+ "_provenance": {
+  "source": "reports/p0/p0_5_factorial.json",
+  "script": "scripts/p0_5_factorial.py",
+  "run_id": "p0_5_factorial",
+  "generating_commit_inferred": "ac0d968d91b9",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "d30a6da880a611ef5fdb89fbcd4022e6e57cd3e73d60db83252443afefbf917d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

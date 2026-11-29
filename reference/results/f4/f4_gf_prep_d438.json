@@ -1,0 +1,482 @@
+{
+ "_provenance": {
+  "source": "reports/d438/camera_pitch_fk.json · reports/d438/gf_offline_eval.json",
+  "script": "scripts/d438_gf_prep.py",
+  "run_id": "d438_gf_prep",
+  "generating_commit_inferred": "41e87b7d3281",
+  "collected_at_commit": "41e87b7d",
+  "collected_at": "2026-11-23T07:15:00+00:00",
+  "source_sha256": "ecb46cad2394651c2dfb7a59b830698e9ed0421fc7a3de727050fd647fe90153",
+  "trimmed_keys": [
+   "sets.*.* 중 circuit_gf·engineered·circuit_pattern만",
+   "timeline_replay events"
+  ],
+  "note": "[확실] CPU만 - GPU 0. 원본 reports/d438/(git 제외)"
+ },
+ "registered": "D438",
+ "camera": {
+  "mount": {
+   "link": "head_link",
+   "offset_m": [
+    0.08,
+    0.0,
+    0.05
+   ],
+   "orientation": "head_link 자세 ⊗ pitch_correction_quat(c) — 매 정책 스텝 수동 포즈 (D96)",
+   "intrinsics": {
+    "w": 160,
+    "h": 120,
+    "fx": 120,
+    "fy": 120,
+    "cx": 80,
+    "cy": 60
+   }
+  },
+  "prediction": {
+   "standing_axis_elev_deg_pose1": 2.66715490341221,
+   "candidate_correction_deg": -2.67,
+   "rule": "D87·D281: 선 자세의 광축을 수평으로 — c = −(보정 전 광축 고도)",
+   "horizon_row_if_reuse": {
+    "v1_+8.2": 83.0,
+    "v5_-3.4": 58.5,
+    "candidate": 60.0,
+    "center": 60.0,
+    "note": "120행 영상, 0행이 위. 1° ≈ 2.1행"
+   },
+   "dodge_head_elev_max_deg": 9.681917877948438,
+   "status": "[추정] FK 예측값 - E1(GPU, 승인 필요)의 영상 측정으로 확정한다. 기존 +8.2/−3.4°는 쓰지 않는다"
+  },
+  "snapshots_512": {
+   "left_post_reset": {
+    "axis_elev_deg": {
+     "median": 2.66715490341221,
+     "p05": 2.6671547800409123,
+     "p95": 2.667155023164184,
+     "std": 7.276980927359863e-08
+    },
+    "head_yaw_vs_pelvis_deg": {
+     "median": -2.9455436526521375,
+     "p05": -2.9455436526521446,
+     "p95": -2.9455436526521304,
+     "std": 4.171239180817035e-15
+    },
+    "camera_height_m": {
+     "median": 0.7736213516042647,
+     "p05": 0.7736213514370823,
+     "p95": 0.7736213517667805,
+     "std": 9.836469213055384e-11
+    }
+   },
+   "left_end": {
+    "axis_elev_deg": {
+     "median": 2.0983743014935845,
+     "p05": 1.7636981917390353,
+     "p95": 2.5476243618398717,
+     "std": 0.23494174555240752
+    },
+    "head_yaw_vs_pelvis_deg": {
+     "median": -2.799785796528826,
+     "p05": -2.87056261119508,
+     "p95": -2.7240810148384824,
+     "std": 0.04786134127568567
+    },
+    "camera_height_m": {
+     "median": 0.7689802312036192,
+     "p05": 0.7679215320375795,
+     "p95": 0.7711562309392872,
+     "std": 0.001075853843384257
+    }
+   },
+   "right_post_reset": {
+    "axis_elev_deg": {
+     "median": 2.6671549045420333,
+     "p05": 2.6671547802576208,
+     "p95": 2.667155024795217,
+     "std": 7.467459117130598e-08
+    },
+    "head_yaw_vs_pelvis_deg": {
+     "median": -2.9455436526521375,
+     "p05": -2.9455436526521437,
+     "p95": -2.945543652652131,
+     "std": 3.988747581708193e-15
+    },
+    "camera_height_m": {
+     "median": 0.7736213516054344,
+     "p05": 0.7736213514381374,
+     "p95": 0.7736213517683119,
+     "std": 1.0094706497463611e-10
+    }
+   },
+   "right_end": {
+    "axis_elev_deg": {
+     "median": 2.1831364668939868,
+     "p05": 2.0158086331061162,
+     "p95": 2.7408176697761144,
+     "std": 0.20861296879475413
+    },
+    "head_yaw_vs_pelvis_deg": {
+     "median": -2.988704448767785,
+     "p05": -3.0918928470566494,
+     "p95": -2.8524516903107346,
+     "std": 0.07325276783921993
+    },
+    "camera_height_m": {
+     "median": 0.7686616531596804,
+     "p05": 0.7660544639667526,
+     "p95": 0.7716637313477694,
+     "std": 0.0017643878620437021
+    }
+   }
+  }
+ },
+ "offline": {
+  "caveat": "[확실] 기록은 이전 제어기(v1·v5)·이전 카메라 보정·사람 규칙 정책의 폐루프다. L4 논리·지표 점검과 '경보 선행 시간 대 R0clip 회피 시간' 설계 비교에만 쓴다",
+  "clear_0p22_s_used": {
+   "left": 0.365,
+   "right": 0.37125
+  },
+  "latencies_s": [
+   0.0,
+   0.22,
+   0.44
+  ],
+  "braking": {
+   "coast_after_release_m": {
+    "left": 0.46,
+    "right": 0.55
+   },
+   "lateral_at_release_m": {
+    "left": 2.3,
+    "right": 2.31
+   },
+   "source": "D430 P 중앙값 `[확실]` (시간표 명령, GF 지연 없음)",
+   "requirement": "회피 방향으로 해제 위치 + 0.6 m(관성 + 여유)까지 비어 있어야 한다 `[추정]`"
+  },
+  "sets": {
+   "f3_closed_loop_records.json": {
+    "circuit_gf": {
+     "episodes_ball": 561,
+     "episodes_no_ball": 638,
+     "alarm_rate": 0.9180035650623886,
+     "false_alarm_rate": 0.0,
+     "direction_correct_rate": 0.9106796116504854,
+     "side_flip_episode_rate": 0.07961165048543689,
+     "remaining_s_missing": 1,
+     "remaining_s_quantiles": {
+      "n": 514,
+      "p05": 0.28,
+      "p25": 0.34,
+      "median": 0.38,
+      "p75": 0.42,
+      "p95": 0.5
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 222,
+       "of_ball_episodes": 561,
+       "share": 0.39572192513368987
+      },
+      "lat0.00_right": {
+       "feasible": 222,
+       "of_ball_episodes": 561,
+       "share": 0.39572192513368987
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 561,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 561,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 561,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 561,
+       "share": 0.0
+      }
+     }
+    },
+    "circuit_pattern": {
+     "episodes_ball": 577,
+     "episodes_no_ball": 606,
+     "alarm_rate": 0.8024263431542461,
+     "false_alarm_rate": 0.034653465346534656,
+     "direction_correct_rate": 0.8725701943844493,
+     "side_flip_episode_rate": 0.11447084233261338,
+     "remaining_s_missing": 29,
+     "remaining_s_quantiles": {
+      "n": 434,
+      "p05": 0.14,
+      "p25": 0.24,
+      "median": 0.32,
+      "p75": 0.4,
+      "p95": 0.46
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 123,
+       "of_ball_episodes": 577,
+       "share": 0.21317157712305027
+      },
+      "lat0.00_right": {
+       "feasible": 123,
+       "of_ball_episodes": 577,
+       "share": 0.21317157712305027
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      }
+     }
+    },
+    "engineered": {
+     "episodes_ball": 577,
+     "episodes_no_ball": 613,
+     "alarm_rate": 0.9341421143847487,
+     "false_alarm_rate": 0.0,
+     "direction_correct_rate": 0.5269016697588126,
+     "side_flip_episode_rate": 0.03339517625231911,
+     "remaining_s_missing": 0,
+     "remaining_s_quantiles": {
+      "n": 539,
+      "p05": 0.3,
+      "p25": 0.34,
+      "median": 0.38,
+      "p75": 0.4,
+      "p95": 0.46
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 205,
+       "of_ball_episodes": 577,
+       "share": 0.35528596187175043
+      },
+      "lat0.00_right": {
+       "feasible": 205,
+       "of_ball_episodes": 577,
+       "share": 0.35528596187175043
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 577,
+       "share": 0.0
+      }
+     }
+    }
+   },
+   "f3_closed_loop_records_v1c.json": {
+    "circuit_gf": {
+     "episodes_ball": 1157,
+     "episodes_no_ball": 1139,
+     "alarm_rate": 0.975799481417459,
+     "false_alarm_rate": 0.007023705004389816,
+     "direction_correct_rate": 0.9149689991142604,
+     "side_flip_episode_rate": 0.12134632418069087,
+     "remaining_s_missing": 9,
+     "remaining_s_quantiles": {
+      "n": 1120,
+      "p05": 0.34,
+      "p25": 0.4,
+      "median": 0.42,
+      "p75": 0.46,
+      "p95": 0.52
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 879,
+       "of_ball_episodes": 1157,
+       "share": 0.759723422644771
+      },
+      "lat0.00_right": {
+       "feasible": 879,
+       "of_ball_episodes": 1157,
+       "share": 0.759723422644771
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1157,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1157,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1157,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1157,
+       "share": 0.0
+      }
+     }
+    },
+    "circuit_pattern": {
+     "episodes_ball": 1161,
+     "episodes_no_ball": 1236,
+     "alarm_rate": 0.8062015503875969,
+     "false_alarm_rate": 0.013754045307443365,
+     "direction_correct_rate": 0.8771367521367521,
+     "side_flip_episode_rate": 0.1014957264957265,
+     "remaining_s_missing": 53,
+     "remaining_s_quantiles": {
+      "n": 883,
+      "p05": 0.14,
+      "p25": 0.26,
+      "median": 0.34,
+      "p75": 0.4,
+      "p95": 0.48
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 282,
+       "of_ball_episodes": 1161,
+       "share": 0.24289405684754523
+      },
+      "lat0.00_right": {
+       "feasible": 282,
+       "of_ball_episodes": 1161,
+       "share": 0.24289405684754523
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1161,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1161,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1161,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1161,
+       "share": 0.0
+      }
+     }
+    },
+    "engineered": {
+     "episodes_ball": 1165,
+     "episodes_no_ball": 1232,
+     "alarm_rate": 0.9502145922746781,
+     "false_alarm_rate": 0.0,
+     "direction_correct_rate": 0.5609756097560976,
+     "side_flip_episode_rate": 0.00993676603432701,
+     "remaining_s_missing": 1,
+     "remaining_s_quantiles": {
+      "n": 1106,
+      "p05": 0.32,
+      "p25": 0.36,
+      "median": 0.38,
+      "p75": 0.42,
+      "p95": 0.46
+     },
+     "time_feasible": {
+      "lat0.00_left": {
+       "feasible": 542,
+       "of_ball_episodes": 1165,
+       "share": 0.4652360515021459
+      },
+      "lat0.00_right": {
+       "feasible": 542,
+       "of_ball_episodes": 1165,
+       "share": 0.4652360515021459
+      },
+      "lat0.22_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1165,
+       "share": 0.0
+      },
+      "lat0.22_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1165,
+       "share": 0.0
+      },
+      "lat0.44_left": {
+       "feasible": 0,
+       "of_ball_episodes": 1165,
+       "share": 0.0
+      },
+      "lat0.44_right": {
+       "feasible": 0,
+       "of_ball_episodes": 1165,
+       "share": 0.0
+      }
+     }
+    }
+   }
+  },
+  "timeline_replay": {
+   "circuit_gf_avoid_bearing_plus_1_timeline": {
+    "dodges": 1,
+    "duplicate_alarm_onsets": 0,
+    "side_flips_ignored": 0,
+    "rearms": 0
+   },
+   "circuit_gf_hit_bearing_minus_1_timeline": {
+    "dodges": 1,
+    "duplicate_alarm_onsets": 0,
+    "side_flips_ignored": 0,
+    "rearms": 0
+   },
+   "engineered_avoid_bearing_plus_1_timeline": {
+    "dodges": 1,
+    "duplicate_alarm_onsets": 0,
+    "side_flips_ignored": 0,
+    "rearms": 0
+   },
+   "engineered_hit_bearing_minus_1_timeline": {
+    "dodges": 1,
+    "duplicate_alarm_onsets": 0,
+    "side_flips_ignored": 0,
+    "rearms": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "stage": "f3_seed_table",
+ "registered": "D191",
+ "signal": "oracle",
+ "weight": 0.01,
+ "seeds": [
+  {
+   "seed": 20271101,
+   "signal": "oracle",
+   "avoid_rate": 0.9314,
+   "n_ball": 1035,
+   "n_avoided": 964,
+   "selected_iteration": "600",
+   "collapsed": false,
+   "rl_reward_delta": 0.056,
+   "ci_plus": [
+    0.9808,
+    0.9978
+   ],
+   "ci_minus": [
+    0.9913,
+    1.0
+   ],
+   "frontal_avoid_rate": 0.5245,
+   "avoid_ci95": [
+    0.9144,
+    0.9453
+   ]
+  },
+  {
+   "seed": 20261019,
+   "signal": "oracle",
+   "avoid_rate": 0.7625,
+   "n_ball": 1019,
+   "n_avoided": 777,
+   "selected_iteration": "0",
+   "collapsed": true,
+   "rl_reward_delta": 0.0,
+   "ci_plus": [
+    0.9168,
+    0.9615
+   ],
+   "ci_minus": [
+    0.8822,
+    0.9367
+   ],
+   "frontal_avoid_rate": 0.0,
+   "avoid_ci95": [
+    0.7354,
+    0.7876
+   ]
+  },
+  {
+   "seed": 20250615,
+   "signal": "oracle",
+   "avoid_rate": 0.9028,
+   "n_ball": 1018,
+   "n_avoided": 919,
+   "selected_iteration": "500",
+   "collapsed": false,
+   "rl_reward_delta": 0.0743,
+   "ci_plus": [
+    0.9761,
+    0.9963
+   ],
+   "ci_minus": [
+    0.9722,
+    0.9949
+   ],
+   "frontal_avoid_rate": 0.4857,
+   "avoid_ci95": [
+    0.883,
+    0.9195
+   ]
+  }
+ ],
+ "cluster_bootstrap": {
+  "n_seeds": 3,
+  "point": 0.8659,
+  "ci95": [
+   0.7625,
+   0.9314
+  ],
+  "per_seed_rates": [
+   0.9314,
+   0.7625,
+   0.9028
+  ],
+  "cluster": "시드",
+  "iters": 10000,
+  "bootstrap_seed": 20271101,
+  "caveat": "시드 수가 적으면 구간이 거칠다 (군집 부트스트랩의 성질)"
+ },
+ "collapse": {
+  "n_seeds": 3,
+  "n_collapsed": 1,
+  "rate": 0.3333,
+  "collapsed_seeds": [
+   20261019
+  ],
+  "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+ },
+ "rl_contribution": {
+  "per_seed": [
+   {
+    "seed": 20271101,
+    "delta": 0.056
+   },
+   {
+    "seed": 20261019,
+    "delta": 0.0
+   },
+   {
+    "seed": 20250615,
+    "delta": 0.0743
+   }
+  ],
+  "n_with_value": 3,
+  "n_missing": 0,
+  "mean": 0.0434,
+  "min": 0.0,
+  "max": 0.0743
+ },
+ "gate_purpose": {
+  "rule_ci95": [
+   0.907,
+   0.94
+  ],
+  "min_seeds": 2,
+  "n_seeds": 3,
+  "n_passing": 2,
+  "per_seed": [
+   {
+    "seed": 20271101,
+    "qualifies": true,
+    "avoid_ci95": [
+     0.9144,
+     0.9453
+    ],
+    "overlaps_rule": true,
+    "counts": true,
+    "collapsed": false
+   },
+   {
+    "seed": 20261019,
+    "qualifies": true,
+    "avoid_ci95": [
+     0.7354,
+     0.7876
+    ],
+    "overlaps_rule": false,
+    "counts": false,
+    "collapsed": true
+   },
+   {
+    "seed": 20250615,
+    "qualifies": true,
+    "avoid_ci95": [
+     0.883,
+     0.9195
+    ],
+    "overlaps_rule": true,
+    "counts": true,
+    "collapsed": false
+   }
+  ],
+  "purpose_met": true,
+  "criterion_1_pooled": "불합격으로 그대로 남는다 (D190) - 이 판정이 그것을 덮어쓰지 않는다",
+  "note": "목적 = RL이 신호를 쓰는 법을 배울 수 있는가 (시드 단위, D191)"
+ },
+ "pooled_criterion_1": {
+  "verdict": "불합격 (D190)",
+  "pooled": 0.8659,
+  "ci95": [
+   0.8534,
+   0.8775
+  ],
+  "rule_ci95": [
+   0.907,
+   0.94
+  ]
+ },
+ "sources": {
+  "20271101": "reports/f3_sweepmse_oracle_w0.01_seed20271101.json",
+  "20261019": "reports/f3_rejudge_oracle_w0.01_seed20261019.json",
+  "20250615": "reports/f3_rejudge_oracle_w0.01_seed20250615.json"
+ },
+ "_provenance": {
+  "source": "reports/f3_seed_table_oracle_w0.01.json",
+  "script": "scripts/f3_seed_table.py",
+  "run_id": "f3_seed_table",
+  "generating_commit_inferred": "61cd9f5cadad",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "3e74e2b70de3108622a86d77d7172c80a2ae0fc29a4136d3de79212ed5a5175d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

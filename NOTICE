@@ -1,0 +1,35 @@
+[확실] THIRD-PARTY NOTICE AND EXCLUSIONS
+
+Research: Dongwon Park, EMSYS Robotics. Scientific source baseline:
+53c833f23ec958aae718705f0c674b6f70a342a6.
+
+FlyWire Consortium, whole-brain connectome connectivity, release 783.0:
+https://doi.org/10.5281/zenodo.10676866
+https://flywire.ai/guidelines
+Follow the FlyWire citation guidelines. Their public-release page states
+CC BY-NC 4.0. The Zenodo deposit's different license statement is recorded in
+EXTERNAL_ASSETS.md; this project does not relax the NC condition.
+
+Annotation tables and annotation-mixed extracted graph parquet files are not
+redistributed. Obtain the recorded release directly from the annotation provider.
+
+Shiu / Spiller Drosophila_brain_model:
+https://github.com/philshiu/Drosophila_brain_model
+Pinned commit 91bdd1e7dcf193f3e7ca5a8933497fcef63b7960.
+MIT License, Copyright (c) 2023 Philip Shiu and Nico Spiller.
+The full upstream license is in docs/licenses/model-MIT.txt.
+
+Unitree G1 model:
+BSD 3-Clause License, Copyright (c) 2016-2022 HangZhou YuShu TECHNOLOGY CO.,LTD.
+The full upstream attribution/license is in docs/licenses/unitree-BSD.txt.
+Recorded simulator video outputs show this robot. No robot asset binary,
+mesh, USD, URDF, texture or pretrained policy is included.
+
+Isaac Lab: BSD 3-Clause upstream code, not vendored here. Isaac Sim/NVIDIA
+hosting have separate terms; no NVIDIA runtime or proprietary asset is bundled.
+The exact pretrained policy redistribution license is unresolved; weights are excluded.
+
+The original Git history, personal email, local account/home paths, private
+network endpoints and manuscript PDFs are excluded/redacted. Original and release
+SHA256 differ where redaction or container metadata stripping occurred; export-map.json
+records both. Scientific measurements and frozen source files are not changed.

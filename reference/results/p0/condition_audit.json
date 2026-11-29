@@ -1,0 +1,536 @@
+{
+ "stage": "d403_condition_audit",
+ "registered": "D403 (사용자 지시 2026-11-18) - 새 GPU 실행 없음",
+ "controller_hashes": {
+  "v1": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+  "v5": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573"
+ },
+ "audit": {
+  "n_files_scanned": 1294,
+  "n_files_with_a_known_hash": 360,
+  "groups": {
+   "second_study_wiring_controls": {
+    "n_files": 52,
+    "controllers": {
+     "v1": 52
+    },
+    "examples": {
+     "v1": "reports/d388_defect/f3_d388_keepw_d4p4_off0p00.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 52
+    },
+    "single_controller": "v1"
+   },
+   "controller_eval": {
+    "n_files": 10,
+    "controllers": {
+     "v1": 6,
+     "v5": 4
+    },
+    "examples": {
+     "v1": "reports/f1_controller_eval_d259_v1_cmd10.json",
+     "v5": "reports/f1_controller_eval_d259_v5_seed20250615_cmd10.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 10
+    },
+    "single_controller": null
+   },
+   "c1_floor_ceiling": {
+    "n_files": 8,
+    "controllers": {
+     "v5": 8
+    },
+    "examples": {
+     "v5": "reports/f3_c1_d4p4_off0p00.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 8
+    },
+    "single_controller": "v5"
+   },
+   "video_render": {
+    "n_files": 6,
+    "controllers": {
+     "v1": 6
+    },
+    "examples": {
+     "v1": "reports/f3_d336_video_far_d7p4.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 6
+    },
+    "single_controller": "v1"
+   },
+   "detector_stage": {
+    "n_files": 83,
+    "controllers": {
+     "v1": 83
+    },
+    "examples": {
+     "v1": "reports/f3_disc_smoke.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 83
+    },
+    "single_controller": "v1"
+   },
+   "exp_a_oracle_limit": {
+    "n_files": 7,
+    "controllers": {
+     "v5": 7
+    },
+    "examples": {
+     "v5": "reports/f3_expA.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 7
+    },
+    "single_controller": "v5"
+   },
+   "exp_c_latency": {
+    "n_files": 33,
+    "controllers": {
+     "v1": 33
+    },
+    "examples": {
+     "v1": "reports/f3_expC_d321_d318_spread_d6p4_off0p15.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 33
+    },
+    "single_controller": "v1"
+   },
+   "second_study_closed_loop": {
+    "n_files": 37,
+    "controllers": {
+     "v1": 37
+    },
+    "examples": {
+     "v1": "reports/f3_gate2_constant_alarm.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 37
+    },
+    "single_controller": "v1"
+   },
+   "lap_paired": {
+    "n_files": 1,
+    "controllers": {
+     "v5": 1
+    },
+    "examples": {
+     "v5": "reports/f3_lap_v5_paired_seed20271101.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 1,
+     "controller_hash_expected": 1
+    },
+    "single_controller": "v5"
+   },
+   "first_study_train": {
+    "n_files": 94,
+    "controllers": {
+     "v1": 94
+    },
+    "examples": {
+     "v1": "reports/f3_loop_surrogate_circuit_gf_seed20230907.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 94
+    },
+    "single_controller": "v1"
+   },
+   "p0_2_camera_side": {
+    "n_files": 8,
+    "controllers": {
+     "v1": 8
+    },
+    "examples": {
+     "v1": "reports/f3_p0_2_camera_side_d4p4_off0p00.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 8
+    },
+    "single_controller": "v1"
+   },
+   "p0_4_gfio": {
+    "n_files": 8,
+    "controllers": {
+     "v1": 8
+    },
+    "examples": {
+     "v1": "reports/f3_p0_4_gfio_d4p4_off0p00.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 8
+    },
+    "single_controller": "v1"
+   },
+   "p0_5_cross": {
+    "n_files": 8,
+    "controllers": {
+     "v1": 8
+    },
+    "examples": {
+     "v1": "reports/f3_p0_5_cross_d4p4_off0p00.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 8
+    },
+    "single_controller": "v1"
+   },
+   "run_record": {
+    "n_files": 5,
+    "controllers": {
+     "v1": 3,
+     "v5": 2
+    },
+    "examples": {
+     "v1": "reports/video/controller_v2/v1/record.json",
+     "v5": "reports/video/controller_v2/v5_seed20250615_chase/record.json"
+    },
+    "fields": {
+     "checkpoint_sha256": 5
+    },
+    "single_controller": null
+   }
+  },
+  "group_descriptions": {
+   "first_study_train": "1차 - 상위층 학습 폐루프와 그 재개·대리",
+   "second_study_closed_loop": "2차 - 사람 규칙 폐루프 (판정 팔과 그 기준선)",
+   "second_study_wiring_controls": "2차 - 배선 대조(전역·반구 섞기)와 D388 결함 재실행",
+   "video_render": "녹화 - 그림·영상 렌더",
+   "p0_2_camera_side": "P0-2 - 좌우 전용 경보 팔",
+   "p0_3_paired": "P0-3 - 짝 재분석 실행",
+   "p0_4_gfio": "P0-4 - GF 입력 교차 다섯 실현",
+   "p0_5_cross": "P0-5 - 경보 x 방향 2 x 2 신규 두 팔",
+   "exp_a_oracle_limit": "실험 A - 정답 경보 아래 몸 한계",
+   "exp_c_latency": "실험 C - 지연·구동기 계열",
+   "c1_floor_ceiling": "바닥·천장 세 팔 (감지기 없음, D375)",
+   "lap_paired": "짝 지연 측정",
+   "detector_stage": "탐지 단계 - 캡처에서 적합·쓸기",
+   "controller_eval": "제어기 자체 평가 (설계상 두 제어기를 함께 잰다)",
+   "run_record": "runs/<run_id>/record.json"
+  }
+ },
+ "cross_geometry_6m_post_hoc": {
+  "captures": {
+   "v1": {
+    "label": "v1 기하 (제자리걸음 · 카메라 보정 +8.2°)",
+    "report": "reports/f3_detect_v1c.json",
+    "capture_dir": "data/derived/f3_capture_v1c",
+    "distance_m": 6.0,
+    "speed_m_s": 10.0,
+    "seed": 20271101,
+    "num_envs": 32,
+    "n_clips": 192,
+    "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "needed_s": 0.43,
+    "fa_ceiling": 0.2
+   },
+   "v5": {
+    "label": "v5 기하 (정지 · 카메라 보정 −3.4°)",
+    "report": "reports/f3_detect_v5c_d6p0.json",
+    "capture_dir": "data/derived/f3_capture_v5c_d6p0",
+    "distance_m": 6.0,
+    "speed_m_s": 10.0,
+    "seed": 20271101,
+    "num_envs": 32,
+    "n_clips": 384,
+    "checkpoint": "./runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "needed_s": 0.43,
+    "fa_ceiling": 0.2
+   }
+  },
+  "per_detector": {
+   "engineered": {
+    "v1": {
+     "threshold": 1e-06,
+     "min_frames": 1,
+     "n_ball": 90,
+     "alarm_rate": 0.9222,
+     "lead_median_s": 0.4,
+     "fraction_remaining_ge_0p43": 0.2556,
+     "direction_accuracy_bearing": 0.987,
+     "direction_judged_bearing": 77,
+     "direction_accuracy_hit_side": 0.9639,
+     "false_alarm_n": 102,
+     "false_alarm_k": 0,
+     "false_alarm_rate": 0.0,
+     "angular_size_at_alarm_deg_median": 2.639,
+     "frames_after_first_detection_median": 6.0
+    },
+    "v5": {
+     "threshold": 1e-06,
+     "min_frames": 1,
+     "n_ball": 192,
+     "alarm_rate": 0.9167,
+     "lead_median_s": 0.44,
+     "fraction_remaining_ge_0p43": 0.5104,
+     "direction_accuracy_bearing": 0.9868,
+     "direction_judged_bearing": 152,
+     "direction_accuracy_hit_side": 0.9773,
+     "false_alarm_n": 192,
+     "false_alarm_k": 0,
+     "false_alarm_rate": 0.0,
+     "angular_size_at_alarm_deg_median": 2.016,
+     "frames_after_first_detection_median": 5.0
+    },
+    "v5_minus_v1": {
+     "same_threshold": true,
+     "delta_alarm_rate": -0.0055,
+     "delta_lead_median_s": 0.04,
+     "delta_fraction_remaining_ge_0p43": 0.2548,
+     "delta_direction_accuracy_bearing": -0.0002,
+     "delta_direction_accuracy_hit_side": 0.0134,
+     "delta_false_alarm_rate": 0.0
+    }
+   },
+   "circuit_gf": {
+    "v1": {
+     "threshold": 1.0,
+     "min_frames": 2,
+     "n_ball": 90,
+     "alarm_rate": 1.0,
+     "lead_median_s": 0.46,
+     "fraction_remaining_ge_0p43": 0.7556,
+     "direction_accuracy_bearing": 0.7262,
+     "direction_judged_bearing": 84,
+     "direction_accuracy_hit_side": 0.6778,
+     "false_alarm_n": 102,
+     "false_alarm_k": 0,
+     "false_alarm_rate": 0.0,
+     "angular_size_at_alarm_deg_median": 2.155,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5": {
+     "threshold": 1.0,
+     "min_frames": 2,
+     "n_ball": 192,
+     "alarm_rate": 0.9896,
+     "lead_median_s": 0.46,
+     "fraction_remaining_ge_0p43": 0.6458,
+     "direction_accuracy_bearing": 0.8072,
+     "direction_judged_bearing": 166,
+     "direction_accuracy_hit_side": 0.7789,
+     "false_alarm_n": 192,
+     "false_alarm_k": 12,
+     "false_alarm_rate": 0.0625,
+     "angular_size_at_alarm_deg_median": 2.016,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5_minus_v1": {
+     "same_threshold": true,
+     "delta_alarm_rate": -0.0104,
+     "delta_lead_median_s": 0.0,
+     "delta_fraction_remaining_ge_0p43": -0.1098,
+     "delta_direction_accuracy_bearing": 0.081,
+     "delta_direction_accuracy_hit_side": 0.1011,
+     "delta_false_alarm_rate": 0.0625
+    }
+   },
+   "circuit_pattern": {
+    "v1": {
+     "threshold": 3.0,
+     "min_frames": 2,
+     "n_ball": 90,
+     "alarm_rate": 1.0,
+     "lead_median_s": 0.47,
+     "fraction_remaining_ge_0p43": 0.7889,
+     "direction_accuracy_bearing": 0.9286,
+     "direction_judged_bearing": 84,
+     "direction_accuracy_hit_side": 0.9222,
+     "false_alarm_n": 102,
+     "false_alarm_k": 6,
+     "false_alarm_rate": 0.058824,
+     "angular_size_at_alarm_deg_median": 2.155,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5": {
+     "threshold": 3.0,
+     "min_frames": 2,
+     "n_ball": 192,
+     "alarm_rate": 0.9896,
+     "lead_median_s": 0.48,
+     "fraction_remaining_ge_0p43": 0.6875,
+     "direction_accuracy_bearing": 0.9337,
+     "direction_judged_bearing": 166,
+     "direction_accuracy_hit_side": 0.9105,
+     "false_alarm_n": 192,
+     "false_alarm_k": 23,
+     "false_alarm_rate": 0.119792,
+     "angular_size_at_alarm_deg_median": 1.942,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5_minus_v1": {
+     "same_threshold": true,
+     "delta_alarm_rate": -0.0104,
+     "delta_lead_median_s": 0.01,
+     "delta_fraction_remaining_ge_0p43": -0.1014,
+     "delta_direction_accuracy_bearing": 0.0051,
+     "delta_direction_accuracy_hit_side": -0.0117,
+     "delta_false_alarm_rate": 0.060968
+    }
+   },
+   "circuit_shuffled": {
+    "v1": {
+     "threshold": 2.0,
+     "min_frames": 2,
+     "n_ball": 90,
+     "alarm_rate": 1.0,
+     "lead_median_s": 0.48,
+     "fraction_remaining_ge_0p43": 0.7889,
+     "direction_accuracy_bearing": 0.2738,
+     "direction_judged_bearing": 84,
+     "direction_accuracy_hit_side": 0.2889,
+     "false_alarm_n": 102,
+     "false_alarm_k": 10,
+     "false_alarm_rate": 0.098039,
+     "angular_size_at_alarm_deg_median": 2.155,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5": {
+     "threshold": 3.0,
+     "min_frames": 2,
+     "n_ball": 192,
+     "alarm_rate": 0.9896,
+     "lead_median_s": 0.48,
+     "fraction_remaining_ge_0p43": 0.651,
+     "direction_accuracy_bearing": 0.2169,
+     "direction_judged_bearing": 166,
+     "direction_accuracy_hit_side": 0.2211,
+     "false_alarm_n": 192,
+     "false_alarm_k": 15,
+     "false_alarm_rate": 0.078125,
+     "angular_size_at_alarm_deg_median": 1.942,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5_minus_v1": {
+     "same_threshold": false,
+     "delta_alarm_rate": -0.0104,
+     "delta_lead_median_s": 0.0,
+     "delta_fraction_remaining_ge_0p43": -0.1379,
+     "delta_direction_accuracy_bearing": -0.0569,
+     "delta_direction_accuracy_hit_side": -0.0678,
+     "delta_false_alarm_rate": -0.019914
+    }
+   },
+   "ttc_integrator": {
+    "v1": {
+     "threshold": 3.0,
+     "min_frames": 2,
+     "n_ball": 90,
+     "alarm_rate": 1.0,
+     "lead_median_s": 0.47,
+     "fraction_remaining_ge_0p43": 0.7889,
+     "direction_accuracy_bearing": 0.9286,
+     "direction_judged_bearing": 84,
+     "direction_accuracy_hit_side": 0.9222,
+     "false_alarm_n": 102,
+     "false_alarm_k": 6,
+     "false_alarm_rate": 0.058824,
+     "angular_size_at_alarm_deg_median": 2.155,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5": {
+     "threshold": 3.0,
+     "min_frames": 2,
+     "n_ball": 192,
+     "alarm_rate": 0.9896,
+     "lead_median_s": 0.48,
+     "fraction_remaining_ge_0p43": 0.6875,
+     "direction_accuracy_bearing": 0.9337,
+     "direction_judged_bearing": 166,
+     "direction_accuracy_hit_side": 0.9105,
+     "false_alarm_n": 192,
+     "false_alarm_k": 23,
+     "false_alarm_rate": 0.119792,
+     "angular_size_at_alarm_deg_median": 1.942,
+     "frames_after_first_detection_median": 3.0
+    },
+    "v5_minus_v1": {
+     "same_threshold": true,
+     "delta_alarm_rate": -0.0104,
+     "delta_lead_median_s": 0.01,
+     "delta_fraction_remaining_ge_0p43": -0.1014,
+     "delta_direction_accuracy_bearing": 0.0051,
+     "delta_direction_accuracy_hit_side": -0.0117,
+     "delta_false_alarm_rate": 0.060968
+    }
+   }
+  },
+  "shared": {
+   "distance_m": {
+    "same": true,
+    "values": {
+     "v1": 6.0,
+     "v5": 6.0
+    }
+   },
+   "speed_m_s": {
+    "same": true,
+    "values": {
+     "v1": 10.0,
+     "v5": 10.0
+    }
+   },
+   "seed": {
+    "same": true,
+    "values": {
+     "v1": 20271101,
+     "v5": 20271101
+    }
+   },
+   "num_envs": {
+    "same": true,
+    "values": {
+     "v1": 32,
+     "v5": 32
+    }
+   },
+   "graph_hash": {
+    "same": true,
+    "values": {
+     "v1": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+     "v5": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd"
+    }
+   },
+   "needed_s": {
+    "same": true,
+    "values": {
+     "v1": 0.43,
+     "v5": 0.43
+    }
+   },
+   "fa_ceiling": {
+    "same": true,
+    "values": {
+     "v1": 0.2,
+     "v5": 0.2
+    }
+   }
+  },
+  "caveats": [
+   "[확실] 카메라 피치 보정(+8.2° 대 −3.4°)과 몸의 움직임(제자리걸음 대 정지)이 **함께** 달라진다 - 각각의 기여를 가르지 않는다",
+   "[확실] 표본 수가 다르다 (공 있는 클립 90 대 192) - 구간을 내지 않았다",
+   "[확실] 작동점은 각 캡처에서 **따로** 고른 것이다. 임계가 같은 감지기만 `same_threshold: true`로 적는다",
+   "[확실] 이 비교는 **사후 분석**이고 어느 가설의 판정에도 쓰지 않는다"
+  ]
+ },
+ "note": "[확실] 기존 보고서·캡처 파일만 읽는다. 어떤 결과 파일도 고치지 않고 새 시뮬레이션을 돌리지 않는다",
+ "_provenance": {
+  "source": "reports/p0/condition_audit.json",
+  "script": "scripts/d403_condition_audit.py",
+  "run_id": "d403_condition_audit",
+  "generating_commit_inferred": "dfa8635bcc74",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "19bfb08c458e7e916437eefaa1d64c6271c6a1792126c52f6ca2764359bbceaf",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

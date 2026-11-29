@@ -1,0 +1,524 @@
+{
+ "dataset": "FlyWire v783 (proofread_connections_783)",
+ "annotations": "flywire_annotations_v3.2.0",
+ "edge_threshold_synapses": 5,
+ "n_seed_cells": {
+  "LC4": 104,
+  "LPLC2": 210
+ },
+ "n_descending_neurons_in_dataset": 1303,
+ "n_dn_targets": 31,
+ "n_edges_kept": 1160,
+ "n_pairs_before_threshold": 2729,
+ "dn_targets": [
+  {
+   "dn_id": 720575940604954289,
+   "dn_type": "DNp04",
+   "side": "left",
+   "n_inputs": 117,
+   "synapses": 1565,
+   "n_lc4": 54,
+   "n_lplc2": 63,
+   "syn_lc4": 1064,
+   "syn_lplc2": 501,
+   "input_centre_pos": {
+    "x": 90598.72076677316,
+    "y": 58955.10287539936,
+    "z": 4441.973162939297
+   }
+  },
+  {
+   "dn_id": 720575940623781127,
+   "dn_type": "DNp103",
+   "side": "left",
+   "n_inputs": 108,
+   "synapses": 1346,
+   "n_lc4": 0,
+   "n_lplc2": 108,
+   "syn_lc4": 0,
+   "syn_lplc2": 1346,
+   "input_centre_pos": {
+    "x": 91618.55200594354,
+    "y": 51132.0705794948,
+    "z": 5250.734026745914
+   }
+  },
+  {
+   "dn_id": 720575940629757036,
+   "dn_type": "DNp04",
+   "side": "right",
+   "n_inputs": 105,
+   "synapses": 1292,
+   "n_lc4": 49,
+   "n_lplc2": 56,
+   "syn_lc4": 786,
+   "syn_lplc2": 506,
+   "input_centre_pos": {
+    "x": 170734.96207430342,
+    "y": 62145.92569659443,
+    "z": 3717.1346749226004
+   }
+  },
+  {
+   "dn_id": 720575940610505006,
+   "dn_type": "DNp103",
+   "side": "right",
+   "n_inputs": 100,
+   "synapses": 1276,
+   "n_lc4": 0,
+   "n_lplc2": 100,
+   "syn_lc4": 0,
+   "syn_lplc2": 1276,
+   "input_centre_pos": {
+    "x": 171892.90830721002,
+    "y": 52140.68887147336,
+    "z": 4515.114420062696
+   }
+  },
+  {
+   "dn_id": 720575940632499757,
+   "dn_type": "DNp01",
+   "side": "right",
+   "n_inputs": 111,
+   "synapses": 967,
+   "n_lc4": 49,
+   "n_lplc2": 62,
+   "syn_lc4": 428,
+   "syn_lplc2": 539,
+   "input_centre_pos": {
+    "x": 171547.52843846948,
+    "y": 59062.23474663909,
+    "z": 3908.959669079628
+   }
+  },
+  {
+   "dn_id": 720575940622838154,
+   "dn_type": "DNp01",
+   "side": "left",
+   "n_inputs": 77,
+   "synapses": 634,
+   "n_lc4": 40,
+   "n_lplc2": 37,
+   "syn_lc4": 329,
+   "syn_lplc2": 305,
+   "input_centre_pos": {
+    "x": 89111.56309148265,
+    "y": 55992.18138801262,
+    "z": 4534.8154574132495
+   }
+  },
+  {
+   "dn_id": 720575940620054694,
+   "dn_type": "DNp11",
+   "side": "left",
+   "n_inputs": 35,
+   "synapses": 544,
+   "n_lc4": 35,
+   "n_lplc2": 0,
+   "syn_lc4": 544,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 92388.50735294117,
+    "y": 64207.007352941175,
+    "z": 4060.1838235294117
+   }
+  },
+  {
+   "dn_id": 720575940619654053,
+   "dn_type": "DNp02",
+   "side": "left",
+   "n_inputs": 44,
+   "synapses": 499,
+   "n_lc4": 44,
+   "n_lplc2": 0,
+   "syn_lc4": 499,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 89858.55911823647,
+    "y": 62167.26052104208,
+    "z": 4081.202404809619
+   }
+  },
+  {
+   "dn_id": 720575940620468718,
+   "dn_type": "DNp02",
+   "side": "right",
+   "n_inputs": 46,
+   "synapses": 463,
+   "n_lc4": 46,
+   "n_lplc2": 0,
+   "syn_lc4": 463,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 169416.72570194385,
+    "y": 69867.55939524838,
+    "z": 3208.2332613390927
+   }
+  },
+  {
+   "dn_id": 720575940611644529,
+   "dn_type": "DNp06",
+   "side": "right",
+   "n_inputs": 52,
+   "synapses": 436,
+   "n_lc4": 8,
+   "n_lplc2": 44,
+   "syn_lc4": 45,
+   "syn_lplc2": 391,
+   "input_centre_pos": {
+    "x": 171227.69495412844,
+    "y": 53779.949541284404,
+    "z": 4410.284403669725
+   }
+  },
+  {
+   "dn_id": 720575940622673860,
+   "dn_type": "DNp06",
+   "side": "left",
+   "n_inputs": 45,
+   "synapses": 339,
+   "n_lc4": 1,
+   "n_lplc2": 44,
+   "syn_lc4": 5,
+   "syn_lplc2": 334,
+   "input_centre_pos": {
+    "x": 92122.89675516225,
+    "y": 51595.601769911504,
+    "z": 5223.994100294985
+   }
+  },
+  {
+   "dn_id": 720575940627645514,
+   "dn_type": "DNp03",
+   "side": "left",
+   "n_inputs": 37,
+   "synapses": 317,
+   "n_lc4": 37,
+   "n_lplc2": 0,
+   "syn_lc4": 317,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 91502.76340694007,
+    "y": 63627.28075709779,
+    "z": 4080.627760252366
+   }
+  },
+  {
+   "dn_id": 720575940629777018,
+   "dn_type": "DNp11",
+   "side": "right",
+   "n_inputs": 28,
+   "synapses": 316,
+   "n_lc4": 28,
+   "n_lplc2": 0,
+   "syn_lc4": 316,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 167728.7594936709,
+    "y": 70083.18987341772,
+    "z": 3333.490506329114
+   }
+  },
+  {
+   "dn_id": 720575940626901136,
+   "dn_type": "DNg40",
+   "side": "left",
+   "n_inputs": 38,
+   "synapses": 312,
+   "n_lc4": 2,
+   "n_lplc2": 36,
+   "syn_lc4": 11,
+   "syn_lplc2": 301,
+   "input_centre_pos": {
+    "x": 89961.02884615384,
+    "y": 49642.554487179485,
+    "z": 5197.080128205128
+   }
+  },
+  {
+   "dn_id": 720575940612203482,
+   "dn_type": "DNp05",
+   "side": "left",
+   "n_inputs": 31,
+   "synapses": 303,
+   "n_lc4": 31,
+   "n_lplc2": 0,
+   "syn_lc4": 303,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 89221.7590759076,
+    "y": 62044.32343234323,
+    "z": 4022.023102310231
+   }
+  },
+  {
+   "dn_id": 720575940628437291,
+   "dn_type": "DNp35",
+   "side": "left",
+   "n_inputs": 39,
+   "synapses": 272,
+   "n_lc4": 21,
+   "n_lplc2": 18,
+   "syn_lc4": 141,
+   "syn_lplc2": 131,
+   "input_centre_pos": {
+    "x": 91326.01838235294,
+    "y": 56946.51470588235,
+    "z": 4639.889705882353
+   }
+  },
+  {
+   "dn_id": 720575940626009852,
+   "dn_type": "DNp05",
+   "side": "right",
+   "n_inputs": 27,
+   "synapses": 264,
+   "n_lc4": 27,
+   "n_lplc2": 0,
+   "syn_lc4": 264,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 170135.60606060605,
+    "y": 69418.09090909091,
+    "z": 3178.2272727272725
+   }
+  },
+  {
+   "dn_id": 720575940622996579,
+   "dn_type": "DNg40",
+   "side": "right",
+   "n_inputs": 31,
+   "synapses": 242,
+   "n_lc4": 1,
+   "n_lplc2": 30,
+   "syn_lc4": 7,
+   "syn_lplc2": 235,
+   "input_centre_pos": {
+    "x": 172226.17768595042,
+    "y": 51793.29752066116,
+    "z": 4535.264462809917
+   }
+  },
+  {
+   "dn_id": 720575940623276168,
+   "dn_type": "DNp35",
+   "side": "right",
+   "n_inputs": 31,
+   "synapses": 221,
+   "n_lc4": 7,
+   "n_lplc2": 24,
+   "syn_lc4": 41,
+   "syn_lplc2": 180,
+   "input_centre_pos": {
+    "x": 171466.09049773755,
+    "y": 54755.846153846156,
+    "z": 4257.135746606335
+   }
+  },
+  {
+   "dn_id": 720575940621401222,
+   "dn_type": "DNpe025",
+   "side": "right",
+   "n_inputs": 13,
+   "synapses": 101,
+   "n_lc4": 0,
+   "n_lplc2": 13,
+   "syn_lc4": 0,
+   "syn_lplc2": 101,
+   "input_centre_pos": {
+    "x": 172015.70297029702,
+    "y": 50735.574257425746,
+    "z": 4505.3861386138615
+   }
+  },
+  {
+   "dn_id": 720575940633095137,
+   "dn_type": "DNp71",
+   "side": "right",
+   "n_inputs": 10,
+   "synapses": 63,
+   "n_lc4": 0,
+   "n_lplc2": 10,
+   "syn_lc4": 0,
+   "syn_lplc2": 63,
+   "input_centre_pos": {
+    "x": 173883.3015873016,
+    "y": 48094.22222222222,
+    "z": 4504.841269841269
+   }
+  },
+  {
+   "dn_id": 720575940617245652,
+   "dn_type": "DNp55",
+   "side": "right",
+   "n_inputs": 8,
+   "synapses": 40,
+   "n_lc4": 0,
+   "n_lplc2": 8,
+   "syn_lc4": 0,
+   "syn_lplc2": 40,
+   "input_centre_pos": {
+    "x": 169624.375,
+    "y": 55934.625,
+    "z": 4609.125
+   }
+  },
+  {
+   "dn_id": 720575940632472850,
+   "dn_type": "DNpe056",
+   "side": "right",
+   "n_inputs": 6,
+   "synapses": 38,
+   "n_lc4": 0,
+   "n_lplc2": 6,
+   "syn_lc4": 0,
+   "syn_lplc2": 38,
+   "input_centre_pos": {
+    "x": 170935.52631578947,
+    "y": 53385.76315789474,
+    "z": 4613.473684210527
+   }
+  },
+  {
+   "dn_id": 720575940634458719,
+   "dn_type": "DNpe056",
+   "side": "left",
+   "n_inputs": 7,
+   "synapses": 38,
+   "n_lc4": 0,
+   "n_lplc2": 7,
+   "syn_lc4": 0,
+   "syn_lplc2": 38,
+   "input_centre_pos": {
+    "x": 91133.05263157895,
+    "y": 48618.89473684211,
+    "z": 5379.078947368421
+   }
+  },
+  {
+   "dn_id": 720575940625673196,
+   "dn_type": "DNp71",
+   "side": "left",
+   "n_inputs": 6,
+   "synapses": 32,
+   "n_lc4": 0,
+   "n_lplc2": 6,
+   "syn_lc4": 0,
+   "syn_lplc2": 32,
+   "input_centre_pos": {
+    "x": 89635.5625,
+    "y": 53057.5625,
+    "z": 5117.46875
+   }
+  },
+  {
+   "dn_id": 720575940611622826,
+   "dn_type": "DNpe025",
+   "side": "left",
+   "n_inputs": 2,
+   "synapses": 11,
+   "n_lc4": 0,
+   "n_lplc2": 2,
+   "syn_lc4": 0,
+   "syn_lplc2": 11,
+   "input_centre_pos": {
+    "x": 94141.81818181818,
+    "y": 50949.818181818184,
+    "z": 5198.0
+   }
+  },
+  {
+   "dn_id": 720575940635872101,
+   "dn_type": "DNp09",
+   "side": "left",
+   "n_inputs": 2,
+   "synapses": 11,
+   "n_lc4": 0,
+   "n_lplc2": 2,
+   "syn_lc4": 0,
+   "syn_lplc2": 11,
+   "input_centre_pos": {
+    "x": 93853.09090909091,
+    "y": 48541.09090909091,
+    "z": 5621.636363636364
+   }
+  },
+  {
+   "dn_id": 720575940606179686,
+   "dn_type": "DNpe021",
+   "side": "left",
+   "n_inputs": 1,
+   "synapses": 5,
+   "n_lc4": 1,
+   "n_lplc2": 0,
+   "syn_lc4": 5,
+   "syn_lplc2": 0,
+   "input_centre_pos": {
+    "x": 84704.0,
+    "y": 57080.0,
+    "z": 4122.0
+   }
+  },
+  {
+   "dn_id": 720575940624349993,
+   "dn_type": "DNp70",
+   "side": "left",
+   "n_inputs": 1,
+   "synapses": 5,
+   "n_lc4": 0,
+   "n_lplc2": 1,
+   "syn_lc4": 0,
+   "syn_lplc2": 5,
+   "input_centre_pos": {
+    "x": 83184.0,
+    "y": 42736.0,
+    "z": 4894.0
+   }
+  },
+  {
+   "dn_id": 720575940627652358,
+   "dn_type": "DNp09",
+   "side": "right",
+   "n_inputs": 1,
+   "synapses": 5,
+   "n_lc4": 0,
+   "n_lplc2": 1,
+   "syn_lc4": 0,
+   "syn_lplc2": 5,
+   "input_centre_pos": {
+    "x": 171784.0,
+    "y": 48368.0,
+    "z": 5080.0
+   }
+  },
+  {
+   "dn_id": 720575940643347616,
+   "dn_type": "DNp55",
+   "side": "left",
+   "n_inputs": 1,
+   "synapses": 5,
+   "n_lc4": 0,
+   "n_lplc2": 1,
+   "syn_lc4": 0,
+   "syn_lplc2": 5,
+   "input_centre_pos": {
+    "x": 88046.0,
+    "y": 54074.0,
+    "z": 5140.0
+   }
+  }
+ ],
+ "position_note": "[확실] `input_centre_pos`는 그 DN에 들어오는 LC4·LPLC2 세포의 **해부 좌표**를 시냅스 수로 가중평균한 값이다. 주석에 수용야(시야 위치)가 없어 해부 좌표를 대리값으로 썼고, 망막위상 가정은 검증하지 않았다 `[모름]`.",
+ "note": "[확실] 실제 추출 결과만 적었다. 문헌 수치는 넣지 않았다.",
+ "_provenance": {
+  "source": "reports/f2_dn_targets.json",
+  "script": "scripts/f2_dn_extract.py",
+  "run_id": "f2_dn_targets",
+  "generating_commit_inferred": "444354f836e2",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "ee7211486c9449c54d810a2702cb4c74ff6a47c8c46ae26d0ec9d12b566fcfe1",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "registered": "D426 (초기 자세 보정 E-3)",
+ "approved": "사용자 조건부 승인 2026-11-20 (E-3 소규모 진단만 · PPO 학습과 GF 폐루프 불승인)",
+ "policy": "r0clip (D421 기준 정책 · **가중치·자산·정책 불변**)",
+ "checkpoint": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+ "checkpoint_sha256": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+ "hand_clip": "on",
+ "command": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "total_s": 60.0,
+ "windows": [
+  {
+   "id": "W1",
+   "t0_s": 0.0,
+   "t1_s": 3.0,
+   "what": "초기 자세 안정화 과정",
+   "why": "[확실] D424는 이 구간을 **재지 않았다** - `collect_from`이 안정화 뒤였다. 초기부터 서 있는 능력(A)은 이 창에서만 보인다"
+  },
+  {
+   "id": "W2",
+   "t0_s": 3.0,
+   "t1_s": 33.0,
+   "what": "기존 정지 측정 기준 (D424와 같은 창)",
+   "why": "[확실] 안정화 3 s + 창 30 s는 등록된 측정 조건이다. 같은 창이어야 D424의 수치(중앙값 0.019288 m)와 견줄 수 있다"
+  },
+  {
+   "id": "W3",
+   "t0_s": 30.0,
+   "t1_s": 60.0,
+   "what": "긴 안정화 이후의 정지 상태",
+   "why": "[확실] 과도응답이 시간상수 ≈145 s로 가라앉는다면 이 창의 값은 W2보다 작아야 한다. 정상 상태 값을 재는 창이다"
+  }
+ ],
+ "thresholds": {
+  "slip_median_m": 0.015,
+  "slip_p95_m": 0.03,
+  "lift_free_share_min": 1.0,
+  "base_speed_m_s": 0.03,
+  "head_rate_rad_s": 0.148
+ },
+ "criteria_source": "D423 PREREGISTER_STAGE1 · D425와 **같은 문턱·같은 창**",
+ "pose_name": "60초 관측 자세",
+ "pose_caveat": "[확실] 60 s 시점에도 발은 아직 움직인다(미끄러짐 0.462 mm/s · 시간상수 ≈143.65 s). 그러므로 이것을 **평형 자세라고 확정할 수 없다** - '60초 관측 자세'라고만 부르고, 이 자세가 정책의 고정점이라는 주장을 하지 않는다",
+ "pose_source": "[확실] D425 기록에는 관절 상태가 **없다**(발 xy·몸통 집계·기울기 뿐). 그래서 `base` 팔을 돌려 60 s 시점의 **실제 상태**를 뜬다 - 평균 보폭으로 자세를 만들지 않는다(지시서 2절)",
+ "snapshot_fields": [
+  "관절각 37",
+  "관절속도 37",
+  "몸통 위치·사원수",
+  "몸통 선속도·각속도",
+  "발 링크 위치·사원수·높이",
+  "발 법선력·접촉",
+  "제어기 목표각",
+  "정책의 이전 행동",
+  "기울기",
+  "보폭"
+ ],
+ "medoid_rule": "[확실] 특징마다 환경 **중앙값**을 중심으로, 중앙절대편차(MAD)로 나눈 L1 거리가 가장 작은 환경 **하나**를 고른다. MAD가 0인 특징은 기여 0으로 두고 이름을 남긴다. 동점이면 색인이 작은 쪽. **환경 평균을 쓰지 않는다** - 평균 자세는 어느 환경에서도 **실현되지 않은** 자세이고 물리적으로 가능한지도 모른다",
+ "medoid_features": [
+  "left_hip_pitch_joint",
+  "left_hip_roll_joint",
+  "left_hip_yaw_joint",
+  "left_knee_joint",
+  "left_ankle_pitch_joint",
+  "left_ankle_roll_joint",
+  "right_hip_pitch_joint",
+  "right_hip_roll_joint",
+  "right_hip_yaw_joint",
+  "right_knee_joint",
+  "right_ankle_pitch_joint",
+  "right_ankle_roll_joint",
+  "root_z_m",
+  "tilt_deg"
+ ],
+ "arms": [
+  {
+   "id": "base",
+   "what": "기존 초기 자세 (자산 기본 자세 + 리셋 속도 킥)",
+   "deployable": true,
+   "snapshot": true,
+   "why": "[확실] D425 2차와 **같은 조건**이다. 스냅샷을 뜨는 실행이 곧 기준선이 되므로 팔이 하나 더 들지 않는다. D425와 견주어 재현성도 본다"
+  },
+  {
+   "id": "restore",
+   "what": "환경별 60초 관측 자세를 **그대로 복원** (속도까지)",
+   "deployable": false,
+   "snapshot": false,
+   "why": "[확실] 환경마다 다른 상태를 쓰므로 **배치할 수 없다** - 자세 불일치가 원인인지 가리는 **진단용 상한**이다(지시서 5절). 복원은 리셋 속도 킥도 덮어쓰므로 '자세'와 '정지 출발'이 함께 들어간다"
+  },
+  {
+   "id": "pose1",
+   "what": "단일 60초 관측 자세를 `init_state`로 (리셋 킥은 그대로)",
+   "deployable": true,
+   "snapshot": false,
+   "why": "[확실] 환경 하나의 실현된 자세를 모든 환경의 기본 자세로 쓴다. 리셋 조건은 기준선과 **같게 두므로** 기준선과 직접 견줄 수 있고, 이것이 **실제로 배치 가능한** 유일한 팔이다"
+  }
+ ],
+ "stopping_rule": "[확실] 순서는 base → restore → pose1이다. **`restore`(진단용 상한)가 W1을 개선하지 못하면**(발 변위 중앙값과 들림 없는 환경 비율이 기준선과 구분되지 않으면) 자세 불일치 가설이 죽은 것이므로 **거기서 멈춘다** - `pose1`을 돌리지 않고 보고한다",
+ "cpu_gates": [
+  "단단한 한계에서 여유 ≥ 0.01 rad",
+  "발 높이 ≥ -0.001 m (지면 관통 없음)",
+  "스냅샷 시점에 **두 발 모두 접촉**",
+  "관절속도 ≤ 0.5 rad/s",
+  "몸통 속도 ≤ 0.05 m/s · 각속도 ≤ 0.2 rad/s",
+  "좌우 발이 몸통을 사이에 두고 벌어져 있다 (보폭 0.1~0.6 m)",
+  "몸통 높이 0.6~0.85 m",
+  "체크포인트 sha256 · 손 14관절 자르기 ON · 에피소드 ≥ 관찰 + 5 s · 최종 평가 시드 미사용",
+  "시뮬레이터에 쓴 값과 읽은 값의 차 ≤ 0.0001"
+ ],
+ "num_envs": 512,
+ "seed": 20261119,
+ "final_seed_forbidden": 20271119,
+ "training": 0,
+ "gpu_hours_reference": 0.045,
+ "gpu_hours_note": "[확실] 기준 0.045 h은 평가 **한 판**의 값이다. E-3은 세 판이 필요하다 - ① `base`(스냅샷을 뜨는 실행이자 기준선) ② `restore`(진단용 상한) ③ `pose1`(배치 가능한 단일 자세). 멈출 조건이 걸리면 두 판에서 끝난다. 배선 확인 한 판을 더 쓰므로 예상 총액은 **약 0.13 h**이고, 실측을 뒤에 적는다",
+ "out_of_scope": [
+  "PPO 재학습",
+  "GF 폐루프 실행",
+  "회피·복귀 평가",
+  "자산(USD) 변경",
+  "정책 가중치 변경",
+  "실물 전송"
+ ],
+ "preserved": [
+  "D403 논문의 수치와 판정",
+  "D425의 결과·판정 파일(덮어쓰지 않는다)",
+  "D424의 결과",
+  "R0clip 체크포인트와 손 관절 제한 설정"
+ ],
+ "forbidden_claims": "[확실] ① 초기 정지가 좋아져도 **회피 능력까지 개선됐다고 적지 않는다** - 회피를 재지 않는다 ② 환경별 복원(`restore`)의 결과를 '배치 가능한 초기 자세를 찾았다'로 적지 않는다 - 진단용 비교다 ③ 60 s 자세를 **평형**이라고 적지 않는다 ④ 30 s를 기다려 통과한 것을 '초기부터 완전 정지'로 적지 않는다 ⑤ 1시드 결과를 일반적 우월성으로 단정하지 않는다",
+ "_provenance": {
+  "source": "reports/f4/f4_init_pose_registration.json",
+  "script": "scripts/f4_init_pose_report.py",
+  "run_id": "f4_init_pose_registration",
+  "generating_commit_inferred": "eee34e6754bb",
+  "collected_at_commit": "ad81f4f",
+  "collected_at": "2026-11-22T17:03:27+00:00",
+  "source_sha256": "252806d134186ee290fe25947c924e8cc938f8b3f6245b9d07b10f5a3c6e6031",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

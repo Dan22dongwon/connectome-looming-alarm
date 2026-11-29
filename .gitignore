@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+dist/
+external/
+.env
+node_modules/

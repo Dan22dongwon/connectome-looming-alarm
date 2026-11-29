@@ -1,0 +1,10 @@
+{
+  "confidence": "[\ud655\uc2e4]",
+  "status": "PASS",
+  "files_scanned": 2889,
+  "git_objects_scanned": 0,
+  "commits_scanned": 0,
+  "findings": [],
+  "files_over_10MB": [],
+  "scope": "Known credential forms, private email, home paths, private endpoints and internal hostnames; gzip decoded. Network-base constants and public business contact are not private endpoints. Not an exhaustive legal or secret-absence guarantee."
+}

@@ -1,0 +1,622 @@
+{
+ "_provenance": {
+  "source": "reports/d448/time_audit.json · noise.json · noise_stats.json",
+  "script": "scripts/d448_time_audit.py · d448_noise.py · d448_noise_stats.py",
+  "run_id": "d448_cpu",
+  "generating_commit_inferred": "5e5c0346",
+  "collected_at_commit": "5e5c0346",
+  "collected_at": "2026-11-23T16:21:44+00:00"
+ },
+ "time_audit": {
+  "cases": [
+   {
+    "block": "resetcheck_TTC_d321",
+    "ep": 0,
+    "env": 3,
+    "loop_index_k": 38,
+    "t_since_reset_s": 0.78,
+    "t_run_s": 7.38,
+    "crop_file": "data/derived/d447_main/resetcheck_TTC_d321_ep0_crops.npz",
+    "crop_index_seen": 39,
+    "crop_max_frame_diff_last5": 0,
+    "crop_mean_gray": 238.0,
+    "ttc_score_recorded": false,
+    "ttc_score_at_alarm": null,
+    "ttc_counts_k-3..k": null,
+    "replay_seed20261203": {
+     "threshold": 0.388309,
+     "alarmed": 1,
+     "of": 32,
+     "first_alarm_s": {
+      "min": 0.8,
+      "median": 0.8,
+      "max": 0.8
+     },
+     "frames_with_count_ge1": 0.09436274509803921,
+     "frames_with_count_ge2": 0.0012254901960784314,
+     "detected_share": 0.0,
+     "score_when_count0": 0.16482,
+     "alarm_envs": [
+      3
+     ],
+     "max_count": 2.0
+    }
+   },
+   {
+    "block": "gf_TTC_d321_0.15",
+    "ep": 0,
+    "env": 11,
+    "loop_index_k": 106,
+    "t_since_reset_s": 2.14,
+    "t_run_s": 9.74,
+    "crop_file": "data/derived/d447_main/gf_TTC_d321_0.15_ep0_crops.npz",
+    "crop_index_seen": 107,
+    "crop_max_frame_diff_last5": 0,
+    "crop_mean_gray": 238.0,
+    "ttc_score_recorded": true,
+    "ttc_score_at_alarm": 0.38831,
+    "ttc_counts_k-3..k": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "replay_seed20261203": null
+   },
+   {
+    "block": "gf_TTC_d321_0.15",
+    "ep": 0,
+    "env": 31,
+    "loop_index_k": 176,
+    "t_since_reset_s": 3.54,
+    "t_run_s": 11.14,
+    "crop_file": "data/derived/d447_main/gf_TTC_d321_0.15_ep0_crops.npz",
+    "crop_index_seen": 177,
+    "crop_max_frame_diff_last5": 0,
+    "crop_mean_gray": 238.0,
+    "ttc_score_recorded": true,
+    "ttc_score_at_alarm": 0.38831,
+    "ttc_counts_k-3..k": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "replay_seed20261203": null
+   },
+   {
+    "block": "gf_TTC_d321_0.15",
+    "ep": 1,
+    "env": 2,
+    "loop_index_k": 220,
+    "t_since_reset_s": 4.42,
+    "t_run_s": 18.02,
+    "crop_file": "data/derived/d447_main/gf_TTC_d321_0.15_ep1_crops.npz",
+    "crop_index_seen": 221,
+    "crop_max_frame_diff_last5": 0,
+    "crop_mean_gray": 238.0,
+    "ttc_score_recorded": true,
+    "ttc_score_at_alarm": 0.38831,
+    "ttc_counts_k-3..k": [
+     1,
+     1,
+     2,
+     2
+    ],
+    "replay_seed20261203": null
+   }
+  ],
+  "same_set": "아니다 - 리셋 관문(1 s, 명령 0)과 비교 블록(6 s)은 다른 run_episode 호출이다",
+  "offset_note": "리셋 관문 경보: 루프 인덱스 k = 38 → 리셋 뒤 (k+1)·dt = 0.78 s. 재생 0.80 s는 크롭 0번(리셋 관측)을 한 프레임으로 셌기 때문이다(크롭 인덱스 39 = 루프 38). 같은 사건이다.",
+  "recording_gap": "리셋 관문은 use_gf=False라 TTC 점수가 기록되지 않았다(f4_d447_ttc_diag.py: `if use_gf and signal is not None`). 점수는 CPU 재생(같은 씨, 완전 재현)으로 채운다.",
+  "runs_in_order": [
+   {
+    "block": "gate_aim0.15",
+    "ep": 0,
+    "file": "data/derived/d447_main/gate_aim0.15_ep0.npz",
+    "steps": 140,
+    "run_step_start": 0
+   },
+   {
+    "block": "gate_far0.80",
+    "ep": 0,
+    "file": "data/derived/d447_main/gate_far0.80_ep0.npz",
+    "steps": 140,
+    "run_step_start": 140
+   },
+   {
+    "block": "resetcheck_G0",
+    "ep": 0,
+    "file": "data/derived/d447_main/resetcheck_G0_ep0.npz",
+    "steps": 50,
+    "run_step_start": 280
+   },
+   {
+    "block": "resetcheck_TTC_d321",
+    "ep": 0,
+    "file": "data/derived/d447_main/resetcheck_TTC_d321_ep0.npz",
+    "steps": 50,
+    "run_step_start": 330
+   },
+   {
+    "block": "gf_TTC_d321_0.15",
+    "ep": 0,
+    "file": "data/derived/d447_main/gf_TTC_d321_0.15_ep0.npz",
+    "steps": 300,
+    "run_step_start": 380
+   },
+   {
+    "block": "gf_TTC_d321_0.15",
+    "ep": 1,
+    "file": "data/derived/d447_main/gf_TTC_d321_0.15_ep1.npz",
+    "steps": 300,
+    "run_step_start": 680
+   },
+   {
+    "block": "gf_G0_0.15",
+    "ep": 0,
+    "file": "data/derived/d447_main/gf_G0_0.15_ep0.npz",
+    "steps": 300,
+    "run_step_start": 980
+   },
+   {
+    "block": "gf_G0_0.15",
+    "ep": 1,
+    "file": "data/derived/d447_main/gf_G0_0.15_ep1.npz",
+    "steps": 300,
+    "run_step_start": 1280
+   }
+  ]
+ },
+ "noise_stats": {
+  "ttc_real": {
+   "n_episodes": 1024,
+   "alarmed": 56,
+   "rate_6s": 0.0546875,
+   "cp95": [
+    0.0416,
+    0.0704
+   ],
+   "one_sided_upper95": 0.0679,
+   "first_alarm_quantiles_s": [
+    0.22,
+    2.06,
+    3.13,
+    4.81,
+    5.96
+   ],
+   "per_second_bins": [
+    {
+     "bin_s": [
+      0,
+      1
+     ],
+     "first_alarms": 8,
+     "env_s_at_risk": 1019.38,
+     "hazard_per_env_s": 0.00785
+    },
+    {
+     "bin_s": [
+      1,
+      2
+     ],
+     "first_alarms": 5,
+     "env_s_at_risk": 1014.64,
+     "hazard_per_env_s": 0.00493
+    },
+    {
+     "bin_s": [
+      2,
+      3
+     ],
+     "first_alarms": 14,
+     "env_s_at_risk": 1001.94,
+     "hazard_per_env_s": 0.01397
+    },
+    {
+     "bin_s": [
+      3,
+      4
+     ],
+     "first_alarms": 10,
+     "env_s_at_risk": 993.26,
+     "hazard_per_env_s": 0.01007
+    },
+    {
+     "bin_s": [
+      4,
+      5
+     ],
+     "first_alarms": 8,
+     "env_s_at_risk": 983.78,
+     "hazard_per_env_s": 0.00813
+    },
+    {
+     "bin_s": [
+      5,
+      6
+     ],
+     "first_alarms": 11,
+     "env_s_at_risk": 974.38,
+     "hazard_per_env_s": 0.01129
+    }
+   ],
+   "window_0_1": {
+    "first_alarms": 8,
+    "env_s": 1019.38,
+    "hazard": 0.007847907551649042
+   },
+   "window_1_6": {
+    "first_alarms": 48,
+    "env_s": 4968.0,
+    "hazard": 0.00966183574879227
+   },
+   "reset_increase_test": {
+    "null": "일정 위험 (0-1 s와 1-6 s 위험률 같음)",
+    "p_one_sided_greater": 0.7592015609553848,
+    "p_two_sided": 0.722691464587802,
+    "hazard_ratio_0_1_over_1_6": 0.8122584315956759
+   },
+   "unlatched_count_ge1_frac": {
+    "mean_0_1": 0.07498046875,
+    "mean_1_6": 0.07986328125000001,
+    "mean_0_1_excluding_first_5_frames_note": "0-1 s 구간에는 예열 1프레임 + 80 ms 창이 아직 차지 않은 앞 프레임이 들어 있다",
+    "sign_test_0_1_gt": 426,
+    "sign_test_0_1_lt": 530,
+    "sign_test_p_two_sided": 0.0008554438868738532
+   },
+   "score_at_first_alarm": [
+    0.38831
+   ],
+   "seeds": [
+    "20261301",
+    "20261302",
+    "20261303",
+    "20261304",
+    "20261305",
+    "20261306",
+    "20261307",
+    "20261308",
+    "20261309",
+    "20261310",
+    "20261311",
+    "20261312",
+    "20261313",
+    "20261314",
+    "20261315",
+    "20261316",
+    "20261317",
+    "20261318",
+    "20261319",
+    "20261320",
+    "20261321",
+    "20261322",
+    "20261323",
+    "20261324",
+    "20261325",
+    "20261326",
+    "20261327",
+    "20261328",
+    "20261329",
+    "20261330",
+    "20261331",
+    "20261332"
+   ]
+  },
+  "g0_real": {
+   "n_episodes": 256,
+   "alarmed": 0,
+   "rate_6s": 0.0,
+   "cp95": [
+    0.0,
+    0.0143
+   ],
+   "one_sided_upper95": 0.0116,
+   "first_alarm_quantiles_s": null,
+   "per_second_bins": [
+    {
+     "bin_s": [
+      0,
+      1
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      1,
+      2
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      2,
+      3
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      3,
+      4
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      4,
+      5
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      5,
+      6
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 256.0,
+     "hazard_per_env_s": 0.0
+    }
+   ],
+   "window_0_1": {
+    "first_alarms": 0,
+    "env_s": 256.0,
+    "hazard": 0.0
+   },
+   "window_1_6": {
+    "first_alarms": 0,
+    "env_s": 1280.0,
+    "hazard": 0.0
+   },
+   "unlatched_count_ge1_frac": {
+    "mean_0_1": 0.0003125,
+    "mean_1_6": 0.0003125,
+    "mean_0_1_excluding_first_5_frames_note": "0-1 s 구간에는 예열 1프레임 + 80 ms 창이 아직 차지 않은 앞 프레임이 들어 있다",
+    "sign_test_0_1_gt": 1,
+    "sign_test_0_1_lt": 5,
+    "sign_test_p_two_sided": 0.21875
+   },
+   "score_at_first_alarm": [],
+   "seeds": [
+    "20261301",
+    "20261302",
+    "20261303",
+    "20261304",
+    "20261305",
+    "20261306",
+    "20261307",
+    "20261308"
+   ]
+  },
+  "ttc_blank": {
+   "n_episodes": 512,
+   "alarmed": 26,
+   "rate_6s": 0.05078125,
+   "cp95": [
+    0.0334,
+    0.0735
+   ],
+   "one_sided_upper95": 0.0698,
+   "first_alarm_quantiles_s": [
+    0.28,
+    1.825,
+    2.93,
+    4.145,
+    5.98
+   ],
+   "per_second_bins": [
+    {
+     "bin_s": [
+      0,
+      1
+     ],
+     "first_alarms": 3,
+     "env_s_at_risk": 510.4,
+     "hazard_per_env_s": 0.00588
+    },
+    {
+     "bin_s": [
+      1,
+      2
+     ],
+     "first_alarms": 5,
+     "env_s_at_risk": 507.02,
+     "hazard_per_env_s": 0.00986
+    },
+    {
+     "bin_s": [
+      2,
+      3
+     ],
+     "first_alarms": 5,
+     "env_s_at_risk": 501.5,
+     "hazard_per_env_s": 0.00997
+    },
+    {
+     "bin_s": [
+      3,
+      4
+     ],
+     "first_alarms": 5,
+     "env_s_at_risk": 496.36,
+     "hazard_per_env_s": 0.01007
+    },
+    {
+     "bin_s": [
+      4,
+      5
+     ],
+     "first_alarms": 5,
+     "env_s_at_risk": 490.42,
+     "hazard_per_env_s": 0.0102
+    },
+    {
+     "bin_s": [
+      5,
+      6
+     ],
+     "first_alarms": 3,
+     "env_s_at_risk": 487.98,
+     "hazard_per_env_s": 0.00615
+    }
+   ],
+   "window_0_1": {
+    "first_alarms": 3,
+    "env_s": 510.4,
+    "hazard": 0.005877742946708464
+   },
+   "window_1_6": {
+    "first_alarms": 23,
+    "env_s": 2483.28,
+    "hazard": 0.009261943880673947
+   },
+   "reset_increase_test": {
+    "null": "일정 위험 (0-1 s와 1-6 s 위험률 같음)",
+    "p_one_sided_greater": 0.8444220085877105,
+    "p_two_sided": 0.6062173519433576,
+    "hazard_ratio_0_1_over_1_6": 0.6346122393348781
+   },
+   "unlatched_count_ge1_frac": {
+    "mean_0_1": 0.0744921875,
+    "mean_1_6": 0.08321875000000001,
+    "mean_0_1_excluding_first_5_frames_note": "0-1 s 구간에는 예열 1프레임 + 80 ms 창이 아직 차지 않은 앞 프레임이 들어 있다",
+    "sign_test_0_1_gt": 193,
+    "sign_test_0_1_lt": 290,
+    "sign_test_p_two_sided": 1.1760766222823589e-05
+   },
+   "score_at_first_alarm": [
+    0.38831
+   ],
+   "seeds": [
+    "20261301",
+    "20261302"
+   ]
+  },
+  "g0_blank": {
+   "n_episodes": 512,
+   "alarmed": 0,
+   "rate_6s": 0.0,
+   "cp95": [
+    0.0,
+    0.0072
+   ],
+   "one_sided_upper95": 0.0058,
+   "first_alarm_quantiles_s": null,
+   "per_second_bins": [
+    {
+     "bin_s": [
+      0,
+      1
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      1,
+      2
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      2,
+      3
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      3,
+      4
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      4,
+      5
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    },
+    {
+     "bin_s": [
+      5,
+      6
+     ],
+     "first_alarms": 0,
+     "env_s_at_risk": 512.0,
+     "hazard_per_env_s": 0.0
+    }
+   ],
+   "window_0_1": {
+    "first_alarms": 0,
+    "env_s": 512.0,
+    "hazard": 0.0
+   },
+   "window_1_6": {
+    "first_alarms": 0,
+    "env_s": 2560.0,
+    "hazard": 0.0
+   },
+   "unlatched_count_ge1_frac": {
+    "mean_0_1": 0.00015625,
+    "mean_1_6": 0.0001875,
+    "mean_0_1_excluding_first_5_frames_note": "0-1 s 구간에는 예열 1프레임 + 80 ms 창이 아직 차지 않은 앞 프레임이 들어 있다",
+    "sign_test_0_1_gt": 1,
+    "sign_test_0_1_lt": 6,
+    "sign_test_p_two_sided": 0.125
+   },
+   "score_at_first_alarm": [],
+   "seeds": [
+    "20261301",
+    "20261302"
+   ]
+  },
+  "predictions_ttc": {
+   "reset_check_32env_1s": {
+    "expected": 0.25113304165276934,
+    "p_ge1": 0.22208113093802206,
+    "upper95_count": 1
+   },
+   "reset_window_64env_s": {
+    "expected": 0.5022660833055387,
+    "upper95_count": 2
+   },
+   "null_32x6s": {
+    "expected": 1.75,
+    "p_le3": 0.9047410327145549
+   },
+   "D447_observed": {
+    "reset_check": "1/32",
+    "null_6s": "3/32"
+   }
+  },
+  "n_needed_upper95_below_0.10": {
+   "0.03": 46,
+   "0.055": 116,
+   "0.07": 264,
+   "0.09": 2416
+  }
+ }
+}

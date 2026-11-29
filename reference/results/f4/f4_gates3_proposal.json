@@ -1,0 +1,253 @@
+{
+ "stage": "f4_gates3_proposal",
+ "registered": "D414 §4 (다음 실험용 제안 - 등록 전이다)",
+ "fixes": {
+  "problem": "D412 S4는 '기준선 × 1.10'이었고 기준선이 정확히 0이라 문턱도 0이 되었다 - 상대 관문이 절대 관문으로 바뀌었다",
+  "kept": "등록된 S4와 그 판정은 **바꾸지 않는다** (지시서 §4)",
+  "guard": "`resolve_threshold`가 바닥 기준선 + 절대 문턱 없음을 `ValueError`로 거부한다 - 같은 빠뜨림을 코드가 막는다",
+  "separation": "`kind == 'physical'`은 어떤 마진도 받지 않는다. 상대 마진은 `kind == 'relative'`에만 쓴다",
+  "statistic": "천장 없는 누적량의 **평균**을 판정에서 뺀다 - `statistic_problems`가 거부한다"
+ },
+ "absolute_runaway_share": 0.02,
+ "runaway_definition_m": 0.1,
+ "confidence": 0.95,
+ "decision_rule": "정확(Clopper-Pearson) 95 % 상한이 문턱 이하일 때만 통과",
+ "gates": [
+  {
+   "id": "S4a",
+   "kind": "relative",
+   "metric": "runaway_share",
+   "statistic": "share",
+   "what": "30 s 정지 창에서 발 경로가 0.1 m를 넘은 환경의 비율",
+   "decide_on": "정확 95 % 상한이 문턱 이하",
+   "why": "S4의 자리를 메운다. 기준선이 0이어도 뜻이 바뀌지 않는다 - 바닥이면 절대 문턱 0.02로 갈아탄다",
+   "baseline": 0.0,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "error": null,
+   "baseline_passes": true,
+   "role": "선정관문"
+  },
+  {
+   "id": "S4b",
+   "kind": "relative",
+   "metric": "foot_travel_m",
+   "statistic": "median",
+   "what": "정지 창 발 경로의 **중앙값**",
+   "decide_on": "중앙값이 문턱 이하",
+   "why": "몸통이 나빠졌는지 본다. 꼬리와 몸통을 **따로** 보아야 '9 %가 평균을 지배'하는 일을 판정이 알아챈다",
+   "baseline": 0.0303,
+   "threshold": 0.033330000000000005,
+   "basis": "relative",
+   "margin_applied": true,
+   "threshold_relative": 0.033330000000000005,
+   "threshold_absolute": 0.05,
+   "error": null,
+   "baseline_passes": true,
+   "role": "선정관문"
+  },
+  {
+   "id": "S4c",
+   "kind": "physical",
+   "metric": "fall_rate",
+   "statistic": "share",
+   "what": "정지 창의 낙상 비율",
+   "decide_on": "관측 0 (상한은 보고만 한다)",
+   "why": "물리 안전이므로 마진으로 완화하지 않는다 (지시서 §4)",
+   "baseline": 0.0039,
+   "threshold": 0.0,
+   "basis": "absolute",
+   "margin_applied": false,
+   "error": null,
+   "baseline_passes": false,
+   "role": "진전관문 (기준선이 떨어진다 - 선정에 쓰지 못한다)"
+  },
+  {
+   "id": "S4d",
+   "kind": "physical",
+   "metric": "airborne_both_count",
+   "statistic": "count",
+   "what": "정지 창의 동시 공중 횟수",
+   "decide_on": "0",
+   "why": "등록 기준 ③과 같은 뜻을 유지한다 - 뜻을 바꾸면 과거와 못 견준다",
+   "baseline": 0.0,
+   "threshold": 0.0,
+   "basis": "absolute",
+   "margin_applied": false,
+   "error": null,
+   "baseline_passes": true,
+   "role": "선정관문"
+  }
+ ],
+ "rejected_statistics": [
+  {
+   "id": "S4(등록판)",
+   "why": "기준선 0에 상대 마진 1.10 → 문턱 0 → 뜻이 바뀐다"
+  },
+  {
+   "id": "발 이동 평균",
+   "why": "천장 없는 누적량의 평균은 꼬리가 지배한다"
+  },
+  {
+   "id": "발 이동 p95",
+   "why": "폭주 비율이 5 %를 넘나들면 p95가 몸통과 꼬리를 오간다"
+  }
+ ],
+ "sample_size": [
+  {
+   "n_envs": 256,
+   "max_pass_count": 0,
+   "resolution_zero_upper": 0.014306,
+   "pass_probability": {
+    "0": 1.0,
+    "0.002": 0.599,
+    "0.005": 0.2771,
+    "0.01": 0.0763,
+    "0.02": 0.0057,
+    "0.05": 0.0
+   }
+  },
+  {
+   "n_envs": 512,
+   "max_pass_count": 4,
+   "resolution_zero_upper": 0.007179,
+   "pass_probability": {
+    "0": 1.0,
+    "0.002": 0.996,
+    "0.005": 0.8835,
+    "0.01": 0.4187,
+    "0.02": 0.024,
+    "0.05": 0.0
+   }
+  },
+  {
+   "n_envs": 1024,
+   "max_pass_count": 11,
+   "resolution_zero_upper": 0.003596,
+   "pass_probability": {
+    "0": 1.0,
+    "0.002": 1.0,
+    "0.005": 0.9936,
+    "0.01": 0.6696,
+    "0.02": 0.016,
+    "0.05": 0.0
+   }
+  },
+  {
+   "n_envs": 2048,
+   "max_pass_count": 28,
+   "resolution_zero_upper": 0.0018,
+   "pass_probability": {
+    "0": 1.0,
+    "0.002": 1.0,
+    "0.005": 1.0,
+    "0.01": 0.9569,
+    "0.02": 0.0201,
+    "0.05": 0.0
+   }
+  }
+ ],
+ "recommended_envs": 512,
+ "recommended_envs_why": "환경 256개에서는 문턱 0.02을 통과할 수 있는 폭주 개수가 0개뿐이다 - 절대 문턱이 다시 '정확히 0'으로 퇴화한다. 512개면 4개까지 보이고도 통과할 수 있고, 참 비율 0.5 %인 조건을 88% 확률로 통과시킨다",
+ "required_envs_by_allowance": {
+  "0": 183,
+  "1": 277,
+  "2": 359,
+  "4": 509,
+  "8": 785
+ },
+ "applied_to_pilot_post_hoc": {
+  "P0": {
+   "k": 0,
+   "n": 256,
+   "share": 0.0,
+   "lower": 0.0,
+   "upper": 0.014306,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": true,
+   "point_passes": true
+  },
+  "P1": {
+   "k": 8,
+   "n": 256,
+   "share": 0.03125,
+   "lower": 0.013586,
+   "upper": 0.060644,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": false,
+   "point_passes": false
+  },
+  "P2": {
+   "k": 20,
+   "n": 256,
+   "share": 0.078125,
+   "lower": 0.048372,
+   "upper": 0.11808,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": false,
+   "point_passes": false
+  },
+  "P3": {
+   "k": 23,
+   "n": 256,
+   "share": 0.089844,
+   "lower": 0.057807,
+   "upper": 0.131758,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": false,
+   "point_passes": false
+  },
+  "P4": {
+   "k": 24,
+   "n": 256,
+   "share": 0.09375,
+   "lower": 0.060994,
+   "upper": 0.136278,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": false,
+   "point_passes": false
+  },
+  "P5": {
+   "k": 11,
+   "n": 256,
+   "share": 0.042969,
+   "lower": 0.021642,
+   "upper": 0.075581,
+   "confidence": 0.95,
+   "threshold": 0.02,
+   "basis": "absolute (기준선 바닥)",
+   "margin_applied": false,
+   "verdict": false,
+   "point_passes": false
+  }
+ },
+ "post_hoc_note": "[확실] 이 문턱은 **파일럿 결과를 보고** 정했다. 파일럿에 소급해 사전등록된 기준으로 쓰지 않는다 - 위 적용은 '새 기준으로 읽으면 어떻게 보이는가'일 뿐이고, 어느 조건도 통과하지 못한다는 점만 달라지지 않는다",
+ "note": "[확실] 물리 안전 한계(낙상·동시 공중)는 1.10이든 다른 값이든 어떤 상대 마진으로도 완화하지 않는다",
+ "_provenance": {
+  "source": "reports/f4/f4_gates3_proposal.json",
+  "script": "scripts/f4_gates3.py",
+  "run_id": "f4_gates3_proposal",
+  "generating_commit_inferred": "6727858a15fc",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "1bb651f21f714900e3257756e04c9eca0f1438c867f2ffe8c60c00ee01934251",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "figure": "fig06_learning_curves",
+ "caption": "관문별 ① 학습 곡선. 4차는 한쪽 쏠림(실선과 파선이 벌어짐), 6차에서 좁혀지고, 8차(모방 초기화)에서 둘 다 규칙 수준에 닿는다",
+ "note": "곡선 점은 1에피소드/환경 평가라 ±0.03 흔들린다",
+ "inputs": [
+  {
+   "path": "results/f3_design/f3_rule_baseline.json",
+   "run_id": "f3_lead_check",
+   "script": "scripts/f3_lead_check.py",
+   "generating_commit_inferred": "75de9b03a3dc",
+   "sha256": "d4452d25f8391f59c7daea39bded6ac55a69fd1780faf0716c34b089dd626780",
+   "source_sha256_12": "f2e401ebbb10"
+  },
+  {
+   "path": "results/f3_gate/f3_gate4_oracle.json",
+   "run_id": "f3_oracle_seed20271101_it240",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "8f53dd70b824",
+   "sha256": "4d3c98a38de1e5293bbf4c6065a077abc1fcf58d73a481933cfbc788bef51a35",
+   "source_sha256_12": "5485c4454c29"
+  },
+  {
+   "path": "results/f3_gate/f3_gate6_oracle.json",
+   "run_id": "f3_oracle_seed20271101_it240",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "8fbdb7794ca2",
+   "sha256": "1692b6ed5ec872451c79ad3e72f7bf5ee5aed74d2c2da2244596297a30cdf766",
+   "source_sha256_12": "3b3c581da6c6"
+  },
+  {
+   "path": "results/f3_gate/f3_gate7_oracle.json",
+   "run_id": "f3_oracle_seed20271101_it600",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "74f513c93356",
+   "sha256": "60f513f54fd6722220b81ff3bc7b9956729a39ab6660d1731093a92a56deaa28",
+   "source_sha256_12": "fa30329149f3"
+  },
+  {
+   "path": "results/f3_gate/f3_gate8_oracle.json",
+   "run_id": "f3_oracle_seed20271101_it600",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "74f513c93356",
+   "sha256": "ec2e3fc988adefac1aaeb0f21622403463d952628bda6871c8a721fbf088c784",
+   "source_sha256_12": "a5921925d485"
+  },
+  {
+   "path": "results/f3_gate/f3_gate8_constant_alarm.json",
+   "run_id": "f3_constant_alarm_seed20271101_it600",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "6304f5af4a34",
+   "sha256": "f24da57e2aca036d42270beb75f8bfb96e0aba6f77e555217545bd33109fd323",
+   "source_sha256_12": "d3251071bb2d"
+  },
+  {
+   "path": "results/f3_gate/f3_gate8_constant_silent.json",
+   "run_id": "f3_constant_silent_seed20271101_it600",
+   "script": "scripts/f3_train.py",
+   "generating_commit_inferred": "2e3473ac70bf",
+   "sha256": "fb19369c45d67a0a7ec5a42a5a65731dc6ce010edf35fbc40cc9db3ff98fd966",
+   "source_sha256_12": "375ecc394a97"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig06*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:03+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

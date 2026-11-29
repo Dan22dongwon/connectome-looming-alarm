@@ -1,0 +1,2039 @@
+{
+ "stage": "f3_loop_table",
+ "registered": "D196 (사전 등록) · D178 (간격) · D112 (정면 띠) · D192 5항",
+ "basis": "**폐루프가 주 결과**다 (D154 조건 4). 대리 값은 같은 회에서 같은 정책으로 재서 나란히 적는다",
+ "split": "dev (규칙 11: test 분할은 열지 않았다)",
+ "prefix": "f3_loopc_",
+ "n_runs": 25,
+ "inputs": {
+  "surrogate_circuit_gf": {
+   "label": "⑥ GF 단독 (DNp01 2세포)",
+   "detector": "circuit_gf",
+   "seeds": [
+    {
+     "seed": 20230907,
+     "closed_loop_avoid_rate": 0.4225,
+     "closed_loop_n_ball": 632,
+     "surrogate_avoid_rate": 0.3742,
+     "gap": 0.0483,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.0042,
+     "source": "f3_loopc_surrogate_circuit_gf_seed20230907.json"
+    },
+    {
+     "seed": 20240312,
+     "closed_loop_avoid_rate": 0.4049,
+     "closed_loop_n_ball": 647,
+     "surrogate_avoid_rate": 0.3344,
+     "gap": 0.0705,
+     "selected_iteration": "200",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_circuit_gf_seed20240312.json"
+    },
+    {
+     "seed": 20250615,
+     "closed_loop_avoid_rate": 0.3564,
+     "closed_loop_n_ball": 651,
+     "surrogate_avoid_rate": 0.3627,
+     "gap": 0.0063,
+     "selected_iteration": "300",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0015,
+     "source": "f3_loopc_surrogate_circuit_gf_seed20250615.json"
+    },
+    {
+     "seed": 20261019,
+     "closed_loop_avoid_rate": 0.4095,
+     "closed_loop_n_ball": 652,
+     "surrogate_avoid_rate": 0.3485,
+     "gap": 0.061,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_circuit_gf_seed20261019.json"
+    },
+    {
+     "seed": 20271101,
+     "closed_loop_avoid_rate": 0.358,
+     "closed_loop_n_ball": 662,
+     "surrogate_avoid_rate": 0.3333,
+     "gap": 0.0247,
+     "selected_iteration": "200",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0063,
+     "source": "f3_loopc_surrogate_circuit_gf_seed20271101.json"
+    }
+   ],
+   "missing_seeds": [],
+   "closed_loop": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.39,
+     "ci95": [
+      0.3666,
+      0.4137
+     ],
+     "per_seed_rates": [
+      0.4225,
+      0.4049,
+      0.3564,
+      0.4095,
+      0.358
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "surrogate": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.3506,
+     "ci95": [
+      0.337,
+      0.3644
+     ],
+     "per_seed_rates": [
+      0.3742,
+      0.3344,
+      0.3627,
+      0.3485,
+      0.3333
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "gap": {
+    "registered": "D178: 입력별 |대리 − 폐루프|. 0.05 초과가 하나라도 있으면 멈춘다",
+    "statistic": "시드별 짝 차이의 평균의 절댓값",
+    "point": 0.0396,
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "gap": 0.0483
+     },
+     {
+      "seed": 20240312,
+      "gap": 0.0705
+     },
+     {
+      "seed": 20250615,
+      "gap": 0.0063
+     },
+     {
+      "seed": 20261019,
+      "gap": 0.061
+     },
+     {
+      "seed": 20271101,
+      "gap": 0.0247
+     }
+    ],
+    "max_per_seed": 0.0705,
+    "signed": {
+     "n_shared_seeds": 5,
+     "per_seed": [
+      {
+       "seed": 20230907,
+       "diff": -0.0483
+      },
+      {
+       "seed": 20240312,
+       "diff": -0.0705
+      },
+      {
+       "seed": 20250615,
+       "diff": 0.0063
+      },
+      {
+       "seed": 20261019,
+       "diff": -0.061
+      },
+      {
+       "seed": 20271101,
+       "diff": -0.0247
+      }
+     ],
+     "unmatched_a": [],
+     "unmatched_b": [],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+     "point": -0.0396,
+     "ci95": [
+      -0.0623,
+      -0.0134
+     ],
+     "n_seeds_same_direction": 4,
+     "direction_unanimous": false,
+     "direction_phrase": "4/5 시드 같은 방향",
+     "excludes_zero": true,
+     "order_claimable": true,
+     "direction": "A < B",
+     "caveat": null
+    },
+    "n_seeds_without_gap": 0,
+    "reason": null
+   },
+   "collapse": {
+    "n_seeds": 5,
+    "n_collapsed": 2,
+    "rate": 0.4,
+    "collapsed_seeds": [
+     20230907,
+     20261019
+    ],
+    "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+   },
+   "frontal": {
+    "frontal_deg": 5.0,
+    "registered": "D112: 정면 띠(±5°)는 **따로** 적는다",
+    "source": "같은 회의 폐루프 에피소드 기록",
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.2579,
+     "ci95": [
+      0.2163,
+      0.2989
+     ],
+     "per_seed_rates": [
+      0.2079,
+      0.3,
+      0.1964,
+      0.2917,
+      0.3028
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    },
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "n_ball": 101,
+      "n_avoided": 21,
+      "avoid_rate": 0.2079
+     },
+     {
+      "seed": 20240312,
+      "n_ball": 90,
+      "n_avoided": 27,
+      "avoid_rate": 0.3
+     },
+     {
+      "seed": 20250615,
+      "n_ball": 112,
+      "n_avoided": 22,
+      "avoid_rate": 0.1964
+     },
+     {
+      "seed": 20261019,
+      "n_ball": 96,
+      "n_avoided": 28,
+      "avoid_rate": 0.2917
+     },
+     {
+      "seed": 20271101,
+      "n_ball": 109,
+      "n_avoided": 33,
+      "avoid_rate": 0.3028
+     }
+    ],
+    "reason": null
+   }
+  },
+  "surrogate_circuit_pattern": {
+   "label": "② DN 패턴 (31세포)",
+   "detector": "circuit_pattern",
+   "seeds": [
+    {
+     "seed": 20230907,
+     "closed_loop_avoid_rate": 0.2515,
+     "closed_loop_n_ball": 652,
+     "surrogate_avoid_rate": 0.1886,
+     "gap": 0.0629,
+     "selected_iteration": "500",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0223,
+     "source": "f3_loopc_surrogate_circuit_pattern_seed20230907.json"
+    },
+    {
+     "seed": 20240312,
+     "closed_loop_avoid_rate": 0.221,
+     "closed_loop_n_ball": 656,
+     "surrogate_avoid_rate": 0.1796,
+     "gap": 0.0414,
+     "selected_iteration": "400",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0149,
+     "source": "f3_loopc_surrogate_circuit_pattern_seed20240312.json"
+    },
+    {
+     "seed": 20250615,
+     "closed_loop_avoid_rate": 0.2298,
+     "closed_loop_n_ball": 657,
+     "surrogate_avoid_rate": 0.2077,
+     "gap": 0.0221,
+     "selected_iteration": "600",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0292,
+     "source": "f3_loopc_surrogate_circuit_pattern_seed20250615.json"
+    },
+    {
+     "seed": 20261019,
+     "closed_loop_avoid_rate": 0.197,
+     "closed_loop_n_ball": 665,
+     "surrogate_avoid_rate": 0.206,
+     "gap": 0.009,
+     "selected_iteration": "500",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0246,
+     "source": "f3_loopc_surrogate_circuit_pattern_seed20261019.json"
+    },
+    {
+     "seed": 20271101,
+     "closed_loop_avoid_rate": 0.2215,
+     "closed_loop_n_ball": 650,
+     "surrogate_avoid_rate": 0.2144,
+     "gap": 0.0071,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.031,
+     "source": "f3_loopc_surrogate_circuit_pattern_seed20271101.json"
+    }
+   ],
+   "missing_seeds": [],
+   "closed_loop": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.2241,
+     "ci95": [
+      0.2083,
+      0.2396
+     ],
+     "per_seed_rates": [
+      0.2515,
+      0.221,
+      0.2298,
+      0.197,
+      0.2215
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "surrogate": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1992,
+     "ci95": [
+      0.1883,
+      0.21
+     ],
+     "per_seed_rates": [
+      0.1886,
+      0.1796,
+      0.2077,
+      0.206,
+      0.2144
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "gap": {
+    "registered": "D178: 입력별 |대리 − 폐루프|. 0.05 초과가 하나라도 있으면 멈춘다",
+    "statistic": "시드별 짝 차이의 평균의 절댓값",
+    "point": 0.0249,
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "gap": 0.0629
+     },
+     {
+      "seed": 20240312,
+      "gap": 0.0414
+     },
+     {
+      "seed": 20250615,
+      "gap": 0.0221
+     },
+     {
+      "seed": 20261019,
+      "gap": 0.009
+     },
+     {
+      "seed": 20271101,
+      "gap": 0.0071
+     }
+    ],
+    "max_per_seed": 0.0629,
+    "signed": {
+     "n_shared_seeds": 5,
+     "per_seed": [
+      {
+       "seed": 20230907,
+       "diff": -0.0629
+      },
+      {
+       "seed": 20240312,
+       "diff": -0.0414
+      },
+      {
+       "seed": 20250615,
+       "diff": -0.0221
+      },
+      {
+       "seed": 20261019,
+       "diff": 0.009
+      },
+      {
+       "seed": 20271101,
+       "diff": -0.0071
+      }
+     ],
+     "unmatched_a": [],
+     "unmatched_b": [],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+     "point": -0.0249,
+     "ci95": [
+      -0.0474,
+      -0.0037
+     ],
+     "n_seeds_same_direction": 4,
+     "direction_unanimous": false,
+     "direction_phrase": "4/5 시드 같은 방향",
+     "excludes_zero": true,
+     "order_claimable": true,
+     "direction": "A < B",
+     "caveat": null
+    },
+    "n_seeds_without_gap": 0,
+    "reason": null
+   },
+   "collapse": {
+    "n_seeds": 5,
+    "n_collapsed": 1,
+    "rate": 0.2,
+    "collapsed_seeds": [
+     20271101
+    ],
+    "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+   },
+   "frontal": {
+    "frontal_deg": 5.0,
+    "registered": "D112: 정면 띠(±5°)는 **따로** 적는다",
+    "source": "같은 회의 폐루프 에피소드 기록",
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1286,
+     "ci95": [
+      0.0985,
+      0.1644
+     ],
+     "per_seed_rates": [
+      0.1593,
+      0.1798,
+      0.0935,
+      0.0804,
+      0.1495
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    },
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "n_ball": 113,
+      "n_avoided": 18,
+      "avoid_rate": 0.1593
+     },
+     {
+      "seed": 20240312,
+      "n_ball": 89,
+      "n_avoided": 16,
+      "avoid_rate": 0.1798
+     },
+     {
+      "seed": 20250615,
+      "n_ball": 139,
+      "n_avoided": 13,
+      "avoid_rate": 0.0935
+     },
+     {
+      "seed": 20261019,
+      "n_ball": 112,
+      "n_avoided": 9,
+      "avoid_rate": 0.0804
+     },
+     {
+      "seed": 20271101,
+      "n_ball": 107,
+      "n_avoided": 16,
+      "avoid_rate": 0.1495
+     }
+    ],
+    "reason": null
+   }
+  },
+  "surrogate_circuit_shuffled": {
+   "label": "③ 섞은 회로",
+   "detector": "circuit_shuffled",
+   "seeds": [
+    {
+     "seed": 20230907,
+     "closed_loop_avoid_rate": 0.1758,
+     "closed_loop_n_ball": 654,
+     "surrogate_avoid_rate": 0.148,
+     "gap": 0.0278,
+     "selected_iteration": "100",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0015,
+     "source": "f3_loopc_surrogate_circuit_shuffled_seed20230907.json"
+    },
+    {
+     "seed": 20240312,
+     "closed_loop_avoid_rate": 0.1685,
+     "closed_loop_n_ball": 647,
+     "surrogate_avoid_rate": 0.1584,
+     "gap": 0.0101,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_circuit_shuffled_seed20240312.json"
+    },
+    {
+     "seed": 20250615,
+     "closed_loop_avoid_rate": 0.1682,
+     "closed_loop_n_ball": 672,
+     "surrogate_avoid_rate": 0.1611,
+     "gap": 0.0071,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_circuit_shuffled_seed20250615.json"
+    },
+    {
+     "seed": 20261019,
+     "closed_loop_avoid_rate": 0.1606,
+     "closed_loop_n_ball": 660,
+     "surrogate_avoid_rate": 0.1572,
+     "gap": 0.0034,
+     "selected_iteration": "100",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_circuit_shuffled_seed20261019.json"
+    },
+    {
+     "seed": 20271101,
+     "closed_loop_avoid_rate": 0.1554,
+     "closed_loop_n_ball": 650,
+     "surrogate_avoid_rate": 0.1661,
+     "gap": 0.0107,
+     "selected_iteration": "600",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0028,
+     "source": "f3_loopc_surrogate_circuit_shuffled_seed20271101.json"
+    }
+   ],
+   "missing_seeds": [],
+   "closed_loop": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1657,
+     "ci95": [
+      0.1596,
+      0.1714
+     ],
+     "per_seed_rates": [
+      0.1758,
+      0.1685,
+      0.1682,
+      0.1606,
+      0.1554
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "surrogate": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1582,
+     "ci95": [
+      0.1525,
+      0.163
+     ],
+     "per_seed_rates": [
+      0.148,
+      0.1584,
+      0.1611,
+      0.1572,
+      0.1661
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "gap": {
+    "registered": "D178: 입력별 |대리 − 폐루프|. 0.05 초과가 하나라도 있으면 멈춘다",
+    "statistic": "시드별 짝 차이의 평균의 절댓값",
+    "point": 0.0075,
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "gap": 0.0278
+     },
+     {
+      "seed": 20240312,
+      "gap": 0.0101
+     },
+     {
+      "seed": 20250615,
+      "gap": 0.0071
+     },
+     {
+      "seed": 20261019,
+      "gap": 0.0034
+     },
+     {
+      "seed": 20271101,
+      "gap": 0.0107
+     }
+    ],
+    "max_per_seed": 0.0278,
+    "signed": {
+     "n_shared_seeds": 5,
+     "per_seed": [
+      {
+       "seed": 20230907,
+       "diff": -0.0278
+      },
+      {
+       "seed": 20240312,
+       "diff": -0.0101
+      },
+      {
+       "seed": 20250615,
+       "diff": -0.0071
+      },
+      {
+       "seed": 20261019,
+       "diff": -0.0034
+      },
+      {
+       "seed": 20271101,
+       "diff": 0.0107
+      }
+     ],
+     "unmatched_a": [],
+     "unmatched_b": [],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+     "point": -0.0075,
+     "ci95": [
+      -0.0194,
+      0.003
+     ],
+     "n_seeds_same_direction": 4,
+     "direction_unanimous": false,
+     "direction_phrase": "4/5 시드 같은 방향",
+     "excludes_zero": false,
+     "order_claimable": false,
+     "direction": null,
+     "caveat": null
+    },
+    "n_seeds_without_gap": 0,
+    "reason": null
+   },
+   "collapse": {
+    "n_seeds": 5,
+    "n_collapsed": 2,
+    "rate": 0.4,
+    "collapsed_seeds": [
+     20240312,
+     20250615
+    ],
+    "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+   },
+   "frontal": {
+    "frontal_deg": 5.0,
+    "registered": "D112: 정면 띠(±5°)는 **따로** 적는다",
+    "source": "같은 회의 폐루프 에피소드 기록",
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.0983,
+     "ci95": [
+      0.0659,
+      0.1282
+     ],
+     "per_seed_rates": [
+      0.099,
+      0.1415,
+      0.0826,
+      0.1287,
+      0.0392
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    },
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "n_ball": 101,
+      "n_avoided": 10,
+      "avoid_rate": 0.099
+     },
+     {
+      "seed": 20240312,
+      "n_ball": 106,
+      "n_avoided": 15,
+      "avoid_rate": 0.1415
+     },
+     {
+      "seed": 20250615,
+      "n_ball": 109,
+      "n_avoided": 9,
+      "avoid_rate": 0.0826
+     },
+     {
+      "seed": 20261019,
+      "n_ball": 101,
+      "n_avoided": 13,
+      "avoid_rate": 0.1287
+     },
+     {
+      "seed": 20271101,
+      "n_ball": 102,
+      "n_avoided": 4,
+      "avoid_rate": 0.0392
+     }
+    ],
+    "reason": null
+   }
+  },
+  "surrogate_engineered": {
+   "label": "④ 공학식",
+   "detector": "engineered",
+   "seeds": [
+    {
+     "seed": 20230907,
+     "closed_loop_avoid_rate": 0.2171,
+     "closed_loop_n_ball": 645,
+     "surrogate_avoid_rate": 0.2043,
+     "gap": 0.0128,
+     "selected_iteration": "100",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_engineered_seed20230907.json"
+    },
+    {
+     "seed": 20240312,
+     "closed_loop_avoid_rate": 0.2312,
+     "closed_loop_n_ball": 653,
+     "surrogate_avoid_rate": 0.2123,
+     "gap": 0.0189,
+     "selected_iteration": "200",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0015,
+     "source": "f3_loopc_surrogate_engineered_seed20240312.json"
+    },
+    {
+     "seed": 20250615,
+     "closed_loop_avoid_rate": 0.1881,
+     "closed_loop_n_ball": 654,
+     "surrogate_avoid_rate": 0.2136,
+     "gap": 0.0255,
+     "selected_iteration": "0",
+     "collapsed": true,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_engineered_seed20250615.json"
+    },
+    {
+     "seed": 20261019,
+     "closed_loop_avoid_rate": 0.2226,
+     "closed_loop_n_ball": 647,
+     "surrogate_avoid_rate": 0.21,
+     "gap": 0.0126,
+     "selected_iteration": "500",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0,
+     "source": "f3_loopc_surrogate_engineered_seed20261019.json"
+    },
+    {
+     "seed": 20271101,
+     "closed_loop_avoid_rate": 0.2144,
+     "closed_loop_n_ball": 653,
+     "surrogate_avoid_rate": 0.1848,
+     "gap": 0.0296,
+     "selected_iteration": "400",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.003,
+     "source": "f3_loopc_surrogate_engineered_seed20271101.json"
+    }
+   ],
+   "missing_seeds": [],
+   "closed_loop": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.2146,
+     "ci95": [
+      0.2002,
+      0.2256
+     ],
+     "per_seed_rates": [
+      0.2171,
+      0.2312,
+      0.1881,
+      0.2226,
+      0.2144
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "surrogate": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.205,
+     "ci95": [
+      0.1944,
+      0.2124
+     ],
+     "per_seed_rates": [
+      0.2043,
+      0.2123,
+      0.2136,
+      0.21,
+      0.1848
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "gap": {
+    "registered": "D178: 입력별 |대리 − 폐루프|. 0.05 초과가 하나라도 있으면 멈춘다",
+    "statistic": "시드별 짝 차이의 평균의 절댓값",
+    "point": 0.0097,
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "gap": 0.0128
+     },
+     {
+      "seed": 20240312,
+      "gap": 0.0189
+     },
+     {
+      "seed": 20250615,
+      "gap": 0.0255
+     },
+     {
+      "seed": 20261019,
+      "gap": 0.0126
+     },
+     {
+      "seed": 20271101,
+      "gap": 0.0296
+     }
+    ],
+    "max_per_seed": 0.0296,
+    "signed": {
+     "n_shared_seeds": 5,
+     "per_seed": [
+      {
+       "seed": 20230907,
+       "diff": -0.0128
+      },
+      {
+       "seed": 20240312,
+       "diff": -0.0189
+      },
+      {
+       "seed": 20250615,
+       "diff": 0.0255
+      },
+      {
+       "seed": 20261019,
+       "diff": -0.0126
+      },
+      {
+       "seed": 20271101,
+       "diff": -0.0296
+      }
+     ],
+     "unmatched_a": [],
+     "unmatched_b": [],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+     "point": -0.0097,
+     "ci95": [
+      -0.0229,
+      0.009
+     ],
+     "n_seeds_same_direction": 4,
+     "direction_unanimous": false,
+     "direction_phrase": "4/5 시드 같은 방향",
+     "excludes_zero": false,
+     "order_claimable": false,
+     "direction": null,
+     "caveat": null
+    },
+    "n_seeds_without_gap": 0,
+    "reason": null
+   },
+   "collapse": {
+    "n_seeds": 5,
+    "n_collapsed": 1,
+    "rate": 0.2,
+    "collapsed_seeds": [
+     20250615
+    ],
+    "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+   },
+   "frontal": {
+    "frontal_deg": 5.0,
+    "registered": "D112: 정면 띠(±5°)는 **따로** 적는다",
+    "source": "같은 회의 폐루프 에피소드 기록",
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1855,
+     "ci95": [
+      0.1596,
+      0.2066
+     ],
+     "per_seed_rates": [
+      0.1964,
+      0.18,
+      0.1897,
+      0.1354,
+      0.2222
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    },
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "n_ball": 112,
+      "n_avoided": 22,
+      "avoid_rate": 0.1964
+     },
+     {
+      "seed": 20240312,
+      "n_ball": 100,
+      "n_avoided": 18,
+      "avoid_rate": 0.18
+     },
+     {
+      "seed": 20250615,
+      "n_ball": 116,
+      "n_avoided": 22,
+      "avoid_rate": 0.1897
+     },
+     {
+      "seed": 20261019,
+      "n_ball": 96,
+      "n_avoided": 13,
+      "avoid_rate": 0.1354
+     },
+     {
+      "seed": 20271101,
+      "n_ball": 99,
+      "n_avoided": 22,
+      "avoid_rate": 0.2222
+     }
+    ],
+    "reason": null
+   }
+  },
+  "surrogate_ttc_integrator": {
+   "label": "⑦ 단순 TTC 적분",
+   "detector": "ttc_integrator",
+   "seeds": [
+    {
+     "seed": 20230907,
+     "closed_loop_avoid_rate": 0.1463,
+     "closed_loop_n_ball": 663,
+     "surrogate_avoid_rate": 0.134,
+     "gap": 0.0123,
+     "selected_iteration": "100",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0015,
+     "source": "f3_loopc_surrogate_ttc_integrator_seed20230907.json"
+    },
+    {
+     "seed": 20240312,
+     "closed_loop_avoid_rate": 0.1824,
+     "closed_loop_n_ball": 658,
+     "surrogate_avoid_rate": 0.155,
+     "gap": 0.0274,
+     "selected_iteration": "100",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0029,
+     "source": "f3_loopc_surrogate_ttc_integrator_seed20240312.json"
+    },
+    {
+     "seed": 20250615,
+     "closed_loop_avoid_rate": 0.139,
+     "closed_loop_n_ball": 662,
+     "surrogate_avoid_rate": 0.1376,
+     "gap": 0.0014,
+     "selected_iteration": "600",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0044,
+     "source": "f3_loopc_surrogate_ttc_integrator_seed20250615.json"
+    },
+    {
+     "seed": 20261019,
+     "closed_loop_avoid_rate": 0.1299,
+     "closed_loop_n_ball": 662,
+     "surrogate_avoid_rate": 0.1364,
+     "gap": 0.0065,
+     "selected_iteration": "400",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.003,
+     "source": "f3_loopc_surrogate_ttc_integrator_seed20261019.json"
+    },
+    {
+     "seed": 20271101,
+     "closed_loop_avoid_rate": 0.1355,
+     "closed_loop_n_ball": 657,
+     "surrogate_avoid_rate": 0.1646,
+     "gap": 0.0291,
+     "selected_iteration": "300",
+     "collapsed": false,
+     "false_alarm_rate_per_episode": 0.0056,
+     "source": "f3_loopc_surrogate_ttc_integrator_seed20271101.json"
+    }
+   ],
+   "missing_seeds": [],
+   "closed_loop": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1466,
+     "ci95": [
+      0.1339,
+      0.1649
+     ],
+     "per_seed_rates": [
+      0.1463,
+      0.1824,
+      0.139,
+      0.1299,
+      0.1355
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "surrogate": {
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.1454,
+     "ci95": [
+      0.1357,
+      0.1569
+     ],
+     "per_seed_rates": [
+      0.134,
+      0.155,
+      0.1376,
+      0.1364,
+      0.1646
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    }
+   },
+   "gap": {
+    "registered": "D178: 입력별 |대리 − 폐루프|. 0.05 초과가 하나라도 있으면 멈춘다",
+    "statistic": "시드별 짝 차이의 평균의 절댓값",
+    "point": 0.0011,
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "gap": 0.0123
+     },
+     {
+      "seed": 20240312,
+      "gap": 0.0274
+     },
+     {
+      "seed": 20250615,
+      "gap": 0.0014
+     },
+     {
+      "seed": 20261019,
+      "gap": 0.0065
+     },
+     {
+      "seed": 20271101,
+      "gap": 0.0291
+     }
+    ],
+    "max_per_seed": 0.0291,
+    "signed": {
+     "n_shared_seeds": 5,
+     "per_seed": [
+      {
+       "seed": 20230907,
+       "diff": -0.0123
+      },
+      {
+       "seed": 20240312,
+       "diff": -0.0274
+      },
+      {
+       "seed": 20250615,
+       "diff": -0.0014
+      },
+      {
+       "seed": 20261019,
+       "diff": 0.0065
+      },
+      {
+       "seed": 20271101,
+       "diff": 0.0291
+      }
+     ],
+     "unmatched_a": [],
+     "unmatched_b": [],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+     "point": -0.0011,
+     "ci95": [
+      -0.0162,
+      0.0155
+     ],
+     "n_seeds_same_direction": 3,
+     "direction_unanimous": false,
+     "direction_phrase": "3/5 시드 같은 방향",
+     "excludes_zero": false,
+     "order_claimable": false,
+     "direction": null,
+     "caveat": null
+    },
+    "n_seeds_without_gap": 0,
+    "reason": null
+   },
+   "collapse": {
+    "n_seeds": 5,
+    "n_collapsed": 0,
+    "rate": 0.0,
+    "collapsed_seeds": [],
+    "note": "붕괴 = 학습 체크포인트가 전부 비자격 → 모방 초기화가 선택됐다"
+   },
+   "frontal": {
+    "frontal_deg": 5.0,
+    "registered": "D112: 정면 띠(±5°)는 **따로** 적는다",
+    "source": "같은 회의 폐루프 에피소드 기록",
+    "cluster_bootstrap": {
+     "n_seeds": 5,
+     "point": 0.134,
+     "ci95": [
+      0.1132,
+      0.1516
+     ],
+     "per_seed_rates": [
+      0.1,
+      0.1505,
+      0.1574,
+      0.1415,
+      0.1224
+     ],
+     "cluster": "시드",
+     "iters": 10000,
+     "bootstrap_seed": 20271101,
+     "caveat": null
+    },
+    "per_seed": [
+     {
+      "seed": 20230907,
+      "n_ball": 110,
+      "n_avoided": 11,
+      "avoid_rate": 0.1
+     },
+     {
+      "seed": 20240312,
+      "n_ball": 93,
+      "n_avoided": 14,
+      "avoid_rate": 0.1505
+     },
+     {
+      "seed": 20250615,
+      "n_ball": 108,
+      "n_avoided": 17,
+      "avoid_rate": 0.1574
+     },
+     {
+      "seed": 20261019,
+      "n_ball": 106,
+      "n_avoided": 15,
+      "avoid_rate": 0.1415
+     },
+     {
+      "seed": 20271101,
+      "n_ball": 98,
+      "n_avoided": 12,
+      "avoid_rate": 0.1224
+     }
+    ],
+    "reason": null
+   }
+  }
+ },
+ "missing_inputs": [],
+ "gap_verdict": {
+  "registered": "D178",
+  "threshold": 0.05,
+  "gaps": {
+   "surrogate_circuit_gf": 0.0396,
+   "surrogate_circuit_pattern": 0.0249,
+   "surrogate_circuit_shuffled": 0.0075,
+   "surrogate_engineered": 0.0097,
+   "surrogate_ttc_integrator": 0.0011
+  },
+  "over": [],
+  "missing": [],
+  "triggered": false,
+  "start_retraining": false,
+  "scope": "발동하면 **일곱 입력 전부** 폐루프 기록으로 대리 표를 다시 만들고 재학습 1회 (상한 1회, D178 규칙 2·3·4)",
+  "action": "간격이 모두 기준 이하다 - 갱신 없이 결과를 그대로 쓴다"
+ },
+ "pairs": [
+  {
+   "a": "surrogate_circuit_gf",
+   "b": "surrogate_circuit_pattern",
+   "label_a": "⑥ GF 단독 (DNp01 2세포)",
+   "label_b": "② DN 패턴 (31세포)",
+   "question": "⑥ 대 ② - 단일 GF 2세포가 DN 집단 31세포를 이기나 (H2: 배선 구조)",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.171
+    },
+    {
+     "seed": 20240312,
+     "diff": 0.1839
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.1266
+    },
+    {
+     "seed": 20261019,
+     "diff": 0.2125
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.1365
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.1661,
+   "ci95": [
+    0.1394,
+    0.1928
+   ],
+   "n_seeds_same_direction": 5,
+   "direction_unanimous": true,
+   "direction_phrase": "5/5 시드 같은 방향",
+   "excludes_zero": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "caveat": null
+  },
+  {
+   "a": "surrogate_circuit_gf",
+   "b": "surrogate_engineered",
+   "label_a": "⑥ GF 단독 (DNp01 2세포)",
+   "label_b": "④ 공학식",
+   "question": "⑥ 대 ④ - 생물 회로가 공학식을 이기나",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.2054
+    },
+    {
+     "seed": 20240312,
+     "diff": 0.1737
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.1683
+    },
+    {
+     "seed": 20261019,
+     "diff": 0.1869
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.1436
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.1756,
+   "ci95": [
+    0.1583,
+    0.1943
+   ],
+   "n_seeds_same_direction": 5,
+   "direction_unanimous": true,
+   "direction_phrase": "5/5 시드 같은 방향",
+   "excludes_zero": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "caveat": null
+  },
+  {
+   "a": "surrogate_circuit_gf",
+   "b": "surrogate_ttc_integrator",
+   "label_a": "⑥ GF 단독 (DNp01 2세포)",
+   "label_b": "⑦ 단순 TTC 적분",
+   "question": "⑥ 대 ⑦ - 회로가 단순 적분을 이기나",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.2762
+    },
+    {
+     "seed": 20240312,
+     "diff": 0.2225
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.2174
+    },
+    {
+     "seed": 20261019,
+     "diff": 0.2796
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.2225
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.2436,
+   "ci95": [
+    0.2205,
+    0.2675
+   ],
+   "n_seeds_same_direction": 5,
+   "direction_unanimous": true,
+   "direction_phrase": "5/5 시드 같은 방향",
+   "excludes_zero": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "caveat": null
+  },
+  {
+   "a": "surrogate_circuit_pattern",
+   "b": "surrogate_circuit_shuffled",
+   "label_a": "② DN 패턴 (31세포)",
+   "label_b": "③ 섞은 회로",
+   "question": "② 대 ③ - H2: 배선 구조가 값을 만드나 (같은 세포 수, 섞은 그래프)",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.0757
+    },
+    {
+     "seed": 20240312,
+     "diff": 0.0525
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.0616
+    },
+    {
+     "seed": 20261019,
+     "diff": 0.0364
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.0661
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.0585,
+   "ci95": [
+    0.0461,
+    0.0691
+   ],
+   "n_seeds_same_direction": 5,
+   "direction_unanimous": true,
+   "direction_phrase": "5/5 시드 같은 방향",
+   "excludes_zero": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "caveat": null
+  },
+  {
+   "a": "surrogate_circuit_pattern",
+   "b": "surrogate_ttc_integrator",
+   "label_a": "② DN 패턴 (31세포)",
+   "label_b": "⑦ 단순 TTC 적분",
+   "question": "② 대 ⑦ - 구조 대 단순 적분",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.1052
+    },
+    {
+     "seed": 20240312,
+     "diff": 0.0386
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.0908
+    },
+    {
+     "seed": 20261019,
+     "diff": 0.0671
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.086
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.0775,
+   "ci95": [
+    0.0557,
+    0.0956
+   ],
+   "n_seeds_same_direction": 5,
+   "direction_unanimous": true,
+   "direction_phrase": "5/5 시드 같은 방향",
+   "excludes_zero": true,
+   "order_claimable": true,
+   "direction": "A > B",
+   "caveat": null
+  },
+  {
+   "a": "surrogate_circuit_pattern",
+   "b": "surrogate_engineered",
+   "label_a": "② DN 패턴 (31세포)",
+   "label_b": "④ 공학식",
+   "question": "② 대 ④ - 생물 대 공학 (D94의 주 결과표 항목)",
+   "basis": "폐루프",
+   "n_shared_seeds": 5,
+   "per_seed": [
+    {
+     "seed": 20230907,
+     "diff": 0.0344
+    },
+    {
+     "seed": 20240312,
+     "diff": -0.0102
+    },
+    {
+     "seed": 20250615,
+     "diff": 0.0417
+    },
+    {
+     "seed": 20261019,
+     "diff": -0.0256
+    },
+    {
+     "seed": 20271101,
+     "diff": 0.0071
+    }
+   ],
+   "unmatched_a": [],
+   "unmatched_b": [],
+   "cluster": "시드",
+   "iters": 10000,
+   "bootstrap_seed": 20271101,
+   "statistic": "시드별 짝 차이의 평균 (사전 등록 5항, D192)",
+   "point": 0.0095,
+   "ci95": [
+    -0.0129,
+    0.0319
+   ],
+   "n_seeds_same_direction": 3,
+   "direction_unanimous": false,
+   "direction_phrase": "3/5 시드 같은 방향",
+   "excludes_zero": false,
+   "order_claimable": false,
+   "direction": null,
+   "caveat": null
+  }
+ ],
+ "multiplicity": {
+  "exploratory": true,
+  "marking": "[탐색]",
+  "registered": "D192 사전 등록 5항은 **보정 없는** 군집 부트스트랩 구간이고 그 판정은 그대로 남는다 (D197: 보정은 병기일 뿐 판정을 덮지 않는다)",
+  "basis": "폐루프 (학습된 정책)",
+  "alpha": 0.05,
+  "n_comparisons": 6,
+  "method": "Bonferroni 동시 구간 + Holm 단계적 하강 (부트스트랩 양측 p와 부호뒤집기 정확 p 둘 다)",
+  "bootstrap": {
+   "iters": 10000,
+   "seed": 20271101,
+   "same_draws_as_registered": true
+  },
+  "pairs": [
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_circuit_pattern",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "② DN 패턴 (31세포)",
+    "question": "⑥ 대 ② - 단일 GF 2세포가 DN 집단 31세포를 이기나 (H2: 배선 구조)",
+    "n_seeds": 5,
+    "point": 0.1661,
+    "registered_ci95": [
+     0.1394,
+     0.1928
+    ],
+    "registered_excludes_zero": true,
+    "registered_direction": "A > B",
+    "uncorrected_ci95": [
+     0.1394,
+     0.1928
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     0.1306,
+     0.2011
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "sign_flip": {
+     "p": 0.0625,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 1,
+     "threshold": 0.008333,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "holm_sign_flip": {
+     "rank": 1,
+     "threshold": 0.008333,
+     "adjusted_p": 0.375,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   },
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_engineered",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "④ 공학식",
+    "question": "⑥ 대 ④ - 생물 회로가 공학식을 이기나",
+    "n_seeds": 5,
+    "point": 0.1756,
+    "registered_ci95": [
+     0.1583,
+     0.1943
+    ],
+    "registered_excludes_zero": true,
+    "registered_direction": "A > B",
+    "uncorrected_ci95": [
+     0.1583,
+     0.1943
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     0.1523,
+     0.198
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "sign_flip": {
+     "p": 0.0625,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 2,
+     "threshold": 0.01,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "holm_sign_flip": {
+     "rank": 2,
+     "threshold": 0.01,
+     "adjusted_p": 0.375,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   },
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_ttc_integrator",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "⑦ 단순 TTC 적분",
+    "question": "⑥ 대 ⑦ - 회로가 단순 적분을 이기나",
+    "n_seeds": 5,
+    "point": 0.2436,
+    "registered_ci95": [
+     0.2205,
+     0.2675
+    ],
+    "registered_excludes_zero": true,
+    "registered_direction": "A > B",
+    "uncorrected_ci95": [
+     0.2205,
+     0.2675
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     0.2184,
+     0.2782
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "sign_flip": {
+     "p": 0.0625,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 3,
+     "threshold": 0.0125,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "holm_sign_flip": {
+     "rank": 3,
+     "threshold": 0.0125,
+     "adjusted_p": 0.375,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_circuit_shuffled",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "③ 섞은 회로",
+    "question": "② 대 ③ - H2: 배선 구조가 값을 만드나 (같은 세포 수, 섞은 그래프)",
+    "n_seeds": 5,
+    "point": 0.0585,
+    "registered_ci95": [
+     0.0461,
+     0.0691
+    ],
+    "registered_excludes_zero": true,
+    "registered_direction": "A > B",
+    "uncorrected_ci95": [
+     0.0461,
+     0.0691
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     0.0414,
+     0.0719
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "sign_flip": {
+     "p": 0.0625,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 4,
+     "threshold": 0.016667,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "holm_sign_flip": {
+     "rank": 4,
+     "threshold": 0.016667,
+     "adjusted_p": 0.375,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_ttc_integrator",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "⑦ 단순 TTC 적분",
+    "question": "② 대 ⑦ - 구조 대 단순 적분",
+    "n_seeds": 5,
+    "point": 0.0775,
+    "registered_ci95": [
+     0.0557,
+     0.0956
+    ],
+    "registered_excludes_zero": true,
+    "registered_direction": "A > B",
+    "uncorrected_ci95": [
+     0.0557,
+     0.0956
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     0.049,
+     0.0994
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "sign_flip": {
+     "p": 0.0625,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 5,
+     "threshold": 0.025,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "holm_sign_flip": {
+     "rank": 5,
+     "threshold": 0.025,
+     "adjusted_p": 0.375,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_engineered",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "④ 공학식",
+    "question": "② 대 ④ - 생물 대 공학 (D94의 주 결과표 항목)",
+    "n_seeds": 5,
+    "point": 0.0095,
+    "registered_ci95": [
+     -0.0129,
+     0.0319
+    ],
+    "registered_excludes_zero": false,
+    "registered_direction": null,
+    "uncorrected_ci95": [
+     -0.0129,
+     0.0319
+    ],
+    "bonferroni_alpha": 0.008333,
+    "bonferroni_ci95": [
+     -0.0194,
+     0.0388
+    ],
+    "bootstrap_p": {
+     "p": 0.4186,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 2093,
+     "n_at_or_above_zero": 7907,
+     "at_resolution_floor": false,
+     "note": null
+    },
+    "sign_flip": {
+     "p": 0.5,
+     "n_seeds": 5,
+     "n_assignments": 32,
+     "smallest_possible_p": 0.0625,
+     "can_reach_alpha": false,
+     "note": "시드 5개의 정확 검정이 낼 수 있는 가장 작은 양측 p는 0.0625다 - **보정 전에도** 0.05에 닿지 못한다"
+    },
+    "bonferroni_excludes_zero": false,
+    "holm": {
+     "rank": 6,
+     "threshold": 0.05,
+     "adjusted_p": 0.4186,
+     "reject": false
+    },
+    "holm_sign_flip": {
+     "rank": 6,
+     "threshold": 0.05,
+     "adjusted_p": 0.5,
+     "reject": false
+    },
+    "changed_by_correction": false,
+    "changed_how": null,
+    "exact_test_blocked_by_seed_count": true,
+    "exact_test_note": "부호뒤집기 정확 검정은 시드 5개로 최소 양측 p 0.0625를 넘지 못한다 - 다중 비교와 무관한 **시드 수**의 한계다 (Holm 적용 결과: 기각 False)"
+   }
+  ],
+  "changed": [],
+  "changed_rule": "보정(Bonferroni 동시 구간 · Holm) **때문에** 읽기가 바뀌는 비교만 모은다. 정확 검정이 시드 수에 막히는 것은 `exact_test_blocked`에 따로 적는다",
+  "exact_test_blocked": [
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_circuit_pattern",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "② DN 패턴 (31세포)",
+    "smallest_possible_p": 0.0625
+   },
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_engineered",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "④ 공학식",
+    "smallest_possible_p": 0.0625
+   },
+   {
+    "a": "surrogate_circuit_gf",
+    "b": "surrogate_ttc_integrator",
+    "label_a": "⑥ GF 단독 (DNp01 2세포)",
+    "label_b": "⑦ 단순 TTC 적분",
+    "smallest_possible_p": 0.0625
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_circuit_shuffled",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "③ 섞은 회로",
+    "smallest_possible_p": 0.0625
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_ttc_integrator",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "⑦ 단순 TTC 적분",
+    "smallest_possible_p": 0.0625
+   },
+   {
+    "a": "surrogate_circuit_pattern",
+    "b": "surrogate_engineered",
+    "label_a": "② DN 패턴 (31세포)",
+    "label_b": "④ 공학식",
+    "smallest_possible_p": 0.0625
+   }
+  ],
+  "limits": [
+   "[확실] 시드가 5개라 부호뒤집기 정확 검정의 최소 양측 p가 0.0625다 - 보정 전에도 0.05에 닿지 못한다. 해당 비교 6/6건",
+   "[확실] 시드 전부가 같은 부호인 비교는 부트스트랩 양측 p가 0으로 떨어진다 - 분해능의 바닥이지 증거의 세기가 아니다",
+   "[확실] 이 보정은 **사후**다. 등록 통계는 보정 없는 구간이고, 여기 값은 '여섯 번 본 것을 셈에 넣으면 어떻게 읽히나'를 보이려고 덧붙였다"
+  ]
+ },
+ "pair_rule": "사전 등록 5항: 구간이 0을 **포함하지 않을 때만** 순서를 주장한다. 입력별 구간은 기술용이다",
+ "rule_gate_comparison": {
+  "rows": [
+   {
+    "signal": "surrogate_circuit_gf",
+    "label": "⑥ GF 단독 (DNp01 2세포)",
+    "detector": "circuit_gf",
+    "rule_avoid_rate": 0.3708,
+    "rule_ci95": [
+     0.3318,
+     0.4115
+    ],
+    "rule_n_ball": 561,
+    "rule_false_alarm_rate_per_episode": 0.0,
+    "policy_avoid_rate": 0.39,
+    "diff": 0.0192
+   },
+   {
+    "signal": "surrogate_circuit_pattern",
+    "label": "② DN 패턴 (31세포)",
+    "detector": "circuit_pattern",
+    "rule_avoid_rate": 0.2045,
+    "rule_ci95": [
+     0.1736,
+     0.2393
+    ],
+    "rule_n_ball": 577,
+    "rule_false_alarm_rate_per_episode": 0.0347,
+    "policy_avoid_rate": 0.2241,
+    "diff": 0.0196
+   },
+   {
+    "signal": "surrogate_circuit_shuffled",
+    "label": "③ 섞은 회로",
+    "detector": "circuit_shuffled",
+    "rule_avoid_rate": 0.1722,
+    "rule_ci95": [
+     0.1435,
+     0.2052
+    ],
+    "rule_n_ball": 575,
+    "rule_false_alarm_rate_per_episode": 0.0016,
+    "policy_avoid_rate": 0.1657,
+    "diff": -0.0065
+   },
+   {
+    "signal": "surrogate_engineered",
+    "label": "④ 공학식",
+    "detector": "engineered",
+    "rule_avoid_rate": 0.1924,
+    "rule_ci95": [
+     0.1623,
+     0.2265
+    ],
+    "rule_n_ball": 577,
+    "rule_false_alarm_rate_per_episode": 0.0,
+    "policy_avoid_rate": 0.2146,
+    "diff": 0.0222
+   },
+   {
+    "signal": "surrogate_ttc_integrator",
+    "label": "⑦ 단순 TTC 적분",
+    "detector": "ttc_integrator",
+    "rule_avoid_rate": 0.1312,
+    "rule_ci95": [
+     0.1062,
+     0.1609
+    ],
+    "rule_n_ball": 587,
+    "rule_false_alarm_rate_per_episode": 0.0035,
+    "policy_avoid_rate": 0.1466,
+    "diff": 0.0154
+   }
+  ],
+  "source": "./reports/f3_rule_gate_record.json",
+  "seed": 20271101,
+  "reason": null,
+  "caveat": "사람 규칙 폐루프는 **시드 1개**(20271101)다 - 나란히 적기만 하고 구간 비교를 하지 않는다. 학습된 정책 쪽은 시드 5개의 군집 부트스트랩 점추정이다"
+ },
+ "note": "①·⑤는 카메라 경로를 쓰지 않으므로 폐루프 값이 없다 - ① 대비 회수율은 폐루프에서 정의되지 않는다(2단계 대리 표에만 있다)",
+ "_provenance": {
+  "source": "reports/f3_loopc_table.json",
+  "script": "scripts/f3_loop_table.py",
+  "run_id": "f3_loop_table",
+  "generating_commit_inferred": "0824b16e4104",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "43b68fcad4af70a6dc13003334d1db8124398f16ff0c63f6cb7630d868e5041d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

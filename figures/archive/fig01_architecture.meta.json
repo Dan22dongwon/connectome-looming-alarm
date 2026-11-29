@@ -1,0 +1,21 @@
+{
+ "figure": "fig01_architecture",
+ "caption": "자극에서 하위 제어기까지의 신호 흐름. 숫자는 results/f2/graph_manifest.json 에서 읽었다",
+ "note": "하위 제어기는 D84 체크포인트로 동결, 상위층만 학습한다",
+ "inputs": [
+  {
+   "path": "results/f2/graph_manifest.json",
+   "run_id": "graph_manifest",
+   "script": "src/connectome/extract.py",
+   "generating_commit_inferred": "789267315f67",
+   "sha256": "0118b9d18158eec13a3dbb92af4af4a98297487fb34161577f8ee33bff561e63",
+   "source_sha256_12": "8d5a43025304"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig01*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:08:59+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

@@ -1,0 +1,19 @@
+# Deployment after explicit approval
+
+[확실] Prepared for a new public repository named connectome-looming-alarm. Existing private repository visibility and history must remain unchanged. No repository has been created or pushed for this task.
+
+The GitHub connector verified the account but exposes no repository-creation or Pages-configuration tool. The local GitHub CLI successfully authenticated; observed scopes include repo and workflow. Personal-repository creation is expected to be available, but no creation mutation was used to test it. Organization permissions were not established. Authentication evidence is recorded without tokens or private email.
+
+After the user approves this concrete audited snapshot:
+
+1. Create a new repository with gh repo create OWNER/connectome-looming-alarm --public --source . --remote origin; never target the private research repository.
+2. Push only this repository's fresh reviewed commits. Do not fetch/copy private branches, tags or objects.
+3. Enable GitHub Pages with build_type=workflow and set repository variable PUBLICATION_APPROVED=true only after approval.
+4. Run the Publish approved research atlas workflow manually. CPU tests run independently; no workflow contains neural/GPU execution.
+5. Obtain the actual Pages URL from GitHub. Update README, release metadata and site with that returned URL, then verify HTTP access, playback, downloads and narrow/mobile layout publicly.
+6. Tag the approved release and attach SHA256SUMS plus the review/validation report. No large asset binary is included; individual compressed report files are small enough for this snapshot. If moving data to Releases, preserve hashes and update links before deployment.
+
+Workflow actions are pinned to resolved upstream commit SHAs. The Pages layout follows the official custom-workflow documentation:
+https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+[확실] Local preparation does not prove public CDN access or cloud Actions success. Those checks are pending publication, not silently marked PASS.

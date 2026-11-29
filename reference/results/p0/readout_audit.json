@@ -1,0 +1,2384 @@
+{
+ "stage": "p0_readout_audit",
+ "registered": "P0-1",
+ "date": "2026-11-16",
+ "files_read": [
+  "f3_gf_readouts.json",
+  "f3_gf_readouts_coincide.json",
+  "f3_gf_readouts_d376.json",
+  "f3_gf_readouts_d388.json",
+  "f3_gf_readouts_hemi.json",
+  "f3_gf_readouts_v5c.json",
+  "f3_gf_readouts_v5c_robot.json"
+ ],
+ "n_arms": 80,
+ "shared_across_all_arms": {
+  "l2": [
+   0.001
+  ],
+  "steps": [
+   4000
+  ],
+  "fit_seed": [
+   20271101
+  ],
+  "min_frames": [
+   2
+  ],
+  "fa_ceiling": [
+   0.1,
+   0.2
+  ]
+ },
+ "n_distinct_alarm_weight_vectors": 45,
+ "n_distinct_thresholds": 75,
+ "verdict": "[확실] 형태·절차·확정 프레임·헛경보 천장은 모든 팔에서 같다. 계수·표준화 통계·임계값은 팔마다 다르다 - 'readout-fixed'는 계수 고정이 아니라 **형태와 절차의 고정**이다",
+ "rows": [
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_gf",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0048,
+    0.2844
+   ],
+   "alarm_bias": -1.2578,
+   "standardise_mean": [
+    1.5486,
+    1.4197
+   ],
+   "standardise_std": [
+    2.3373,
+    2.2054
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.191896,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.963,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNg40",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.4691,
+    0.109
+   ],
+   "alarm_bias": -1.2649,
+   "standardise_mean": [
+    0.1755,
+    0.1036
+   ],
+   "standardise_std": [
+    0.7606,
+    0.5436
+   ],
+   "alarm_cv_accuracy": 0.7875,
+   "direction_cv_accuracy": 0.845,
+   "direction_n_samples": 200,
+   "threshold": 0.198787,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.7963,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp01",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0048,
+    0.2844
+   ],
+   "alarm_bias": -1.2578,
+   "standardise_mean": [
+    1.5486,
+    1.4197
+   ],
+   "standardise_std": [
+    2.3373,
+    2.2054
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.191896,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.963,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp02",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.4435,
+    -0.4365
+   ],
+   "alarm_bias": -1.2585,
+   "standardise_mean": [
+    1.6537,
+    1.1986
+   ],
+   "standardise_std": [
+    2.6168,
+    2.0411
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.875,
+   "direction_n_samples": 200,
+   "threshold": 0.217143,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.9815,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp04",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.368,
+    -0.1588
+   ],
+   "alarm_bias": -1.2528,
+   "standardise_mean": [
+    3.1927,
+    2.2861
+   ],
+   "standardise_std": [
+    3.9523,
+    3.0443
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.885,
+   "direction_n_samples": 200,
+   "threshold": 0.223641,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0897,
+   "capture_direction_accuracy": 0.963,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp05",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.3315,
+    0.334
+   ],
+   "alarm_bias": -1.2573,
+   "standardise_mean": [
+    0.6188,
+    1.0588
+   ],
+   "standardise_std": [
+    1.2562,
+    1.8416
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.825,
+   "direction_n_samples": 200,
+   "threshold": 0.216536,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.963,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp06",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2086,
+    0.3935
+   ],
+   "alarm_bias": -1.2702,
+   "standardise_mean": [
+    0.2458,
+    0.1932
+   ],
+   "standardise_std": [
+    0.9247,
+    0.8188
+   ],
+   "alarm_cv_accuracy": 0.7866,
+   "direction_cv_accuracy": 0.85,
+   "direction_n_samples": 200,
+   "threshold": 0.194899,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.9074,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp09",
+   "status": "적합 실패/없음"
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp103",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.6013,
+    0.0265
+   ],
+   "alarm_bias": -1.2972,
+   "standardise_mean": [
+    0.838,
+    0.7371
+   ],
+   "standardise_std": [
+    2.0856,
+    1.9389
+   ],
+   "alarm_cv_accuracy": 0.7899,
+   "direction_cv_accuracy": 0.865,
+   "direction_n_samples": 200,
+   "threshold": 0.223231,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0385,
+   "capture_direction_accuracy": 0.8889,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp11",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.368,
+    0.37
+   ],
+   "alarm_bias": -1.2565,
+   "standardise_mean": [
+    0.7792,
+    1.7575
+   ],
+   "standardise_std": [
+    1.4795,
+    2.7348
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.76,
+   "direction_n_samples": 200,
+   "threshold": 0.214098,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.9259,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp35",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2366,
+    0.2997
+   ],
+   "alarm_bias": -1.2667,
+   "standardise_mean": [
+    0.4665,
+    0.0805
+   ],
+   "standardise_std": [
+    1.0275,
+    0.4474
+   ],
+   "alarm_cv_accuracy": 0.7819,
+   "direction_cv_accuracy": 0.84,
+   "direction_n_samples": 200,
+   "threshold": 0.193393,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.9074,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp55",
+   "status": "적합 실패/없음"
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNp71",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1549,
+    -0.0044
+   ],
+   "alarm_bias": -1.238,
+   "standardise_mean": [
+    0.0026,
+    0.0
+   ],
+   "standardise_std": [
+    0.0553,
+    1.0
+   ],
+   "alarm_cv_accuracy": 0.7767,
+   "direction_cv_accuracy": 0.76,
+   "direction_n_samples": 200,
+   "threshold": 0.223495,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNpe025",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2551,
+    -0.0044
+   ],
+   "alarm_bias": -1.2411,
+   "standardise_mean": [
+    0.0145,
+    0.0
+   ],
+   "standardise_std": [
+    0.1583,
+    1.0
+   ],
+   "alarm_cv_accuracy": 0.7798,
+   "direction_cv_accuracy": 0.795,
+   "direction_n_samples": 200,
+   "threshold": 0.220203,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.7037,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_dn_DNpe056",
+   "status": "적합 실패/없음"
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1507,
+    0.1987
+   ],
+   "alarm_bias": -1.2684,
+   "standardise_mean": [
+    1.8471,
+    1.2017
+   ],
+   "standardise_std": [
+    2.5672,
+    1.8824
+   ],
+   "alarm_cv_accuracy": 0.7765,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.190784,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1154,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2914,
+    0.0154
+   ],
+   "alarm_bias": -1.2613,
+   "standardise_mean": [
+    11.8699,
+    7.6154
+   ],
+   "standardise_std": [
+    17.3341,
+    11.7457
+   ],
+   "alarm_cv_accuracy": 0.7754,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.192187,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0513,
+   "capture_direction_accuracy": 0.9815,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.3467,
+    -0.0078
+   ],
+   "alarm_bias": -1.2674,
+   "standardise_mean": [
+    1.8592,
+    1.3585
+   ],
+   "standardise_std": [
+    2.567,
+    2.0566
+   ],
+   "alarm_cv_accuracy": 0.7759,
+   "direction_cv_accuracy": 0.735,
+   "direction_n_samples": 200,
+   "threshold": 0.201275,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1282,
+   "capture_direction_accuracy": 0.8704,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.1192,
+    0.4371
+   ],
+   "alarm_bias": -1.2645,
+   "standardise_mean": [
+    2.0609,
+    1.2842
+   ],
+   "standardise_std": [
+    2.7759,
+    1.97
+   ],
+   "alarm_cv_accuracy": 0.7765,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.18832,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.9022,
+    -0.5957
+   ],
+   "alarm_bias": -1.2712,
+   "standardise_mean": [
+    1.8483,
+    1.565
+   ],
+   "standardise_std": [
+    2.5741,
+    2.2653
+   ],
+   "alarm_cv_accuracy": 0.776,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.239215,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0256,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0294,
+    0.2847
+   ],
+   "alarm_bias": -1.2629,
+   "standardise_mean": [
+    2.0507,
+    1.3821
+   ],
+   "standardise_std": [
+    2.7694,
+    2.0736
+   ],
+   "alarm_cv_accuracy": 0.7753,
+   "direction_cv_accuracy": 0.69,
+   "direction_n_samples": 200,
+   "threshold": 0.18788,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1282,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_shuffled_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0043,
+    0.3198
+   ],
+   "alarm_bias": -1.2634,
+   "standardise_mean": [
+    2.0539,
+    1.4764
+   ],
+   "standardise_std": [
+    2.77,
+    2.1772
+   ],
+   "alarm_cv_accuracy": 0.7752,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.185877,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.7407,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.2485,
+    0.5952
+   ],
+   "alarm_bias": -1.2682,
+   "standardise_mean": [
+    9.6575,
+    8.6829
+   ],
+   "standardise_std": [
+    14.7062,
+    13.1424
+   ],
+   "alarm_cv_accuracy": 0.7789,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.193944,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0128,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.7144,
+    -0.3765
+   ],
+   "alarm_bias": -1.2675,
+   "standardise_mean": [
+    9.2503,
+    9.2394
+   ],
+   "standardise_std": [
+    14.3409,
+    13.6139
+   ],
+   "alarm_cv_accuracy": 0.7784,
+   "direction_cv_accuracy": 0.685,
+   "direction_n_samples": 200,
+   "threshold": 0.197685,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0256,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.1391,
+    0.461
+   ],
+   "alarm_bias": -1.2642,
+   "standardise_mean": [
+    10.1962,
+    9.0166
+   ],
+   "standardise_std": [
+    15.4964,
+    13.7313
+   ],
+   "alarm_cv_accuracy": 0.7771,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.191274,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0641,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.491,
+    -0.1682
+   ],
+   "alarm_bias": -1.2644,
+   "standardise_mean": [
+    9.2288,
+    9.5714
+   ],
+   "standardise_std": [
+    14.3548,
+    14.2541
+   ],
+   "alarm_cv_accuracy": 0.7771,
+   "direction_cv_accuracy": 0.685,
+   "direction_n_samples": 200,
+   "threshold": 0.198032,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0128,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts.json",
+   "arm": "circuit_pattern_hemi2_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2702,
+    0.0461
+   ],
+   "alarm_bias": -1.2632,
+   "standardise_mean": [
+    10.0392,
+    9.4574
+   ],
+   "standardise_std": [
+    15.297,
+    13.9737
+   ],
+   "alarm_cv_accuracy": 0.7762,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.189894,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0385,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_gf",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0048,
+    0.2844
+   ],
+   "alarm_bias": -1.2578,
+   "standardise_mean": [
+    1.5486,
+    1.4197
+   ],
+   "standardise_std": [
+    2.3373,
+    2.2054
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.234718,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9583,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2914,
+    0.0154
+   ],
+   "alarm_bias": -1.2613,
+   "standardise_mean": [
+    11.8699,
+    7.6154
+   ],
+   "standardise_std": [
+    17.3341,
+    11.7457
+   ],
+   "alarm_cv_accuracy": 0.7754,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.231854,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.9022,
+    -0.5957
+   ],
+   "alarm_bias": -1.2712,
+   "standardise_mean": [
+    1.8483,
+    1.565
+   ],
+   "standardise_std": [
+    2.5741,
+    2.2653
+   ],
+   "alarm_cv_accuracy": 0.776,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.272498,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1532,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0043,
+    0.3198
+   ],
+   "alarm_bias": -1.2634,
+   "standardise_mean": [
+    2.0539,
+    1.4764
+   ],
+   "standardise_std": [
+    2.77,
+    2.1772
+   ],
+   "alarm_cv_accuracy": 0.7752,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.233905,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1892,
+   "capture_direction_accuracy": 0.6806,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.7144,
+    -0.3765
+   ],
+   "alarm_bias": -1.2675,
+   "standardise_mean": [
+    9.2503,
+    9.2394
+   ],
+   "standardise_std": [
+    14.3409,
+    13.6139
+   ],
+   "alarm_cv_accuracy": 0.7784,
+   "direction_cv_accuracy": 0.685,
+   "direction_n_samples": 200,
+   "threshold": 0.209381,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.1391,
+    0.461
+   ],
+   "alarm_bias": -1.2642,
+   "standardise_mean": [
+    10.1962,
+    9.0166
+   ],
+   "standardise_std": [
+    15.4964,
+    13.7313
+   ],
+   "alarm_cv_accuracy": 0.7771,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.225129,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp11",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.368,
+    0.37
+   ],
+   "alarm_bias": -1.2565,
+   "standardise_mean": [
+    0.7792,
+    1.7575
+   ],
+   "standardise_std": [
+    1.4795,
+    2.7348
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.76,
+   "direction_n_samples": 200,
+   "threshold": 0.267371,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1351,
+   "capture_direction_accuracy": 0.9167,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp04",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.368,
+    -0.1588
+   ],
+   "alarm_bias": -1.2528,
+   "standardise_mean": [
+    3.1927,
+    2.2861
+   ],
+   "standardise_std": [
+    3.9523,
+    3.0443
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.885,
+   "direction_n_samples": 200,
+   "threshold": 0.240222,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1892,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNg40",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.4691,
+    0.109
+   ],
+   "alarm_bias": -1.2649,
+   "standardise_mean": [
+    0.1755,
+    0.1036
+   ],
+   "standardise_std": [
+    0.7606,
+    0.5436
+   ],
+   "alarm_cv_accuracy": 0.7875,
+   "direction_cv_accuracy": 0.845,
+   "direction_n_samples": 200,
+   "threshold": 0.232646,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.027,
+   "capture_direction_accuracy": 0.7222,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp01",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0048,
+    0.2844
+   ],
+   "alarm_bias": -1.2578,
+   "standardise_mean": [
+    1.5486,
+    1.4197
+   ],
+   "standardise_std": [
+    2.3373,
+    2.2054
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.234718,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9583,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp02",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.4435,
+    -0.4365
+   ],
+   "alarm_bias": -1.2585,
+   "standardise_mean": [
+    1.6537,
+    1.1986
+   ],
+   "standardise_std": [
+    2.6168,
+    2.0411
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.875,
+   "direction_n_samples": 200,
+   "threshold": 0.271342,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1802,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp05",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.3315,
+    0.334
+   ],
+   "alarm_bias": -1.2573,
+   "standardise_mean": [
+    0.6188,
+    1.0588
+   ],
+   "standardise_std": [
+    1.2562,
+    1.8416
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.825,
+   "direction_n_samples": 200,
+   "threshold": 0.267803,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1171,
+   "capture_direction_accuracy": 0.9722,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp06",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2086,
+    0.3935
+   ],
+   "alarm_bias": -1.2702,
+   "standardise_mean": [
+    0.2458,
+    0.1932
+   ],
+   "standardise_std": [
+    0.9247,
+    0.8188
+   ],
+   "alarm_cv_accuracy": 0.7866,
+   "direction_cv_accuracy": 0.85,
+   "direction_n_samples": 200,
+   "threshold": 0.232735,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.036,
+   "capture_direction_accuracy": 0.8472,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp103",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.6013,
+    0.0265
+   ],
+   "alarm_bias": -1.2972,
+   "standardise_mean": [
+    0.838,
+    0.7371
+   ],
+   "standardise_std": [
+    2.0856,
+    1.9389
+   ],
+   "alarm_cv_accuracy": 0.7899,
+   "direction_cv_accuracy": 0.865,
+   "direction_n_samples": 200,
+   "threshold": 0.223231,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1081,
+   "capture_direction_accuracy": 0.8611,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp35",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2366,
+    0.2997
+   ],
+   "alarm_bias": -1.2667,
+   "standardise_mean": [
+    0.4665,
+    0.0805
+   ],
+   "standardise_std": [
+    1.0275,
+    0.4474
+   ],
+   "alarm_cv_accuracy": 0.7819,
+   "direction_cv_accuracy": 0.84,
+   "direction_n_samples": 200,
+   "threshold": 0.23186,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1712,
+   "capture_direction_accuracy": 0.7639,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNp71",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1549,
+    -0.0044
+   ],
+   "alarm_bias": -1.238,
+   "standardise_mean": [
+    0.0026,
+    0.0
+   ],
+   "standardise_std": [
+    0.0553,
+    1.0
+   ],
+   "alarm_cv_accuracy": 0.7767,
+   "direction_cv_accuracy": 0.76,
+   "direction_n_samples": 200,
+   "threshold": 0.223495,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_dn_DNpe025",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2551,
+    -0.0044
+   ],
+   "alarm_bias": -1.2411,
+   "standardise_mean": [
+    0.0145,
+    0.0
+   ],
+   "standardise_std": [
+    0.1583,
+    1.0
+   ],
+   "alarm_cv_accuracy": 0.7798,
+   "direction_cv_accuracy": 0.795,
+   "direction_n_samples": 200,
+   "threshold": 0.220203,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.0,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1507,
+    0.1987
+   ],
+   "alarm_bias": -1.2684,
+   "standardise_mean": [
+    1.8471,
+    1.2017
+   ],
+   "standardise_std": [
+    2.5672,
+    1.8824
+   ],
+   "alarm_cv_accuracy": 0.7765,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.235929,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1622,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.3467,
+    -0.0078
+   ],
+   "alarm_bias": -1.2674,
+   "standardise_mean": [
+    1.8592,
+    1.3585
+   ],
+   "standardise_std": [
+    2.567,
+    2.0566
+   ],
+   "alarm_cv_accuracy": 0.7759,
+   "direction_cv_accuracy": 0.735,
+   "direction_n_samples": 200,
+   "threshold": 0.246792,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1802,
+   "capture_direction_accuracy": 0.6944,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.1192,
+    0.4371
+   ],
+   "alarm_bias": -1.2645,
+   "standardise_mean": [
+    2.0609,
+    1.2842
+   ],
+   "standardise_std": [
+    2.7759,
+    1.97
+   ],
+   "alarm_cv_accuracy": 0.7765,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.225862,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_shuffled_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0294,
+    0.2847
+   ],
+   "alarm_bias": -1.2629,
+   "standardise_mean": [
+    2.0507,
+    1.3821
+   ],
+   "standardise_std": [
+    2.7694,
+    2.0736
+   ],
+   "alarm_cv_accuracy": 0.7753,
+   "direction_cv_accuracy": 0.69,
+   "direction_n_samples": 200,
+   "threshold": 0.237216,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1802,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.2485,
+    0.5952
+   ],
+   "alarm_bias": -1.2682,
+   "standardise_mean": [
+    9.6575,
+    8.6829
+   ],
+   "standardise_std": [
+    14.7062,
+    13.1424
+   ],
+   "alarm_cv_accuracy": 0.7789,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.224896,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.491,
+    -0.1682
+   ],
+   "alarm_bias": -1.2644,
+   "standardise_mean": [
+    9.2288,
+    9.5714
+   ],
+   "standardise_std": [
+    14.3548,
+    14.2541
+   ],
+   "alarm_cv_accuracy": 0.7771,
+   "direction_cv_accuracy": 0.685,
+   "direction_n_samples": 200,
+   "threshold": 0.220243,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_coincide.json",
+   "arm": "circuit_pattern_hemi2_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2702,
+    0.0461
+   ],
+   "alarm_bias": -1.2632,
+   "standardise_mean": [
+    10.0392,
+    9.4574
+   ],
+   "standardise_std": [
+    15.297,
+    13.9737
+   ],
+   "alarm_cv_accuracy": 0.7762,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.224241,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.6667,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d376.json",
+   "arm": "circuit_hemi_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1302,
+    0.2141
+   ],
+   "alarm_bias": -1.2652,
+   "standardise_mean": [
+    1.5678,
+    1.529
+   ],
+   "standardise_std": [
+    2.34,
+    2.3262
+   ],
+   "alarm_cv_accuracy": 0.7754,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.197638,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0742,
+   "capture_direction_accuracy": 0.9509,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d376.json",
+   "arm": "circuit_hemi_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0267,
+    0.2797
+   ],
+   "alarm_bias": -1.2611,
+   "standardise_mean": [
+    1.5171,
+    1.7351
+   ],
+   "standardise_std": [
+    2.2998,
+    2.5582
+   ],
+   "alarm_cv_accuracy": 0.7751,
+   "direction_cv_accuracy": 0.91,
+   "direction_n_samples": 200,
+   "threshold": 0.188947,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0924,
+   "capture_direction_accuracy": 0.9613,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d376.json",
+   "arm": "circuit_hemi_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0478,
+    0.2382
+   ],
+   "alarm_bias": -1.2576,
+   "standardise_mean": [
+    1.6597,
+    1.8416
+   ],
+   "standardise_std": [
+    2.4303,
+    2.6902
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.92,
+   "direction_n_samples": 200,
+   "threshold": 0.19561,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0859,
+   "capture_direction_accuracy": 0.9613,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d388.json",
+   "arm": "circuit_keepw_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.3613,
+    -0.025
+   ],
+   "alarm_bias": -1.2671,
+   "standardise_mean": [
+    1.7851,
+    1.5818
+   ],
+   "standardise_std": [
+    2.4929,
+    2.3083
+   ],
+   "alarm_cv_accuracy": 0.7761,
+   "direction_cv_accuracy": 0.68,
+   "direction_n_samples": 200,
+   "threshold": 0.220616,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0508,
+   "capture_direction_accuracy": 0.7158,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d388.json",
+   "arm": "circuit_keepw_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.335,
+    -0.0493
+   ],
+   "alarm_bias": -1.259,
+   "standardise_mean": [
+    2.0259,
+    1.6368
+   ],
+   "standardise_std": [
+    2.7652,
+    2.3544
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.71,
+   "direction_n_samples": 200,
+   "threshold": 0.215733,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0651,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d388.json",
+   "arm": "circuit_keepw_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.417,
+    -0.1152
+   ],
+   "alarm_bias": -1.2619,
+   "standardise_mean": [
+    1.9406,
+    1.573
+   ],
+   "standardise_std": [
+    2.6669,
+    2.2743
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.209997,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0547,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d388.json",
+   "arm": "circuit_keepw_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1921,
+    0.1076
+   ],
+   "alarm_bias": -1.2606,
+   "standardise_mean": [
+    2.0546,
+    1.5254
+   ],
+   "standardise_std": [
+    2.8032,
+    2.2316
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.204537,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0742,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_d388.json",
+   "arm": "circuit_keepw_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1558,
+    0.1166
+   ],
+   "alarm_bias": -1.2566,
+   "standardise_mean": [
+    2.0337,
+    1.6776
+   ],
+   "standardise_std": [
+    2.7622,
+    2.4029
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.685,
+   "direction_n_samples": 200,
+   "threshold": 0.206237,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0716,
+   "capture_direction_accuracy": 0.567,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.1302,
+    0.2141
+   ],
+   "alarm_bias": -1.2652,
+   "standardise_mean": [
+    1.5678,
+    1.529
+   ],
+   "standardise_std": [
+    2.34,
+    2.3262
+   ],
+   "alarm_cv_accuracy": 0.7754,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.231861,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9444,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0905,
+    0.2044
+   ],
+   "alarm_bias": -1.2582,
+   "standardise_mean": [
+    1.6085,
+    1.7326
+   ],
+   "standardise_std": [
+    2.3819,
+    2.5751
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.93,
+   "direction_n_samples": 200,
+   "threshold": 0.228172,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0022,
+    0.2997
+   ],
+   "alarm_bias": -1.2605,
+   "standardise_mean": [
+    1.6635,
+    1.614
+   ],
+   "standardise_std": [
+    2.4401,
+    2.4195
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.229494,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1622,
+   "capture_direction_accuracy": 0.9583,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0267,
+    0.2797
+   ],
+   "alarm_bias": -1.2611,
+   "standardise_mean": [
+    1.5171,
+    1.7351
+   ],
+   "standardise_std": [
+    2.2998,
+    2.5582
+   ],
+   "alarm_cv_accuracy": 0.7751,
+   "direction_cv_accuracy": 0.91,
+   "direction_n_samples": 200,
+   "threshold": 0.228825,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9583,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0478,
+    0.2382
+   ],
+   "alarm_bias": -1.2576,
+   "standardise_mean": [
+    1.6597,
+    1.8416
+   ],
+   "standardise_std": [
+    2.4303,
+    2.6902
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.92,
+   "direction_n_samples": 200,
+   "threshold": 0.235428,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9861,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_hemi2_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2266,
+    0.0886
+   ],
+   "alarm_bias": -1.2603,
+   "standardise_mean": [
+    12.6247,
+    7.3633
+   ],
+   "standardise_std": [
+    19.454,
+    12.2868
+   ],
+   "alarm_cv_accuracy": 0.7755,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.224971,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_hemi2_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2277,
+    0.0904
+   ],
+   "alarm_bias": -1.2607,
+   "standardise_mean": [
+    12.5161,
+    7.322
+   ],
+   "standardise_std": [
+    19.2117,
+    12.2034
+   ],
+   "alarm_cv_accuracy": 0.7756,
+   "direction_cv_accuracy": 0.925,
+   "direction_n_samples": 200,
+   "threshold": 0.225022,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9444,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_hemi2_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2335,
+    0.0772
+   ],
+   "alarm_bias": -1.2599,
+   "standardise_mean": [
+    12.677,
+    7.4595
+   ],
+   "standardise_std": [
+    19.5245,
+    12.4313
+   ],
+   "alarm_cv_accuracy": 0.7754,
+   "direction_cv_accuracy": 0.915,
+   "direction_n_samples": 200,
+   "threshold": 0.226398,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9444,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_hemi2_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2474,
+    0.061
+   ],
+   "alarm_bias": -1.26,
+   "standardise_mean": [
+    12.5919,
+    7.5334
+   ],
+   "standardise_std": [
+    19.3606,
+    12.5572
+   ],
+   "alarm_cv_accuracy": 0.7753,
+   "direction_cv_accuracy": 0.91,
+   "direction_n_samples": 200,
+   "threshold": 0.227889,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_hemi.json",
+   "arm": "circuit_hemi_hemi2_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.2242,
+    0.0942
+   ],
+   "alarm_bias": -1.2608,
+   "standardise_mean": [
+    12.6047,
+    7.4436
+   ],
+   "standardise_std": [
+    19.3979,
+    12.2269
+   ],
+   "alarm_cv_accuracy": 0.7756,
+   "direction_cv_accuracy": 0.905,
+   "direction_n_samples": 200,
+   "threshold": 0.225036,
+   "min_frames": 2,
+   "fa_ceiling": 0.2,
+   "realised_false_alarm": 0.1982,
+   "capture_direction_accuracy": 0.9306,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_shuffled_gf_s1",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.3467,
+    -0.0078
+   ],
+   "alarm_bias": -1.2674,
+   "standardise_mean": [
+    1.8592,
+    1.3585
+   ],
+   "standardise_std": [
+    2.567,
+    2.0566
+   ],
+   "alarm_cv_accuracy": 0.7759,
+   "direction_cv_accuracy": 0.735,
+   "direction_n_samples": 200,
+   "threshold": 0.221898,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0534,
+   "capture_direction_accuracy": 0.6682,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_shuffled_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.1192,
+    0.4371
+   ],
+   "alarm_bias": -1.2645,
+   "standardise_mean": [
+    2.0609,
+    1.2842
+   ],
+   "standardise_std": [
+    2.7759,
+    1.97
+   ],
+   "alarm_cv_accuracy": 0.7765,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.19611,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0599,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_shuffled_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.9022,
+    -0.5957
+   ],
+   "alarm_bias": -1.2712,
+   "standardise_mean": [
+    1.8483,
+    1.565
+   ],
+   "standardise_std": [
+    2.5741,
+    2.2653
+   ],
+   "alarm_cv_accuracy": 0.776,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.255501,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0195,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_shuffled_gf_s4",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0294,
+    0.2847
+   ],
+   "alarm_bias": -1.2629,
+   "standardise_mean": [
+    2.0507,
+    1.3821
+   ],
+   "standardise_std": [
+    2.7694,
+    2.0736
+   ],
+   "alarm_cv_accuracy": 0.7753,
+   "direction_cv_accuracy": 0.69,
+   "direction_n_samples": 200,
+   "threshold": 0.189505,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0807,
+   "capture_direction_accuracy": 0.5536,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_shuffled_gf_s5",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0043,
+    0.3198
+   ],
+   "alarm_bias": -1.2634,
+   "standardise_mean": [
+    2.0539,
+    1.4764
+   ],
+   "standardise_std": [
+    2.77,
+    2.1772
+   ],
+   "alarm_cv_accuracy": 0.7752,
+   "direction_cv_accuracy": 0.695,
+   "direction_n_samples": 200,
+   "threshold": 0.208105,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0664,
+   "capture_direction_accuracy": 0.5565,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_hemi_gf_s3",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    -0.0022,
+    0.2997
+   ],
+   "alarm_bias": -1.2605,
+   "standardise_mean": [
+    1.6635,
+    1.614
+   ],
+   "standardise_std": [
+    2.4401,
+    2.4195
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.935,
+   "direction_n_samples": 200,
+   "threshold": 0.20773,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0755,
+   "capture_direction_accuracy": 0.9613,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c.json",
+   "arm": "circuit_hemi_gf_s2",
+   "readout_kind": "주 판독 (dev 합성 클립 적합)",
+   "alarm_weights": [
+    0.0905,
+    0.2044
+   ],
+   "alarm_bias": -1.2582,
+   "standardise_mean": [
+    1.6085,
+    1.7326
+   ],
+   "standardise_std": [
+    2.3819,
+    2.5751
+   ],
+   "alarm_cv_accuracy": 0.775,
+   "direction_cv_accuracy": 0.93,
+   "direction_n_samples": 200,
+   "threshold": 0.200873,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0807,
+   "capture_direction_accuracy": 0.9539,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_shuffled_gf_s1",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.8969,
+    0.2563
+   ],
+   "alarm_bias": -0.5355,
+   "standardise_mean": [
+    1.3037,
+    0.9515
+   ],
+   "standardise_std": [
+    2.3134,
+    1.8
+   ],
+   "alarm_cv_accuracy": 0.8598,
+   "direction_cv_accuracy": 0.7976,
+   "direction_n_samples": 672,
+   "threshold": 0.314835,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0677,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_shuffled_gf_s2",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    2.038,
+    0.035
+   ],
+   "alarm_bias": -0.5762,
+   "standardise_mean": [
+    1.4516,
+    0.9204
+   ],
+   "standardise_std": [
+    2.512,
+    1.7465
+   ],
+   "alarm_cv_accuracy": 0.8581,
+   "direction_cv_accuracy": 0.5863,
+   "direction_n_samples": 672,
+   "threshold": 0.280696,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.069,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_shuffled_gf_s3",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.4883,
+    0.6918
+   ],
+   "alarm_bias": -0.531,
+   "standardise_mean": [
+    1.2905,
+    1.1331
+   ],
+   "standardise_std": [
+    2.3007,
+    2.0437
+   ],
+   "alarm_cv_accuracy": 0.857,
+   "direction_cv_accuracy": 0.7426,
+   "direction_n_samples": 672,
+   "threshold": 0.254956,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0703,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_shuffled_gf_s4",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.8021,
+    0.3291
+   ],
+   "alarm_bias": -0.5524,
+   "standardise_mean": [
+    1.4289,
+    0.9875
+   ],
+   "standardise_std": [
+    2.4926,
+    1.8425
+   ],
+   "alarm_cv_accuracy": 0.8577,
+   "direction_cv_accuracy": 0.6518,
+   "direction_n_samples": 672,
+   "threshold": 0.297283,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.069,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_shuffled_gf_s5",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.8728,
+    0.2439
+   ],
+   "alarm_bias": -0.5628,
+   "standardise_mean": [
+    1.4456,
+    1.0362
+   ],
+   "standardise_std": [
+    2.5043,
+    1.9222
+   ],
+   "alarm_cv_accuracy": 0.8576,
+   "direction_cv_accuracy": 0.7024,
+   "direction_n_samples": 672,
+   "threshold": 0.288914,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0703,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_hemi_gf_s3",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.2901,
+    1.05
+   ],
+   "alarm_bias": -0.5274,
+   "standardise_mean": [
+    1.2133,
+    1.0665
+   ],
+   "standardise_std": [
+    2.2995,
+    2.0848
+   ],
+   "alarm_cv_accuracy": 0.8567,
+   "direction_cv_accuracy": 0.9836,
+   "direction_n_samples": 672,
+   "threshold": 0.323475,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.069,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  },
+  {
+   "file": "f3_gf_readouts_v5c_robot.json",
+   "arm": "circuit_hemi_gf_s2",
+   "readout_kind": "보조 판독 (로봇 보정 캡처 적합)",
+   "alarm_weights": [
+    1.2315,
+    1.0938
+   ],
+   "alarm_bias": -0.5329,
+   "standardise_mean": [
+    1.1707,
+    1.1526
+   ],
+   "standardise_std": [
+    2.24,
+    2.2108
+   ],
+   "alarm_cv_accuracy": 0.8569,
+   "direction_cv_accuracy": 0.9807,
+   "direction_n_samples": 672,
+   "threshold": 0.319235,
+   "min_frames": 2,
+   "fa_ceiling": 0.1,
+   "realised_false_alarm": 0.0664,
+   "capture_direction_accuracy": null,
+   "l2": 0.001,
+   "steps": 4000,
+   "fit_seed": 20271101
+  }
+ ],
+ "_provenance": {
+  "source": "reports/p0/readout_audit.json",
+  "script": "scripts/p0_readout_audit.py",
+  "run_id": "p0_readout_audit",
+  "generating_commit_inferred": "32c438c87da6",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "12d2b22ce90a1209649cb96b4d115303beecc41496cbe580f9ff0b023de0f0e3",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

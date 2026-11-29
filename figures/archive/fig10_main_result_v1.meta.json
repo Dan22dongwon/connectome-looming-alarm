@@ -1,0 +1,37 @@
+{
+ "figure": "fig10_main_result_v1",
+ "caption": "1차(제어기 v1) 학습 폐루프: 입력별 회피율. 왼쪽 가는 막대 = 대리 기준(2단계), 오른쪽 굵은 막대 = 폐루프 기준(학습된 정책). 점은 시드 5개. **주 결과가 아니다** - 주 결과는 2차(그림 ⑦·⑧·⑨)다",
+ "note": "해칭한 ④·⑦은 D315·D321 결함이 닿은 측정이고 학습 표는 다시 재지 않았다 - 판정에 쓰지 않는다(D326 ①). 고친 값은 1차 규칙 표(그림 ⑪)와 2차(그림 ⑧)에 있다. ①·⑤는 카메라 경로를 쓰지 않아 폐루프 값이 없다 (폐루프 없는 칸: ① 정답). 두 기준은 같은 정책이라도 **다른 측정**이므로 한 막대로 합치지 않았다",
+ "inputs": [
+  {
+   "path": "results/f3_design/f3_rule_baseline.json",
+   "run_id": "f3_lead_check",
+   "script": "scripts/f3_lead_check.py",
+   "generating_commit_inferred": "75de9b03a3dc",
+   "sha256": "d4452d25f8391f59c7daea39bded6ac55a69fd1780faf0716c34b089dd626780",
+   "source_sha256_12": "f2e401ebbb10"
+  },
+  {
+   "path": "results/f3_stage2/f3_stage2_table.json",
+   "run_id": "f3_stage2_table",
+   "script": "scripts/f3_stage2_table.py",
+   "generating_commit_inferred": "d43693d5b298",
+   "sha256": "0da3834054cea6fc5f92a76d9ff9d49dededc49b24197176e21a9b24c2206e9c",
+   "source_sha256_12": "e7a3f8086913"
+  },
+  {
+   "path": "results/f3_main/f3_loopc_table.json",
+   "run_id": "f3_loop_table",
+   "script": "scripts/f3_loop_table.py",
+   "generating_commit_inferred": "0824b16e4104",
+   "sha256": "f9dc2fc2492246833b710aa9c625aa2b8c5ce44fc579abb328a85b859d03a009",
+   "source_sha256_12": "43b68fcad4af"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig10*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:05+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

@@ -1,0 +1,289 @@
+{
+ "stage": "f3_alarm_timing",
+ "rows": [
+  {
+   "threshold": 1e-06,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9222,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.4,
+    "p25": 0.37,
+    "p75": 0.44,
+    "fraction_ge_needed": 0.2771,
+    "n_late": 0,
+    "n": 83
+   },
+   "lead_median_plus_one_frame": 0.38,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 1,
+   "dataset": "capture",
+   "detector": "engineered",
+   "reading": "보정 임계"
+  },
+  {
+   "threshold": 0.208895,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9222,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.4,
+    "p25": 0.37,
+    "p75": 0.44,
+    "fraction_ge_needed": 0.2771,
+    "n_late": 0,
+    "n": 83
+   },
+   "lead_median_plus_one_frame": 0.38,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 1,
+   "dataset": "capture",
+   "detector": "engineered",
+   "reading": "해독기 확률"
+  },
+  {
+   "threshold": 1.0,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 1.0,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.46,
+    "p25": 0.44,
+    "p75": 0.48,
+    "fraction_ge_needed": 0.7556,
+    "n_late": 0,
+    "n": 90
+   },
+   "lead_median_plus_one_frame": 0.44,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_gf",
+   "reading": "보정 임계"
+  },
+  {
+   "threshold": 0.191896,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9667,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.44,
+    "p25": 0.4,
+    "p75": 0.48,
+    "fraction_ge_needed": 0.5862,
+    "n_late": 0,
+    "n": 87
+   },
+   "lead_median_plus_one_frame": 0.42,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_gf",
+   "reading": "해독기 확률"
+  },
+  {
+   "threshold": 3.0,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 1.0,
+   "false_alarm_rate": 0.0588,
+   "lead_s": {
+    "median": 0.47,
+    "p25": 0.44,
+    "p75": 0.5,
+    "fraction_ge_needed": 0.7889,
+    "n_late": 0,
+    "n": 90
+   },
+   "lead_median_plus_one_frame": 0.45,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_pattern",
+   "reading": "보정 임계"
+  },
+  {
+   "threshold": 0.232542,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.7444,
+   "false_alarm_rate": 0.0196,
+   "lead_s": {
+    "median": 0.36,
+    "p25": 0.27,
+    "p75": 0.44,
+    "fraction_ge_needed": 0.2985,
+    "n_late": 0,
+    "n": 67
+   },
+   "lead_median_plus_one_frame": 0.34,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_pattern",
+   "reading": "해독기 확률"
+  },
+  {
+   "threshold": 2.0,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 1.0,
+   "false_alarm_rate": 0.098,
+   "lead_s": {
+    "median": 0.48,
+    "p25": 0.44,
+    "p75": 0.5,
+    "fraction_ge_needed": 0.7889,
+    "n_late": 0,
+    "n": 90
+   },
+   "lead_median_plus_one_frame": 0.46,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_shuffled",
+   "reading": "보정 임계"
+  },
+  {
+   "threshold": 0.195802,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9889,
+   "false_alarm_rate": 0.1667,
+   "lead_s": {
+    "median": 0.44,
+    "p25": 0.36,
+    "p75": 0.5,
+    "fraction_ge_needed": 0.573,
+    "n_late": 0,
+    "n": 89
+   },
+   "lead_median_plus_one_frame": 0.42,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "circuit_shuffled",
+   "reading": "해독기 확률"
+  },
+  {
+   "threshold": 1e-06,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9222,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.38,
+    "p25": 0.35,
+    "p75": 0.42,
+    "fraction_ge_needed": 0.1807,
+    "n_late": 0,
+    "n": 83
+   },
+   "lead_median_plus_one_frame": 0.36,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "ttc_integrator",
+   "reading": "보정 임계"
+  },
+  {
+   "threshold": 0.164823,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 90,
+   "n_null": 102,
+   "alarm_rate": 0.9222,
+   "false_alarm_rate": 0.0,
+   "lead_s": {
+    "median": 0.38,
+    "p25": 0.35,
+    "p75": 0.42,
+    "fraction_ge_needed": 0.1807,
+    "n_late": 0,
+    "n": 83
+   },
+   "lead_median_plus_one_frame": 0.36,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "dataset": "capture",
+   "detector": "ttc_integrator",
+   "reading": "해독기 확률"
+  }
+ ],
+ "datasets": {
+  "capture": {
+   "source": "로봇 캡처 10 m/s, 192편 (결합 coincide · f3_capture_v1c)",
+   "fps": 50.0,
+   "n_ball": 90,
+   "n_null": 102,
+   "ceiling_median_s": 0.6,
+   "ceiling_p25_s": 0.6,
+   "fraction_ceiling_ge_needed": 1.0,
+   "frames_median": 45
+  },
+  "ttc_integrator_direction": {
+   "rule": "④와 같은 덩어리 방위 판독 (적분기는 공간 구조가 없다)",
+   "n_judged": 77,
+   "accuracy": 0.987,
+   "frontal_excluded_deg": 5.0
+  }
+ },
+ "needed_s": 0.43,
+ "fa_ceiling": 0.2,
+ "window_ms": 80.0,
+ "lead_convention": "(접촉 프레임 − 경보 프레임) / fps (f3_detect와 같다). f3_fit_alarm은 경보 프레임 + 1로 재므로 0.02 s 작다",
+ "alarm_decoders": "./reports/f3_alarm_decoders.json",
+ "ttc_integrator": {
+  "half_saturation": 64.0,
+  "edges": 188,
+  "synapses": 1601.0,
+  "note": "E0 AUC 최고 모델(0.9148)을 F-3 그래프의 GF 입력 간선 예산으로 다시 만든 것. 해독기는 아직 적합하지 않았다 - 보정 임계 판독만이다"
+ },
+ "graph_version": "v0.3.0",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "runtime_s": 331.5442880389746,
+ "note": "[확실] 측정만. 사전 등록(D122·D129)을 바꾸지 않았다 - 선택지는 사용자 결정 사항이다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_alarm_timing_v1c.json",
+  "script": "scripts/f3_alarm_timing.py",
+  "run_id": "f3_alarm_timing",
+  "generating_commit_inferred": "46d720dff4f4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "594ebcc98a8fe4fc3daa2034f8d3e4591279ecd889461cb11ff1f40d40eeabd7",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

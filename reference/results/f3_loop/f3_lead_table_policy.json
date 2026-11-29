@@ -1,0 +1,220 @@
+{
+ "stage": "f3_lead_table",
+ "registered": "D193",
+ "records": "reports/f3_loop_records_all.json",
+ "threshold_s": 0.43,
+ "per_detector": {
+  "circuit_gf": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 3130,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 3130,
+    "median": 0.42,
+    "p25": 0.4,
+    "p75": 0.46,
+    "min": 0.12,
+    "max": 0.54,
+    "mean": 0.4272
+   },
+   "share_at_or_above": 0.4744,
+   "share_ci95": [
+    0.457,
+    0.492
+   ],
+   "early": {
+    "n": 1485,
+    "avoid_rate": 0.7522,
+    "ci95": [
+     0.7296,
+     0.7735
+    ]
+   },
+   "late": {
+    "n": 1645,
+    "avoid_rate": 0.4486,
+    "ci95": [
+     0.4247,
+     0.4728
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "circuit_pattern": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 2379,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 2379,
+    "median": 0.34,
+    "p25": 0.24,
+    "p75": 0.4,
+    "min": 0.06,
+    "max": 0.58,
+    "mean": 0.3227
+   },
+   "share_at_or_above": 0.1648,
+   "share_ci95": [
+    0.1504,
+    0.1802
+   ],
+   "early": {
+    "n": 392,
+    "avoid_rate": 0.7755,
+    "ci95": [
+     0.7316,
+     0.814
+    ]
+   },
+   "late": {
+    "n": 1987,
+    "avoid_rate": 0.1917,
+    "ci95": [
+     0.175,
+     0.2096
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "engineered": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 3120,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 3120,
+    "median": 0.38,
+    "p25": 0.36,
+    "p75": 0.42,
+    "min": 0.18,
+    "max": 0.56,
+    "mean": 0.3866
+   },
+   "share_at_or_above": 0.159,
+   "share_ci95": [
+    0.1466,
+    0.1722
+   ],
+   "early": {
+    "n": 496,
+    "avoid_rate": 0.5806,
+    "ci95": [
+     0.5368,
+     0.6233
+    ]
+   },
+   "late": {
+    "n": 2624,
+    "avoid_rate": 0.1875,
+    "ci95": [
+     0.173,
+     0.2029
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "circuit_shuffled": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 2503,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 2503,
+    "median": 0.44,
+    "p25": 0.34,
+    "p75": 0.48,
+    "min": 0.02,
+    "max": 0.58,
+    "mean": 0.4033
+   },
+   "share_at_or_above": 0.5274,
+   "share_ci95": [
+    0.5078,
+    0.5469
+   ],
+   "early": {
+    "n": 1320,
+    "avoid_rate": 0.5341,
+    "ci95": [
+     0.5071,
+     0.5609
+    ]
+   },
+   "late": {
+    "n": 1183,
+    "avoid_rate": 0.142,
+    "ci95": [
+     0.1233,
+     0.1631
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  },
+  "ttc_integrator": {
+   "threshold_s": 0.43,
+   "n_true_alarms": 776,
+   "n_without_outcome": 0,
+   "lead_s": {
+    "n": 776,
+    "median": 0.36,
+    "p25": 0.34,
+    "p75": 0.42,
+    "min": 0.04,
+    "max": 0.58,
+    "mean": 0.3779
+   },
+   "share_at_or_above": 0.2062,
+   "share_ci95": [
+    0.1792,
+    0.2361
+   ],
+   "early": {
+    "n": 160,
+    "avoid_rate": 0.475,
+    "ci95": [
+     0.3991,
+     0.5521
+    ]
+   },
+   "late": {
+    "n": 616,
+    "avoid_rate": 0.1851,
+    "ci95": [
+     0.1564,
+     0.2177
+    ]
+   },
+   "note": "참경보만 본다 (발사 전 경보 = 설익음은 제외). 결과 없는 줄은 분모에 적는다"
+  }
+ },
+ "order_by_lead_share": [
+  "circuit_shuffled",
+  "circuit_gf",
+  "ttc_integrator",
+  "circuit_pattern",
+  "engineered"
+ ],
+ "order_offline_capture": [
+  "circuit_gf",
+  "engineered",
+  "circuit_pattern",
+  "ttc_integrator"
+ ],
+ "offline_share": {
+  "circuit_gf": 0.677,
+  "engineered": 0.397,
+  "circuit_pattern": 0.304,
+  "ttc_integrator": 0.27
+ },
+ "lead_share_matches_offline": false,
+ "note": "[확실] 새로 돌린 것이 없다 - 관문의 폐루프 기록을 다시 읽었다. 사람 규칙 정책 아래의 값이다",
+ "_provenance": {
+  "source": "reports/f3_lead_table_policy.json",
+  "script": "scripts/f3_lead_table.py",
+  "run_id": "f3_lead_table",
+  "generating_commit_inferred": "fea69e1e9beb",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "2ff1976f8d9ceb2415e4b49f724e6abe3ffd89a9d48ec61de58a063f20df8af5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "stage": "f3_rule_pairs",
+ "source": "results/f3_main/f3_rule_gate.json (등록 보정 · 학습 없음)",
+ "note": "[확실] 점추정은 그 표의 값이다. [추정] 구간은 **독립 가정** 정규 근사이고 같은 공 짝 비교가 아니다 - 2차는 같은 공으로 짝 비교한다 (D263 · D269)",
+ "rates": {
+  "circuit_pattern": 0.2017,
+  "circuit_gf": 0.3822,
+  "circuit_shuffled": 0.1748,
+  "engineered": 0.2487,
+  "ttc_integrator": 0.1687
+ },
+ "n_ball": {
+  "circuit_pattern": 575,
+  "circuit_gf": 573,
+  "circuit_shuffled": 572,
+  "engineered": 575,
+  "ttc_integrator": 581
+ },
+ "pairs": {
+  "circuit_pattern-circuit_shuffled": {
+   "a": "circuit_pattern",
+   "b": "circuit_shuffled",
+   "p_a": 0.2017,
+   "p_b": 0.1748,
+   "n_a": 575,
+   "n_b": 572,
+   "point": 0.0269,
+   "se": 0.0231,
+   "ci95": [
+    -0.0183,
+    0.0721
+   ],
+   "excludes_zero": false,
+   "label": "②−③ (H2 배선 구조)",
+   "balls_needed_per_detector": 1623
+  },
+  "circuit_gf-circuit_pattern": {
+   "a": "circuit_gf",
+   "b": "circuit_pattern",
+   "p_a": 0.3822,
+   "p_b": 0.2017,
+   "n_a": 573,
+   "n_b": 575,
+   "point": 0.1805,
+   "se": 0.0263,
+   "ci95": [
+    0.1289,
+    0.2321
+   ],
+   "excludes_zero": true,
+   "label": "⑥−② (판독 차이)",
+   "balls_needed_per_detector": 49
+  },
+  "engineered-circuit_pattern": {
+   "a": "engineered",
+   "b": "circuit_pattern",
+   "p_a": 0.2487,
+   "p_b": 0.2017,
+   "n_a": 575,
+   "n_b": 575,
+   "point": 0.047,
+   "se": 0.0246,
+   "ci95": [
+    -0.0012,
+    0.0952
+   ],
+   "excludes_zero": false,
+   "label": "④−② (공학 대 생물)",
+   "balls_needed_per_detector": 607
+  }
+ },
+ "pooled_resolution": {
+  "cells_8_balls_4600": {
+   "n_balls": 4600,
+   "se_diff": 0.0082,
+   "half_width_95": 0.016
+  }
+ },
+ "registered": "D269",
+ "_provenance": {
+  "source": "reports/f3_rule_pairs.json",
+  "script": "scripts/f3_rule_pairs.py",
+  "run_id": "f3_rule_pairs",
+  "generating_commit_inferred": "23265a613d9b",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "73fc5846ba38e3f62db8d612854efc7eb264a8f5c5c61a5c6f92ffa9cd83463f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

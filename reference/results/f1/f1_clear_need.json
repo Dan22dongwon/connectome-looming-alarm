@@ -1,0 +1,714 @@
+{
+ "stage": "f1_clear_need",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 256,
+  "episode_length_s": 10.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.00125,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "policy_dt_s": 0.02,
+  "checkpoint": "./data/raw/isaac/g1/PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Rough-G1_newtonmjwarp_none_rsl_rl.pt",
+  "label": "v1",
+  "aim_height_body_m": 0.147,
+  "offsets_m": [
+   0.0,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.28,
+   0.31,
+   0.34,
+   0.37,
+   0.4,
+   0.45
+  ],
+  "offsets_are_registered": true,
+  "aims_m": [
+   0.0,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "thresholds": [
+   0.05,
+   0.1,
+   0.01
+  ],
+  "max_vy_command": 1.0,
+  "registered": "D236 ④ (실행 전 커밋)"
+ },
+ "rows": [
+  {
+   "posture": "stand",
+   "offset_m": 0.0,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 1.0,
+    "arms": 0.0,
+    "legs": 0.9922
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 256,
+    "arms": 0,
+    "legs": 254
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.006,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.1,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.9961,
+    "torso_head": 0.9961,
+    "arms": 0.0,
+    "legs": 0.6914
+   },
+   "n_hit": {
+    "whole_body": 255,
+    "torso_head": 255,
+    "arms": 0,
+    "legs": 177
+   },
+   "hit_rate_geometric_v2": 0.9961,
+   "fall_rate_tilt45": 0.0039,
+   "lead_residual_lateral_m": 0.0064,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.15,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 1.0,
+    "arms": 0.4023,
+    "legs": 0.0117
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 256,
+    "arms": 103,
+    "legs": 3
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0064,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.2,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.4961,
+    "arms": 1.0,
+    "legs": 0.5
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 127,
+    "arms": 256,
+    "legs": 128
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0062,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.25,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.0,
+    "arms": 1.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 0,
+    "arms": 256,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0069,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.28,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.0,
+    "arms": 1.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 0,
+    "arms": 256,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0068,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.31,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.9219,
+    "torso_head": 0.0,
+    "arms": 0.9219,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 236,
+    "torso_head": 0,
+    "arms": 236,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.007,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.34,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.4023,
+    "torso_head": 0.0,
+    "arms": 0.4023,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 103,
+    "torso_head": 0,
+    "arms": 103,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0069,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.37,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 0.7266,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0067,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.4,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 0.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0066,
+   "command_vy": null
+  },
+  {
+   "posture": "stand",
+   "offset_m": 0.45,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 0.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0068,
+   "command_vy": null
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.0,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 1.0,
+    "arms": 0.0,
+    "legs": 1.0
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 256,
+    "arms": 0,
+    "legs": 256
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0018,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.1,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.9961,
+    "arms": 0.0039,
+    "legs": 0.6484
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 255,
+    "arms": 1,
+    "legs": 166
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0039,
+   "lead_residual_lateral_m": 0.0025,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.15,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 1.0,
+    "arms": 0.2969,
+    "legs": 0.0156
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 256,
+    "arms": 76,
+    "legs": 4
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.002,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.2,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.4492,
+    "arms": 1.0,
+    "legs": 0.5391
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 115,
+    "arms": 256,
+    "legs": 138
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0018,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.25,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.0,
+    "arms": 1.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 0,
+    "arms": 256,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0018,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.28,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 1.0,
+    "torso_head": 0.0,
+    "arms": 1.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 256,
+    "torso_head": 0,
+    "arms": 256,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0019,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.31,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.9258,
+    "torso_head": 0.0,
+    "arms": 0.9258,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 237,
+    "torso_head": 0,
+    "arms": 237,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0017,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.34,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.082,
+    "torso_head": 0.0,
+    "arms": 0.082,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 21,
+    "torso_head": 0,
+    "arms": 21,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0019,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.37,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 1.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0017,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.4,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 0.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0019,
+   "command_vy": 1.0
+  },
+  {
+   "posture": "sidestep",
+   "offset_m": 0.45,
+   "n_envs": 256,
+   "hit_rate": {
+    "whole_body": 0.0,
+    "torso_head": 0.0,
+    "arms": 0.0,
+    "legs": 0.0
+   },
+   "n_hit": {
+    "whole_body": 0,
+    "torso_head": 0,
+    "arms": 0,
+    "legs": 0
+   },
+   "hit_rate_geometric_v2": 0.0,
+   "fall_rate_tilt45": 0.0,
+   "lead_residual_lateral_m": 0.0019,
+   "command_vy": 1.0
+  }
+ ],
+ "verdict": {
+  "sidestep": {
+   "curve_whole_body": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.1,
+     1.0
+    ],
+    [
+     0.15,
+     1.0
+    ],
+    [
+     0.2,
+     1.0
+    ],
+    [
+     0.25,
+     1.0
+    ],
+    [
+     0.28,
+     1.0
+    ],
+    [
+     0.31,
+     0.9258
+    ],
+    [
+     0.34,
+     0.082
+    ],
+    [
+     0.37,
+     0.0
+    ],
+    [
+     0.4,
+     0.0
+    ],
+    [
+     0.45,
+     0.0
+    ]
+   ],
+   "by_threshold": {
+    "0.05": {
+     "clearing_offset_m": 0.37,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.37,
+      "0.1": 0.27,
+      "0.15": 0.22,
+      "0.2": 0.16999999999999998
+     }
+    },
+    "0.1": {
+     "clearing_offset_m": 0.34,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.34,
+      "0.1": 0.24000000000000002,
+      "0.15": 0.19000000000000003,
+      "0.2": 0.14
+     }
+    },
+    "0.01": {
+     "clearing_offset_m": 0.37,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.37,
+      "0.1": 0.27,
+      "0.15": 0.22,
+      "0.2": 0.16999999999999998
+     }
+    }
+   },
+   "torso_box_clear_m": 0.248
+  },
+  "stand": {
+   "curve_whole_body": [
+    [
+     0.0,
+     1.0
+    ],
+    [
+     0.1,
+     0.9961
+    ],
+    [
+     0.15,
+     1.0
+    ],
+    [
+     0.2,
+     1.0
+    ],
+    [
+     0.25,
+     1.0
+    ],
+    [
+     0.28,
+     1.0
+    ],
+    [
+     0.31,
+     0.9219
+    ],
+    [
+     0.34,
+     0.4023
+    ],
+    [
+     0.37,
+     0.0
+    ],
+    [
+     0.4,
+     0.0
+    ],
+    [
+     0.45,
+     0.0
+    ]
+   ],
+   "by_threshold": {
+    "0.05": {
+     "clearing_offset_m": 0.37,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.37,
+      "0.1": 0.27,
+      "0.15": 0.22,
+      "0.2": 0.16999999999999998
+     }
+    },
+    "0.1": {
+     "clearing_offset_m": 0.37,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.37,
+      "0.1": 0.27,
+      "0.15": 0.22,
+      "0.2": 0.16999999999999998
+     }
+    },
+    "0.01": {
+     "clearing_offset_m": 0.37,
+     "clearing_offset_geometric_v2_m": 0.4,
+     "required_displacement_m": {
+      "0.0": 0.37,
+      "0.1": 0.27,
+      "0.15": 0.22,
+      "0.2": 0.16999999999999998
+     }
+    }
+   },
+   "torso_box_clear_m": 0.248
+  }
+ },
+ "runtime_s": 341.0,
+ "note": "[확실] 조준점은 발사 순간의 루트 기준이므로 오프셋 쓸기가 곧 필요 변위다. sidestep 자세는 선행 조준을 쓰고 남는 조준 오차를 함께 적는다 - `lead_residual_lateral_m`은 조준 오프셋을 뺀 선행 오차뿐이다 (D237 보탬).",
+ "_provenance": {
+  "source": "reports/f1_clear_need.json",
+  "script": "scripts/f1_clear_need.py",
+  "run_id": "f1_clear_need",
+  "generating_commit_inferred": "ecd21847d70e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "5dcfc332cd62062544bd7b5424e8d40cfb05da9911fd3689fc7b0cdd98c54354",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

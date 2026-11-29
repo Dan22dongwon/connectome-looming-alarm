@@ -1,0 +1,280 @@
+{
+  "confidence": "[\ud655\uc2e4]",
+  "status": "PASS",
+  "new_experiment": false,
+  "results": {
+    "d450": {
+      "per_arm": {
+        "G0": {
+          "ball_episodes": 256,
+          "avoid": 178,
+          "avoid_rate": 0.6953125,
+          "avoid_cp95": [
+            0.6349444578880348,
+            0.751091554839582
+          ]
+        },
+        "G1sym": {
+          "ball_episodes": 256,
+          "avoid": 231,
+          "avoid_rate": 0.90234375,
+          "avoid_cp95": [
+            0.8592195701659697,
+            0.9358003643543249
+          ]
+        },
+        "TTC_d321": {
+          "ball_episodes": 256,
+          "avoid": 169,
+          "avoid_rate": 0.66015625,
+          "avoid_cp95": [
+            0.5985808582829606,
+            0.717973127210171
+          ]
+        }
+      },
+      "comparisons": {
+        "primary": {
+          "arms": [
+            "G0",
+            "TTC_d321"
+          ],
+          "pairs": 256,
+          "both": 123,
+          "only1": 55,
+          "only2": 46,
+          "neither": 32,
+          "diff_2_minus_1": -0.03515625,
+          "mcnemar_exact_p": 0.4261600154669939,
+          "theta_only2_share": 0.45544554455445546,
+          "theta_ci95_exact": [
+            0.35600159811478516,
+            0.5575710554396796
+          ],
+          "diff_ci95_conditional_exact": [
+            -0.11362373898755233,
+            0.04542716093287215
+          ],
+          "newcombe_ci95_supplementary": [
+            -0.11167679961057855,
+            0.04194535813275965
+          ]
+        },
+        "secondary": {
+          "arms": [
+            "G1sym",
+            "TTC_d321"
+          ],
+          "pairs": 256,
+          "both": 160,
+          "only1": 71,
+          "only2": 9,
+          "neither": 16,
+          "diff_2_minus_1": -0.2421875,
+          "mcnemar_exact_p": 4.3739781822391746e-13,
+          "theta_only2_share": 0.1125,
+          "theta_ci95_exact": [
+            0.052751513145687545,
+            0.20284659191699012
+          ],
+          "diff_ci95_conditional_exact": [
+            -0.27953030428394526,
+            -0.18572088005188117
+          ],
+          "newcombe_ci95_supplementary": [
+            -0.3040252549461613,
+            -0.17934710080097327
+          ]
+        },
+        "exploratory": {
+          "arms": [
+            "G0",
+            "G1sym"
+          ],
+          "pairs": 256,
+          "both": 164,
+          "only1": 14,
+          "only2": 67,
+          "neither": 11,
+          "diff_2_minus_1": 0.20703125,
+          "mcnemar_exact_p": 1.8890284038209312e-09,
+          "theta_only2_share": 0.8271604938271605,
+          "theta_ci95_exact": [
+            0.7270412562776685,
+            0.9021581614840006
+          ],
+          "diff_ci95_conditional_exact": [
+            0.14367454498821208,
+            0.25449071156409414
+          ],
+          "newcombe_ci95_supplementary": [
+            0.14175386088311767,
+            0.27116468372195335
+          ]
+        }
+      },
+      "coverage": "All three paired tables, McNemar p, conditional CP and supplementary Newcombe intervals; per-arm counts and CP intervals. Null-event timing and cluster sensitivity are retained in archived results, not rerun by this command."
+    },
+    "d452": {
+      "H1": {
+        "pairs": 96,
+        "missing_pairs": 0,
+        "delta_right_minus_left": 0.6979166666666666,
+        "p_studentized_signflip": 4.9999750001249995e-06,
+        "mc_se": 4.9999750001249995e-06,
+        "t": 8.448267381973782,
+        "p_exact_signflip_sum": 1.4182370555726465e-12,
+        "t_ci95": [
+          0.5339097886067041,
+          0.8619235447266291
+        ],
+        "bootstrap_ci95": [
+          0.53125,
+          0.8645833333333334
+        ],
+        "by_block": {
+          "0": 0.625,
+          "1": 1.0,
+          "2": 0.75,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.8125
+        },
+        "block_signflip_exact_p": 0.03125,
+        "block_cluster_t_ci95": [
+          0.4929363884888861,
+          0.9028969448444472
+        ],
+        "by_stratum": {
+          "0": {
+            "n": 30,
+            "delta": 0.5666666666666667
+          },
+          "1": {
+            "n": 30,
+            "delta": 0.6333333333333333
+          },
+          "2": {
+            "n": 36,
+            "delta": 0.8611111111111112
+          }
+        },
+        "p_holm": 9.999950000249999e-06
+      },
+      "H2": {
+        "pairs": 96,
+        "missing_pairs": 0,
+        "delta_right_minus_left": 0.5625,
+        "p_studentized_signflip": 4.9999750001249995e-06,
+        "mc_se": 4.9999750001249995e-06,
+        "t": 10.611774408531353,
+        "p_exact_signflip_sum": 1.582067810090848e-15,
+        "t_ci95": [
+          0.45726488973397306,
+          0.6677351102660269
+        ],
+        "bootstrap_ci95": [
+          0.4583333333333333,
+          0.6666666666666666
+        ],
+        "by_block": {
+          "0": 0.4375,
+          "1": 0.6875,
+          "2": 0.625,
+          "3": 0.625,
+          "4": 0.5,
+          "5": 0.5
+        },
+        "block_signflip_exact_p": 0.03125,
+        "block_cluster_t_ci95": [
+          0.4608881130846395,
+          0.6641118869153605
+        ],
+        "by_stratum": {
+          "0": {
+            "n": 30,
+            "delta": 0.4
+          },
+          "1": {
+            "n": 30,
+            "delta": 0.5666666666666667
+          },
+          "2": {
+            "n": 36,
+            "delta": 0.6944444444444444
+          }
+        },
+        "p_holm": 9.999950000249999e-06
+      },
+      "asymmetry": {
+        "G0": {
+          "A_left_minus_right": 0.5729166666666666,
+          "t_ci95": [
+            0.4721617194102451,
+            0.6736716139230882
+          ],
+          "bootstrap_ci95": [
+            0.46875,
+            0.6666666666666666
+          ],
+          "pairs": 96
+        },
+        "G1sym": {
+          "A_left_minus_right": 0.010416666666666666,
+          "t_ci95": [
+            -0.025527966458210267,
+            0.046361299791543596
+          ],
+          "bootstrap_ci95": [
+            -0.020833333333333332,
+            0.041666666666666664
+          ],
+          "pairs": 96
+        },
+        "TTC_d321": {
+          "A_left_minus_right": -0.125,
+          "t_ci95": [
+            -0.2539909045247364,
+            0.003990904524736383
+          ],
+          "bootstrap_ci95": [
+            -0.25,
+            0.0
+          ],
+          "pairs": 96
+        }
+      },
+      "side_avoid": {
+        "G0|left": {
+          "avoid": 95,
+          "n": 96
+        },
+        "G0|right": {
+          "avoid": 40,
+          "n": 96
+        },
+        "G1sym|left": {
+          "avoid": 94,
+          "n": 96
+        },
+        "G1sym|right": {
+          "avoid": 93,
+          "n": 96
+        },
+        "TTC_d321|left": {
+          "avoid": 63,
+          "n": 96
+        },
+        "TTC_d321|right": {
+          "avoid": 75,
+          "n": 96
+        }
+      },
+      "coverage": "H1/H2 registered 200,000-draw studentized sign flips, Holm(2), exact supplementary sign flips, bootstrap/t/cluster intervals, side counts, asymmetry. Mechanism signals remain archived; not recalculated here."
+    }
+  },
+  "source_sha256": {
+    "d450": "cba1a57ebdbe9febcc6d0495e3a25754e64e202b59c258135c082fc402d42b1b",
+    "d452": "58eaacb4033d4abad647a6315557df054f82c50df9272a6e4ece1853b01f53de"
+  }
+}

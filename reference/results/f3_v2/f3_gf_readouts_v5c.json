@@ -1,0 +1,1177 @@
+{
+ "stage": "f3_gf_specificity",
+ "registered": "D200",
+ "split": "dev",
+ "form": "logistic",
+ "readouts": {
+  "circuit_shuffled_gf_s1": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s1",
+    "graph": "shuffled",
+    "graph_key": "shuffled:1",
+    "shuffle_seed": 1,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 1)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.3466906575066217,
+     -0.007784823342083869
+    ],
+    "bias": -1.2674458118366598,
+    "mean": [
+     1.8591820987654322,
+     1.3584876543209876
+    ],
+    "std": [
+     2.566983415954888,
+     2.0566400984867763
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7752314814814815,
+    "cross_validation": {
+     "accuracy": 0.7759,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7353,
+      0.814
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     2.9273105239322286,
+     -3.0074007394346163
+    ],
+    "bias": -0.9217428840922426,
+    "mean": [
+     5.535,
+     4.23
+    ],
+    "std": [
+     3.064110800868663,
+     2.6147848859896685
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.75,
+    "cross_validation": {
+     "accuracy": 0.735,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6683,
+      0.7981
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.221898,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9883,
+    "false_alarm_rate": 0.0534,
+    "lead_s": {
+     "median": 0.4,
+     "p25": 0.32,
+     "p75": 0.46,
+     "fraction_ge_needed": 0.3926,
+     "n_late": 0,
+     "n": 759,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.388,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.38,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 449,
+    "accuracy": 0.6682,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s2": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s2",
+    "graph": "shuffled",
+    "graph_key": "shuffled:2",
+    "shuffle_seed": 2,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 2)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.1191554850102166,
+     0.43710620959556773
+    ],
+    "bias": -1.2644841351574694,
+    "mean": [
+     2.0608539094650205,
+     1.2842078189300412
+    ],
+    "std": [
+     2.7758883372644925,
+     1.9699615603872684
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7765946502057613,
+    "cross_validation": {
+     "accuracy": 0.7765,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.736,
+      0.8142
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -0.6317135883106884,
+     0.5961533558021642
+    ],
+    "bias": -0.8301516988343063,
+    "mean": [
+     5.82,
+     4.215
+    ],
+    "std": [
+     3.089919092791913,
+     2.634155462382584
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.19611,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.987,
+    "false_alarm_rate": 0.0599,
+    "lead_s": {
+     "median": 0.4,
+     "p25": 0.34,
+     "p75": 0.48,
+     "fraction_ge_needed": 0.4037,
+     "n_late": 0,
+     "n": 758,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.3984,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.38,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 372,
+    "accuracy": 0.5536,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s3",
+    "graph": "shuffled",
+    "graph_key": "shuffled:3",
+    "shuffle_seed": 3,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 3)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.9022068066997981,
+     -0.5957484241491793
+    ],
+    "bias": -1.2712462213061475,
+    "mean": [
+     1.8483024691358025,
+     1.5650205761316873
+    ],
+    "std": [
+     2.574143790504172,
+     2.2653320098389846
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7763374485596708,
+    "cross_validation": {
+     "accuracy": 0.776,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.736,
+      0.8138
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     0.7068209013903523,
+     -0.7457438160499633
+    ],
+    "bias": -0.8316881696801031,
+    "mean": [
+     5.555,
+     4.63
+    ],
+    "std": [
+     3.101124795940983,
+     2.7005740130572224
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.255501,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9492,
+    "false_alarm_rate": 0.0195,
+    "lead_s": {
+     "median": 0.34,
+     "p25": 0.26,
+     "p75": 0.42,
+     "fraction_ge_needed": 0.2346,
+     "n_late": 2,
+     "n": 729,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.2227,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.32,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 372,
+    "accuracy": 0.5536,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s4": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s4",
+    "graph": "shuffled",
+    "graph_key": "shuffled:4",
+    "shuffle_seed": 4,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 4)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.029401727894764043,
+     0.2847209057304375
+    ],
+    "bias": -1.262917298069139,
+    "mean": [
+     2.0506944444444444,
+     1.3821244855967079
+    ],
+    "std": [
+     2.769390491551871,
+     2.073642749365273
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.7752314814814815,
+    "cross_validation": {
+     "accuracy": 0.7753,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7347,
+      0.8132
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     -1.1108175623662007,
+     1.0731714615110128
+    ],
+    "bias": -0.8382980144491864,
+    "mean": [
+     5.81,
+     4.385
+    ],
+    "std": [
+     3.0941719409237756,
+     2.6714743120606643
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.69,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.6214,
+      0.754
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.189505,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9883,
+    "false_alarm_rate": 0.0807,
+    "lead_s": {
+     "median": 0.42,
+     "p25": 0.34,
+     "p75": 0.5,
+     "fraction_ge_needed": 0.4559,
+     "n_late": 0,
+     "n": 759,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.4505,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.4,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 372,
+    "accuracy": 0.5536,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_shuffled_gf_s5": {
+   "spec": {
+    "name": "circuit_shuffled_gf_s5",
+    "graph": "shuffled",
+    "graph_key": "shuffled:5",
+    "shuffle_seed": 5,
+    "reduce": "per_cell",
+    "label": "Q2 섞은 회로(시드 5)의 DNp01 자리 2세포",
+    "question": "Q2",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.004316974665574355,
+     0.31978237857310704
+    ],
+    "bias": -1.2633762239249586,
+    "mean": [
+     2.0539094650205763,
+     1.476440329218107
+    ],
+    "std": [
+     2.7700494610190622,
+     2.177196748723819
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.7752,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7347,
+      0.8132
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     1.0802966589448952,
+     -1.1310349691907133
+    ],
+    "bias": -0.8349448440829823,
+    "mean": [
+     5.815,
+     4.54
+    ],
+    "std": [
+     3.0283287470154234,
+     2.712637093309756
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.695,
+    "cross_validation": {
+     "accuracy": 0.695,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.625,
+      0.7588
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.208105,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9857,
+    "false_alarm_rate": 0.0664,
+    "lead_s": {
+     "median": 0.42,
+     "p25": 0.34,
+     "p75": 0.48,
+     "fraction_ge_needed": 0.4333,
+     "n_late": 0,
+     "n": 757,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.4271,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.4,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 374,
+    "accuracy": 0.5565,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_hemi_gf_s3": {
+   "spec": {
+    "name": "circuit_hemi_gf_s3",
+    "graph": "hemi_shuffled",
+    "graph_key": "hemi:3",
+    "shuffle_seed": 3,
+    "reduce": "per_cell",
+    "label": "Q4 반구 보존 섞기(시드 3)의 DNp01 자리 2세포",
+    "question": "Q4",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     -0.0022033803590278795,
+     0.29973644891333573
+    ],
+    "bias": -1.2604917504193778,
+    "mean": [
+     1.663477366255144,
+     1.6139917695473252
+    ],
+    "std": [
+     2.4400894384418472,
+     2.4194789324275017
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     3.4548861115849467,
+     -4.021541863560924
+    ],
+    "bias": -1.752946362881892,
+    "mean": [
+     5.235,
+     4.74
+    ],
+    "std": [
+     3.1031878770064814,
+     2.9987330658129587
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.94,
+    "cross_validation": {
+     "accuracy": 0.935,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.8974,
+      0.9688
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.20773,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9779,
+    "false_alarm_rate": 0.0755,
+    "lead_s": {
+     "median": 0.4,
+     "p25": 0.32,
+     "p75": 0.48,
+     "fraction_ge_needed": 0.3941,
+     "n_late": 0,
+     "n": 751,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.3854,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.38,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 646,
+    "accuracy": 0.9613,
+    "frontal_excluded_deg": 5.0
+   }
+  },
+  "circuit_hemi_gf_s2": {
+   "spec": {
+    "name": "circuit_hemi_gf_s2",
+    "graph": "hemi_shuffled",
+    "graph_key": "hemi:2",
+    "shuffle_seed": 2,
+    "reduce": "per_cell",
+    "label": "Q4 반구 보존 섞기(시드 2)의 DNp01 자리 2세포",
+    "question": "Q4",
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "n_features": 2,
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ],
+    "sides": [
+     "right",
+     "left"
+    ]
+   },
+   "alarm": {
+    "form": "logistic",
+    "weights": [
+     0.09047188224668118,
+     0.2044248815764509
+    ],
+    "bias": -1.2581796460495933,
+    "mean": [
+     1.6085133744855966,
+     1.7325617283950616
+    ],
+    "std": [
+     2.3819461023265824,
+     2.575122239556564
+    ],
+    "n_features": 2,
+    "n_samples": 38880,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.775,
+    "cross_validation": {
+     "accuracy": 0.775,
+     "n_folds": 5,
+     "n_tested": 38880,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.7343,
+      0.813
+     ]
+    },
+    "n_groups": 387
+   },
+   "direction": {
+    "form": "logistic",
+    "weights": [
+     3.5170048468478394,
+     -4.1007862650807425
+    ],
+    "bias": -1.7354937467544018,
+    "mean": [
+     5.155,
+     4.85
+    ],
+    "std": [
+     3.0693606826177975,
+     3.180801785713785
+    ],
+    "n_features": 2,
+    "n_samples": 200,
+    "seed": 20271101,
+    "l2": 0.001,
+    "steps": 4000,
+    "fit_accuracy": 0.935,
+    "cross_validation": {
+     "accuracy": 0.93,
+     "n_folds": 5,
+     "n_tested": 200,
+     "n_folds_skipped": 0,
+     "k": 5,
+     "seed": 20271101,
+     "ci95": [
+      0.89,
+      0.9648
+     ]
+    },
+    "n_groups": 181
+   },
+   "alarm_status": "적합",
+   "direction_status": "적합",
+   "capture": {
+    "threshold": 0.200873,
+    "threshold_source": "이 자료에서 보정 (헛경보 천장 0.10)",
+    "n_ball": 768,
+    "n_null": 768,
+    "alarm_rate": 0.9896,
+    "false_alarm_rate": 0.0807,
+    "lead_s": {
+     "median": 0.42,
+     "p25": 0.36,
+     "p75": 0.5,
+     "fraction_ge_needed": 0.4855,
+     "n_late": 0,
+     "n": 760,
+     "n_ball_denominator": 768,
+     "fraction_ge_needed_all_balls": 0.4805,
+     "denominators": "[확실] `fraction_ge_needed`는 **경보가 난 공**이 분모이고 `fraction_ge_needed_all_balls`는 **공 전체**가 분모다 (D298 (가)). 둘의 관계는 공전체 = 경보기준 × 경보율이다"
+    },
+    "lead_median_plus_one_frame": 0.4,
+    "ceiling_s": {
+     "median": 0.59
+    },
+    "min_frames": 2,
+    "fa_ceiling": 0.1,
+    "rule": "무공 클립 헛경보율 <= 0.10이 되는 가장 낮은 임계값 + 확정 프레임 2 (등록된 다섯 감지기와 같다)"
+   },
+   "capture_direction": {
+    "judged": 672,
+    "correct": 641,
+    "accuracy": 0.9539,
+    "frontal_excluded_deg": 5.0
+   }
+  }
+ },
+ "type_listing": {
+  "included": [
+   {
+    "cell_type": "DNg40",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940626901136",
+     "720575940622996579"
+    ]
+   },
+   {
+    "cell_type": "DNp01",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940632499757",
+     "720575940622838154"
+    ]
+   },
+   {
+    "cell_type": "DNp02",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940619654053",
+     "720575940620468718"
+    ]
+   },
+   {
+    "cell_type": "DNp04",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940604954289",
+     "720575940629757036"
+    ]
+   },
+   {
+    "cell_type": "DNp05",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940626009852",
+     "720575940612203482"
+    ]
+   },
+   {
+    "cell_type": "DNp06",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940611644529",
+     "720575940622673860"
+    ]
+   },
+   {
+    "cell_type": "DNp09",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940635872101",
+     "720575940627652358"
+    ]
+   },
+   {
+    "cell_type": "DNp103",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940623781127",
+     "720575940610505006"
+    ]
+   },
+   {
+    "cell_type": "DNp11",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940629777018",
+     "720575940620054694"
+    ]
+   },
+   {
+    "cell_type": "DNp35",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940628437291",
+     "720575940623276168"
+    ]
+   },
+   {
+    "cell_type": "DNp55",
+    "n_cells": 2,
+    "sides": {
+     "left": 1,
+     "right": 1
+    },
+    "neuron_ids": [
+     "720575940643347616",
+     "720575940617245652"
+    ]
+   },
+   {
+    "cell_type": "DNp71",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940633095137",
+     "720575940625673196"
+    ]
+   },
+   {
+    "cell_type": "DNpe025",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940621401222",
+     "720575940611622826"
+    ]
+   },
+   {
+    "cell_type": "DNpe056",
+    "n_cells": 2,
+    "sides": {
+     "right": 1,
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940632472850",
+     "720575940634458719"
+    ]
+   }
+  ],
+  "excluded": [
+   {
+    "cell_type": "DNp03",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940627645514"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   },
+   {
+    "cell_type": "DNp70",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940624349993"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   },
+   {
+    "cell_type": "DNpe021",
+    "n_cells": 1,
+    "sides": {
+     "left": 1
+    },
+    "neuron_ids": [
+     "720575940606179686"
+    ],
+    "reason": "좌·우 쌍이 아니다 (있는 쪽: left 1) - 쪽 판독을 ⑥과 같은 꼴로 만들 수 없다"
+   }
+  ]
+ },
+ "window_ms": 80.0,
+ "frontal_excluded_deg": 5.0,
+ "n_dev_clips": 432,
+ "n_dev_approach_clips": 119,
+ "n_direction_clips": 200,
+ "n_capture_ball": 768,
+ "n_capture_null": 768,
+ "capture_dir": "data/derived/f3_capture_v5c_pooled",
+ "capture_speed_m_s": 10.0,
+ "seed": 20271101,
+ "folds": 5,
+ "graph_version": "v0.3.0",
+ "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+ "pilot_config": "./configs/F3_connectome.yaml",
+ "shuffle_reports": {
+  "hemi:2": {
+   "seed": 2,
+   "kind": "반구 보존 (D218)",
+   "edges_changed_fraction": 0.4793103448275862,
+   "ipsilateral_fraction_after": 1.0,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_deviation": {
+    "mean_abs": 84.96774193548387,
+    "max_abs": 305.0,
+    "mean_abs_relative": 0.6084197200025856,
+    "max_abs_relative": 4.4
+   }
+  },
+  "hemi:3": {
+   "seed": 3,
+   "kind": "반구 보존 (D218)",
+   "edges_changed_fraction": 0.4939655172413793,
+   "ipsilateral_fraction_after": 1.0,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_deviation": {
+    "mean_abs": 83.09677419354838,
+    "max_abs": 366.0,
+    "mean_abs_relative": 0.5915528853490377,
+    "max_abs_relative": 3.4
+   }
+  },
+  "shuffled:1": {
+   "seed": 1,
+   "kind": "전역 (기존)",
+   "edges_changed_fraction": 0.7508620689655172
+  },
+  "shuffled:2": {
+   "seed": 2,
+   "kind": "전역 (기존)",
+   "edges_changed_fraction": 0.75
+  },
+  "shuffled:3": {
+   "seed": 3,
+   "kind": "전역 (기존)",
+   "edges_changed_fraction": 0.7327586206896551
+  },
+  "shuffled:4": {
+   "seed": 4,
+   "kind": "전역 (기존)",
+   "edges_changed_fraction": 0.7525862068965518
+  },
+  "shuffled:5": {
+   "seed": 5,
+   "kind": "전역 (기존)",
+   "edges_changed_fraction": 0.7482758620689656
+  }
+ },
+ "runtime_s": 25552.58197565796,
+ "note": "[확실] 학습 없음. 판독마다 **같은 형태·같은 절차**로 dev에서 적합하고 로봇 캡처에서 같은 규칙으로 임계값을 보정했다. 회로는 그래프마다 한 번만 돌리고 판독은 그 표에서 열을 골랐다(값은 따로 계산한 것과 같다). 적합할 수 없는 판독은 0으로 메우지 않고 사유와 함께 남겼다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_gf_readouts_v5c.json",
+  "script": "scripts/f3_gf_specificity.py",
+  "run_id": "f3_gf_specificity",
+  "generating_commit_inferred": "62c82ddaf337",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "cf035e0b66638dea1f17bb0c453436c0c468e97144b0c0314a2eaa8be88e3830",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

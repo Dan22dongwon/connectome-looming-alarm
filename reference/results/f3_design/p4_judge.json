@@ -1,0 +1,170 @@
+{
+ "stage": "p4_judge",
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20271101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 128,
+  "episode_length_s": 7.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1_minimal.usd",
+  "physics": "NewtonCfg",
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "checkpoint_dims": {
+   "checkpoint": "./data/raw/isaac/g1/PretrainedCheckpoints/rsl_rl/Isaac-Velocity-Rough-G1_newtonmjwarp_none_rsl_rl.pt",
+   "iteration": 4999,
+   "n_tensors": 9,
+   "actor_first": [
+    "mlp.0.weight",
+    [
+     512,
+     310
+    ]
+   ],
+   "actor_last": [
+    "mlp.6.weight",
+    [
+     37,
+     128
+    ]
+   ],
+   "obs_dim_policy": 310,
+   "action_dim_policy": 37,
+   "keys_sample": [
+    "mlp.0.weight",
+    "mlp.2.weight",
+    "mlp.4.weight",
+    "mlp.6.weight"
+   ]
+  },
+  "mode": "judge",
+  "seed_set": "B",
+  "forces": {
+   "0.0": 1800.0,
+   "25.0": 1900.0,
+   "-25.0": 1700.0
+  },
+  "delta_v_m_s": {
+   "0.0": 5.583299730140514,
+   "25.0": 5.893483048481653,
+   "-25.0": 5.273116411799374
+  }
+ },
+ "rows": [
+  {
+   "bearing_deg": 0.0,
+   "force_n": 1800.0,
+   "pulse_s": 0.1,
+   "candidate": "none",
+   "lead_s": null,
+   "offset_at_contact_rad": 0.0,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 61,
+   "n_fell_before_pulse": 0,
+   "rate": 0.4765625,
+   "delta_v_m_s": 5.583299730140514
+  },
+  {
+   "bearing_deg": 0.0,
+   "force_n": 1800.0,
+   "pulse_s": 0.1,
+   "candidate": "shallow_slow",
+   "lead_s": 0.2,
+   "offset_at_contact_rad": 0.1,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 60,
+   "n_fell_before_pulse": 0,
+   "rate": 0.46875,
+   "delta_v_m_s": 5.583299730140514
+  },
+  {
+   "bearing_deg": 25.0,
+   "force_n": 1900.0,
+   "pulse_s": 0.1,
+   "candidate": "none",
+   "lead_s": null,
+   "offset_at_contact_rad": 0.0,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 63,
+   "n_fell_before_pulse": 0,
+   "rate": 0.4921875,
+   "delta_v_m_s": 5.893483048481653
+  },
+  {
+   "bearing_deg": 25.0,
+   "force_n": 1900.0,
+   "pulse_s": 0.1,
+   "candidate": "shallow_slow",
+   "lead_s": 0.2,
+   "offset_at_contact_rad": 0.1,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 50,
+   "n_fell_before_pulse": 0,
+   "rate": 0.390625,
+   "delta_v_m_s": 5.893483048481653
+  },
+  {
+   "bearing_deg": -25.0,
+   "force_n": 1700.0,
+   "pulse_s": 0.1,
+   "candidate": "none",
+   "lead_s": null,
+   "offset_at_contact_rad": 0.0,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 55,
+   "n_fell_before_pulse": 0,
+   "rate": 0.4296875,
+   "delta_v_m_s": 5.273116411799374
+  },
+  {
+   "bearing_deg": -25.0,
+   "force_n": 1700.0,
+   "pulse_s": 0.1,
+   "candidate": "shallow_slow",
+   "lead_s": 0.2,
+   "offset_at_contact_rad": 0.1,
+   "n_envs": 128,
+   "n_scored": 128,
+   "n_fell": 60,
+   "n_fell_before_pulse": 0,
+   "rate": 0.46875,
+   "delta_v_m_s": 5.273116411799374
+  }
+ ],
+ "runtime_s": 19.825095084990608,
+ "_provenance": {
+  "source": "reports/p4_judge.json",
+  "script": "scripts/p4_oracle.py",
+  "run_id": "p4_judge",
+  "generating_commit_inferred": "8d227b52f222",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "48713a9b26855cf5e8cae118289424f1b6858a60fe488d678368c011b7e2bbd1",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

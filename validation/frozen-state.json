@@ -1,0 +1,12 @@
+{
+  "confidence": "[\ud655\uc2e4]",
+  "status": "PASS",
+  "baseline": "53c833f23ec958aae718705f0c674b6f70a342a6",
+  "tracked_files_sha256_checked": 1396,
+  "unique_source_files_sha256_checked": 3145,
+  "auxiliary_files_size_mtime_checked": 29104,
+  "content_errors": [],
+  "metadata_changes": [],
+  "original_git_status": "",
+  "scope": "Full tracked-file hashes, all export-source hashes, and metadata of other inventoried data/report/stimulus/run files. Other large auxiliary binaries were not all rehashed."
+}

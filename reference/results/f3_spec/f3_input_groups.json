@@ -1,0 +1,2273 @@
+{
+ "stage": "f3_input_groups",
+ "registered": "D221 (문안을 결과 보기 전 커밋)",
+ "mark": "[탐색]",
+ "no_gpu": true,
+ "classification": {
+  "source": "./data/derived/v0.3.0/edges.parquet",
+  "graph_version": "v0.3.0",
+  "seed_cell_types": [
+   "LC4",
+   "LPLC2"
+  ],
+  "minority_share_threshold": 0.2,
+  "per_type": {
+   "DNg40": {
+    "syn_lc4": 18,
+    "syn_lplc2": 536,
+    "total": 554,
+    "lc4_share": 0.0325,
+    "minority_share": 0.0325,
+    "group": "LPLC2 전용",
+    "group_any": "혼합",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp01": {
+    "syn_lc4": 757,
+    "syn_lplc2": 844,
+    "total": 1601,
+    "lc4_share": 0.4728,
+    "minority_share": 0.4728,
+    "group": "혼합",
+    "group_any": "혼합",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp02": {
+    "syn_lc4": 962,
+    "syn_lplc2": 0,
+    "total": 962,
+    "lc4_share": 1.0,
+    "minority_share": 0.0,
+    "group": "LC4 전용",
+    "group_any": "LC4 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp03": {
+    "syn_lc4": 317,
+    "syn_lplc2": 0,
+    "total": 317,
+    "lc4_share": 1.0,
+    "minority_share": 0.0,
+    "group": "LC4 전용",
+    "group_any": "LC4 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp04": {
+    "syn_lc4": 1850,
+    "syn_lplc2": 1007,
+    "total": 2857,
+    "lc4_share": 0.6475,
+    "minority_share": 0.3525,
+    "group": "혼합",
+    "group_any": "혼합",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp05": {
+    "syn_lc4": 567,
+    "syn_lplc2": 0,
+    "total": 567,
+    "lc4_share": 1.0,
+    "minority_share": 0.0,
+    "group": "LC4 전용",
+    "group_any": "LC4 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp06": {
+    "syn_lc4": 50,
+    "syn_lplc2": 725,
+    "total": 775,
+    "lc4_share": 0.0645,
+    "minority_share": 0.0645,
+    "group": "LPLC2 전용",
+    "group_any": "혼합",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp09": {
+    "syn_lc4": 0,
+    "syn_lplc2": 16,
+    "total": 16,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp103": {
+    "syn_lc4": 0,
+    "syn_lplc2": 2622,
+    "total": 2622,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp11": {
+    "syn_lc4": 860,
+    "syn_lplc2": 0,
+    "total": 860,
+    "lc4_share": 1.0,
+    "minority_share": 0.0,
+    "group": "LC4 전용",
+    "group_any": "LC4 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp35": {
+    "syn_lc4": 182,
+    "syn_lplc2": 311,
+    "total": 493,
+    "lc4_share": 0.3692,
+    "minority_share": 0.3692,
+    "group": "혼합",
+    "group_any": "혼합",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp55": {
+    "syn_lc4": 0,
+    "syn_lplc2": 45,
+    "total": 45,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp70": {
+    "syn_lc4": 0,
+    "syn_lplc2": 5,
+    "total": 5,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNp71": {
+    "syn_lc4": 0,
+    "syn_lplc2": 95,
+    "total": 95,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNpe021": {
+    "syn_lc4": 5,
+    "syn_lplc2": 0,
+    "total": 5,
+    "lc4_share": 1.0,
+    "minority_share": 0.0,
+    "group": "LC4 전용",
+    "group_any": "LC4 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNpe025": {
+    "syn_lc4": 0,
+    "syn_lplc2": 112,
+    "total": 112,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   },
+   "DNpe056": {
+    "syn_lc4": 0,
+    "syn_lplc2": 76,
+    "total": 76,
+    "lc4_share": 0.0,
+    "minority_share": 0.0,
+    "group": "LPLC2 전용",
+    "group_any": "LPLC2 전용",
+    "rule": "소수비 >= 0.2 → 혼합 (주) · 소수 입력 > 0 → 혼합 (부)"
+   }
+  },
+  "why_this_threshold": "측정된 유형의 소수비가 0.0645 아래와 0.3692 이상으로 갈라진다 - 0.07~0.36 어느 값을 써도 같은 묶음이고 D61이 적어 둔 묶음과 일치한다",
+  "rule": "규칙 2 - 분류와 시냅스 수는 v0.3.0 추출값만 쓴다"
+ },
+ "hypothesis": {
+  "mark": "[추정]",
+  "text": "두 입력(LC4 + LPLC2)을 함께 받는 DN이 가장 잘 피한다 - GF의 각속도 + 크기 합산 설명(D60·D61)과 맞물린다",
+  "prediction": "혼합 묶음의 회피율 중앙이 두 전용 묶음보다 높다",
+  "committed_before": "묶음 규칙·가설 문안·통계 한계를 묶음 비교를 계산하기 전에 고정했다. 판독별 회피율은 D220에서 이미 봤으므로 **가린 사전 등록이 아니다**"
+ },
+ "per_calibration": {
+  "등록 보정": {
+   "spec_dir": "./reports/f3_spec_coincide",
+   "n_types": 11,
+   "per_type": {
+    "DNg40": {
+     "readout": "circuit_dn_DNg40",
+     "syn_lc4": 18,
+     "syn_lplc2": 536,
+     "total": 554,
+     "lc4_share": 0.0325,
+     "minority_share": 0.0325,
+     "group": "LPLC2 전용",
+     "group_any": "혼합",
+     "n_ball": 1184,
+     "n_avoided": 100,
+     "avoid_rate": 0.0845,
+     "lead_share_at_or_above": 0.0059,
+     "direction_correct_share": 0.8857,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNp01": {
+     "readout": "circuit_dn_DNp01",
+     "syn_lc4": 757,
+     "syn_lplc2": 844,
+     "total": 1601,
+     "lc4_share": 0.4728,
+     "minority_share": 0.4728,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1155,
+     "n_avoided": 476,
+     "avoid_rate": 0.4121,
+     "lead_share_at_or_above": 0.2781,
+     "direction_correct_share": 0.8989,
+     "false_alarm_rate_per_episode": 0.0034
+    },
+    "DNp02": {
+     "readout": "circuit_dn_DNp02",
+     "syn_lc4": 962,
+     "syn_lplc2": 0,
+     "total": 962,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1167,
+     "n_avoided": 284,
+     "avoid_rate": 0.2434,
+     "lead_share_at_or_above": 0.557,
+     "direction_correct_share": 0.9382,
+     "false_alarm_rate_per_episode": 0.0042
+    },
+    "DNp04": {
+     "readout": "circuit_dn_DNp04",
+     "syn_lc4": 1850,
+     "syn_lplc2": 1007,
+     "total": 2857,
+     "lc4_share": 0.6475,
+     "minority_share": 0.3525,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1164,
+     "n_avoided": 406,
+     "avoid_rate": 0.3488,
+     "lead_share_at_or_above": 0.5081,
+     "direction_correct_share": 0.856,
+     "false_alarm_rate_per_episode": 0.0051
+    },
+    "DNp05": {
+     "readout": "circuit_dn_DNp05",
+     "syn_lc4": 567,
+     "syn_lplc2": 0,
+     "total": 567,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1172,
+     "n_avoided": 263,
+     "avoid_rate": 0.2244,
+     "lead_share_at_or_above": 0.3901,
+     "direction_correct_share": 0.9577,
+     "false_alarm_rate_per_episode": 0.0008
+    },
+    "DNp06": {
+     "readout": "circuit_dn_DNp06",
+     "syn_lc4": 50,
+     "syn_lplc2": 725,
+     "total": 775,
+     "lc4_share": 0.0645,
+     "minority_share": 0.0645,
+     "group": "LPLC2 전용",
+     "group_any": "혼합",
+     "n_ball": 1178,
+     "n_avoided": 212,
+     "avoid_rate": 0.18,
+     "lead_share_at_or_above": 0.014,
+     "direction_correct_share": 0.9205,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNp103": {
+     "readout": "circuit_dn_DNp103",
+     "syn_lc4": 0,
+     "syn_lplc2": 2622,
+     "total": 2622,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1177,
+     "n_avoided": 276,
+     "avoid_rate": 0.2345,
+     "lead_share_at_or_above": 0.0435,
+     "direction_correct_share": 0.7868,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNp11": {
+     "readout": "circuit_dn_DNp11",
+     "syn_lc4": 860,
+     "syn_lplc2": 0,
+     "total": 860,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1154,
+     "n_avoided": 291,
+     "avoid_rate": 0.2522,
+     "lead_share_at_or_above": 0.5643,
+     "direction_correct_share": 0.9597,
+     "false_alarm_rate_per_episode": 0.0008
+    },
+    "DNp35": {
+     "readout": "circuit_dn_DNp35",
+     "syn_lc4": 182,
+     "syn_lplc2": 311,
+     "total": 493,
+     "lc4_share": 0.3692,
+     "minority_share": 0.3692,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1182,
+     "n_avoided": 242,
+     "avoid_rate": 0.2047,
+     "lead_share_at_or_above": 0.0658,
+     "direction_correct_share": 0.7314,
+     "false_alarm_rate_per_episode": 0.0035
+    },
+    "DNp71": {
+     "readout": "circuit_dn_DNp71",
+     "syn_lc4": 0,
+     "syn_lplc2": 95,
+     "total": 95,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1187,
+     "n_avoided": 0,
+     "avoid_rate": 0.0,
+     "lead_share_at_or_above": 0.0,
+     "direction_correct_share": 1.0,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNpe025": {
+     "readout": "circuit_dn_DNpe025",
+     "syn_lc4": 0,
+     "syn_lplc2": 112,
+     "total": 112,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1190,
+     "n_avoided": 0,
+     "avoid_rate": 0.0,
+     "lead_share_at_or_above": 0.0,
+     "direction_correct_share": 0.9302,
+     "false_alarm_rate_per_episode": 0.0
+    }
+   },
+   "types_without_records": [
+    "DNp03",
+    "DNp09",
+    "DNp55",
+    "DNp70",
+    "DNpe021",
+    "DNpe056"
+   ],
+   "why_missing": "폐루프 기록이 없다 - 적합 불가이거나 아직 안 돌았다. 0으로 메우지 않는다 (규칙 5)",
+   "groups": {
+    "group": {
+     "rule": "주 규칙 (소수비 0.20)",
+     "per_group": {
+      "혼합": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.4121,
+         0.3488,
+         0.2047
+        ],
+        "min": 0.2047,
+        "max": 0.4121,
+        "median": 0.3488,
+        "mean": 0.3219,
+        "pooled": 0.3211,
+        "n_ball": 3501,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.2781,
+         0.5081,
+         0.0658
+        ],
+        "min": 0.0658,
+        "max": 0.5081,
+        "median": 0.2781,
+        "mean": 0.284,
+        "pooled": 0.3211,
+        "n_ball": 3501,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.8989,
+         0.856,
+         0.7314
+        ],
+        "min": 0.7314,
+        "max": 0.8989,
+        "median": 0.856,
+        "mean": 0.8288,
+        "pooled": 0.3211,
+        "n_ball": 3501,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0034,
+         0.0051,
+         0.0035
+        ],
+        "min": 0.0034,
+        "max": 0.0051,
+        "median": 0.0035,
+        "mean": 0.004,
+        "pooled": 0.3211,
+        "n_ball": 3501,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp01",
+        "DNp04",
+        "DNp35"
+       ],
+       "gf_cell_bias": {
+        "with_gf_cells": {
+         "n_readouts": 3,
+         "n_with_value": 3,
+         "readouts": [
+          "circuit_dn_DNp01",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.4121,
+          0.3488,
+          0.2047
+         ],
+         "min": 0.2047,
+         "max": 0.4121,
+         "median": 0.3488,
+         "mean": 0.3219,
+         "pooled": 0.3211,
+         "n_ball": 3501,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "without_gf_cells": {
+         "n_readouts": 2,
+         "n_with_value": 2,
+         "readouts": [
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.3488,
+          0.2047
+         ],
+         "min": 0.2047,
+         "max": 0.3488,
+         "median": 0.2767,
+         "mean": 0.2767,
+         "pooled": 0.2762,
+         "n_ball": 2346,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "excluded": [
+         "circuit_dn_DNp01"
+        ],
+        "why": "DNp01은 ⑥ GF와 **같은 세포**다 - 혼합 묶음에 넣으면 \"혼합이 잘 피한다\"가 \"GF가 잘 피한다\"와 부분적으로 같은 말이 된다 (D221, 결과 보기 전 적었다)"
+       }
+      },
+      "LC4 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.2434,
+         0.2244,
+         0.2522
+        ],
+        "min": 0.2244,
+        "max": 0.2522,
+        "median": 0.2434,
+        "mean": 0.24,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.557,
+         0.3901,
+         0.5643
+        ],
+        "min": 0.3901,
+        "max": 0.5643,
+        "median": 0.557,
+        "mean": 0.5038,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.9382,
+         0.9577,
+         0.9597
+        ],
+        "min": 0.9382,
+        "max": 0.9597,
+        "median": 0.9577,
+        "mean": 0.9519,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.0042,
+         0.0008,
+         0.0008
+        ],
+        "min": 0.0008,
+        "max": 0.0042,
+        "median": 0.0008,
+        "mean": 0.0019,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp02",
+        "DNp05",
+        "DNp11"
+       ]
+      },
+      "LPLC2 전용": {
+       "avoid_rate": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0845,
+         0.18,
+         0.2345,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.2345,
+        "median": 0.0845,
+        "mean": 0.0998,
+        "pooled": 0.0994,
+        "n_ball": 5916,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0059,
+         0.014,
+         0.0435,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0435,
+        "median": 0.0059,
+        "mean": 0.0127,
+        "pooled": 0.0994,
+        "n_ball": 5916,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.8857,
+         0.9205,
+         0.7868,
+         1.0,
+         0.9302
+        ],
+        "min": 0.7868,
+        "max": 1.0,
+        "median": 0.9205,
+        "mean": 0.9046,
+        "pooled": 0.0994,
+        "n_ball": 5916,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "pooled": 0.0994,
+        "n_ball": 5916,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNg40",
+        "DNp06",
+        "DNp103",
+        "DNp71",
+        "DNpe025"
+       ]
+      }
+     }
+    },
+    "group_any": {
+     "rule": "부 규칙 (소수 입력 > 0)",
+     "per_group": {
+      "혼합": {
+       "avoid_rate": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0845,
+         0.4121,
+         0.3488,
+         0.18,
+         0.2047
+        ],
+        "min": 0.0845,
+        "max": 0.4121,
+        "median": 0.2047,
+        "mean": 0.246,
+        "pooled": 0.2449,
+        "n_ball": 5863,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0059,
+         0.2781,
+         0.5081,
+         0.014,
+         0.0658
+        ],
+        "min": 0.0059,
+        "max": 0.5081,
+        "median": 0.0658,
+        "mean": 0.1744,
+        "pooled": 0.2449,
+        "n_ball": 5863,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.8857,
+         0.8989,
+         0.856,
+         0.9205,
+         0.7314
+        ],
+        "min": 0.7314,
+        "max": 0.9205,
+        "median": 0.8857,
+        "mean": 0.8585,
+        "pooled": 0.2449,
+        "n_ball": 5863,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0,
+         0.0034,
+         0.0051,
+         0.0,
+         0.0035
+        ],
+        "min": 0.0,
+        "max": 0.0051,
+        "median": 0.0034,
+        "mean": 0.0024,
+        "pooled": 0.2449,
+        "n_ball": 5863,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNg40",
+        "DNp01",
+        "DNp04",
+        "DNp06",
+        "DNp35"
+       ],
+       "gf_cell_bias": {
+        "with_gf_cells": {
+         "n_readouts": 5,
+         "n_with_value": 5,
+         "readouts": [
+          "circuit_dn_DNg40",
+          "circuit_dn_DNp01",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp06",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.0845,
+          0.4121,
+          0.3488,
+          0.18,
+          0.2047
+         ],
+         "min": 0.0845,
+         "max": 0.4121,
+         "median": 0.2047,
+         "mean": 0.246,
+         "pooled": 0.2449,
+         "n_ball": 5863,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "without_gf_cells": {
+         "n_readouts": 4,
+         "n_with_value": 4,
+         "readouts": [
+          "circuit_dn_DNg40",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp06",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.0845,
+          0.3488,
+          0.18,
+          0.2047
+         ],
+         "min": 0.0845,
+         "max": 0.3488,
+         "median": 0.1923,
+         "mean": 0.2045,
+         "pooled": 0.2039,
+         "n_ball": 4708,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "excluded": [
+         "circuit_dn_DNp01"
+        ],
+        "why": "DNp01은 ⑥ GF와 **같은 세포**다 - 혼합 묶음에 넣으면 \"혼합이 잘 피한다\"가 \"GF가 잘 피한다\"와 부분적으로 같은 말이 된다 (D221, 결과 보기 전 적었다)"
+       }
+      },
+      "LC4 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.2434,
+         0.2244,
+         0.2522
+        ],
+        "min": 0.2244,
+        "max": 0.2522,
+        "median": 0.2434,
+        "mean": 0.24,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.557,
+         0.3901,
+         0.5643
+        ],
+        "min": 0.3901,
+        "max": 0.5643,
+        "median": 0.557,
+        "mean": 0.5038,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.9382,
+         0.9577,
+         0.9597
+        ],
+        "min": 0.9382,
+        "max": 0.9597,
+        "median": 0.9577,
+        "mean": 0.9519,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.0042,
+         0.0008,
+         0.0008
+        ],
+        "min": 0.0008,
+        "max": 0.0042,
+        "median": 0.0008,
+        "mean": 0.0019,
+        "pooled": 0.2399,
+        "n_ball": 3493,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp02",
+        "DNp05",
+        "DNp11"
+       ]
+      },
+      "LPLC2 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.2345,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.2345,
+        "median": 0.0,
+        "mean": 0.0782,
+        "pooled": 0.0777,
+        "n_ball": 3554,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0435,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0435,
+        "median": 0.0,
+        "mean": 0.0145,
+        "pooled": 0.0777,
+        "n_ball": 3554,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.7868,
+         1.0,
+         0.9302
+        ],
+        "min": 0.7868,
+        "max": 1.0,
+        "median": 0.9302,
+        "mean": 0.9057,
+        "pooled": 0.0777,
+        "n_ball": 3554,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "pooled": 0.0777,
+        "n_ball": 3554,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp103",
+        "DNp71",
+        "DNpe025"
+       ]
+      }
+     }
+    }
+   },
+   "relation": {
+    "mark": "[탐색]",
+    "n_points": 11,
+    "points": [
+     {
+      "readout": "circuit_dn_DNg40",
+      "cell_type": "DNg40",
+      "syn_lc4": 18,
+      "syn_lplc2": 536,
+      "total": 554,
+      "minority_share": 0.0325,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.0845
+     },
+     {
+      "readout": "circuit_dn_DNp01",
+      "cell_type": "DNp01",
+      "syn_lc4": 757,
+      "syn_lplc2": 844,
+      "total": 1601,
+      "minority_share": 0.4728,
+      "group": "혼합",
+      "avoid_rate": 0.4121
+     },
+     {
+      "readout": "circuit_dn_DNp02",
+      "cell_type": "DNp02",
+      "syn_lc4": 962,
+      "syn_lplc2": 0,
+      "total": 962,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.2434
+     },
+     {
+      "readout": "circuit_dn_DNp04",
+      "cell_type": "DNp04",
+      "syn_lc4": 1850,
+      "syn_lplc2": 1007,
+      "total": 2857,
+      "minority_share": 0.3525,
+      "group": "혼합",
+      "avoid_rate": 0.3488
+     },
+     {
+      "readout": "circuit_dn_DNp05",
+      "cell_type": "DNp05",
+      "syn_lc4": 567,
+      "syn_lplc2": 0,
+      "total": 567,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.2244
+     },
+     {
+      "readout": "circuit_dn_DNp06",
+      "cell_type": "DNp06",
+      "syn_lc4": 50,
+      "syn_lplc2": 725,
+      "total": 775,
+      "minority_share": 0.0645,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.18
+     },
+     {
+      "readout": "circuit_dn_DNp103",
+      "cell_type": "DNp103",
+      "syn_lc4": 0,
+      "syn_lplc2": 2622,
+      "total": 2622,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.2345
+     },
+     {
+      "readout": "circuit_dn_DNp11",
+      "cell_type": "DNp11",
+      "syn_lc4": 860,
+      "syn_lplc2": 0,
+      "total": 860,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.2522
+     },
+     {
+      "readout": "circuit_dn_DNp35",
+      "cell_type": "DNp35",
+      "syn_lc4": 182,
+      "syn_lplc2": 311,
+      "total": 493,
+      "minority_share": 0.3692,
+      "group": "혼합",
+      "avoid_rate": 0.2047
+     },
+     {
+      "readout": "circuit_dn_DNp71",
+      "cell_type": "DNp71",
+      "syn_lc4": 0,
+      "syn_lplc2": 95,
+      "total": 95,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.0
+     },
+     {
+      "readout": "circuit_dn_DNpe025",
+      "cell_type": "DNpe025",
+      "syn_lc4": 0,
+      "syn_lplc2": 112,
+      "total": 112,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.0
+     }
+    ],
+    "pairs": [
+     {
+      "x": "syn_lc4",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.706,
+      "spearman": 0.8
+     },
+     {
+      "x": "syn_lplc2",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.3117,
+      "spearman": 0.2069
+     },
+     {
+      "x": "total",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.7056,
+      "spearman": 0.8702
+     },
+     {
+      "x": "minority_share",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.6363,
+      "spearman": 0.3329
+     }
+    ],
+    "no_interval": "점 11개에 상관계수의 구간을 붙이지 않는다 - 값과 순서만 적고 판정에는 쓰지 않는다 (D221 · 규칙 6)"
+   }
+  },
+  "재촬영 전": {
+   "spec_dir": "./reports/f3_spec",
+   "n_types": 11,
+   "per_type": {
+    "DNg40": {
+     "readout": "circuit_dn_DNg40",
+     "syn_lc4": 18,
+     "syn_lplc2": 536,
+     "total": 554,
+     "lc4_share": 0.0325,
+     "minority_share": 0.0325,
+     "group": "LPLC2 전용",
+     "group_any": "혼합",
+     "n_ball": 1181,
+     "n_avoided": 109,
+     "avoid_rate": 0.0923,
+     "lead_share_at_or_above": 0.0056,
+     "direction_correct_share": 0.6122,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNp01": {
+     "readout": "circuit_dn_DNp01",
+     "syn_lc4": 757,
+     "syn_lplc2": 844,
+     "total": 1601,
+     "lc4_share": 0.4728,
+     "minority_share": 0.4728,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1153,
+     "n_avoided": 660,
+     "avoid_rate": 0.5724,
+     "lead_share_at_or_above": 0.4737,
+     "direction_correct_share": 0.9044,
+     "false_alarm_rate_per_episode": 0.0027
+    },
+    "DNp02": {
+     "readout": "circuit_dn_DNp02",
+     "syn_lc4": 962,
+     "syn_lplc2": 0,
+     "total": 962,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1172,
+     "n_avoided": 422,
+     "avoid_rate": 0.3601,
+     "lead_share_at_or_above": 0.813,
+     "direction_correct_share": 0.9337,
+     "false_alarm_rate_per_episode": 0.007
+    },
+    "DNp04": {
+     "readout": "circuit_dn_DNp04",
+     "syn_lc4": 1850,
+     "syn_lplc2": 1007,
+     "total": 2857,
+     "lc4_share": 0.6475,
+     "minority_share": 0.3525,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1161,
+     "n_avoided": 460,
+     "avoid_rate": 0.3962,
+     "lead_share_at_or_above": 0.5141,
+     "direction_correct_share": 0.6981,
+     "false_alarm_rate_per_episode": 0.0664
+    },
+    "DNp05": {
+     "readout": "circuit_dn_DNp05",
+     "syn_lc4": 567,
+     "syn_lplc2": 0,
+     "total": 567,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1157,
+     "n_avoided": 403,
+     "avoid_rate": 0.3483,
+     "lead_share_at_or_above": 0.7179,
+     "direction_correct_share": 0.8963,
+     "false_alarm_rate_per_episode": 0.0076
+    },
+    "DNp06": {
+     "readout": "circuit_dn_DNp06",
+     "syn_lc4": 50,
+     "syn_lplc2": 725,
+     "total": 775,
+     "lc4_share": 0.0645,
+     "minority_share": 0.0645,
+     "group": "LPLC2 전용",
+     "group_any": "혼합",
+     "n_ball": 1151,
+     "n_avoided": 236,
+     "avoid_rate": 0.205,
+     "lead_share_at_or_above": 0.0056,
+     "direction_correct_share": 0.7792,
+     "false_alarm_rate_per_episode": 0.0008
+    },
+    "DNp103": {
+     "readout": "circuit_dn_DNp103",
+     "syn_lc4": 0,
+     "syn_lplc2": 2622,
+     "total": 2622,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1171,
+     "n_avoided": 252,
+     "avoid_rate": 0.2152,
+     "lead_share_at_or_above": 0.0347,
+     "direction_correct_share": 0.7384,
+     "false_alarm_rate_per_episode": 0.0016
+    },
+    "DNp11": {
+     "readout": "circuit_dn_DNp11",
+     "syn_lc4": 860,
+     "syn_lplc2": 0,
+     "total": 860,
+     "lc4_share": 1.0,
+     "minority_share": 0.0,
+     "group": "LC4 전용",
+     "group_any": "LC4 전용",
+     "n_ball": 1153,
+     "n_avoided": 484,
+     "avoid_rate": 0.4198,
+     "lead_share_at_or_above": 0.8686,
+     "direction_correct_share": 0.8541,
+     "false_alarm_rate_per_episode": 0.0085
+    },
+    "DNp35": {
+     "readout": "circuit_dn_DNp35",
+     "syn_lc4": 182,
+     "syn_lplc2": 311,
+     "total": 493,
+     "lc4_share": 0.3692,
+     "minority_share": 0.3692,
+     "group": "혼합",
+     "group_any": "혼합",
+     "n_ball": 1170,
+     "n_avoided": 379,
+     "avoid_rate": 0.3239,
+     "lead_share_at_or_above": 0.2056,
+     "direction_correct_share": 0.7624,
+     "false_alarm_rate_per_episode": 0.0034
+    },
+    "DNp71": {
+     "readout": "circuit_dn_DNp71",
+     "syn_lc4": 0,
+     "syn_lplc2": 95,
+     "total": 95,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1175,
+     "n_avoided": 0,
+     "avoid_rate": 0.0,
+     "lead_share_at_or_above": 0.0,
+     "direction_correct_share": 1.0,
+     "false_alarm_rate_per_episode": 0.0
+    },
+    "DNpe025": {
+     "readout": "circuit_dn_DNpe025",
+     "syn_lc4": 0,
+     "syn_lplc2": 112,
+     "total": 112,
+     "lc4_share": 0.0,
+     "minority_share": 0.0,
+     "group": "LPLC2 전용",
+     "group_any": "LPLC2 전용",
+     "n_ball": 1194,
+     "n_avoided": 6,
+     "avoid_rate": 0.005,
+     "lead_share_at_or_above": 0.0,
+     "direction_correct_share": 0.9541,
+     "false_alarm_rate_per_episode": 0.0
+    }
+   },
+   "types_without_records": [
+    "DNp03",
+    "DNp09",
+    "DNp55",
+    "DNp70",
+    "DNpe021",
+    "DNpe056"
+   ],
+   "why_missing": "폐루프 기록이 없다 - 적합 불가이거나 아직 안 돌았다. 0으로 메우지 않는다 (규칙 5)",
+   "groups": {
+    "group": {
+     "rule": "주 규칙 (소수비 0.20)",
+     "per_group": {
+      "혼합": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.5724,
+         0.3962,
+         0.3239
+        ],
+        "min": 0.3239,
+        "max": 0.5724,
+        "median": 0.3962,
+        "mean": 0.4308,
+        "pooled": 0.4303,
+        "n_ball": 3484,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.4737,
+         0.5141,
+         0.2056
+        ],
+        "min": 0.2056,
+        "max": 0.5141,
+        "median": 0.4737,
+        "mean": 0.3978,
+        "pooled": 0.4303,
+        "n_ball": 3484,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.9044,
+         0.6981,
+         0.7624
+        ],
+        "min": 0.6981,
+        "max": 0.9044,
+        "median": 0.7624,
+        "mean": 0.7883,
+        "pooled": 0.4303,
+        "n_ball": 3484,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0027,
+         0.0664,
+         0.0034
+        ],
+        "min": 0.0027,
+        "max": 0.0664,
+        "median": 0.0034,
+        "mean": 0.0242,
+        "pooled": 0.4303,
+        "n_ball": 3484,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp01",
+        "DNp04",
+        "DNp35"
+       ],
+       "gf_cell_bias": {
+        "with_gf_cells": {
+         "n_readouts": 3,
+         "n_with_value": 3,
+         "readouts": [
+          "circuit_dn_DNp01",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.5724,
+          0.3962,
+          0.3239
+         ],
+         "min": 0.3239,
+         "max": 0.5724,
+         "median": 0.3962,
+         "mean": 0.4308,
+         "pooled": 0.4303,
+         "n_ball": 3484,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "without_gf_cells": {
+         "n_readouts": 2,
+         "n_with_value": 2,
+         "readouts": [
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.3962,
+          0.3239
+         ],
+         "min": 0.3239,
+         "max": 0.3962,
+         "median": 0.36,
+         "mean": 0.36,
+         "pooled": 0.3599,
+         "n_ball": 2331,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "excluded": [
+         "circuit_dn_DNp01"
+        ],
+        "why": "DNp01은 ⑥ GF와 **같은 세포**다 - 혼합 묶음에 넣으면 \"혼합이 잘 피한다\"가 \"GF가 잘 피한다\"와 부분적으로 같은 말이 된다 (D221, 결과 보기 전 적었다)"
+       }
+      },
+      "LC4 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.3601,
+         0.3483,
+         0.4198
+        ],
+        "min": 0.3483,
+        "max": 0.4198,
+        "median": 0.3601,
+        "mean": 0.3761,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.813,
+         0.7179,
+         0.8686
+        ],
+        "min": 0.7179,
+        "max": 0.8686,
+        "median": 0.813,
+        "mean": 0.7998,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.9337,
+         0.8963,
+         0.8541
+        ],
+        "min": 0.8541,
+        "max": 0.9337,
+        "median": 0.8963,
+        "mean": 0.8947,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.007,
+         0.0076,
+         0.0085
+        ],
+        "min": 0.007,
+        "max": 0.0085,
+        "median": 0.0076,
+        "mean": 0.0077,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp02",
+        "DNp05",
+        "DNp11"
+       ]
+      },
+      "LPLC2 전용": {
+       "avoid_rate": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0923,
+         0.205,
+         0.2152,
+         0.0,
+         0.005
+        ],
+        "min": 0.0,
+        "max": 0.2152,
+        "median": 0.0923,
+        "mean": 0.1035,
+        "pooled": 0.1027,
+        "n_ball": 5872,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0056,
+         0.0056,
+         0.0347,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0347,
+        "median": 0.0056,
+        "mean": 0.0092,
+        "pooled": 0.1027,
+        "n_ball": 5872,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.6122,
+         0.7792,
+         0.7384,
+         1.0,
+         0.9541
+        ],
+        "min": 0.6122,
+        "max": 1.0,
+        "median": 0.7792,
+        "mean": 0.8168,
+        "pooled": 0.1027,
+        "n_ball": 5872,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0,
+         0.0008,
+         0.0016,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0016,
+        "median": 0.0,
+        "mean": 0.0005,
+        "pooled": 0.1027,
+        "n_ball": 5872,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNg40",
+        "DNp06",
+        "DNp103",
+        "DNp71",
+        "DNpe025"
+       ]
+      }
+     }
+    },
+    "group_any": {
+     "rule": "부 규칙 (소수 입력 > 0)",
+     "per_group": {
+      "혼합": {
+       "avoid_rate": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0923,
+         0.5724,
+         0.3962,
+         0.205,
+         0.3239
+        ],
+        "min": 0.0923,
+        "max": 0.5724,
+        "median": 0.3239,
+        "mean": 0.318,
+        "pooled": 0.3171,
+        "n_ball": 5816,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0056,
+         0.4737,
+         0.5141,
+         0.0056,
+         0.2056
+        ],
+        "min": 0.0056,
+        "max": 0.5141,
+        "median": 0.2056,
+        "mean": 0.2409,
+        "pooled": 0.3171,
+        "n_ball": 5816,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.6122,
+         0.9044,
+         0.6981,
+         0.7792,
+         0.7624
+        ],
+        "min": 0.6122,
+        "max": 0.9044,
+        "median": 0.7624,
+        "mean": 0.7513,
+        "pooled": 0.3171,
+        "n_ball": 5816,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 5,
+        "n_with_value": 5,
+        "readouts": [
+         "circuit_dn_DNg40",
+         "circuit_dn_DNp01",
+         "circuit_dn_DNp04",
+         "circuit_dn_DNp06",
+         "circuit_dn_DNp35"
+        ],
+        "values": [
+         0.0,
+         0.0027,
+         0.0664,
+         0.0008,
+         0.0034
+        ],
+        "min": 0.0,
+        "max": 0.0664,
+        "median": 0.0027,
+        "mean": 0.0147,
+        "pooled": 0.3171,
+        "n_ball": 5816,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNg40",
+        "DNp01",
+        "DNp04",
+        "DNp06",
+        "DNp35"
+       ],
+       "gf_cell_bias": {
+        "with_gf_cells": {
+         "n_readouts": 5,
+         "n_with_value": 5,
+         "readouts": [
+          "circuit_dn_DNg40",
+          "circuit_dn_DNp01",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp06",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.0923,
+          0.5724,
+          0.3962,
+          0.205,
+          0.3239
+         ],
+         "min": 0.0923,
+         "max": 0.5724,
+         "median": 0.3239,
+         "mean": 0.318,
+         "pooled": 0.3171,
+         "n_ball": 5816,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "without_gf_cells": {
+         "n_readouts": 4,
+         "n_with_value": 4,
+         "readouts": [
+          "circuit_dn_DNg40",
+          "circuit_dn_DNp04",
+          "circuit_dn_DNp06",
+          "circuit_dn_DNp35"
+         ],
+         "values": [
+          0.0923,
+          0.3962,
+          0.205,
+          0.3239
+         ],
+         "min": 0.0923,
+         "max": 0.3962,
+         "median": 0.2645,
+         "mean": 0.2544,
+         "pooled": 0.2539,
+         "n_ball": 4663,
+         "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+        },
+        "excluded": [
+         "circuit_dn_DNp01"
+        ],
+        "why": "DNp01은 ⑥ GF와 **같은 세포**다 - 혼합 묶음에 넣으면 \"혼합이 잘 피한다\"가 \"GF가 잘 피한다\"와 부분적으로 같은 말이 된다 (D221, 결과 보기 전 적었다)"
+       }
+      },
+      "LC4 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.3601,
+         0.3483,
+         0.4198
+        ],
+        "min": 0.3483,
+        "max": 0.4198,
+        "median": 0.3601,
+        "mean": 0.3761,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.813,
+         0.7179,
+         0.8686
+        ],
+        "min": 0.7179,
+        "max": 0.8686,
+        "median": 0.813,
+        "mean": 0.7998,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.9337,
+         0.8963,
+         0.8541
+        ],
+        "min": 0.8541,
+        "max": 0.9337,
+        "median": 0.8963,
+        "mean": 0.8947,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp02",
+         "circuit_dn_DNp05",
+         "circuit_dn_DNp11"
+        ],
+        "values": [
+         0.007,
+         0.0076,
+         0.0085
+        ],
+        "min": 0.007,
+        "max": 0.0085,
+        "median": 0.0076,
+        "mean": 0.0077,
+        "pooled": 0.3759,
+        "n_ball": 3482,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp02",
+        "DNp05",
+        "DNp11"
+       ]
+      },
+      "LPLC2 전용": {
+       "avoid_rate": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.2152,
+         0.0,
+         0.005
+        ],
+        "min": 0.0,
+        "max": 0.2152,
+        "median": 0.005,
+        "mean": 0.0734,
+        "pooled": 0.0729,
+        "n_ball": 3540,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "lead_share_at_or_above": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0347,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0347,
+        "median": 0.0,
+        "mean": 0.0116,
+        "pooled": 0.0729,
+        "n_ball": 3540,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "direction_correct_share": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.7384,
+         1.0,
+         0.9541
+        ],
+        "min": 0.7384,
+        "max": 1.0,
+        "median": 0.9541,
+        "mean": 0.8975,
+        "pooled": 0.0729,
+        "n_ball": 3540,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "false_alarm_rate_per_episode": {
+        "n_readouts": 3,
+        "n_with_value": 3,
+        "readouts": [
+         "circuit_dn_DNp103",
+         "circuit_dn_DNp71",
+         "circuit_dn_DNpe025"
+        ],
+        "values": [
+         0.0016,
+         0.0,
+         0.0
+        ],
+        "min": 0.0,
+        "max": 0.0016,
+        "median": 0.0,
+        "mean": 0.0005,
+        "pooled": 0.0729,
+        "n_ball": 3540,
+        "no_interval": "묶음 표본은 판독 몇 개이고 판독마다 한 번 돌았다 - 묶음 값에 **구간을 붙이지 않는다** (D221 · 규칙 6)"
+       },
+       "types": [
+        "DNp103",
+        "DNp71",
+        "DNpe025"
+       ]
+      }
+     }
+    }
+   },
+   "relation": {
+    "mark": "[탐색]",
+    "n_points": 11,
+    "points": [
+     {
+      "readout": "circuit_dn_DNg40",
+      "cell_type": "DNg40",
+      "syn_lc4": 18,
+      "syn_lplc2": 536,
+      "total": 554,
+      "minority_share": 0.0325,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.0923
+     },
+     {
+      "readout": "circuit_dn_DNp01",
+      "cell_type": "DNp01",
+      "syn_lc4": 757,
+      "syn_lplc2": 844,
+      "total": 1601,
+      "minority_share": 0.4728,
+      "group": "혼합",
+      "avoid_rate": 0.5724
+     },
+     {
+      "readout": "circuit_dn_DNp02",
+      "cell_type": "DNp02",
+      "syn_lc4": 962,
+      "syn_lplc2": 0,
+      "total": 962,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.3601
+     },
+     {
+      "readout": "circuit_dn_DNp04",
+      "cell_type": "DNp04",
+      "syn_lc4": 1850,
+      "syn_lplc2": 1007,
+      "total": 2857,
+      "minority_share": 0.3525,
+      "group": "혼합",
+      "avoid_rate": 0.3962
+     },
+     {
+      "readout": "circuit_dn_DNp05",
+      "cell_type": "DNp05",
+      "syn_lc4": 567,
+      "syn_lplc2": 0,
+      "total": 567,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.3483
+     },
+     {
+      "readout": "circuit_dn_DNp06",
+      "cell_type": "DNp06",
+      "syn_lc4": 50,
+      "syn_lplc2": 725,
+      "total": 775,
+      "minority_share": 0.0645,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.205
+     },
+     {
+      "readout": "circuit_dn_DNp103",
+      "cell_type": "DNp103",
+      "syn_lc4": 0,
+      "syn_lplc2": 2622,
+      "total": 2622,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.2152
+     },
+     {
+      "readout": "circuit_dn_DNp11",
+      "cell_type": "DNp11",
+      "syn_lc4": 860,
+      "syn_lplc2": 0,
+      "total": 860,
+      "minority_share": 0.0,
+      "group": "LC4 전용",
+      "avoid_rate": 0.4198
+     },
+     {
+      "readout": "circuit_dn_DNp35",
+      "cell_type": "DNp35",
+      "syn_lc4": 182,
+      "syn_lplc2": 311,
+      "total": 493,
+      "minority_share": 0.3692,
+      "group": "혼합",
+      "avoid_rate": 0.3239
+     },
+     {
+      "readout": "circuit_dn_DNp71",
+      "cell_type": "DNp71",
+      "syn_lc4": 0,
+      "syn_lplc2": 95,
+      "total": 95,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.0
+     },
+     {
+      "readout": "circuit_dn_DNpe025",
+      "cell_type": "DNpe025",
+      "syn_lc4": 0,
+      "syn_lplc2": 112,
+      "total": 112,
+      "minority_share": 0.0,
+      "group": "LPLC2 전용",
+      "avoid_rate": 0.005
+     }
+    ],
+    "pairs": [
+     {
+      "x": "syn_lc4",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.689,
+      "spearman": 0.8624
+     },
+     {
+      "x": "syn_lplc2",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.054,
+      "spearman": 0.0092
+     },
+     {
+      "x": "total",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.4817,
+      "spearman": 0.7273
+     },
+     {
+      "x": "minority_share",
+      "y": "avoid_rate",
+      "n_usable": 11,
+      "pearson": 0.6036,
+      "spearman": 0.342
+     }
+    ],
+    "no_interval": "점 11개에 상관계수의 구간을 붙이지 않는다 - 값과 순서만 적고 판정에는 쓰지 않는다 (D221 · 규칙 6)"
+   }
+  }
+ },
+ "note": "[확실] 학습 없음 · 새 실행 없음 · GPU 0. 묶음 값에 구간을 붙이지 않았다(표본 = 판독 3·3·5개). test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_input_groups.json",
+  "script": "scripts/f3_input_groups.py",
+  "run_id": "f3_input_groups",
+  "generating_commit_inferred": "7d8fe059d5ca",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "451d9f939c4aff0b55a1f4741f27bf88c51f75b39240fbfbdd825195e5c3aca5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

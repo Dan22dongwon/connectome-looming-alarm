@@ -1,0 +1,2387 @@
+{
+ "stage": "p0_new_arms_table",
+ "date": "2026-11-16",
+ "registered": "D395 (P0-2) · D396 (P0-4)",
+ "cells": [
+  "d4p4_off0p15",
+  "d5p4_off0p15",
+  "d6p4_off0p15",
+  "d7p4_off0p15",
+  "d5p4_off0p00",
+  "d6p4_off0p00",
+  "d7p4_off0p00"
+ ],
+ "arms": {
+  "camera_side": {
+   "label": "⑧ 좌우 전용 기준선 (각크기 경보 + 덩어리 방위)",
+   "status": "완료",
+   "pooled_dodge_diff": 0.3536,
+   "cell_minus_pooled": 0.0082,
+   "cell_ball_counts": [
+    811,
+    772,
+    740,
+    727,
+    790,
+    767,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.7802,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_2_camera_side_records_{}.json",
+   "detector": "camera_side",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.3618,
+   "paired_ci95": [
+    0.3508,
+    0.373
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5342,
+    "n_null": 5595,
+    "dodge": 0.3733,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9067,
+    "n_direction_judged": 5201,
+    "lead_median_s": 0.44,
+    "n_lead": 5171,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5342,
+    "n_null": 5595,
+    "dodge": 0.0197,
+    "alarm_rate": 0.9809,
+    "direction_accuracy": 0.9469,
+    "n_direction_judged": 5240,
+    "lead_median_s": 0.22,
+    "n_lead": 5239,
+    "false_alarm_rate": 0.0013
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 811,
+     "reference": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.1443,
+      "alarm_rate": 0.9433,
+      "direction_accuracy": 0.9124,
+      "n_direction_judged": 765,
+      "lead_median_s": 0.34,
+      "n_lead": 761,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.0321,
+      "alarm_rate": 0.9766,
+      "direction_accuracy": 0.9407,
+      "n_direction_judged": 792,
+      "lead_median_s": 0.22,
+      "n_lead": 792,
+      "false_alarm_rate": 0.0036
+     },
+     "paired_dodge_diff": 0.1122
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 772,
+     "reference": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.4637,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.9122,
+      "n_direction_judged": 740,
+      "lead_median_s": 0.42,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.0324,
+      "alarm_rate": 0.9715,
+      "direction_accuracy": 0.9387,
+      "n_direction_judged": 750,
+      "lead_median_s": 0.22,
+      "n_lead": 750,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": 0.4313
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.0311,
+      "alarm_rate": 0.9608,
+      "direction_accuracy": 0.9437,
+      "n_direction_judged": 711,
+      "lead_median_s": 0.22,
+      "n_lead": 711,
+      "false_alarm_rate": 0.0013
+     },
+     "paired_dodge_diff": 0.7176
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.0426,
+      "alarm_rate": 0.9615,
+      "direction_accuracy": 0.9356,
+      "n_direction_judged": 699,
+      "lead_median_s": 0.22,
+      "n_lead": 698,
+      "false_alarm_rate": 0.004
+     },
+     "paired_dodge_diff": 0.7992
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.9557,
+      "n_direction_judged": 790,
+      "lead_median_s": 0.22,
+      "n_lead": 790,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": 0.0165
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 767,
+     "reference": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.1486,
+      "alarm_rate": 0.9883,
+      "direction_accuracy": 0.8958,
+      "n_direction_judged": 758,
+      "lead_median_s": 0.48,
+      "n_lead": 755,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.0,
+      "alarm_rate": 0.9987,
+      "direction_accuracy": 0.9569,
+      "n_direction_judged": 766,
+      "lead_median_s": 0.22,
+      "n_lead": 766,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": 0.1486
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.0,
+      "alarm_rate": 0.9959,
+      "direction_accuracy": 0.9563,
+      "n_direction_judged": 732,
+      "lead_median_s": 0.22,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": 0.3075
+    }
+   }
+  },
+  "circuit_gfio_gf_s1": {
+   "label": "(g) 입력량 보존 좌우 교차 섞기 시드 1",
+   "status": "완료",
+   "pooled_dodge_diff": 0.0799,
+   "cell_minus_pooled": 0.0013,
+   "cell_ball_counts": [
+    811,
+    772,
+    740,
+    727,
+    790,
+    766,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.5247,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_4_gfio_records_{}.json",
+   "detector": "circuit_gfio_gf_s1",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.0813,
+   "paired_ci95": [
+    0.0677,
+    0.0945
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5341,
+    "n_null": 5593,
+    "dodge": 0.3733,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9067,
+    "n_direction_judged": 5200,
+    "lead_median_s": 0.44,
+    "n_lead": 5170,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5341,
+    "n_null": 5593,
+    "dodge": 0.2934,
+    "alarm_rate": 0.9951,
+    "direction_accuracy": 0.59,
+    "n_direction_judged": 5315,
+    "lead_median_s": 0.46,
+    "n_lead": 5284,
+    "false_alarm_rate": 0.0055
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 811,
+     "reference": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.1443,
+      "alarm_rate": 0.9433,
+      "direction_accuracy": 0.9124,
+      "n_direction_judged": 765,
+      "lead_median_s": 0.34,
+      "n_lead": 761,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.0925,
+      "alarm_rate": 0.9877,
+      "direction_accuracy": 0.5955,
+      "n_direction_judged": 801,
+      "lead_median_s": 0.34,
+      "n_lead": 798,
+      "false_alarm_rate": 0.0012
+     },
+     "paired_dodge_diff": 0.0518
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 772,
+     "reference": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.4637,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.9122,
+      "n_direction_judged": 740,
+      "lead_median_s": 0.42,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.3446,
+      "alarm_rate": 0.9896,
+      "direction_accuracy": 0.5812,
+      "n_direction_judged": 764,
+      "lead_median_s": 0.42,
+      "n_lead": 755,
+      "false_alarm_rate": 0.0074
+     },
+     "paired_dodge_diff": 0.1192
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.5878,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.5959,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.48,
+      "n_lead": 732,
+      "false_alarm_rate": 0.009
+     },
+     "paired_dodge_diff": 0.1608
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 751,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 751,
+      "dodge": 0.6602,
+      "alarm_rate": 0.9959,
+      "direction_accuracy": 0.6174,
+      "n_direction_judged": 724,
+      "lead_median_s": 0.54,
+      "n_lead": 718,
+      "false_alarm_rate": 0.004
+     },
+     "paired_dodge_diff": 0.1816
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0114,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5835,
+      "n_direction_judged": 790,
+      "lead_median_s": 0.4,
+      "n_lead": 784,
+      "false_alarm_rate": 0.0036
+     },
+     "paired_dodge_diff": 0.0051
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 766,
+     "reference": {
+      "n_ball": 766,
+      "n_null": 806,
+      "dodge": 0.1488,
+      "alarm_rate": 0.9883,
+      "direction_accuracy": 0.8956,
+      "n_direction_judged": 757,
+      "lead_median_s": 0.48,
+      "n_lead": 754,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 766,
+      "n_null": 806,
+      "dodge": 0.1175,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5757,
+      "n_direction_judged": 766,
+      "lead_median_s": 0.48,
+      "n_lead": 764,
+      "false_alarm_rate": 0.0025
+     },
+     "paired_dodge_diff": 0.0313
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 771,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 771,
+      "dodge": 0.2884,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5823,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.54,
+      "n_lead": 733,
+      "false_alarm_rate": 0.0117
+     },
+     "paired_dodge_diff": 0.019
+    }
+   }
+  },
+  "circuit_gfio_gf_s2": {
+   "label": "(g) 입력량 보존 좌우 교차 섞기 시드 2",
+   "status": "완료",
+   "pooled_dodge_diff": 0.0064,
+   "cell_minus_pooled": 0.0005,
+   "cell_ball_counts": [
+    806,
+    771,
+    740,
+    727,
+    789,
+    764,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.4417,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_4_gfio_records_{}.json",
+   "detector": "circuit_gfio_gf_s2",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.0069,
+   "paired_ci95": [
+    -0.0068,
+    0.0206
+   ],
+   "excludes_zero": false,
+   "pooled_reference": {
+    "n_ball": 5332,
+    "n_null": 5585,
+    "dodge": 0.374,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9071,
+    "n_direction_judged": 5191,
+    "lead_median_s": 0.44,
+    "n_lead": 5161,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5332,
+    "n_null": 5585,
+    "dodge": 0.3676,
+    "alarm_rate": 0.9962,
+    "direction_accuracy": 0.7159,
+    "n_direction_judged": 5312,
+    "lead_median_s": 0.48,
+    "n_lead": 5215,
+    "false_alarm_rate": 0.0106
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 806,
+     "reference": {
+      "n_ball": 806,
+      "n_null": 836,
+      "dodge": 0.1452,
+      "alarm_rate": 0.9429,
+      "direction_accuracy": 0.9145,
+      "n_direction_judged": 760,
+      "lead_median_s": 0.34,
+      "n_lead": 756,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 806,
+      "n_null": 836,
+      "dodge": 0.1526,
+      "alarm_rate": 0.9901,
+      "direction_accuracy": 0.7206,
+      "n_direction_judged": 798,
+      "lead_median_s": 0.34,
+      "n_lead": 779,
+      "false_alarm_rate": 0.006
+     },
+     "paired_dodge_diff": -0.0074
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 771,
+     "reference": {
+      "n_ball": 771,
+      "n_null": 811,
+      "dodge": 0.4643,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.912,
+      "n_direction_judged": 739,
+      "lead_median_s": 0.42,
+      "n_lead": 731,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 771,
+      "n_null": 811,
+      "dodge": 0.4682,
+      "alarm_rate": 0.9961,
+      "direction_accuracy": 0.7331,
+      "n_direction_judged": 768,
+      "lead_median_s": 0.44,
+      "n_lead": 754,
+      "false_alarm_rate": 0.0099
+     },
+     "paired_dodge_diff": -0.0039
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.6865,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.7197,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.5,
+      "n_lead": 720,
+      "false_alarm_rate": 0.0167
+     },
+     "paired_dodge_diff": 0.0622
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.7868,
+      "alarm_rate": 0.9945,
+      "direction_accuracy": 0.7317,
+      "n_direction_judged": 723,
+      "lead_median_s": 0.56,
+      "n_lead": 709,
+      "false_alarm_rate": 0.016
+     },
+     "paired_dodge_diff": 0.055
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 789,
+     "reference": {
+      "n_ball": 789,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9037,
+      "n_direction_judged": 779,
+      "lead_median_s": 0.4,
+      "n_lead": 775,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 789,
+      "n_null": 836,
+      "dodge": 0.0241,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.706,
+      "n_direction_judged": 789,
+      "lead_median_s": 0.42,
+      "n_lead": 773,
+      "false_alarm_rate": 0.012
+     },
+     "paired_dodge_diff": -0.0076
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 764,
+     "reference": {
+      "n_ball": 764,
+      "n_null": 804,
+      "dodge": 0.1492,
+      "alarm_rate": 0.9882,
+      "direction_accuracy": 0.8967,
+      "n_direction_judged": 755,
+      "lead_median_s": 0.48,
+      "n_lead": 752,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 764,
+      "n_null": 804,
+      "dodge": 0.1623,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.695,
+      "n_direction_judged": 764,
+      "lead_median_s": 0.5,
+      "n_lead": 755,
+      "false_alarm_rate": 0.0062
+     },
+     "paired_dodge_diff": -0.0131
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 769,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 769,
+      "dodge": 0.3442,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.7061,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.56,
+      "n_lead": 725,
+      "false_alarm_rate": 0.0078
+     },
+     "paired_dodge_diff": -0.0367
+    }
+   }
+  },
+  "circuit_gfio_gf_s3": {
+   "label": "(g) 입력량 보존 좌우 교차 섞기 시드 3",
+   "status": "완료",
+   "pooled_dodge_diff": 0.006,
+   "cell_minus_pooled": 0.0004,
+   "cell_ball_counts": [
+    809,
+    769,
+    740,
+    727,
+    790,
+    763,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.4406,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_4_gfio_records_{}.json",
+   "detector": "circuit_gfio_gf_s3",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.0064,
+   "paired_ci95": [
+    -0.0075,
+    0.0202
+   ],
+   "excludes_zero": false,
+   "pooled_reference": {
+    "n_ball": 5333,
+    "n_null": 5588,
+    "dodge": 0.3739,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9068,
+    "n_direction_judged": 5192,
+    "lead_median_s": 0.44,
+    "n_lead": 5162,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5333,
+    "n_null": 5588,
+    "dodge": 0.3679,
+    "alarm_rate": 0.9957,
+    "direction_accuracy": 0.736,
+    "n_direction_judged": 5310,
+    "lead_median_s": 0.48,
+    "n_lead": 5245,
+    "false_alarm_rate": 0.0072
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 809,
+     "reference": {
+      "n_ball": 809,
+      "n_null": 836,
+      "dodge": 0.1446,
+      "alarm_rate": 0.9431,
+      "direction_accuracy": 0.9135,
+      "n_direction_judged": 763,
+      "lead_median_s": 0.34,
+      "n_lead": 759,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 809,
+      "n_null": 836,
+      "dodge": 0.1557,
+      "alarm_rate": 0.9901,
+      "direction_accuracy": 0.7366,
+      "n_direction_judged": 801,
+      "lead_median_s": 0.34,
+      "n_lead": 788,
+      "false_alarm_rate": 0.0072
+     },
+     "paired_dodge_diff": -0.0111
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 769,
+     "reference": {
+      "n_ball": 769,
+      "n_null": 812,
+      "dodge": 0.4655,
+      "alarm_rate": 0.9584,
+      "direction_accuracy": 0.9118,
+      "n_direction_judged": 737,
+      "lead_median_s": 0.42,
+      "n_lead": 729,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 769,
+      "n_null": 812,
+      "dodge": 0.4694,
+      "alarm_rate": 0.9935,
+      "direction_accuracy": 0.7408,
+      "n_direction_judged": 764,
+      "lead_median_s": 0.44,
+      "n_lead": 754,
+      "false_alarm_rate": 0.0025
+     },
+     "paired_dodge_diff": -0.0039
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7135,
+      "alarm_rate": 0.9919,
+      "direction_accuracy": 0.7643,
+      "n_direction_judged": 734,
+      "lead_median_s": 0.5,
+      "n_lead": 732,
+      "false_alarm_rate": 0.009
+     },
+     "paired_dodge_diff": 0.0351
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.7937,
+      "alarm_rate": 0.9945,
+      "direction_accuracy": 0.7261,
+      "n_direction_judged": 723,
+      "lead_median_s": 0.56,
+      "n_lead": 718,
+      "false_alarm_rate": 0.0027
+     },
+     "paired_dodge_diff": 0.0481
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0253,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.743,
+      "n_direction_judged": 790,
+      "lead_median_s": 0.42,
+      "n_lead": 778,
+      "false_alarm_rate": 0.0048
+     },
+     "paired_dodge_diff": -0.0089
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 763,
+     "reference": {
+      "n_ball": 763,
+      "n_null": 806,
+      "dodge": 0.1494,
+      "alarm_rate": 0.9882,
+      "direction_accuracy": 0.8952,
+      "n_direction_judged": 754,
+      "lead_median_s": 0.48,
+      "n_lead": 751,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 763,
+      "n_null": 806,
+      "dodge": 0.1298,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.7195,
+      "n_direction_judged": 763,
+      "lead_median_s": 0.5,
+      "n_lead": 750,
+      "false_alarm_rate": 0.0099
+     },
+     "paired_dodge_diff": 0.0197
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 769,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 769,
+      "dodge": 0.3415,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.7211,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.56,
+      "n_lead": 725,
+      "false_alarm_rate": 0.0143
+     },
+     "paired_dodge_diff": -0.034
+    }
+   }
+  },
+  "circuit_gfio_gf_s4": {
+   "label": "(g) 입력량 보존 좌우 교차 섞기 시드 4",
+   "status": "완료",
+   "pooled_dodge_diff": 0.0148,
+   "cell_minus_pooled": 0.0007,
+   "cell_ball_counts": [
+    808,
+    771,
+    740,
+    727,
+    790,
+    763,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.5244,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_4_gfio_records_{}.json",
+   "detector": "circuit_gfio_gf_s4",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.0156,
+   "paired_ci95": [
+    0.0015,
+    0.0297
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5334,
+    "n_null": 5590,
+    "dodge": 0.3736,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9066,
+    "n_direction_judged": 5193,
+    "lead_median_s": 0.44,
+    "n_lead": 5163,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5334,
+    "n_null": 5590,
+    "dodge": 0.3588,
+    "alarm_rate": 0.9976,
+    "direction_accuracy": 0.7177,
+    "n_direction_judged": 5321,
+    "lead_median_s": 0.48,
+    "n_lead": 5240,
+    "false_alarm_rate": 0.0111
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 808,
+     "reference": {
+      "n_ball": 808,
+      "n_null": 835,
+      "dodge": 0.1448,
+      "alarm_rate": 0.9431,
+      "direction_accuracy": 0.9121,
+      "n_direction_judged": 762,
+      "lead_median_s": 0.34,
+      "n_lead": 758,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 808,
+      "n_null": 835,
+      "dodge": 0.1559,
+      "alarm_rate": 0.9938,
+      "direction_accuracy": 0.7173,
+      "n_direction_judged": 803,
+      "lead_median_s": 0.34,
+      "n_lead": 793,
+      "false_alarm_rate": 0.006
+     },
+     "paired_dodge_diff": -0.0111
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 771,
+     "reference": {
+      "n_ball": 771,
+      "n_null": 812,
+      "dodge": 0.4643,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.912,
+      "n_direction_judged": 739,
+      "lead_median_s": 0.42,
+      "n_lead": 731,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 771,
+      "n_null": 812,
+      "dodge": 0.4423,
+      "alarm_rate": 0.9948,
+      "direction_accuracy": 0.7301,
+      "n_direction_judged": 767,
+      "lead_median_s": 0.42,
+      "n_lead": 753,
+      "false_alarm_rate": 0.0111
+     },
+     "paired_dodge_diff": 0.022
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.6932,
+      "alarm_rate": 0.9973,
+      "direction_accuracy": 0.7331,
+      "n_direction_judged": 738,
+      "lead_median_s": 0.5,
+      "n_lead": 728,
+      "false_alarm_rate": 0.0141
+     },
+     "paired_dodge_diff": 0.0554
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.7538,
+      "alarm_rate": 0.9972,
+      "direction_accuracy": 0.731,
+      "n_direction_judged": 725,
+      "lead_median_s": 0.56,
+      "n_lead": 712,
+      "false_alarm_rate": 0.008
+     },
+     "paired_dodge_diff": 0.088
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0215,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.7152,
+      "n_direction_judged": 790,
+      "lead_median_s": 0.42,
+      "n_lead": 780,
+      "false_alarm_rate": 0.0072
+     },
+     "paired_dodge_diff": -0.0051
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 763,
+     "reference": {
+      "n_ball": 763,
+      "n_null": 806,
+      "dodge": 0.1481,
+      "alarm_rate": 0.9882,
+      "direction_accuracy": 0.8952,
+      "n_direction_judged": 754,
+      "lead_median_s": 0.48,
+      "n_lead": 751,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 763,
+      "n_null": 806,
+      "dodge": 0.1599,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.7117,
+      "n_direction_judged": 763,
+      "lead_median_s": 0.5,
+      "n_lead": 751,
+      "false_alarm_rate": 0.0149
+     },
+     "paired_dodge_diff": -0.0118
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 770,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 770,
+      "dodge": 0.3361,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.6857,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.56,
+      "n_lead": 723,
+      "false_alarm_rate": 0.0169
+     },
+     "paired_dodge_diff": -0.0286
+    }
+   }
+  },
+  "circuit_gfio_gf_s5": {
+   "label": "(g) 입력량 보존 좌우 교차 섞기 시드 5",
+   "status": "완료",
+   "pooled_dodge_diff": 0.1011,
+   "cell_minus_pooled": 0.0018,
+   "cell_ball_counts": [
+    810,
+    772,
+    740,
+    727,
+    790,
+    766,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.6228,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_p0_4_gfio_records_{}.json",
+   "detector": "circuit_gfio_gf_s5",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.1029,
+   "paired_ci95": [
+    0.0894,
+    0.1163
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5340,
+    "n_null": 5594,
+    "dodge": 0.3734,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9067,
+    "n_direction_judged": 5199,
+    "lead_median_s": 0.44,
+    "n_lead": 5169,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5340,
+    "n_null": 5594,
+    "dodge": 0.2723,
+    "alarm_rate": 0.9974,
+    "direction_accuracy": 0.5929,
+    "n_direction_judged": 5326,
+    "lead_median_s": 0.46,
+    "n_lead": 5290,
+    "false_alarm_rate": 0.0072
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 810,
+     "reference": {
+      "n_ball": 810,
+      "n_null": 836,
+      "dodge": 0.1444,
+      "alarm_rate": 0.9432,
+      "direction_accuracy": 0.9123,
+      "n_direction_judged": 764,
+      "lead_median_s": 0.34,
+      "n_lead": 760,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 810,
+      "n_null": 836,
+      "dodge": 0.0864,
+      "alarm_rate": 0.9926,
+      "direction_accuracy": 0.597,
+      "n_direction_judged": 804,
+      "lead_median_s": 0.34,
+      "n_lead": 796,
+      "false_alarm_rate": 0.0024
+     },
+     "paired_dodge_diff": 0.058
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 772,
+     "reference": {
+      "n_ball": 772,
+      "n_null": 813,
+      "dodge": 0.4637,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.9122,
+      "n_direction_judged": 740,
+      "lead_median_s": 0.42,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 772,
+      "n_null": 813,
+      "dodge": 0.3187,
+      "alarm_rate": 0.9974,
+      "direction_accuracy": 0.5961,
+      "n_direction_judged": 770,
+      "lead_median_s": 0.42,
+      "n_lead": 762,
+      "false_alarm_rate": 0.0062
+     },
+     "paired_dodge_diff": 0.1451
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.5419,
+      "alarm_rate": 0.9959,
+      "direction_accuracy": 0.5943,
+      "n_direction_judged": 737,
+      "lead_median_s": 0.48,
+      "n_lead": 734,
+      "false_alarm_rate": 0.0051
+     },
+     "paired_dodge_diff": 0.2068
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.6314,
+      "alarm_rate": 0.9959,
+      "direction_accuracy": 0.5981,
+      "n_direction_judged": 724,
+      "lead_median_s": 0.54,
+      "n_lead": 721,
+      "false_alarm_rate": 0.0093
+     },
+     "paired_dodge_diff": 0.2105
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0139,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.581,
+      "n_direction_judged": 790,
+      "lead_median_s": 0.42,
+      "n_lead": 786,
+      "false_alarm_rate": 0.0036
+     },
+     "paired_dodge_diff": 0.0025
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 766,
+     "reference": {
+      "n_ball": 766,
+      "n_null": 806,
+      "dodge": 0.1488,
+      "alarm_rate": 0.9883,
+      "direction_accuracy": 0.8956,
+      "n_direction_judged": 757,
+      "lead_median_s": 0.48,
+      "n_lead": 754,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 766,
+      "n_null": 806,
+      "dodge": 0.1084,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5862,
+      "n_direction_judged": 766,
+      "lead_median_s": 0.48,
+      "n_lead": 761,
+      "false_alarm_rate": 0.0149
+     },
+     "paired_dodge_diff": 0.0405
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.2503,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5986,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.54,
+      "n_lead": 730,
+      "false_alarm_rate": 0.0091
+     },
+     "paired_dodge_diff": 0.0571
+    }
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "label": "전역 섞기 s3 (최대 차)",
+   "status": "완료",
+   "pooled_dodge_diff": 0.2065,
+   "cell_minus_pooled": 0.0037,
+   "cell_ball_counts": [
+    811,
+    772,
+    740,
+    727,
+    790,
+    767,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.7213,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_d327_global_records_{}.json",
+   "detector": "circuit_shuffled_gf_s3",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.2102,
+   "paired_ci95": [
+    0.1973,
+    0.2231
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5342,
+    "n_null": 5595,
+    "dodge": 0.3733,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9067,
+    "n_direction_judged": 5201,
+    "lead_median_s": 0.44,
+    "n_lead": 5171,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5342,
+    "n_null": 5595,
+    "dodge": 0.1668,
+    "alarm_rate": 0.9566,
+    "direction_accuracy": 0.5472,
+    "n_direction_judged": 5110,
+    "lead_median_s": 0.38,
+    "n_lead": 5097,
+    "false_alarm_rate": 0.0038
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 811,
+     "reference": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.1443,
+      "alarm_rate": 0.9433,
+      "direction_accuracy": 0.9124,
+      "n_direction_judged": 765,
+      "lead_median_s": 0.34,
+      "n_lead": 761,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 811,
+      "n_null": 836,
+      "dodge": 0.0358,
+      "alarm_rate": 0.9273,
+      "direction_accuracy": 0.5638,
+      "n_direction_judged": 752,
+      "lead_median_s": 0.26,
+      "n_lead": 750,
+      "false_alarm_rate": 0.0072
+     },
+     "paired_dodge_diff": 0.1085
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 772,
+     "reference": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.4637,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.9122,
+      "n_direction_judged": 740,
+      "lead_median_s": 0.42,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.1813,
+      "alarm_rate": 0.943,
+      "direction_accuracy": 0.5549,
+      "n_direction_judged": 728,
+      "lead_median_s": 0.34,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0074
+     },
+     "paired_dodge_diff": 0.2824
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.3635,
+      "alarm_rate": 0.9514,
+      "direction_accuracy": 0.554,
+      "n_direction_judged": 704,
+      "lead_median_s": 0.42,
+      "n_lead": 702,
+      "false_alarm_rate": 0.0013
+     },
+     "paired_dodge_diff": 0.3851
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.4484,
+      "alarm_rate": 0.9519,
+      "direction_accuracy": 0.5549,
+      "n_direction_judged": 692,
+      "lead_median_s": 0.46,
+      "n_lead": 691,
+      "false_alarm_rate": 0.0013
+     },
+     "paired_dodge_diff": 0.3934
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0025,
+      "alarm_rate": 0.9709,
+      "direction_accuracy": 0.5359,
+      "n_direction_judged": 767,
+      "lead_median_s": 0.34,
+      "n_lead": 765,
+      "false_alarm_rate": 0.0024
+     },
+     "paired_dodge_diff": 0.0139
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 767,
+     "reference": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.1486,
+      "alarm_rate": 0.9883,
+      "direction_accuracy": 0.8958,
+      "n_direction_judged": 758,
+      "lead_median_s": 0.48,
+      "n_lead": 755,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.0391,
+      "alarm_rate": 0.9778,
+      "direction_accuracy": 0.5307,
+      "n_direction_judged": 750,
+      "lead_median_s": 0.4,
+      "n_lead": 748,
+      "false_alarm_rate": 0.0025
+     },
+     "paired_dodge_diff": 0.1095
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.1293,
+      "alarm_rate": 0.9755,
+      "direction_accuracy": 0.537,
+      "n_direction_judged": 717,
+      "lead_median_s": 0.46,
+      "n_lead": 715,
+      "false_alarm_rate": 0.0039
+     },
+     "paired_dodge_diff": 0.1782
+    }
+   }
+  },
+  "circuit_keepw_gf_s2": {
+   "label": "가중치 보존 전역 섞기 s2 (최대 차)",
+   "status": "완료",
+   "pooled_dodge_diff": 0.1312,
+   "cell_minus_pooled": 0.0026,
+   "cell_ball_counts": [
+    810,
+    772,
+    740,
+    727,
+    790,
+    767,
+    735
+   ],
+   "weight_vs_difference_correlation": -0.7069,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_d388_keepw_records_{}.json",
+   "detector": "circuit_keepw_gf_s2",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": 0.1339,
+   "paired_ci95": [
+    0.1203,
+    0.1474
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5341,
+    "n_null": 5595,
+    "dodge": 0.3733,
+    "alarm_rate": 0.9736,
+    "direction_accuracy": 0.9067,
+    "n_direction_judged": 5200,
+    "lead_median_s": 0.44,
+    "n_lead": 5170,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5341,
+    "n_null": 5595,
+    "dodge": 0.2421,
+    "alarm_rate": 0.9966,
+    "direction_accuracy": 0.5082,
+    "n_direction_judged": 5323,
+    "lead_median_s": 0.46,
+    "n_lead": 5300,
+    "false_alarm_rate": 0.0041
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 810,
+     "reference": {
+      "n_ball": 810,
+      "n_null": 836,
+      "dodge": 0.1444,
+      "alarm_rate": 0.9432,
+      "direction_accuracy": 0.9123,
+      "n_direction_judged": 764,
+      "lead_median_s": 0.34,
+      "n_lead": 760,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 810,
+      "n_null": 836,
+      "dodge": 0.0753,
+      "alarm_rate": 0.9914,
+      "direction_accuracy": 0.5293,
+      "n_direction_judged": 803,
+      "lead_median_s": 0.32,
+      "n_lead": 798,
+      "false_alarm_rate": 0.0084
+     },
+     "paired_dodge_diff": 0.0691
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 772,
+     "reference": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.4637,
+      "alarm_rate": 0.9585,
+      "direction_accuracy": 0.9122,
+      "n_direction_judged": 740,
+      "lead_median_s": 0.42,
+      "n_lead": 732,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 772,
+      "n_null": 814,
+      "dodge": 0.3031,
+      "alarm_rate": 0.9948,
+      "direction_accuracy": 0.5208,
+      "n_direction_judged": 768,
+      "lead_median_s": 0.4,
+      "n_lead": 762,
+      "false_alarm_rate": 0.0074
+     },
+     "paired_dodge_diff": 0.1606
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 740,
+     "reference": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.7486,
+      "alarm_rate": 0.9649,
+      "direction_accuracy": 0.9048,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.48,
+      "n_lead": 708,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 740,
+      "n_null": 779,
+      "dodge": 0.4919,
+      "alarm_rate": 0.9946,
+      "direction_accuracy": 0.4986,
+      "n_direction_judged": 736,
+      "lead_median_s": 0.48,
+      "n_lead": 733,
+      "false_alarm_rate": 0.0051
+     },
+     "paired_dodge_diff": 0.2568
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 752,
+      "dodge": 0.5447,
+      "alarm_rate": 0.9972,
+      "direction_accuracy": 0.4855,
+      "n_direction_judged": 725,
+      "lead_median_s": 0.54,
+      "n_lead": 722,
+      "false_alarm_rate": 0.0013
+     },
+     "paired_dodge_diff": 0.2971
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 790,
+     "reference": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9038,
+      "n_direction_judged": 780,
+      "lead_median_s": 0.4,
+      "n_lead": 776,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 790,
+      "n_null": 836,
+      "dodge": 0.0101,
+      "alarm_rate": 0.9987,
+      "direction_accuracy": 0.5184,
+      "n_direction_judged": 789,
+      "lead_median_s": 0.4,
+      "n_lead": 787,
+      "false_alarm_rate": 0.0012
+     },
+     "paired_dodge_diff": 0.0063
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 767,
+     "reference": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.1486,
+      "alarm_rate": 0.9883,
+      "direction_accuracy": 0.8958,
+      "n_direction_judged": 758,
+      "lead_median_s": 0.48,
+      "n_lead": 755,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 767,
+      "n_null": 806,
+      "dodge": 0.0952,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.5046,
+      "n_direction_judged": 767,
+      "lead_median_s": 0.48,
+      "n_lead": 765,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": 0.0535
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 772,
+      "dodge": 0.2136,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.4966,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.54,
+      "n_lead": 733,
+      "false_alarm_rate": 0.0052
+     },
+     "paired_dodge_diff": 0.0939
+    }
+   }
+  },
+  "circuit_hemi_gf_s4": {
+   "label": "반구 보존 섞기 s4",
+   "status": "완료",
+   "pooled_dodge_diff": -0.0574,
+   "cell_minus_pooled": -0.0005,
+   "cell_ball_counts": [
+    808,
+    768,
+    739,
+    727,
+    788,
+    762,
+    735
+   ],
+   "weight_vs_difference_correlation": 0.4112,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_d376_hemi_records_{}.json",
+   "detector": "circuit_hemi_gf_s4",
+   "reference_records": "f3_expC_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": -0.0579,
+   "paired_ci95": [
+    -0.0719,
+    -0.0441
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5327,
+    "n_null": 5582,
+    "dodge": 0.3739,
+    "alarm_rate": 0.9735,
+    "direction_accuracy": 0.9071,
+    "n_direction_judged": 5186,
+    "lead_median_s": 0.44,
+    "n_lead": 5156,
+    "false_alarm_rate": 0.0039
+   },
+   "pooled_arm": {
+    "n_ball": 5327,
+    "n_null": 5582,
+    "dodge": 0.4314,
+    "alarm_rate": 0.9972,
+    "direction_accuracy": 0.6762,
+    "n_direction_judged": 5312,
+    "lead_median_s": 0.48,
+    "n_lead": 5034,
+    "false_alarm_rate": 0.0186
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 808,
+     "reference": {
+      "n_ball": 808,
+      "n_null": 835,
+      "dodge": 0.1448,
+      "alarm_rate": 0.9431,
+      "direction_accuracy": 0.9134,
+      "n_direction_judged": 762,
+      "lead_median_s": 0.34,
+      "n_lead": 758,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 808,
+      "n_null": 835,
+      "dodge": 0.1856,
+      "alarm_rate": 0.9926,
+      "direction_accuracy": 0.6783,
+      "n_direction_judged": 802,
+      "lead_median_s": 0.34,
+      "n_lead": 769,
+      "false_alarm_rate": 0.0144
+     },
+     "paired_dodge_diff": -0.0408
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 768,
+     "reference": {
+      "n_ball": 768,
+      "n_null": 812,
+      "dodge": 0.4648,
+      "alarm_rate": 0.9583,
+      "direction_accuracy": 0.9117,
+      "n_direction_judged": 736,
+      "lead_median_s": 0.42,
+      "n_lead": 728,
+      "false_alarm_rate": 0.0074
+     },
+     "arm": {
+      "n_ball": 768,
+      "n_null": 812,
+      "dodge": 0.5404,
+      "alarm_rate": 0.9935,
+      "direction_accuracy": 0.671,
+      "n_direction_judged": 763,
+      "lead_median_s": 0.44,
+      "n_lead": 722,
+      "false_alarm_rate": 0.0308
+     },
+     "paired_dodge_diff": -0.0755
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 739,
+     "reference": {
+      "n_ball": 739,
+      "n_null": 778,
+      "dodge": 0.7497,
+      "alarm_rate": 0.9648,
+      "direction_accuracy": 0.9046,
+      "n_direction_judged": 713,
+      "lead_median_s": 0.48,
+      "n_lead": 707,
+      "false_alarm_rate": 0.0051
+     },
+     "arm": {
+      "n_ball": 739,
+      "n_null": 778,
+      "dodge": 0.82,
+      "alarm_rate": 0.9959,
+      "direction_accuracy": 0.6889,
+      "n_direction_judged": 736,
+      "lead_median_s": 0.5,
+      "n_lead": 703,
+      "false_alarm_rate": 0.0219
+     },
+     "paired_dodge_diff": -0.0704
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 727,
+     "reference": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.8418,
+      "alarm_rate": 0.9821,
+      "direction_accuracy": 0.9034,
+      "n_direction_judged": 714,
+      "lead_median_s": 0.52,
+      "n_lead": 713,
+      "false_alarm_rate": 0.0027
+     },
+     "arm": {
+      "n_ball": 727,
+      "n_null": 750,
+      "dodge": 0.868,
+      "alarm_rate": 0.9986,
+      "direction_accuracy": 0.668,
+      "n_direction_judged": 726,
+      "lead_median_s": 0.58,
+      "n_lead": 684,
+      "false_alarm_rate": 0.0213
+     },
+     "paired_dodge_diff": -0.0261
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 788,
+     "reference": {
+      "n_ball": 788,
+      "n_null": 836,
+      "dodge": 0.0165,
+      "alarm_rate": 0.9873,
+      "direction_accuracy": 0.9049,
+      "n_direction_judged": 778,
+      "lead_median_s": 0.4,
+      "n_lead": 774,
+      "false_alarm_rate": 0.0048
+     },
+     "arm": {
+      "n_ball": 788,
+      "n_null": 836,
+      "dodge": 0.0368,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.6802,
+      "n_direction_judged": 788,
+      "lead_median_s": 0.42,
+      "n_lead": 740,
+      "false_alarm_rate": 0.0084
+     },
+     "paired_dodge_diff": -0.0203
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 762,
+     "reference": {
+      "n_ball": 762,
+      "n_null": 804,
+      "dodge": 0.1483,
+      "alarm_rate": 0.9882,
+      "direction_accuracy": 0.8964,
+      "n_direction_judged": 753,
+      "lead_median_s": 0.48,
+      "n_lead": 750,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 762,
+      "n_null": 804,
+      "dodge": 0.1942,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.6837,
+      "n_direction_judged": 762,
+      "lead_median_s": 0.5,
+      "n_lead": 728,
+      "false_alarm_rate": 0.01
+     },
+     "paired_dodge_diff": -0.0459
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 767,
+      "dodge": 0.3075,
+      "alarm_rate": 0.9932,
+      "direction_accuracy": 0.9151,
+      "n_direction_judged": 730,
+      "lead_median_s": 0.52,
+      "n_lead": 726,
+      "false_alarm_rate": 0.0052
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 767,
+      "dodge": 0.434,
+      "alarm_rate": 1.0,
+      "direction_accuracy": 0.6626,
+      "n_direction_judged": 735,
+      "lead_median_s": 0.57,
+      "n_lead": 688,
+      "false_alarm_rate": 0.0248
+     },
+     "paired_dodge_diff": -0.1265
+    }
+   }
+  },
+  "engineered": {
+   "label": "④ η 함수 감지기",
+   "status": "완료",
+   "pooled_dodge_diff": -0.056,
+   "cell_minus_pooled": -0.0045,
+   "cell_ball_counts": [
+    809,
+    771,
+    735,
+    716,
+    789,
+    757,
+    728
+   ],
+   "weight_vs_difference_correlation": 0.8627,
+   "weighting_note": "[확실] 칸 평균(등록된 가중, D311)은 칸마다 같은 무게를 주고 공 합산은 칸의 공 수로 가중한다. 공이 많은 칸의 차이가 작으면 공 합산이 칸 평균보다 작아진다",
+   "records": "f3_d378_records_{}.json",
+   "detector": "engineered",
+   "reference_records": "f3_d378_records_{}.json",
+   "reference_detector": "circuit_gf",
+   "n_cells": 7,
+   "missing_cells": [],
+   "plan_mismatch": 0,
+   "paired_cell_mean": -0.0604,
+   "paired_ci95": [
+    -0.0729,
+    -0.0477
+   ],
+   "excludes_zero": true,
+   "pooled_reference": {
+    "n_ball": 5305,
+    "n_null": 5696,
+    "dodge": 0.2826,
+    "alarm_rate": 0.9312,
+    "direction_accuracy": 0.9176,
+    "n_direction_judged": 4940,
+    "lead_median_s": 0.4,
+    "n_lead": 4931,
+    "false_alarm_rate": 0.0023
+   },
+   "pooled_arm": {
+    "n_ball": 5305,
+    "n_null": 5696,
+    "dodge": 0.3385,
+    "alarm_rate": 0.957,
+    "direction_accuracy": 0.9326,
+    "n_direction_judged": 5077,
+    "lead_median_s": 0.44,
+    "n_lead": 5076,
+    "false_alarm_rate": 0.0018
+   },
+   "per_cell": {
+    "d4p4_off0p15": {
+     "n_paired_balls": 809,
+     "reference": {
+      "n_ball": 809,
+      "n_null": 870,
+      "dodge": 0.1075,
+      "alarm_rate": 0.8789,
+      "direction_accuracy": 0.91,
+      "n_direction_judged": 711,
+      "lead_median_s": 0.32,
+      "n_lead": 709,
+      "false_alarm_rate": 0.008
+     },
+     "arm": {
+      "n_ball": 809,
+      "n_null": 870,
+      "dodge": 0.0445,
+      "alarm_rate": 0.8863,
+      "direction_accuracy": 0.9331,
+      "n_direction_judged": 717,
+      "lead_median_s": 0.26,
+      "n_lead": 716,
+      "false_alarm_rate": 0.0034
+     },
+     "paired_dodge_diff": 0.063
+    },
+    "d5p4_off0p15": {
+     "n_paired_balls": 771,
+     "reference": {
+      "n_ball": 771,
+      "n_null": 830,
+      "dodge": 0.3268,
+      "alarm_rate": 0.9118,
+      "direction_accuracy": 0.9232,
+      "n_direction_judged": 703,
+      "lead_median_s": 0.38,
+      "n_lead": 702,
+      "false_alarm_rate": 0.0
+     },
+     "arm": {
+      "n_ball": 771,
+      "n_null": 830,
+      "dodge": 0.2451,
+      "alarm_rate": 0.9507,
+      "direction_accuracy": 0.9427,
+      "n_direction_judged": 733,
+      "lead_median_s": 0.36,
+      "n_lead": 733,
+      "false_alarm_rate": 0.0012
+     },
+     "paired_dodge_diff": 0.0817
+    },
+    "d6p4_off0p15": {
+     "n_paired_balls": 735,
+     "reference": {
+      "n_ball": 735,
+      "n_null": 797,
+      "dodge": 0.6027,
+      "alarm_rate": 0.9211,
+      "direction_accuracy": 0.9099,
+      "n_direction_judged": 677,
+      "lead_median_s": 0.46,
+      "n_lead": 674,
+      "false_alarm_rate": 0.0025
+     },
+     "arm": {
+      "n_ball": 735,
+      "n_null": 797,
+      "dodge": 0.7293,
+      "alarm_rate": 0.9619,
+      "direction_accuracy": 0.9293,
+      "n_direction_judged": 707,
+      "lead_median_s": 0.46,
+      "n_lead": 707,
+      "false_alarm_rate": 0.0025
+     },
+     "paired_dodge_diff": -0.1265
+    },
+    "d7p4_off0p15": {
+     "n_paired_balls": 716,
+     "reference": {
+      "n_ball": 716,
+      "n_null": 761,
+      "dodge": 0.7025,
+      "alarm_rate": 0.9316,
+      "direction_accuracy": 0.9115,
+      "n_direction_judged": 667,
+      "lead_median_s": 0.48,
+      "n_lead": 666,
+      "false_alarm_rate": 0.0026
+     },
+     "arm": {
+      "n_ball": 716,
+      "n_null": 761,
+      "dodge": 0.9092,
+      "alarm_rate": 0.9651,
+      "direction_accuracy": 0.9233,
+      "n_direction_judged": 691,
+      "lead_median_s": 0.56,
+      "n_lead": 691,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": -0.2067
+    },
+    "d5p4_off0p00": {
+     "n_paired_balls": 789,
+     "reference": {
+      "n_ball": 789,
+      "n_null": 842,
+      "dodge": 0.0101,
+      "alarm_rate": 0.9632,
+      "direction_accuracy": 0.9145,
+      "n_direction_judged": 760,
+      "lead_median_s": 0.38,
+      "n_lead": 759,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 789,
+      "n_null": 842,
+      "dodge": 0.0025,
+      "alarm_rate": 0.967,
+      "direction_accuracy": 0.9279,
+      "n_direction_judged": 763,
+      "lead_median_s": 0.36,
+      "n_lead": 763,
+      "false_alarm_rate": 0.0036
+     },
+     "paired_dodge_diff": 0.0076
+    },
+    "d6p4_off0p00": {
+     "n_paired_balls": 757,
+     "reference": {
+      "n_ball": 757,
+      "n_null": 816,
+      "dodge": 0.0925,
+      "alarm_rate": 0.9551,
+      "direction_accuracy": 0.917,
+      "n_direction_judged": 723,
+      "lead_median_s": 0.44,
+      "n_lead": 723,
+      "false_alarm_rate": 0.0012
+     },
+     "arm": {
+      "n_ball": 757,
+      "n_null": 816,
+      "dodge": 0.0806,
+      "alarm_rate": 0.9841,
+      "direction_accuracy": 0.9315,
+      "n_direction_judged": 745,
+      "lead_median_s": 0.46,
+      "n_lead": 745,
+      "false_alarm_rate": 0.0012
+     },
+     "paired_dodge_diff": 0.0119
+    },
+    "d7p4_off0p00": {
+     "n_paired_balls": 728,
+     "reference": {
+      "n_ball": 728,
+      "n_null": 780,
+      "dodge": 0.1868,
+      "alarm_rate": 0.9602,
+      "direction_accuracy": 0.9371,
+      "n_direction_judged": 699,
+      "lead_median_s": 0.48,
+      "n_lead": 698,
+      "false_alarm_rate": 0.0
+     },
+     "arm": {
+      "n_ball": 728,
+      "n_null": 780,
+      "dodge": 0.4409,
+      "alarm_rate": 0.9904,
+      "direction_accuracy": 0.9404,
+      "n_direction_judged": 721,
+      "lead_median_s": 0.54,
+      "n_lead": 721,
+      "false_alarm_rate": 0.0
+     },
+     "paired_dodge_diff": -0.2541
+    }
+   }
+  }
+ },
+ "_provenance": {
+  "source": "reports/p0/new_arms_table.json",
+  "script": "scripts/p0_new_arms_table.py",
+  "run_id": "p0_new_arms_table",
+  "generating_commit_inferred": "46d32faaf987",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "1951d8fa0624542e185d0cb40428bddaa379161aa68af033bce2d1de70d3c97b",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

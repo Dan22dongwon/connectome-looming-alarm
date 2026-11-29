@@ -1,0 +1,1147 @@
+{
+ "stage": "f4_comparison",
+ "labels": [
+  "v1",
+  "v5",
+  "a_v5stand_v1dodge",
+  "f4p1",
+  "f4p3"
+ ],
+ "baseline": "v5",
+ "setup": {
+  "v1": {
+   "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 1.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "v5": {
+   "checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "a_v5stand_v1dodge": {
+   "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531",
+   "stand_checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+   "architecture": "A안 분리형 (정지 정책 ≠ 회피 정책)",
+   "max_vy_m_s": 1.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "f4p1": {
+   "checkpoint_sha256": "7462db583fc52bfeeafd029c724145519a00b6c47636737dfeb24b109dc6107c",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  },
+  "f4p3": {
+   "checkpoint_sha256": "43a74e18fe9bac22d0fba8d1468bc5d8b95fd8eeadddde96feae7012c611622f",
+   "stand_checkpoint_sha256": null,
+   "architecture": "단일 정책",
+   "max_vy_m_s": 2.0,
+   "settle_s": 1.8,
+   "num_envs": 256
+  }
+ },
+ "table": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 256,
+     "fail_rate": 1.0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.07078125,
+     "median": 0.98,
+     "p95": 1.7449999999999999,
+     "max": 4.0600000000000005
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0657812500000001,
+     "median": 0.98,
+     "p95": 1.7449999999999999,
+     "max": 3.38
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 2,
+     "fail_rate": 0.007812,
+     "mean": 1.2729133858267716,
+     "median": 1.2,
+     "p95": 2.247,
+     "max": 3.84
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.23953125,
+     "median": 1.2,
+     "p95": 2.05,
+     "max": 4.04
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_contact_keep_rate",
+   "unit": "비율",
+   "lower_is_better": false,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.01523697902996446,
+     "median": 0.01283333357423544,
+     "p95": 0.03982291556894779,
+     "max": 0.052541665732860565
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.9993076170794666,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.9993107095360756,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.9996850583702326,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0,
+     "median": 1.0,
+     "p95": 1.0,
+     "max": 1.0
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.7089671064168215,
+     "median": 2.7281081676483154,
+     "p95": 3.0137235522270203,
+     "max": 3.064795970916748
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.03692720486651524,
+     "median": 0.02419167384505272,
+     "p95": 0.03611120954155922,
+     "max": 0.954343318939209
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.03652434224204626,
+     "median": 0.024166599847376347,
+     "p95": 0.036387297324836254,
+     "max": 0.647743284702301
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.04225978126487462,
+     "median": 0.031147866509854794,
+     "p95": 0.04678831808269024,
+     "max": 1.404390811920166
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.031079327964107506,
+     "median": 0.0311448248103261,
+     "p95": 0.04187691118568182,
+     "max": 0.04752282053232193
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "base_speed_m_s",
+   "unit": "m/s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.1060167916615804,
+     "median": 0.10677228800455729,
+     "p95": 0.11929527282714844,
+     "max": 0.12091426595052084
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0008788416977622547,
+     "median": 0.0003834425210952759,
+     "p95": 0.0014830872217814128,
+     "max": 0.02685759735107422
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0008829300149227492,
+     "median": 0.0003864577809969584,
+     "p95": 0.001720485806465149,
+     "max": 0.02144970703125
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.000852930701764611,
+     "median": 0.0004212097724278768,
+     "p95": 0.0010553026795387267,
+     "max": 0.04488381958007812
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0004335544405427451,
+     "median": 0.0003379929860432943,
+     "p95": 0.0009166823029518127,
+     "max": 0.003950024286905924
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "head_rate_rms_rad_s",
+   "unit": "rad/s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0794502021759655,
+     "median": 1.0807323919526761,
+     "p95": 1.0923175792514839,
+     "max": 1.0990179313420954
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.005873278193059365,
+     "median": 0.0013225379150754643,
+     "p95": 0.003459932967669733,
+     "max": 0.2978958599231869
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.00640648300357125,
+     "median": 0.0013230003017657048,
+     "p95": 0.003713638521094781,
+     "max": 0.24599389301772967
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.005777354969734423,
+     "median": 0.0012623696876941696,
+     "p95": 0.00395753128207736,
+     "max": 0.40244796637736413
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0018441636226050374,
+     "median": 0.0014333943411328487,
+     "p95": 0.0034523886969384777,
+     "max": 0.029332993686039022
+    }
+   }
+  },
+  {
+   "group": "초기 이동",
+   "metric": "first_command_to_2cm_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09444580078125,
+     "median": 0.0925,
+     "p95": 0.1225,
+     "max": 0.1325
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0928955078125,
+     "median": 0.0925,
+     "p95": 0.1075,
+     "max": 0.145
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.099443359375,
+     "median": 0.10187500000000001,
+     "p95": 0.1125,
+     "max": 0.125
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0900146484375,
+     "median": 0.08875,
+     "p95": 0.11181249999999998,
+     "max": 0.14250000000000002
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.09302001953125,
+     "median": 0.0925,
+     "p95": 0.11,
+     "max": 0.12125
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.41502197265625,
+     "median": 0.41500000000000004,
+     "p95": 0.4743125,
+     "max": 0.495
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.39448486328125,
+     "median": 0.38875,
+     "p95": 0.4293125,
+     "max": 0.48875
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.41004150390625,
+     "median": 0.40625,
+     "p95": 0.43625,
+     "max": 0.47750000000000004
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.40120361328125,
+     "median": 0.4025,
+     "p95": 0.4375,
+     "max": 1.53875
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.39266357421875003,
+     "median": 0.39,
+     "p95": 0.4293125,
+     "max": 0.465
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.58179443359375,
+     "median": 0.580625,
+     "p95": 0.64375,
+     "max": 0.6637500000000001
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.51569091796875,
+     "median": 0.51,
+     "p95": 0.55625,
+     "max": 0.60375
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.56741943359375,
+     "median": 0.565625,
+     "p95": 0.5918125000000001,
+     "max": 0.645
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5312255859375,
+     "median": 0.53,
+     "p95": 0.5705625000000001,
+     "max": 3.005
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.51445068359375,
+     "median": 0.51125,
+     "p95": 0.55375,
+     "max": 0.58375
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.017578125,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 1.0
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.00390625,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 1.0
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.00390625,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 1.0
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0078125,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 1.0
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.0,
+     "median": 0.0,
+     "p95": 0.0,
+     "max": 0.0
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.7394091796875,
+     "median": 0.7475,
+     "p95": 0.7825,
+     "max": 0.805
+    },
+    "v5": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.0998388671875001,
+     "median": 1.1125,
+     "p95": 1.1715625,
+     "max": 1.2325
+    },
+    "a_v5stand_v1dodge": {
+     "n": 256,
+     "n_fail": 1,
+     "fail_rate": 0.003906,
+     "mean": 0.7172843137254902,
+     "median": 0.70375,
+     "p95": 0.79625,
+     "max": 0.81875
+    },
+    "f4p1": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.2330517578125,
+     "median": 1.23625,
+     "p95": 1.25875,
+     "max": 1.325
+    },
+    "f4p3": {
+     "n": 256,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.1116552734375,
+     "median": 1.1243750000000001,
+     "p95": 1.18625,
+     "max": 1.20625
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "airborne_longest_ms",
+   "unit": "ms",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 80.79833984375,
+     "median": 78.75,
+     "p95": 111.25,
+     "max": 133.75
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 131.6552734375,
+     "median": 126.25,
+     "p95": 161.25,
+     "max": 165.0
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 105.1904296875,
+     "median": 96.25,
+     "p95": 152.5,
+     "max": 181.25
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 143.5791015625,
+     "median": 122.5,
+     "p95": 152.5,
+     "max": 3888.75
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 127.87109375,
+     "median": 129.375,
+     "p95": 145.0,
+     "max": 153.75
+    }
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 512,
+     "fail_rate": 1.0,
+     "mean": null,
+     "median": null,
+     "p95": null,
+     "max": null
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.824140625,
+     "median": 1.76,
+     "p95": 2.18,
+     "max": 2.2800000000000002
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 7,
+     "fail_rate": 0.013672,
+     "mean": 1.8653465346534654,
+     "median": 1.78,
+     "p95": 2.36,
+     "max": 2.5
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 5,
+     "fail_rate": 0.009766,
+     "mean": 1.267140039447732,
+     "median": 1.26,
+     "p95": 1.42,
+     "max": 1.52
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.460703125,
+     "median": 1.5,
+     "p95": 1.62,
+     "max": 1.6600000000000001
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "false_alarm_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.2567913758102804,
+     "median": 1.2601231336593628,
+     "p95": 1.3033727765083314,
+     "max": 1.3182742595672607
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.2629989706911147,
+     "median": 2.2706756591796875,
+     "p95": 2.337601280212402,
+     "max": 2.3942456245422363
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 1.2759193615056574,
+     "median": 1.2750462293624878,
+     "p95": 1.2934507250785827,
+     "max": 1.3427503108978271
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.12536182263284,
+     "median": 2.104575753211975,
+     "p95": 2.2902072906494144,
+     "max": 3.0060133934020996
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 2.256018000189215,
+     "median": 2.2606078386306763,
+     "p95": 2.3242988705635073,
+     "max": 2.3849284648895264
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "coast_after_release_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.1646177712827921,
+     "median": 0.15959060192108154,
+     "p95": 0.2549807608127594,
+     "max": 0.265291690826416
+    },
+    "v5": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5736102350056171,
+     "median": 0.5649714469909668,
+     "p95": 0.647445809841156,
+     "max": 0.6679396629333496
+    },
+    "a_v5stand_v1dodge": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.41338729998096824,
+     "median": 0.3812994360923767,
+     "p95": 0.5579676568508148,
+     "max": 0.6662817001342773
+    },
+    "f4p1": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.5933589003107045,
+     "median": 0.5913342237472534,
+     "p95": 0.6377281308174134,
+     "max": 0.946875810623169
+    },
+    "f4p3": {
+     "n": 512,
+     "n_fail": 0,
+     "fail_rate": 0.0,
+     "mean": 0.564319547265768,
+     "median": 0.5686354637145996,
+     "p95": 0.6433384060859679,
+     "max": 0.6640200614929199
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "command_step_gap_legs_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "torque_abs_max_nm",
+   "unit": "N·m",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "knee_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "ankle_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "root_z_min_m",
+   "unit": "m",
+   "lower_is_better": false,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "tilt_max_deg",
+   "unit": "°",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "soft_limit_violation_share",
+   "unit": "비율",
+   "lower_is_better": true,
+   "by_label": {
+    "v1": null,
+    "v5": null,
+    "a_v5stand_v1dodge": null,
+    "f4p1": null,
+    "f4p3": null
+   }
+  }
+ ],
+ "metric_direction": {
+  "lower_is_better": [
+   "standstill_reached_s",
+   "foot_travel_m",
+   "base_speed_m_s",
+   "head_rate_rms_rad_s",
+   "first_command_to_2cm_s",
+   "clear_0p22_s",
+   "clear_0p37_s",
+   "fall_rate",
+   "reversal_fall_rate",
+   "reversal_clear_0p22_s",
+   "airborne_longest_ms",
+   "recovery_to_standstill_s",
+   "false_alarm_travel_m",
+   "coast_after_release_m",
+   "command_step_gap_legs_rad",
+   "torque_abs_max_nm",
+   "knee_abs_max_rad",
+   "ankle_abs_max_rad",
+   "tilt_max_deg",
+   "soft_limit_violation_share"
+  ],
+  "higher_is_better": [
+   "foot_contact_keep_rate",
+   "root_z_min_m"
+  ]
+ },
+ "regressions_vs_baseline": {
+  "v1": [
+   "ankle_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "base_speed_m_s: 0.0003834425210952759 → 0.10677228800455729 (낮을수록 좋다 - 퇴화)",
+   "clear_0p22_s: 0.38875 → 0.41500000000000004 (낮을수록 좋다 - 퇴화)",
+   "clear_0p37_s: 0.51 → 0.580625 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "foot_contact_keep_rate: 1.0 → 0.01283333357423544 (높을수록 좋다 - 퇴화)",
+   "foot_travel_m: 0.02419167384505272 → 2.7281081676483154 (낮을수록 좋다 - 퇴화)",
+   "head_rate_rms_rad_s: 0.0013225379150754643 → 1.0807323919526761 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "recovery_to_standstill_s: 견줄 수 없다 (기준선 1.76 · 새 정책 None)",
+   "root_z_min_m: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "soft_limit_violation_share: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "standstill_reached_s: 견줄 수 없다 (기준선 0.98 · 새 정책 None)",
+   "tilt_max_deg: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "torque_abs_max_nm: 견줄 수 없다 (기준선 None · 새 정책 None)"
+  ],
+  "a_v5stand_v1dodge": [
+   "ankle_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "base_speed_m_s: 0.0003834425210952759 → 0.0003864577809969584 (낮을수록 좋다 - 퇴화)",
+   "clear_0p22_s: 0.38875 → 0.40625 (낮을수록 좋다 - 퇴화)",
+   "clear_0p37_s: 0.51 → 0.565625 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "first_command_to_2cm_s: 0.0925 → 0.10187500000000001 (낮을수록 좋다 - 퇴화)",
+   "head_rate_rms_rad_s: 0.0013225379150754643 → 0.0013230003017657048 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "recovery_to_standstill_s: 1.76 → 1.78 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "soft_limit_violation_share: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "tilt_max_deg: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "torque_abs_max_nm: 견줄 수 없다 (기준선 None · 새 정책 None)"
+  ],
+  "f4p1": [
+   "ankle_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "base_speed_m_s: 0.0003834425210952759 → 0.0004212097724278768 (낮을수록 좋다 - 퇴화)",
+   "clear_0p22_s: 0.38875 → 0.4025 (낮을수록 좋다 - 퇴화)",
+   "clear_0p37_s: 0.51 → 0.53 (낮을수록 좋다 - 퇴화)",
+   "coast_after_release_m: 0.5649714469909668 → 0.5913342237472534 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "foot_travel_m: 0.02419167384505272 → 0.031147866509854794 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "reversal_clear_0p22_s: 1.1125 → 1.23625 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "soft_limit_violation_share: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "standstill_reached_s: 0.98 → 1.2 (낮을수록 좋다 - 퇴화)",
+   "tilt_max_deg: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "torque_abs_max_nm: 견줄 수 없다 (기준선 None · 새 정책 None)"
+  ],
+  "f4p3": [
+   "airborne_longest_ms: 126.25 → 129.375 (낮을수록 좋다 - 퇴화)",
+   "ankle_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "clear_0p22_s: 0.38875 → 0.39 (낮을수록 좋다 - 퇴화)",
+   "clear_0p37_s: 0.51 → 0.51125 (낮을수록 좋다 - 퇴화)",
+   "coast_after_release_m: 0.5649714469909668 → 0.5686354637145996 (낮을수록 좋다 - 퇴화)",
+   "command_step_gap_legs_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "foot_travel_m: 0.02419167384505272 → 0.0311448248103261 (낮을수록 좋다 - 퇴화)",
+   "head_rate_rms_rad_s: 0.0013225379150754643 → 0.0014333943411328487 (낮을수록 좋다 - 퇴화)",
+   "knee_abs_max_rad: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "reversal_clear_0p22_s: 1.1125 → 1.1243750000000001 (낮을수록 좋다 - 퇴화)",
+   "root_z_min_m: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "soft_limit_violation_share: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "standstill_reached_s: 0.98 → 1.2 (낮을수록 좋다 - 퇴화)",
+   "tilt_max_deg: 견줄 수 없다 (기준선 None · 새 정책 None)",
+   "torque_abs_max_nm: 견줄 수 없다 (기준선 None · 새 정책 None)"
+  ]
+ },
+ "relative_change_vs_baseline": {
+  "v1": {
+   "standstill_reached_s": null,
+   "foot_contact_keep_rate": 0.9871666664257646,
+   "foot_travel_m": 111.77054184517385,
+   "base_speed_m_s": 277.45708843028143,
+   "head_rate_rms_rad_s": 816.1655266994817,
+   "first_command_to_2cm_s": 0.0,
+   "clear_0p22_s": 0.06752411575562714,
+   "clear_0p37_s": 0.13848039215686261,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.32808988764044944,
+   "airborne_longest_ms": 0.37623762376237624,
+   "recovery_to_standstill_s": null,
+   "false_alarm_travel_m": 0.44504485765501206,
+   "coast_after_release_m": 0.7175244823945356,
+   "command_step_gap_legs_rad": null,
+   "torque_abs_max_nm": null,
+   "knee_abs_max_rad": null,
+   "ankle_abs_max_rad": null,
+   "root_z_min_m": null,
+   "tilt_max_deg": null,
+   "soft_limit_violation_share": null
+  },
+  "a_v5stand_v1dodge": {
+   "standstill_reached_s": 0.0,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.001036472210933856,
+   "base_speed_m_s": 0.007863655530611587,
+   "head_rate_rms_rad_s": 0.00034962074430517156,
+   "first_command_to_2cm_s": 0.10135135135135144,
+   "clear_0p22_s": 0.04501607717041805,
+   "clear_0p37_s": 0.10906862745098046,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.3674157303370787,
+   "airborne_longest_ms": 0.2376237623762376,
+   "recovery_to_standstill_s": 0.011363636363636374,
+   "false_alarm_travel_m": 0.43847276285019254,
+   "coast_after_release_m": 0.32509963446263646,
+   "command_step_gap_legs_rad": null,
+   "torque_abs_max_nm": null,
+   "knee_abs_max_rad": null,
+   "ankle_abs_max_rad": null,
+   "root_z_min_m": null,
+   "tilt_max_deg": null,
+   "soft_limit_violation_share": null
+  },
+  "f4p1": {
+   "standstill_reached_s": 0.22448979591836732,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.2875449094327402,
+   "base_speed_m_s": 0.0984952092029895,
+   "head_rate_rms_rad_s": 0.04549451981334052,
+   "first_command_to_2cm_s": 0.04054054054054058,
+   "clear_0p22_s": 0.03536977491961425,
+   "clear_0p37_s": 0.03921568627450984,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.1112359550561798,
+   "airborne_longest_ms": 0.0297029702970297,
+   "recovery_to_standstill_s": 0.2840909090909091,
+   "false_alarm_travel_m": 0.07314999185208083,
+   "coast_after_release_m": 0.046662140001401044,
+   "command_step_gap_legs_rad": null,
+   "torque_abs_max_nm": null,
+   "knee_abs_max_rad": null,
+   "ankle_abs_max_rad": null,
+   "root_z_min_m": null,
+   "tilt_max_deg": null,
+   "soft_limit_violation_share": null
+  },
+  "f4p3": {
+   "standstill_reached_s": 0.22448979591836732,
+   "foot_contact_keep_rate": 0.0,
+   "foot_travel_m": 0.28741917611026835,
+   "base_speed_m_s": 0.11853024260887467,
+   "head_rate_rms_rad_s": 0.0838209814582585,
+   "first_command_to_2cm_s": 0.0,
+   "clear_0p22_s": 0.0032154340836013607,
+   "clear_0p37_s": 0.0024509803921568107,
+   "fall_rate": 0.0,
+   "reversal_fall_rate": 0.0,
+   "reversal_clear_0p22_s": 0.010674157303370858,
+   "airborne_longest_ms": 0.024752475247524754,
+   "recovery_to_standstill_s": 0.14772727272727273,
+   "false_alarm_travel_m": 0.004433843516272319,
+   "coast_after_release_m": 0.006485313095285319,
+   "command_step_gap_legs_rad": null,
+   "torque_abs_max_nm": null,
+   "knee_abs_max_rad": null,
+   "ankle_abs_max_rad": null,
+   "root_z_min_m": null,
+   "tilt_max_deg": null,
+   "soft_limit_violation_share": null
+  }
+ },
+ "notable_threshold": 0.02,
+ "note": "[확실] 퇴화는 **중앙값**으로 견준다 - 30 s 정지 창의 평균은 멀리 걸어가 버린 환경 몇 개에 끌린다. 한쪽 값이 없으면 '견줄 수 없다'로 적고 좋아진 것으로 세지 않는다 (규칙 5)",
+ "_provenance": {
+  "source": "reports/f4/f4_comparison.json",
+  "script": "scripts/f4_compare.py",
+  "run_id": "f4_comparison",
+  "generating_commit_inferred": "47d1d327c73e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "5fe2e28f038e09e528cca166c1843dbd3d841fb732d7ca11a26956f662db8f33",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

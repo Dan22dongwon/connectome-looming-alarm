@@ -1,0 +1,28 @@
+{
+ "stage": "fig14_pair_counts",
+ "registered": "D336 5번(녹화) · D369(그림 ⑭)",
+ "distance_m": 6.4,
+ "pair": [
+  "circuit_gf",
+  "circuit_shuffled_gf_s3"
+ ],
+ "shared_balls": 37,
+ "intact_avoided_shuffled_hit": 20,
+ "intact_hit_shuffled_avoided": 2,
+ "both_avoided": 10,
+ "both_hit": 5,
+ "video_pairs_intact_avoided_shuffled_hit": 2,
+ "video_pairs_intact_hit_shuffled_avoided": 1,
+ "note": "[확실] 폐루프 기록에서 **같은 공**(환경·계획 번호)을 두 감지기가 모두 본 짝만 센다. 녹화는 앞 두 환경만 했으므로(D337) 영상이 있는 짝은 훨씬 적다. 예시이며 판정이 아니다 - 판정은 3.7.6의 칸 평균이다.",
+ "_provenance": {
+  "source": "reports/f3_d336_video_pair_counts.json",
+  "script": "scripts/d369_pair_counts.py",
+  "run_id": "fig14_pair_counts",
+  "generating_commit_inferred": "2362cee0112b",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "6b98548b9022814b2be68115ce5a7a613f4e54198ad0ed2c5c8c7a68114e0c82",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

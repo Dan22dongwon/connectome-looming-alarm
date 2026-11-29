@@ -1,0 +1,32 @@
+{
+ "_provenance": {
+  "source": "reports/f3_alarm_timing_v5c_pooled_fa010_d321.json (sha256 e04942b67a92e3f9…) · reports/d449/d322_exposure.json · reports/d449/exact_replay.json · reports/d448/noise_stats.json",
+  "script": "scripts/d449_d322_exposure.py · d449_exact_replay.py (반올림 값 모음 - 논문 번호표용)",
+  "run_id": "d449_paper_numbers",
+  "generating_commit_inferred": "a2ac5330",
+  "collected_at_commit": "a2ac5330",
+  "collected_at": "2026-11-23T16:43:29+00:00"
+ },
+ "note": "D322 원시 기록 재집계 + 현재 코드 CPU 기대값. D322 입력 영상은 저장되지 않아 동일 입력 재생은 불가",
+ "values": {
+  "ttc_threshold_d321": 0.388309,
+  "ttc_capture_fa_d321": 0.013,
+  "ttc_min_frames_d321": 2,
+  "d322_null_rows": 6019,
+  "d322_null_alarms": 27,
+  "d322_null_rate": 0.004485794982555242,
+  "d322_null_exposure_mean_s": 0.6195115467685666,
+  "d322_null_exposure_min_s": 0.46,
+  "d322_null_exposure_max_s": 0.76,
+  "d322_null_expected_current": 36.79,
+  "d322_null_p": 0.11520046341241916,
+  "d322_pre_rows": 5611,
+  "d322_pre_alarms": 103,
+  "d322_pre_exposure_mean_s": 1.5146640527535207,
+  "d322_pre_expected_current": 52.08,
+  "current_6s_rate": 0.0546875,
+  "current_6s_n": 1024,
+  "exact_replay_blocks": 6,
+  "exact_replay_envs_identical_min": 32
+ }
+}

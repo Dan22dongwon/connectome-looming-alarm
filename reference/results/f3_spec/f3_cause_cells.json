@@ -1,0 +1,1360 @@
+{
+ "stage": "f3_cause_cells",
+ "registered": "D216 ((c)1, 실행 전 커밋)",
+ "mark": "[탐색]",
+ "no_gpu": true,
+ "spec_dir": "./reports/f3_spec_coincide",
+ "readout_report": "./reports/f3_gf_readouts_coincide.json",
+ "early_threshold_s": 0.43,
+ "early_threshold_source": "scripts/f3_alarm_timing.py NEEDED_S",
+ "per_readout": {
+  "circuit_gf": {
+   "status": "측정",
+   "question": "등록",
+   "cell_type": "DNp01",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2329,
+   "n_ball": 1162,
+   "n_null": 1167,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 283,
+     "share": 0.2435,
+     "n_avoided": 210,
+     "avoid_rate": 0.742
+    },
+    "이른·틀림": {
+     "n": 3,
+     "share": 0.0026,
+     "n_avoided": 2,
+     "avoid_rate": 0.6667
+    },
+    "늦은·맞음": {
+     "n": 697,
+     "share": 0.5998,
+     "n_avoided": 207,
+     "avoid_rate": 0.297
+    },
+    "늦은·틀림": {
+     "n": 179,
+     "share": 0.154,
+     "n_avoided": 18,
+     "avoid_rate": 0.1006
+    }
+   },
+   "n_no_alarm": 84,
+   "n_no_remaining": 85,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.3761,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1162,
+    "n_same_side": 980,
+    "n_no_side": 84,
+    "share": 0.8434,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_pattern_hemi2": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2336,
+   "n_ball": 1153,
+   "n_null": 1183,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 310,
+     "share": 0.2689,
+     "n_avoided": 210,
+     "avoid_rate": 0.6774
+    },
+    "이른·틀림": {
+     "n": 2,
+     "share": 0.0017,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    },
+    "늦은·맞음": {
+     "n": 682,
+     "share": 0.5915,
+     "n_avoided": 271,
+     "avoid_rate": 0.3974
+    },
+    "늦은·틀림": {
+     "n": 159,
+     "share": 0.1379,
+     "n_avoided": 33,
+     "avoid_rate": 0.2075
+    }
+   },
+   "n_no_alarm": 46,
+   "n_no_remaining": 54,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.4458,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1153,
+    "n_same_side": 994,
+    "n_no_side": 46,
+    "share": 0.8621,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_shuffled_gf_s3": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": 3,
+   "n_episodes": 2378,
+   "n_ball": 1172,
+   "n_null": 1206,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 179,
+     "share": 0.1527,
+     "n_avoided": 130,
+     "avoid_rate": 0.7263
+    },
+    "이른·틀림": {
+     "n": 17,
+     "share": 0.0145,
+     "n_avoided": 3,
+     "avoid_rate": 0.1765
+    },
+    "늦은·맞음": {
+     "n": 391,
+     "share": 0.3336,
+     "n_avoided": 109,
+     "avoid_rate": 0.2788
+    },
+    "늦은·틀림": {
+     "n": 585,
+     "share": 0.4991,
+     "n_avoided": 18,
+     "avoid_rate": 0.0308
+    }
+   },
+   "n_no_alarm": 60,
+   "n_no_remaining": 65,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2218,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1172,
+    "n_same_side": 573,
+    "n_no_side": 60,
+    "share": 0.4889,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 3
+  },
+  "circuit_shuffled_gf_s5": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": 5,
+   "n_episodes": 2402,
+   "n_ball": 1165,
+   "n_null": 1237,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 219,
+     "share": 0.188,
+     "n_avoided": 146,
+     "avoid_rate": 0.6667
+    },
+    "이른·틀림": {
+     "n": 5,
+     "share": 0.0043,
+     "n_avoided": 1,
+     "avoid_rate": 0.2
+    },
+    "늦은·맞음": {
+     "n": 412,
+     "share": 0.3536,
+     "n_avoided": 134,
+     "avoid_rate": 0.3252
+    },
+    "늦은·틀림": {
+     "n": 529,
+     "share": 0.4541,
+     "n_avoided": 18,
+     "avoid_rate": 0.034
+    }
+   },
+   "n_no_alarm": 32,
+   "n_no_remaining": 34,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2567,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1165,
+    "n_same_side": 632,
+    "n_no_side": 32,
+    "share": 0.5425,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 5
+  },
+  "circuit_pattern_hemi2_s2": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "shuffled",
+   "shuffle_seed": 2,
+   "n_episodes": 2405,
+   "n_ball": 1156,
+   "n_null": 1249,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 275,
+     "share": 0.2379,
+     "n_avoided": 200,
+     "avoid_rate": 0.7273
+    },
+    "이른·틀림": {
+     "n": 39,
+     "share": 0.0337,
+     "n_avoided": 4,
+     "avoid_rate": 0.1026
+    },
+    "늦은·맞음": {
+     "n": 306,
+     "share": 0.2647,
+     "n_avoided": 107,
+     "avoid_rate": 0.3497
+    },
+    "늦은·틀림": {
+     "n": 536,
+     "share": 0.4637,
+     "n_avoided": 18,
+     "avoid_rate": 0.0336
+    }
+   },
+   "n_no_alarm": 19,
+   "n_no_remaining": 28,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2846,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1156,
+    "n_same_side": 586,
+    "n_no_side": 19,
+    "share": 0.5069,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_pattern_hemi2_s3": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "shuffled",
+   "shuffle_seed": 3,
+   "n_episodes": 2355,
+   "n_ball": 1180,
+   "n_null": 1175,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 276,
+     "share": 0.2339,
+     "n_avoided": 206,
+     "avoid_rate": 0.7464
+    },
+    "이른·틀림": {
+     "n": 24,
+     "share": 0.0203,
+     "n_avoided": 1,
+     "avoid_rate": 0.0417
+    },
+    "늦은·맞음": {
+     "n": 338,
+     "share": 0.2864,
+     "n_avoided": 130,
+     "avoid_rate": 0.3846
+    },
+    "늦은·틀림": {
+     "n": 542,
+     "share": 0.4593,
+     "n_avoided": 13,
+     "avoid_rate": 0.024
+    }
+   },
+   "n_no_alarm": 17,
+   "n_no_remaining": 21,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2966,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1180,
+    "n_same_side": 617,
+    "n_no_side": 17,
+    "share": 0.5229,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp11": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp11",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2392,
+   "n_ball": 1154,
+   "n_null": 1238,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 306,
+     "share": 0.2652,
+     "n_avoided": 229,
+     "avoid_rate": 0.7484
+    },
+    "이른·틀림": {
+     "n": 1,
+     "share": 0.0009,
+     "n_avoided": 1,
+     "avoid_rate": 1.0
+    },
+    "늦은·맞음": {
+     "n": 218,
+     "share": 0.1889,
+     "n_avoided": 59,
+     "avoid_rate": 0.2706
+    },
+    "늦은·틀림": {
+     "n": 629,
+     "share": 0.5451,
+     "n_avoided": 2,
+     "avoid_rate": 0.0032
+    }
+   },
+   "n_no_alarm": 608,
+   "n_no_remaining": 610,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2522,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1154,
+    "n_same_side": 525,
+    "n_no_side": 608,
+    "share": 0.4549,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp04": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp04",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2342,
+   "n_ball": 1164,
+   "n_null": 1178,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 369,
+     "share": 0.317,
+     "n_avoided": 284,
+     "avoid_rate": 0.7696
+    },
+    "이른·틀림": {
+     "n": 9,
+     "share": 0.0077,
+     "n_avoided": 4,
+     "avoid_rate": 0.4444
+    },
+    "늦은·맞음": {
+     "n": 273,
+     "share": 0.2345,
+     "n_avoided": 85,
+     "avoid_rate": 0.3114
+    },
+    "늦은·틀림": {
+     "n": 513,
+     "share": 0.4407,
+     "n_avoided": 33,
+     "avoid_rate": 0.0643
+    }
+   },
+   "n_no_alarm": 414,
+   "n_no_remaining": 420,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.3488,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1164,
+    "n_same_side": 645,
+    "n_no_side": 414,
+    "share": 0.5541,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNg40": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNg40",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2402,
+   "n_ball": 1184,
+   "n_null": 1218,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 6,
+     "share": 0.0051,
+     "n_avoided": 3,
+     "avoid_rate": 0.5
+    },
+    "이른·틀림": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "늦은·맞음": {
+     "n": 893,
+     "share": 0.7542,
+     "n_avoided": 94,
+     "avoid_rate": 0.1053
+    },
+    "늦은·틀림": {
+     "n": 285,
+     "share": 0.2407,
+     "n_avoided": 3,
+     "avoid_rate": 0.0105
+    }
+   },
+   "n_no_alarm": 169,
+   "n_no_remaining": 169,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.0845,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1184,
+    "n_same_side": 899,
+    "n_no_side": 169,
+    "share": 0.7593,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp01": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp01",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2334,
+   "n_ball": 1155,
+   "n_null": 1179,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 295,
+     "share": 0.2554,
+     "n_avoided": 218,
+     "avoid_rate": 0.739
+    },
+    "이른·틀림": {
+     "n": 4,
+     "share": 0.0035,
+     "n_avoided": 3,
+     "avoid_rate": 0.75
+    },
+    "늦은·맞음": {
+     "n": 674,
+     "share": 0.5835,
+     "n_avoided": 227,
+     "avoid_rate": 0.3368
+    },
+    "늦은·틀림": {
+     "n": 182,
+     "share": 0.1576,
+     "n_avoided": 28,
+     "avoid_rate": 0.1538
+    }
+   },
+   "n_no_alarm": 77,
+   "n_no_remaining": 80,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.4121,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1155,
+    "n_same_side": 971,
+    "n_no_side": 77,
+    "share": 0.8407,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp02": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp02",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2362,
+   "n_ball": 1167,
+   "n_null": 1195,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 292,
+     "share": 0.2502,
+     "n_avoided": 237,
+     "avoid_rate": 0.8116
+    },
+    "이른·틀림": {
+     "n": 1,
+     "share": 0.0009,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    },
+    "늦은·맞음": {
+     "n": 209,
+     "share": 0.1791,
+     "n_avoided": 44,
+     "avoid_rate": 0.2105
+    },
+    "늦은·틀림": {
+     "n": 665,
+     "share": 0.5698,
+     "n_avoided": 3,
+     "avoid_rate": 0.0045
+    }
+   },
+   "n_no_alarm": 633,
+   "n_no_remaining": 641,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2434,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1167,
+    "n_same_side": 505,
+    "n_no_side": 633,
+    "share": 0.4327,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp05": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp05",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2410,
+   "n_ball": 1172,
+   "n_null": 1238,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 219,
+     "share": 0.1869,
+     "n_avoided": 168,
+     "avoid_rate": 0.7671
+    },
+    "이른·틀림": {
+     "n": 1,
+     "share": 0.0009,
+     "n_avoided": 1,
+     "avoid_rate": 1.0
+    },
+    "늦은·맞음": {
+     "n": 325,
+     "share": 0.2773,
+     "n_avoided": 90,
+     "avoid_rate": 0.2769
+    },
+    "늦은·틀림": {
+     "n": 627,
+     "share": 0.535,
+     "n_avoided": 4,
+     "avoid_rate": 0.0064
+    }
+   },
+   "n_no_alarm": 604,
+   "n_no_remaining": 608,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2244,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1172,
+    "n_same_side": 544,
+    "n_no_side": 604,
+    "share": 0.4642,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp06": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp06",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2356,
+   "n_ball": 1178,
+   "n_null": 1178,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 15,
+     "share": 0.0127,
+     "n_avoided": 7,
+     "avoid_rate": 0.4667
+    },
+    "이른·틀림": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "늦은·맞음": {
+     "n": 969,
+     "share": 0.8226,
+     "n_avoided": 196,
+     "avoid_rate": 0.2023
+    },
+    "늦은·틀림": {
+     "n": 194,
+     "share": 0.1647,
+     "n_avoided": 9,
+     "avoid_rate": 0.0464
+    }
+   },
+   "n_no_alarm": 109,
+   "n_no_remaining": 109,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.18,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1178,
+    "n_same_side": 984,
+    "n_no_side": 109,
+    "share": 0.8353,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp103": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp103",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2346,
+   "n_ball": 1177,
+   "n_null": 1169,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 47,
+     "share": 0.0399,
+     "n_avoided": 32,
+     "avoid_rate": 0.6809
+    },
+    "이른·틀림": {
+     "n": 1,
+     "share": 0.0008,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    },
+    "늦은·맞음": {
+     "n": 824,
+     "share": 0.7001,
+     "n_avoided": 212,
+     "avoid_rate": 0.2573
+    },
+    "늦은·틀림": {
+     "n": 305,
+     "share": 0.2591,
+     "n_avoided": 32,
+     "avoid_rate": 0.1049
+    }
+   },
+   "n_no_alarm": 70,
+   "n_no_remaining": 74,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2345,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1177,
+    "n_same_side": 875,
+    "n_no_side": 70,
+    "share": 0.7434,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp35": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp35",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2328,
+   "n_ball": 1182,
+   "n_null": 1146,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 73,
+     "share": 0.0618,
+     "n_avoided": 55,
+     "avoid_rate": 0.7534
+    },
+    "이른·틀림": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "늦은·맞음": {
+     "n": 741,
+     "share": 0.6269,
+     "n_avoided": 172,
+     "avoid_rate": 0.2321
+    },
+    "늦은·틀림": {
+     "n": 368,
+     "share": 0.3113,
+     "n_avoided": 15,
+     "avoid_rate": 0.0408
+    }
+   },
+   "n_no_alarm": 69,
+   "n_no_remaining": 72,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2047,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1182,
+    "n_same_side": 816,
+    "n_no_side": 69,
+    "share": 0.6904,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNp71": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNp71",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2399,
+   "n_ball": 1187,
+   "n_null": 1212,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "이른·틀림": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "늦은·맞음": {
+     "n": 9,
+     "share": 0.0076,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    },
+    "늦은·틀림": {
+     "n": 1178,
+     "share": 0.9924,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    }
+   },
+   "n_no_alarm": 1178,
+   "n_no_remaining": 1178,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.0,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1187,
+    "n_same_side": 9,
+    "n_no_side": 1178,
+    "share": 0.0076,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_dn_DNpe025": {
+   "status": "측정",
+   "question": "Q1",
+   "cell_type": "DNpe025",
+   "graph": "intact",
+   "shuffle_seed": null,
+   "n_episodes": 2398,
+   "n_ball": 1190,
+   "n_null": 1208,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "이른·틀림": {
+     "n": 0,
+     "share": 0.0,
+     "n_avoided": 0,
+     "avoid_rate": null
+    },
+    "늦은·맞음": {
+     "n": 160,
+     "share": 0.1345,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    },
+    "늦은·틀림": {
+     "n": 1030,
+     "share": 0.8655,
+     "n_avoided": 0,
+     "avoid_rate": 0.0
+    }
+   },
+   "n_no_alarm": 1018,
+   "n_no_remaining": 1018,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.0,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1190,
+    "n_same_side": 160,
+    "n_no_side": 1018,
+    "share": 0.1345,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_shuffled_gf": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": null,
+   "n_episodes": 2381,
+   "n_ball": 1168,
+   "n_null": 1213,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 251,
+     "share": 0.2149,
+     "n_avoided": 165,
+     "avoid_rate": 0.6574
+    },
+    "이른·틀림": {
+     "n": 23,
+     "share": 0.0197,
+     "n_avoided": 1,
+     "avoid_rate": 0.0435
+    },
+    "늦은·맞음": {
+     "n": 374,
+     "share": 0.3202,
+     "n_avoided": 111,
+     "avoid_rate": 0.2968
+    },
+    "늦은·틀림": {
+     "n": 520,
+     "share": 0.4452,
+     "n_avoided": 17,
+     "avoid_rate": 0.0327
+    }
+   },
+   "n_no_alarm": 6,
+   "n_no_remaining": 12,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2517,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1168,
+    "n_same_side": 629,
+    "n_no_side": 6,
+    "share": 0.5385,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 101
+  },
+  "circuit_shuffled_gf_s1": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": 1,
+   "n_episodes": 2390,
+   "n_ball": 1167,
+   "n_null": 1223,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 172,
+     "share": 0.1474,
+     "n_avoided": 114,
+     "avoid_rate": 0.6628
+    },
+    "이른·틀림": {
+     "n": 28,
+     "share": 0.024,
+     "n_avoided": 10,
+     "avoid_rate": 0.3571
+    },
+    "늦은·맞음": {
+     "n": 588,
+     "share": 0.5039,
+     "n_avoided": 143,
+     "avoid_rate": 0.2432
+    },
+    "늦은·틀림": {
+     "n": 379,
+     "share": 0.3248,
+     "n_avoided": 19,
+     "avoid_rate": 0.0501
+    }
+   },
+   "n_no_alarm": 14,
+   "n_no_remaining": 19,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2451,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1167,
+    "n_same_side": 762,
+    "n_no_side": 14,
+    "share": 0.653,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 1
+  },
+  "circuit_shuffled_gf_s2": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": 2,
+   "n_episodes": 2341,
+   "n_ball": 1171,
+   "n_null": 1170,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 217,
+     "share": 0.1853,
+     "n_avoided": 147,
+     "avoid_rate": 0.6774
+    },
+    "이른·틀림": {
+     "n": 53,
+     "share": 0.0453,
+     "n_avoided": 2,
+     "avoid_rate": 0.0377
+    },
+    "늦은·맞음": {
+     "n": 370,
+     "share": 0.316,
+     "n_avoided": 136,
+     "avoid_rate": 0.3676
+    },
+    "늦은·틀림": {
+     "n": 531,
+     "share": 0.4535,
+     "n_avoided": 28,
+     "avoid_rate": 0.0527
+    }
+   },
+   "n_no_alarm": 10,
+   "n_no_remaining": 15,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2673,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1171,
+    "n_same_side": 589,
+    "n_no_side": 10,
+    "share": 0.503,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 2
+  },
+  "circuit_shuffled_gf_s4": {
+   "status": "측정",
+   "question": "Q2",
+   "cell_type": "DNp01",
+   "graph": "shuffled",
+   "shuffle_seed": 4,
+   "n_episodes": 2349,
+   "n_ball": 1179,
+   "n_null": 1170,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 259,
+     "share": 0.2197,
+     "n_avoided": 181,
+     "avoid_rate": 0.6988
+    },
+    "이른·틀림": {
+     "n": 35,
+     "share": 0.0297,
+     "n_avoided": 4,
+     "avoid_rate": 0.1143
+    },
+    "늦은·맞음": {
+     "n": 345,
+     "share": 0.2926,
+     "n_avoided": 132,
+     "avoid_rate": 0.3826
+    },
+    "늦은·틀림": {
+     "n": 540,
+     "share": 0.458,
+     "n_avoided": 10,
+     "avoid_rate": 0.0185
+    }
+   },
+   "n_no_alarm": 15,
+   "n_no_remaining": 17,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2774,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1179,
+    "n_same_side": 606,
+    "n_no_side": 15,
+    "share": 0.514,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   },
+   "shuffle_seed_resolved": 4
+  },
+  "circuit_pattern_hemi2_s1": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "shuffled",
+   "shuffle_seed": 1,
+   "n_episodes": 2374,
+   "n_ball": 1167,
+   "n_null": 1207,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 252,
+     "share": 0.2159,
+     "n_avoided": 183,
+     "avoid_rate": 0.7262
+    },
+    "이른·틀림": {
+     "n": 29,
+     "share": 0.0249,
+     "n_avoided": 3,
+     "avoid_rate": 0.1034
+    },
+    "늦은·맞음": {
+     "n": 344,
+     "share": 0.2948,
+     "n_avoided": 126,
+     "avoid_rate": 0.3663
+    },
+    "늦은·틀림": {
+     "n": 542,
+     "share": 0.4644,
+     "n_avoided": 14,
+     "avoid_rate": 0.0258
+    }
+   },
+   "n_no_alarm": 17,
+   "n_no_remaining": 19,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2793,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1167,
+    "n_same_side": 598,
+    "n_no_side": 17,
+    "share": 0.5124,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_pattern_hemi2_s4": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "shuffled",
+   "shuffle_seed": 4,
+   "n_episodes": 2343,
+   "n_ball": 1172,
+   "n_null": 1171,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 220,
+     "share": 0.1877,
+     "n_avoided": 156,
+     "avoid_rate": 0.7091
+    },
+    "이른·틀림": {
+     "n": 35,
+     "share": 0.0299,
+     "n_avoided": 1,
+     "avoid_rate": 0.0286
+    },
+    "늦은·맞음": {
+     "n": 370,
+     "share": 0.3157,
+     "n_avoided": 118,
+     "avoid_rate": 0.3189
+    },
+    "늦은·틀림": {
+     "n": 547,
+     "share": 0.4667,
+     "n_avoided": 19,
+     "avoid_rate": 0.0347
+    }
+   },
+   "n_no_alarm": 11,
+   "n_no_remaining": 15,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2509,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1172,
+    "n_same_side": 593,
+    "n_no_side": 11,
+    "share": 0.506,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  },
+  "circuit_pattern_hemi2_s5": {
+   "status": "측정",
+   "question": "Q3",
+   "cell_type": null,
+   "graph": "shuffled",
+   "shuffle_seed": 5,
+   "n_episodes": 2379,
+   "n_ball": 1166,
+   "n_null": 1213,
+   "early_threshold_s": 0.43,
+   "cells": {
+    "이른·맞음": {
+     "n": 235,
+     "share": 0.2015,
+     "n_avoided": 162,
+     "avoid_rate": 0.6894
+    },
+    "이른·틀림": {
+     "n": 22,
+     "share": 0.0189,
+     "n_avoided": 1,
+     "avoid_rate": 0.0455
+    },
+    "늦은·맞음": {
+     "n": 340,
+     "share": 0.2916,
+     "n_avoided": 106,
+     "avoid_rate": 0.3118
+    },
+    "늦은·틀림": {
+     "n": 569,
+     "share": 0.488,
+     "n_avoided": 17,
+     "avoid_rate": 0.0299
+    }
+   },
+   "n_no_alarm": 18,
+   "n_no_remaining": 23,
+   "where_no_alarm_went": "'늦은'에 들어간다 - 따로 센다 (D216 · 규칙 5)",
+   "avoid_rate_all": 0.2453,
+   "limit": "칸은 결과를 갈라 본 것이고 **개입이 아니다** - 인과는 (c)2의 신호 바꿔치기가 본다",
+   "reported_side": {
+    "n_ball": 1166,
+    "n_same_side": 579,
+    "n_no_side": 18,
+    "share": 0.4966,
+    "rule": "`reported_side`의 부호가 `bearing_deg`의 부호와 같은 비율 · 분모 = 공 있는 에피소드 전부 (D216)"
+   }
+  }
+ },
+ "shuffle_laterality": {
+  "graph_dir": "./data/derived/v0.3.0",
+  "intact": {
+   "n_edges": 1160,
+   "n_ipsilateral": 1160,
+   "ipsilateral_fraction": 1.0
+  },
+  "per_seed": {
+   "101": {
+    "n_edges": 1160,
+    "n_ipsilateral": 560,
+    "ipsilateral_fraction": 0.4827586206896552,
+    "edges_changed_fraction": 0.7706896551724138,
+    "degree_preserved": true
+   },
+   "1": {
+    "n_edges": 1160,
+    "n_ipsilateral": 574,
+    "ipsilateral_fraction": 0.49482758620689654,
+    "edges_changed_fraction": 0.7508620689655172,
+    "degree_preserved": true
+   },
+   "2": {
+    "n_edges": 1160,
+    "n_ipsilateral": 578,
+    "ipsilateral_fraction": 0.4982758620689655,
+    "edges_changed_fraction": 0.75,
+    "degree_preserved": true
+   },
+   "3": {
+    "n_edges": 1160,
+    "n_ipsilateral": 584,
+    "ipsilateral_fraction": 0.503448275862069,
+    "edges_changed_fraction": 0.7327586206896551,
+    "degree_preserved": true
+   },
+   "4": {
+    "n_edges": 1160,
+    "n_ipsilateral": 582,
+    "ipsilateral_fraction": 0.5017241379310344,
+    "edges_changed_fraction": 0.7525862068965518,
+    "degree_preserved": true
+   },
+   "5": {
+    "n_edges": 1160,
+    "n_ipsilateral": 578,
+    "ipsilateral_fraction": 0.4982758620689655,
+    "edges_changed_fraction": 0.7482758620689656,
+    "degree_preserved": true
+   }
+  },
+  "pilot_config": "./configs/F3_connectome.yaml",
+  "seed_of_plain_shuffle": 101
+ },
+ "relation": {
+  "mark": "[탐색]",
+  "n_points": 6,
+  "points": [
+   {
+    "readout": "circuit_shuffled_gf",
+    "shuffle_seed": 101,
+    "ipsilateral_fraction": 0.4827586206896552,
+    "reported_side_share": 0.5385,
+    "direction_correct_share": 0.5351,
+    "avoid_rate": 0.2517
+   },
+   {
+    "readout": "circuit_shuffled_gf_s1",
+    "shuffle_seed": 1,
+    "ipsilateral_fraction": 0.49482758620689654,
+    "reported_side_share": 0.653,
+    "direction_correct_share": 0.6512,
+    "avoid_rate": 0.2451
+   },
+   {
+    "readout": "circuit_shuffled_gf_s2",
+    "shuffle_seed": 2,
+    "ipsilateral_fraction": 0.4982758620689655,
+    "reported_side_share": 0.503,
+    "direction_correct_share": 0.5013,
+    "avoid_rate": 0.2673
+   },
+   {
+    "readout": "circuit_shuffled_gf_s3",
+    "shuffle_seed": 3,
+    "ipsilateral_fraction": 0.503448275862069,
+    "reported_side_share": 0.4889,
+    "direction_correct_share": 0.4863,
+    "avoid_rate": 0.2218
+   },
+   {
+    "readout": "circuit_shuffled_gf_s4",
+    "shuffle_seed": 4,
+    "ipsilateral_fraction": 0.5017241379310344,
+    "reported_side_share": 0.514,
+    "direction_correct_share": 0.5123,
+    "avoid_rate": 0.2774
+   },
+   {
+    "readout": "circuit_shuffled_gf_s5",
+    "shuffle_seed": 5,
+    "ipsilateral_fraction": 0.4982758620689655,
+    "reported_side_share": 0.5425,
+    "direction_correct_share": 0.5416,
+    "avoid_rate": 0.2567
+   }
+  ],
+  "pairs": [
+   {
+    "x": "ipsilateral_fraction",
+    "y": "direction_correct_share",
+    "n_usable": 6,
+    "pearson": -0.3206,
+    "spearman": -0.6957
+   },
+   {
+    "x": "ipsilateral_fraction",
+    "y": "avoid_rate",
+    "n_usable": 6,
+    "pearson": -0.0371,
+    "spearman": 0.058
+   },
+   {
+    "x": "direction_correct_share",
+    "y": "avoid_rate",
+    "n_usable": 6,
+    "pearson": -0.0731,
+    "spearman": -0.0286
+   }
+  ],
+  "spans": {
+   "ipsilateral_fraction": {
+    "min": 0.4828,
+    "max": 0.5034,
+    "span": 0.0207
+   },
+   "direction_correct_share": {
+    "min": 0.4863,
+    "max": 0.6512,
+    "span": 0.1649
+   }
+  },
+  "span_warning": "가로축이 거의 움직이지 않으면 이 산점으로는 관계를 볼 수 없다 - 상관값이 아니라 **폭**을 먼저 읽어야 한다 (규칙 6)",
+  "reason": "점이 적다 - 값과 순서만 적고 구간은 붙이지 않는다",
+  "no_interval": "점 6개에 상관계수의 구간을 붙이지 않는다 (D216 · 규칙 6)"
+ },
+ "reference_intact": {
+  "readout": "circuit_gf",
+  "ipsilateral_fraction": 1.0,
+  "direction_correct_share": 0.8434,
+  "reported_side_share": 0.8434,
+  "avoid_rate": 0.3761,
+  "why_not_in_the_correlation": "점 1개는 상관에 넣을 수 없다 - 참고점으로만 적는다 (규칙 6)"
+ },
+ "note": "[확실] 학습 없음 · 새 실행 없음 - 이미 돈 폐루프 기록만 읽었다. 칸은 결과를 갈라 본 것이고 개입이 아니다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_cause_cells.json",
+  "script": "scripts/f3_cause_cells.py",
+  "run_id": "f3_cause_cells",
+  "generating_commit_inferred": "7d8fe059d5ca",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "7aab1a250c86809bf8aa76e8a345d95cb6ac6cde4dc107e2076d5fa6beb7da61",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "stage": "f3_hemi_check",
+ "registered": "D218 (실행 전 관문)",
+ "no_gpu": true,
+ "graph": {
+  "dir": "./data/derived/v0.3.0",
+  "version": "v0.3.0",
+  "n_edges": 1160,
+  "hashes": "7565476fb059f62f34152f16c8a6019fe0945cbcc2149e812d165e0952c7e527",
+  "removed_nodes": [
+   {
+    "neuron_id": "720575940622992205",
+    "cell_type": "LPLC2",
+    "side": "right",
+    "role": "seed",
+    "status": NaN,
+    "reason": "below primary threshold 5 (connected at threshold 1)"
+   }
+  ],
+  "retained_input_fraction": {
+   "direct": 0.024639024490720716,
+   "extended": 0.024639024490720716
+  },
+  "edge_threshold": {
+   "primary": 5,
+   "sweep": [
+    1,
+    3,
+    5,
+    10
+   ]
+  }
+ },
+ "scope_pre_types": [
+  "LC4",
+  "LPLC2"
+ ],
+ "ipsilateral_fraction_original": 1.0,
+ "hemi_max_possible_rewirings": 1160,
+ "hemisphere_preserving": [
+  {
+   "seed": 1,
+   "n_edges": 1160,
+   "n_in_scope": 1160,
+   "classes": {
+    "left→left": 591,
+    "right→right": 569
+   },
+   "n_swaps_attempted": 23200,
+   "n_swaps_applied": 6502,
+   "edges_changed": 575,
+   "edges_changed_fraction": 0.4956896551724138,
+   "max_possible_rewirings": 1160,
+   "identifiable": true,
+   "identifiability_note": "바뀐 간선이 있다 - 구조 대조로 쓸 수 있다",
+   "degree_preserved": true,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 1.0,
+   "weights_permuted": false,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_preserved": false,
+   "post_in_sum_deviation": {
+    "mean_abs": 85.35483870967742,
+    "max_abs": 305.0,
+    "mean_abs_relative": 0.41436303122664647,
+    "max_abs_relative": 1.78125
+   },
+   "scope_pre_types": [
+    "LC4",
+    "LPLC2"
+   ]
+  },
+  {
+   "seed": 2,
+   "n_edges": 1160,
+   "n_in_scope": 1160,
+   "classes": {
+    "left→left": 591,
+    "right→right": 569
+   },
+   "n_swaps_attempted": 23200,
+   "n_swaps_applied": 6243,
+   "edges_changed": 556,
+   "edges_changed_fraction": 0.4793103448275862,
+   "max_possible_rewirings": 1160,
+   "identifiable": true,
+   "identifiability_note": "바뀐 간선이 있다 - 구조 대조로 쓸 수 있다",
+   "degree_preserved": true,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 1.0,
+   "weights_permuted": false,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_preserved": false,
+   "post_in_sum_deviation": {
+    "mean_abs": 84.96774193548387,
+    "max_abs": 305.0,
+    "mean_abs_relative": 0.6084197200025856,
+    "max_abs_relative": 4.4
+   },
+   "scope_pre_types": [
+    "LC4",
+    "LPLC2"
+   ]
+  },
+  {
+   "seed": 3,
+   "n_edges": 1160,
+   "n_in_scope": 1160,
+   "classes": {
+    "left→left": 591,
+    "right→right": 569
+   },
+   "n_swaps_attempted": 23200,
+   "n_swaps_applied": 6495,
+   "edges_changed": 573,
+   "edges_changed_fraction": 0.4939655172413793,
+   "max_possible_rewirings": 1160,
+   "identifiable": true,
+   "identifiability_note": "바뀐 간선이 있다 - 구조 대조로 쓸 수 있다",
+   "degree_preserved": true,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 1.0,
+   "weights_permuted": false,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_preserved": false,
+   "post_in_sum_deviation": {
+    "mean_abs": 83.09677419354838,
+    "max_abs": 366.0,
+    "mean_abs_relative": 0.5915528853490377,
+    "max_abs_relative": 3.4
+   },
+   "scope_pre_types": [
+    "LC4",
+    "LPLC2"
+   ]
+  },
+  {
+   "seed": 4,
+   "n_edges": 1160,
+   "n_in_scope": 1160,
+   "classes": {
+    "left→left": 591,
+    "right→right": 569
+   },
+   "n_swaps_attempted": 23200,
+   "n_swaps_applied": 6395,
+   "edges_changed": 586,
+   "edges_changed_fraction": 0.5051724137931034,
+   "max_possible_rewirings": 1160,
+   "identifiable": true,
+   "identifiability_note": "바뀐 간선이 있다 - 구조 대조로 쓸 수 있다",
+   "degree_preserved": true,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 1.0,
+   "weights_permuted": false,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_preserved": false,
+   "post_in_sum_deviation": {
+    "mean_abs": 79.09677419354838,
+    "max_abs": 300.0,
+    "mean_abs_relative": 0.43553526650943586,
+    "max_abs_relative": 1.631578947368421
+   },
+   "scope_pre_types": [
+    "LC4",
+    "LPLC2"
+   ]
+  },
+  {
+   "seed": 5,
+   "n_edges": 1160,
+   "n_in_scope": 1160,
+   "classes": {
+    "left→left": 591,
+    "right→right": 569
+   },
+   "n_swaps_attempted": 23200,
+   "n_swaps_applied": 6220,
+   "edges_changed": 548,
+   "edges_changed_fraction": 0.4724137931034483,
+   "max_possible_rewirings": 1160,
+   "identifiable": true,
+   "identifiability_note": "바뀐 간선이 있다 - 구조 대조로 쓸 수 있다",
+   "degree_preserved": true,
+   "ipsilateral_fraction_before": 1.0,
+   "ipsilateral_fraction_after": 1.0,
+   "weights_permuted": false,
+   "pre_out_sum_preserved": true,
+   "post_in_sum_preserved": false,
+   "post_in_sum_deviation": {
+    "mean_abs": 90.19354838709677,
+    "max_abs": 343.0,
+    "mean_abs_relative": 0.437746521189869,
+    "max_abs_relative": 1.9090909090909092
+   },
+   "scope_pre_types": [
+    "LC4",
+    "LPLC2"
+   ]
+  }
+ ],
+ "hemisphere_ignoring_legacy": [
+  {
+   "seed": 1,
+   "edges_changed": 871,
+   "edges_changed_fraction": 0.7508620689655172,
+   "weights_permuted": true,
+   "degree_preserved": true,
+   "max_possible_rewirings": 1160,
+   "ipsilateral_fraction_after": 0.49482758620689654
+  },
+  {
+   "seed": 2,
+   "edges_changed": 870,
+   "edges_changed_fraction": 0.75,
+   "weights_permuted": true,
+   "degree_preserved": true,
+   "max_possible_rewirings": 1160,
+   "ipsilateral_fraction_after": 0.4982758620689655
+  },
+  {
+   "seed": 3,
+   "edges_changed": 850,
+   "edges_changed_fraction": 0.7327586206896551,
+   "weights_permuted": true,
+   "degree_preserved": true,
+   "max_possible_rewirings": 1160,
+   "ipsilateral_fraction_after": 0.503448275862069
+  },
+  {
+   "seed": 4,
+   "edges_changed": 873,
+   "edges_changed_fraction": 0.7525862068965518,
+   "weights_permuted": true,
+   "degree_preserved": true,
+   "max_possible_rewirings": 1160,
+   "ipsilateral_fraction_after": 0.5017241379310344
+  },
+  {
+   "seed": 5,
+   "edges_changed": 868,
+   "edges_changed_fraction": 0.7482758620689656,
+   "weights_permuted": true,
+   "degree_preserved": true,
+   "max_possible_rewirings": 1160,
+   "ipsilateral_fraction_after": 0.4982758620689655
+  }
+ ],
+ "verdict": {
+  "identifiable": true,
+  "changed_fraction_min": 0.4724137931034483,
+  "changed_fraction_max": 0.5051724137931034,
+  "reading": "재배선이 절반 가까이 일어난다 - **구조 대조로 쓸 수 있다**",
+  "gate": "D218: 거의 항등이면 폐루프를 돌리지 않고 이 사실을 보고한다"
+ },
+ "note": "[확실] 동측 비율은 **정확히** 보존된다(1.0 → 1.0)·차수도 정확히 보존된다·가중치를 전역 순열하지 않으므로 **전 세포 출력 시냅스 합도 정확히 보존**된다. **후 세포 입력 시냅스 합은 달라지고, 그 편차를 재서 적었다** - 보존됐다고 주장하지 않는다 (규칙 6)",
+ "_provenance": {
+  "source": "reports/f3_hemi_check.json",
+  "script": "scripts/f3_hemi_check.py",
+  "run_id": "f3_hemi_check",
+  "generating_commit_inferred": "b3fc5cf5e732",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "b30f05fca1cd3215452a1972a24306dc549322ffb3d9fe8f4d00b69ab9e52dc9",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

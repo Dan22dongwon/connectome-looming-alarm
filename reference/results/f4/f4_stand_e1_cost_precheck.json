@@ -1,0 +1,38 @@
+{
+ "stage": "f4_stand_e1_cost_precheck",
+ "registered": "D425 §4 (실행 전 비용 확인)",
+ "points": [
+  {
+   "sim_s": 6.0,
+   "runtime_s": 22.0
+  },
+  {
+   "sim_s": 39.0,
+   "runtime_s": 94.5
+  }
+ ],
+ "point_sources": [
+  "배선 확인 실행 reports/f4_stand_e1_wiring_R0clip.json (E-1 계측 ON · 512환경 · 6 s)",
+  "D424 본 평가 reports/f4_stand_audit_R0clip_val20261119.json (M-1~M-4 계측 ON · 512환경 · 39 s)"
+ ],
+ "startup_s": 8.818182,
+ "rate_s_per_sim_s": 2.19697,
+ "predicted_main_run_s": 140.6,
+ "predicted_main_run_gpu_h": 0.03907,
+ "wiring_run_wall_s": 26.2,
+ "wiring_run_gpu_h": 0.00728,
+ "predicted_total_gpu_h": 0.04634,
+ "reference_gpu_h": 0.04,
+ "caveat": "[추정] 두 점의 계측 묶음이 다르다 - 배선 확인은 E-1 계측, D424는 M-1~M-4 계측이다. 환경 수(512)·물리 스텝(0.00125 s)·정책은 같다. 실측을 뒤에 적는다",
+ "_provenance": {
+  "source": "reports/f4/f4_stand_e1_cost_precheck.json",
+  "script": "scripts/f4_stand_e1_report.py",
+  "run_id": "f4_stand_e1_cost_precheck",
+  "generating_commit_inferred": "cf8d8c23e652",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "b760b36432978ea143b0e07f7bc1cd10c4231c8db28e7c9e97bc01cd72c098e0",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

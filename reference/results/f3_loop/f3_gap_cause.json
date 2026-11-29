@@ -1,0 +1,540 @@
+{
+ "stage": "f3_gap_cause",
+ "registered": "D178 간격 판정에 붙이는 원인 분석 - **학습·평가를 다시 돌리지 않았다**",
+ "threshold_s": 0.43,
+ "axes": [
+  "경보 시점",
+  "헛경보 (이동 상태별)",
+  "쪽 뒤집힘",
+  "이동량"
+ ],
+ "axes_note": "두 비교를 나란히 적는다: `delta` = 학습된 정책 − 사람 규칙 (둘 다 폐루프) · `vs_surrogate` = 학습된 정책 폐루프 − **대리가 베껴 쓰는 클립 묶음** (D164 규칙 1)",
+ "per_input": {
+  "surrogate_circuit_gf": {
+   "label": "⑥ GF 단독 (DNp01 2세포)",
+   "detector": "circuit_gf",
+   "rule": {
+    "n_episodes": 1199,
+    "n_ball": 561,
+    "n_null": 638,
+    "avoid_rate": 0.3708,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.918,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.2471,
+    "n_lead_defined": 514,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 638,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.9107,
+    "side_flips_mean_ball": 0.1266,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.75,
+    "command_sum_mean": 9.773,
+    "command_sum_mean_null": 0.0
+   },
+   "policy": {
+    "n_episodes": 6473,
+    "n_ball": 3210,
+    "n_null": 3263,
+    "avoid_rate": 0.5788,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9782,
+    "lead_median_s": 0.42,
+    "lead_share_at_or_above": 0.4744,
+    "n_lead_defined": 3130,
+    "false_alarm_rate_per_episode": 0.004,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 3263,
+      "n_alarmed": 13,
+      "false_alarm_rate": 0.004
+     }
+    },
+    "direction_correct_share": 0.9083,
+    "side_flips_mean_ball": 0.2539,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 109.95,
+    "command_sum_mean": 13.057,
+    "command_sum_mean_null": 0.096
+   },
+   "delta": {
+    "avoid_rate": 0.208,
+    "true_alarm_rate": 0.0602,
+    "lead_median_s": 0.04,
+    "lead_share_at_or_above": 0.2273,
+    "false_alarm_rate_per_episode": 0.004,
+    "direction_correct_share": -0.0024,
+    "side_flips_mean_ball": 0.1273,
+    "command_sum_mean": 3.284
+   },
+   "surrogate_clip": {
+    "n_clips_ball": 561,
+    "n_clips_null": 638,
+    "pool_states": {
+     "still": 561
+    },
+    "alarm_share": 0.918,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.2471,
+    "n_lead_defined": 514,
+    "direction_correct_share": 0.9107,
+    "false_alarm_share_by_movement": {
+     "still": {
+      "n": 638,
+      "n_alarmed": 0,
+      "false_alarm_share_per_window": 0.0
+     }
+    },
+    "window_s": 0.9,
+    "note": "[확실] 분모는 클립이고 창은 0.9 s다 - 폐루프의 에피소드 분모와 다르다"
+   },
+   "vs_surrogate": {
+    "true_alarm_rate": 0.0602,
+    "lead_median_s": 0.04,
+    "lead_share_at_or_above": 0.2273,
+    "direction_correct_share": -0.0024
+   },
+   "missing": null
+  },
+  "surrogate_circuit_pattern": {
+   "label": "② DN 패턴 (31세포)",
+   "detector": "circuit_pattern",
+   "rule": {
+    "n_episodes": 1183,
+    "n_ball": 577,
+    "n_null": 606,
+    "avoid_rate": 0.2045,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.8024,
+    "lead_median_s": 0.32,
+    "lead_share_at_or_above": 0.1544,
+    "n_lead_defined": 434,
+    "false_alarm_rate_per_episode": 0.0347,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 606,
+      "n_alarmed": 21,
+      "false_alarm_rate": 0.0347
+     }
+    },
+    "direction_correct_share": 0.8726,
+    "side_flips_mean_ball": 0.175,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.69,
+    "command_sum_mean": 8.478,
+    "command_sum_mean_null": 0.474
+   },
+   "policy": {
+    "n_episodes": 6600,
+    "n_ball": 3297,
+    "n_null": 3303,
+    "avoid_rate": 0.2257,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.7768,
+    "lead_median_s": 0.34,
+    "lead_share_at_or_above": 0.1648,
+    "n_lead_defined": 2379,
+    "false_alarm_rate_per_episode": 0.02,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 3299,
+      "n_alarmed": 66,
+      "false_alarm_rate": 0.02
+     },
+     "fast": {
+      "n": 4,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.8571,
+    "side_flips_mean_ball": 0.1277,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.48,
+    "command_sum_mean": 8.726,
+    "command_sum_mean_null": 0.348
+   },
+   "delta": {
+    "avoid_rate": 0.0212,
+    "true_alarm_rate": -0.0256,
+    "lead_median_s": 0.02,
+    "lead_share_at_or_above": 0.0104,
+    "false_alarm_rate_per_episode": -0.0147,
+    "direction_correct_share": -0.0155,
+    "side_flips_mean_ball": -0.0473,
+    "command_sum_mean": 0.248
+   },
+   "surrogate_clip": {
+    "n_clips_ball": 577,
+    "n_clips_null": 606,
+    "pool_states": {
+     "still": 577
+    },
+    "alarm_share": 0.8024,
+    "lead_median_s": 0.32,
+    "lead_share_at_or_above": 0.1544,
+    "n_lead_defined": 434,
+    "direction_correct_share": 0.8726,
+    "false_alarm_share_by_movement": {
+     "still": {
+      "n": 606,
+      "n_alarmed": 21,
+      "false_alarm_share_per_window": 0.0347
+     }
+    },
+    "window_s": 0.9,
+    "note": "[확실] 분모는 클립이고 창은 0.9 s다 - 폐루프의 에피소드 분모와 다르다"
+   },
+   "vs_surrogate": {
+    "true_alarm_rate": -0.0256,
+    "lead_median_s": 0.02,
+    "lead_share_at_or_above": 0.0104,
+    "direction_correct_share": -0.0155
+   },
+   "missing": null
+  },
+  "surrogate_circuit_shuffled": {
+   "label": "③ 섞은 회로",
+   "detector": "circuit_shuffled",
+   "rule": {
+    "n_episodes": 1203,
+    "n_ball": 575,
+    "n_null": 628,
+    "avoid_rate": 0.1722,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.8922,
+    "lead_median_s": 0.3,
+    "lead_share_at_or_above": 0.0957,
+    "n_lead_defined": 512,
+    "false_alarm_rate_per_episode": 0.0016,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 628,
+      "n_alarmed": 1,
+      "false_alarm_rate": 0.0016
+     }
+    },
+    "direction_correct_share": 0.7349,
+    "side_flips_mean_ball": 0.5304,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.14,
+    "command_sum_mean": 7.085,
+    "command_sum_mean_null": 0.04
+   },
+   "policy": {
+    "n_episodes": 6552,
+    "n_ball": 3266,
+    "n_null": 3286,
+    "avoid_rate": 0.3123,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9868,
+    "lead_median_s": 0.44,
+    "lead_share_at_or_above": 0.5274,
+    "n_lead_defined": 2503,
+    "false_alarm_rate_per_episode": 0.0837,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 3286,
+      "n_alarmed": 275,
+      "false_alarm_rate": 0.0837
+     }
+    },
+    "direction_correct_share": 0.5191,
+    "side_flips_mean_ball": 1.1941,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 107.62,
+    "command_sum_mean": 17.182,
+    "command_sum_mean_null": 1.253
+   },
+   "delta": {
+    "avoid_rate": 0.1401,
+    "true_alarm_rate": 0.0946,
+    "lead_median_s": 0.14,
+    "lead_share_at_or_above": 0.4317,
+    "false_alarm_rate_per_episode": 0.0821,
+    "direction_correct_share": -0.2158,
+    "side_flips_mean_ball": 0.6637,
+    "command_sum_mean": 10.097
+   },
+   "surrogate_clip": {
+    "n_clips_ball": 575,
+    "n_clips_null": 628,
+    "pool_states": {
+     "still": 575
+    },
+    "alarm_share": 0.8922,
+    "lead_median_s": 0.3,
+    "lead_share_at_or_above": 0.0957,
+    "n_lead_defined": 512,
+    "direction_correct_share": 0.7349,
+    "false_alarm_share_by_movement": {
+     "still": {
+      "n": 628,
+      "n_alarmed": 1,
+      "false_alarm_share_per_window": 0.0016
+     }
+    },
+    "window_s": 0.9,
+    "note": "[확실] 분모는 클립이고 창은 0.9 s다 - 폐루프의 에피소드 분모와 다르다"
+   },
+   "vs_surrogate": {
+    "true_alarm_rate": 0.0946,
+    "lead_median_s": 0.14,
+    "lead_share_at_or_above": 0.4317,
+    "direction_correct_share": -0.2158
+   },
+   "missing": null
+  },
+  "surrogate_engineered": {
+   "label": "④ 공학식",
+   "detector": "engineered",
+   "rule": {
+    "n_episodes": 1190,
+    "n_ball": 577,
+    "n_null": 613,
+    "avoid_rate": 0.1924,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9341,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.1224,
+    "n_lead_defined": 539,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 613,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.5269,
+    "side_flips_mean_ball": 0.0312,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.89,
+    "command_sum_mean": 9.234,
+    "command_sum_mean_null": 0.0
+   },
+   "policy": {
+    "n_episodes": 6586,
+    "n_ball": 3286,
+    "n_null": 3300,
+    "avoid_rate": 0.2374,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9495,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.159,
+    "n_lead_defined": 3120,
+    "false_alarm_rate_per_episode": 0.0,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 3299,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     },
+     "fast": {
+      "n": 1,
+      "n_alarmed": 0,
+      "false_alarm_rate": 0.0
+     }
+    },
+    "direction_correct_share": 0.5439,
+    "side_flips_mean_ball": 0.0353,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.77,
+    "command_sum_mean": 10.055,
+    "command_sum_mean_null": 0.016
+   },
+   "delta": {
+    "avoid_rate": 0.045,
+    "true_alarm_rate": 0.0154,
+    "lead_median_s": 0.0,
+    "lead_share_at_or_above": 0.0366,
+    "false_alarm_rate_per_episode": 0.0,
+    "direction_correct_share": 0.017,
+    "side_flips_mean_ball": 0.0041,
+    "command_sum_mean": 0.821
+   },
+   "surrogate_clip": {
+    "n_clips_ball": 577,
+    "n_clips_null": 613,
+    "pool_states": {
+     "still": 577
+    },
+    "alarm_share": 0.9341,
+    "lead_median_s": 0.38,
+    "lead_share_at_or_above": 0.1224,
+    "n_lead_defined": 539,
+    "direction_correct_share": 0.5269,
+    "false_alarm_share_by_movement": {
+     "still": {
+      "n": 613,
+      "n_alarmed": 0,
+      "false_alarm_share_per_window": 0.0
+     }
+    },
+    "window_s": 0.9,
+    "note": "[확실] 분모는 클립이고 창은 0.9 s다 - 폐루프의 에피소드 분모와 다르다"
+   },
+   "vs_surrogate": {
+    "true_alarm_rate": 0.0154,
+    "lead_median_s": 0.0,
+    "lead_share_at_or_above": 0.0366,
+    "direction_correct_share": 0.017
+   },
+   "missing": null
+  },
+  "surrogate_ttc_integrator": {
+   "label": "⑦ 단순 TTC 적분",
+   "detector": "ttc_integrator",
+   "rule": {
+    "n_episodes": 1166,
+    "n_ball": 587,
+    "n_null": 579,
+    "avoid_rate": 0.1312,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9063,
+    "lead_median_s": 0.34,
+    "lead_share_at_or_above": 0.0304,
+    "n_lead_defined": 526,
+    "false_alarm_rate_per_episode": 0.0035,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 579,
+      "n_alarmed": 2,
+      "false_alarm_rate": 0.0035
+     }
+    },
+    "direction_correct_share": 0.5226,
+    "side_flips_mean_ball": 0.0239,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 106.17,
+    "command_sum_mean": 8.402,
+    "command_sum_mean_null": 0.062
+   },
+   "policy": {
+    "n_episodes": 6684,
+    "n_ball": 3295,
+    "n_null": 3389,
+    "avoid_rate": 0.1326,
+    "fall_rate": 0.0,
+    "true_alarm_rate": 0.9942,
+    "lead_median_s": 0.36,
+    "lead_share_at_or_above": 0.2062,
+    "n_lead_defined": 776,
+    "false_alarm_rate_per_episode": 0.445,
+    "false_alarm_by_movement": {
+     "still": {
+      "n": 3387,
+      "n_alarmed": 1506,
+      "false_alarm_rate": 0.4446
+     },
+     "fast": {
+      "n": 2,
+      "n_alarmed": 2,
+      "false_alarm_rate": 1.0
+     }
+    },
+    "direction_correct_share": 0.134,
+    "side_flips_mean_ball": 0.1223,
+    "side_flips_mean_null": 0.0,
+    "episode_steps_mean_ball": 105.88,
+    "command_sum_mean": 34.355,
+    "command_sum_mean_null": 6.81
+   },
+   "delta": {
+    "avoid_rate": 0.0014,
+    "true_alarm_rate": 0.0879,
+    "lead_median_s": 0.02,
+    "lead_share_at_or_above": 0.1758,
+    "false_alarm_rate_per_episode": 0.4415,
+    "direction_correct_share": -0.3886,
+    "side_flips_mean_ball": 0.0984,
+    "command_sum_mean": 25.953
+   },
+   "surrogate_clip": {
+    "n_clips_ball": 587,
+    "n_clips_null": 579,
+    "pool_states": {
+     "still": 587
+    },
+    "alarm_share": 0.9063,
+    "lead_median_s": 0.34,
+    "lead_share_at_or_above": 0.0304,
+    "n_lead_defined": 526,
+    "direction_correct_share": 0.5226,
+    "false_alarm_share_by_movement": {
+     "still": {
+      "n": 579,
+      "n_alarmed": 2,
+      "false_alarm_share_per_window": 0.0035
+     }
+    },
+    "window_s": 0.9,
+    "note": "[확실] 분모는 클립이고 창은 0.9 s다 - 폐루프의 에피소드 분모와 다르다"
+   },
+   "vs_surrogate": {
+    "true_alarm_rate": 0.0879,
+    "lead_median_s": 0.02,
+    "lead_share_at_or_above": 0.1758,
+    "direction_correct_share": -0.3886
+   },
+   "missing": null
+  }
+ },
+ "self_motion_false_alarms": {
+  "surrogate_circuit_gf": {},
+  "surrogate_circuit_pattern": {
+   "fast": {
+    "n": 4,
+    "n_alarmed": 0,
+    "false_alarm_rate": 0.0
+   }
+  },
+  "surrogate_circuit_shuffled": {},
+  "surrogate_engineered": {
+   "fast": {
+    "n": 1,
+    "n_alarmed": 0,
+    "false_alarm_rate": 0.0
+   }
+  },
+  "surrogate_ttc_integrator": {
+   "fast": {
+    "n": 2,
+    "n_alarmed": 2,
+    "false_alarm_rate": 1.0
+   }
+  }
+ },
+ "sources": {
+  "rule": "./reports/f3_closed_loop_records.json",
+  "policy": "./reports/f3_loop_records_all.json",
+  "surrogate_clip": "./reports/f3_closed_loop_records.json",
+  "movement": "회 보고서의 command_sum_mean"
+ },
+ "limits": [
+  "[확실] 사람 규칙 기록은 **시드 1개**(20271101)이고 학습된 정책 기록은 **시드 5개 합동**이다 - 차이는 방향·크기로만 읽고 구간을 붙이지 않는다",
+  "[확실] 규칙은 경보 전까지 정지하므로(D174) 규칙 쪽 이동 상태는 전부 `still`이다 - 자기운동 헛경보는 학습된 정책에서만 나타난다",
+  "[확실] 이동량(명령 합)은 기록에 없어 회 보고서에서 읽었다 - 규칙 쪽은 관문 보고서의 폐루프 줄이다",
+  "[확실] `vs_surrogate`의 두 분모는 다르다 - 클립은 0.9 s 창 하나이고 폐루프 에피소드는 그보다 길다. 경보는 켜지면 유지되므로(D129) 긴 쪽이 경보를 낼 기회가 더 많다",
+  "[확실] 묶음은 **시드 구분이 없다**(측정 1회) - `vs_surrogate`에 구간을 붙이지 않는다. 구간이 붙은 간격 값은 폐루프 표의 짝 차이다",
+  "[확실] 대리가 베껴 쓴 묶음은 **사람 규칙 폐루프 기록**이고 그 안의 이동 상태는 전부 `still`이다(`pool_states`) - 대리는 자기운동 헛경보를 **흉내 낼 재료가 없다**. 걸을 때 쓰는 묶음도 정지 묶음으로 되돌아간다(D164 규칙 1의 `state_fallback`)",
+  "[추정] 이 표는 간격의 **후보**를 가르는 것이고, 어느 축이 간격을 만들었는지에 대한 인과 주장은 아니다"
+ ],
+ "_provenance": {
+  "source": "reports/f3_gap_cause.json",
+  "script": "scripts/f3_gap_cause.py",
+  "run_id": "f3_gap_cause",
+  "generating_commit_inferred": "fea69e1e9beb",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "94f0e093dd2e5320d6558bfc4c5550994b20a25ef407c4fb7e6eb3635ea2fbf8",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "stage": "f3_dimension_probe",
+ "rows": [
+  {
+   "threshold": 0.234321,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 81,
+   "n_null": 111,
+   "alarm_rate": 0.7531,
+   "false_alarm_rate": 0.1982,
+   "lead_s": {
+    "median": 0.5,
+    "p25": 0.46,
+    "p75": 0.54,
+    "fraction_ge_needed": 0.8361,
+    "n_late": 1,
+    "n": 61
+   },
+   "lead_median_plus_one_frame": 0.48,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "features": 31,
+   "detector": "circuit_pattern",
+   "dev_cv_alarm": 0.7931,
+   "dev_cv_direction": 0.9472,
+   "capture_direction": {
+    "judged": 72,
+    "correct": 72,
+    "accuracy": 1.0
+   }
+  },
+  {
+   "threshold": 0.231854,
+   "threshold_source": "이 자료에서 보정",
+   "n_ball": 81,
+   "n_null": 111,
+   "alarm_rate": 0.9506,
+   "false_alarm_rate": 0.1982,
+   "lead_s": {
+    "median": 0.5,
+    "p25": 0.46,
+    "p75": 0.52,
+    "fraction_ge_needed": 0.8961,
+    "n_late": 3,
+    "n": 77
+   },
+   "lead_median_plus_one_frame": 0.48,
+   "ceiling_s": {
+    "median": 0.6
+   },
+   "min_frames": 2,
+   "features": 2,
+   "detector": "circuit_pattern",
+   "dev_cv_alarm": 0.7754,
+   "dev_cv_direction": 0.9167,
+   "capture_direction": {
+    "judged": 72,
+    "correct": 68,
+    "accuracy": 0.9444
+   }
+  }
+ ],
+ "status": "[탐색] 측정만. 주 결과가 아니다 (D162)",
+ "n_dev_clips": 432,
+ "n_capture_ball": 81,
+ "n_capture_null": 111,
+ "window_ms": 80.0,
+ "capture_dir": "data/derived/f3_capture_coincide",
+ "graph_version": "v0.3.0",
+ "runtime_s": 427.8098386400379,
+ "note": "② DN 패턴의 특징을 31차원(세포별)과 2차원(반구 합)으로 두고 같은 절차(dev 적합 → 캡처 적용)로 돌린 결과. ⑥ GF 단독이 이미 2차원이므로 '2차원 ②'가 올라가면 차원이 원인이라는 쪽이다",
+ "_provenance": {
+  "source": "reports/f3_dimension_probe.json",
+  "script": "scripts/f3_dimension_probe.py",
+  "run_id": "f3_dimension_probe",
+  "generating_commit_inferred": "02693e78d9f4",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "a9d70520276e2eb8d8be91938e083ae616cbd65a31f572690eb41a44baeae276",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

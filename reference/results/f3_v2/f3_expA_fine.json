@@ -1,0 +1,540 @@
+{
+ "stage": "f3_expA",
+ "registered": "D272",
+ "seed": 20281101,
+ "controller": "v5",
+ "checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+ "speed_m_s": 10.0,
+ "distance_m": 7.4,
+ "flight_steps": 37,
+ "leads_s": [
+  0.42,
+  0.44,
+  0.46,
+  0.48,
+  0.5,
+  0.52,
+  0.54,
+  0.56,
+  0.58
+ ],
+ "aim_offsets_m": [
+  0.15,
+  0.0
+ ],
+ "required_displacement_m": {
+  "0.15": 0.22,
+  "0.0": 0.37
+ },
+ "learning": false,
+ "cells": {
+  "lead0.42_off0.15": {
+   "lead_s": 0.42,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 511,
+   "clear_share": 0.7078,
+   "t50_s": 0.42,
+   "t90_s": 0.52,
+   "max_s": 0.58,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.6,
+    "p25_s": 0.6,
+    "min_s": 0.4,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 211,
+    "median_m": 0.1231,
+    "p90_m": 0.2018,
+    "share_above_half_target": 0.5498,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0914,
+   "fall_rate": 0.0
+  },
+  "lead0.44_off0.15": {
+   "lead_s": 0.44,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 537,
+   "clear_share": 0.7438,
+   "t50_s": 0.42,
+   "t90_s": 0.54,
+   "max_s": 0.6,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.62,
+    "p25_s": 0.62,
+    "min_s": 0.44,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 185,
+    "median_m": 0.1182,
+    "p90_m": 0.2029,
+    "share_above_half_target": 0.5351,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0873,
+   "fall_rate": 0.0
+  },
+  "lead0.46_off0.15": {
+   "lead_s": 0.46,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 723,
+   "n_cleared": 536,
+   "clear_share": 0.7414,
+   "t50_s": 0.42,
+   "t90_s": 0.54,
+   "max_s": 0.62,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.64,
+    "p25_s": 0.64,
+    "min_s": 0.46,
+    "n": 723
+   },
+   "unclear_shortfall": {
+    "n": 187,
+    "median_m": 0.0999,
+    "p90_m": 0.2012,
+    "share_above_half_target": 0.4545,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0885,
+   "fall_rate": 0.0
+  },
+  "lead0.48_off0.15": {
+   "lead_s": 0.48,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 562,
+   "clear_share": 0.7784,
+   "t50_s": 0.42,
+   "t90_s": 0.58,
+   "max_s": 0.64,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.66,
+    "p25_s": 0.66,
+    "min_s": 0.48,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 160,
+    "median_m": 0.1096,
+    "p90_m": 0.1958,
+    "share_above_half_target": 0.4938,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0859,
+   "fall_rate": 0.0
+  },
+  "lead0.50_off0.15": {
+   "lead_s": 0.5,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 542,
+   "clear_share": 0.7507,
+   "t50_s": 0.44,
+   "t90_s": 0.58,
+   "max_s": 0.66,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.68,
+    "p25_s": 0.68,
+    "min_s": 0.5,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 180,
+    "median_m": 0.1407,
+    "p90_m": 0.1992,
+    "share_above_half_target": 0.6222,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0859,
+   "fall_rate": 0.0
+  },
+  "lead0.52_off0.15": {
+   "lead_s": 0.52,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 618,
+   "clear_share": 0.856,
+   "t50_s": 0.44,
+   "t90_s": 0.58,
+   "max_s": 0.68,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.7,
+    "p25_s": 0.7,
+    "min_s": 0.52,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 104,
+    "median_m": 0.1296,
+    "p90_m": 0.2015,
+    "share_above_half_target": 0.5769,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0859,
+   "fall_rate": 0.0
+  },
+  "lead0.54_off0.15": {
+   "lead_s": 0.54,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 554,
+   "clear_share": 0.7673,
+   "t50_s": 0.42,
+   "t90_s": 0.54,
+   "max_s": 0.7,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.72,
+    "p25_s": 0.72,
+    "min_s": 0.54,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 168,
+    "median_m": 0.082,
+    "p90_m": 0.1924,
+    "share_above_half_target": 0.4048,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0859,
+   "fall_rate": 0.0
+  },
+  "lead0.56_off0.15": {
+   "lead_s": 0.56,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 722,
+   "n_cleared": 536,
+   "clear_share": 0.7424,
+   "t50_s": 0.46,
+   "t90_s": 0.64,
+   "max_s": 0.72,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.74,
+    "p25_s": 0.74,
+    "min_s": 0.56,
+    "n": 722
+   },
+   "unclear_shortfall": {
+    "n": 186,
+    "median_m": 0.1127,
+    "p90_m": 0.1919,
+    "share_above_half_target": 0.5215,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0803,
+   "fall_rate": 0.0
+  },
+  "lead0.58_off0.15": {
+   "lead_s": 0.58,
+   "aim_offset_m": 0.15,
+   "required_displacement_m": 0.22,
+   "n_balls": 720,
+   "n_cleared": 579,
+   "clear_share": 0.8042,
+   "t50_s": 0.44,
+   "t90_s": 0.62,
+   "max_s": 0.74,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.76,
+    "p25_s": 0.76,
+    "min_s": 0.56,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 141,
+    "median_m": 0.0954,
+    "p90_m": 0.2003,
+    "share_above_half_target": 0.4113,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0111,
+   "fall_rate": 0.0
+  },
+  "lead0.42_off0.00": {
+   "lead_s": 0.42,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 754,
+   "n_cleared": 0,
+   "clear_share": 0.0,
+   "t50_s": null,
+   "t90_s": null,
+   "max_s": null,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.42,
+    "p25_s": 0.42,
+    "min_s": 0.42,
+    "n": 754
+   },
+   "unclear_shortfall": {
+    "n": 754,
+    "median_m": 0.1754,
+    "p90_m": 0.2479,
+    "share_above_half_target": 0.4655,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 1.0,
+   "fall_rate": 0.0
+  },
+  "lead0.44_off0.00": {
+   "lead_s": 0.44,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 753,
+   "n_cleared": 0,
+   "clear_share": 0.0,
+   "t50_s": null,
+   "t90_s": null,
+   "max_s": null,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.44,
+    "p25_s": 0.44,
+    "min_s": 0.44,
+    "n": 753
+   },
+   "unclear_shortfall": {
+    "n": 753,
+    "median_m": 0.1794,
+    "p90_m": 0.2763,
+    "share_above_half_target": 0.49,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 1.0,
+   "fall_rate": 0.0
+  },
+  "lead0.46_off0.00": {
+   "lead_s": 0.46,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 743,
+   "n_cleared": 59,
+   "clear_share": 0.0794,
+   "t50_s": 0.52,
+   "t90_s": 0.62,
+   "max_s": 0.64,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.48,
+    "p25_s": 0.48,
+    "min_s": 0.46,
+    "n": 743
+   },
+   "unclear_shortfall": {
+    "n": 684,
+    "median_m": 0.2258,
+    "p90_m": 0.3237,
+    "share_above_half_target": 0.6053,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.8385,
+   "fall_rate": 0.0
+  },
+  "lead0.48_off0.00": {
+   "lead_s": 0.48,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 733,
+   "n_cleared": 212,
+   "clear_share": 0.2892,
+   "t50_s": 0.52,
+   "t90_s": 0.62,
+   "max_s": 0.64,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.66,
+    "p25_s": 0.5,
+    "min_s": 0.48,
+    "n": 733
+   },
+   "unclear_shortfall": {
+    "n": 521,
+    "median_m": 0.2271,
+    "p90_m": 0.3491,
+    "share_above_half_target": 0.5988,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.4829,
+   "fall_rate": 0.0
+  },
+  "lead0.50_off0.00": {
+   "lead_s": 0.5,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 729,
+   "n_cleared": 365,
+   "clear_share": 0.5007,
+   "t50_s": 0.52,
+   "t90_s": 0.62,
+   "max_s": 0.66,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.68,
+    "p25_s": 0.52,
+    "min_s": 0.5,
+    "n": 729
+   },
+   "unclear_shortfall": {
+    "n": 364,
+    "median_m": 0.1911,
+    "p90_m": 0.3485,
+    "share_above_half_target": 0.5055,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.2647,
+   "fall_rate": 0.0
+  },
+  "lead0.52_off0.00": {
+   "lead_s": 0.52,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 723,
+   "n_cleared": 538,
+   "clear_share": 0.7441,
+   "t50_s": 0.52,
+   "t90_s": 0.62,
+   "max_s": 0.68,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.7,
+    "p25_s": 0.7,
+    "min_s": 0.52,
+    "n": 723
+   },
+   "unclear_shortfall": {
+    "n": 185,
+    "median_m": 0.1842,
+    "p90_m": 0.3255,
+    "share_above_half_target": 0.4973,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.1231,
+   "fall_rate": 0.0
+  },
+  "lead0.54_off0.00": {
+   "lead_s": 0.54,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 720,
+   "n_cleared": 541,
+   "clear_share": 0.7514,
+   "t50_s": 0.56,
+   "t90_s": 0.66,
+   "max_s": 0.7,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.72,
+    "p25_s": 0.72,
+    "min_s": 0.54,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 179,
+    "median_m": 0.2011,
+    "p90_m": 0.3327,
+    "share_above_half_target": 0.5196,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0139,
+   "fall_rate": 0.0007
+  },
+  "lead0.56_off0.00": {
+   "lead_s": 0.56,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 720,
+   "n_cleared": 463,
+   "clear_share": 0.6431,
+   "t50_s": 0.54,
+   "t90_s": 0.7,
+   "max_s": 0.72,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.74,
+    "p25_s": 0.74,
+    "min_s": 0.58,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 257,
+    "median_m": 0.2483,
+    "p90_m": 0.3464,
+    "share_above_half_target": 0.6809,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0056,
+   "fall_rate": 0.0
+  },
+  "lead0.58_off0.00": {
+   "lead_s": 0.58,
+   "aim_offset_m": 0.0,
+   "required_displacement_m": 0.37,
+   "n_balls": 720,
+   "n_cleared": 499,
+   "clear_share": 0.6931,
+   "t50_s": 0.54,
+   "t90_s": 0.7,
+   "max_s": 0.74,
+   "note": "[확실] T50·T90은 **비운 공만**으로 냈고, 못 비운 공은 분모에 남아 `clear_share`로 적힌다 (규칙 5). 0초로 메우지 않았다",
+   "tracking_window": {
+    "median_s": 0.76,
+    "p25_s": 0.76,
+    "min_s": 0.6,
+    "n": 720
+   },
+   "unclear_shortfall": {
+    "n": 221,
+    "median_m": 0.2283,
+    "p90_m": 0.3497,
+    "share_above_half_target": 0.6018,
+    "note": "[확실] 필요 변위의 절반을 넘긴 공이 많으면 **창이 짧아 잘린 것**이고, 작으면 **애초에 비키지 않은 것**이다 (D300)"
+   },
+   "hit_rate": 0.0014,
+   "fall_rate": 0.0
+  }
+ },
+ "sweep_cross_check_mean_s": {
+  "0.22": 0.4058,
+  "0.37": 0.5319
+ },
+ "t90_by_condition": {
+  "off0.15_need0.22": 0.62,
+  "off0.00_need0.37": 0.7
+ },
+ "t90_rule": "[확실] D300: 가장 긴 선행 칸의 T90을 쓴다. 그 값이 선행 − 0.05 s 이상이면 **하한**으로 표시하고 쓸기 p90을 병기한다",
+ "runtime_s": 3256.9,
+ "note": "[확실] 학습 없음 - 오라클 경보(충돌 전 L초) + 사람 규칙이다. T90은 비운 공만으로 내고 비운 비율을 같이 적는다 (규칙 5). 조준은 칸마다 고정이고 쪽은 방위에 맞춘다(coincide). 쓸기 p90은 교차 확인으로 병기",
+ "_provenance": {
+  "source": "reports/f3_expA_fine.json",
+  "script": "scripts/f3_expA.py",
+  "run_id": "f3_expA",
+  "generating_commit_inferred": "5238b5b10178",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "0b9066e25cded722c480e48920185cc76ae1488d77f7bf4d3cb25679aa30c96c",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

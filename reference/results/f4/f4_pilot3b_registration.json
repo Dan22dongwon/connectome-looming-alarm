@@ -1,0 +1,419 @@
+{
+ "stage": "f4_pilot3b_registration",
+ "registered": "D419 (셀 ②·③ 평가 - 자료 수집 **전에** 고정했다)",
+ "approval": "지시서 2026-11-19 'D419 손 관절 제한 효과 분리 실험 승인'. **평가만** 승인되었다 - PPO 재학습·R2~R5·3시드 본학습은 승인되지 않았다",
+ "base_commit": "44451c3",
+ "cells": {
+  "①": {
+   "weights": "R0",
+   "clip": false,
+   "status": "있음",
+   "source": "reports/f4_stand_dodge_R0_val20261119.json"
+  },
+  "②": {
+   "weights": "R0",
+   "clip": true,
+   "status": "이번에 잰다",
+   "source": "reports/f4_stand_dodge_R0clip_val20261119.json"
+  },
+  "③": {
+   "weights": "R1",
+   "clip": true,
+   "status": "이번에 잰다",
+   "source": "reports/f4_stand_dodge_R1clip_val20261119.json"
+  },
+  "④": {
+   "weights": "R1",
+   "clip": false,
+   "status": "있음",
+   "source": "reports/f4_stand_dodge_R1_val20261119.json"
+  }
+ },
+ "contrasts": {
+  "A": {
+   "contrast": "② − ①",
+   "holds_fixed": "가중치 (R0)",
+   "isolates": "자르기 자체 (물리)"
+  },
+  "B": {
+   "contrast": "③ − ②",
+   "holds_fixed": "자르기 (ON)",
+   "isolates": "재학습된 정책 가중치"
+  },
+  "Q3": {
+   "contrast": "③ 대 ④",
+   "holds_fixed": "가중치 (R1)",
+   "isolates": "평가 조건 불일치의 몫"
+  }
+ },
+ "scope": {
+  "checkpoints": {
+   "R0": "runs/f4_pilot3_R0_seed20271101/rsl_rl/model_5998.pt",
+   "R1": "runs/f4_pilot3_R1_seed20271101/rsl_rl/model_5998.pt"
+  },
+  "checkpoint_sha256_registered": {
+   "R0": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+   "R1": "d10683ddf03c64a056ee3fd252202a47aacd018d5b91f5b30f9230303e2fcd21"
+  },
+  "checkpoint_sha256_now": {
+   "R0": "f7d9a189304af84465f1d500d32eba0cffe17ec98c8e0e11ef22813fd6adc9b9",
+   "R1": "d10683ddf03c64a056ee3fd252202a47aacd018d5b91f5b30f9230303e2fcd21"
+  },
+  "sha256_matches": true,
+  "train_json": {
+   "R0": "runs/f4_pilot3_R0_seed20271101/train.json",
+   "R1": "runs/f4_pilot3_R1_seed20271101/train.json"
+  },
+  "validation_seed": 20261119,
+  "final_seed_forbidden": 20271119,
+  "segment_envs": 512,
+  "chain_envs": 128,
+  "chain_modes": [
+   "det",
+   "stoch"
+  ],
+  "max_vy_m_s": 2.0,
+  "stages": [
+   "settle",
+   "stand30",
+   "dodge",
+   "reversal"
+  ],
+  "clear_distances_m": [
+   0.22,
+   0.37
+  ],
+  "obs_dim": 310,
+  "action_dim": 37,
+  "training_runs": 0
+ },
+ "clip": {
+  "source": "reports/f4/f4_joint_limits.json (D418 §1 고친 경계)",
+  "cfg": {
+   "left_five_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_four_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_one_joint": [
+    -0.9999998807907104,
+    1.1999999284744263
+   ],
+   "left_six_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "left_three_joint": [
+    -1.839999794960022,
+    0.29999998211860657
+   ],
+   "left_two_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "left_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ],
+   "right_five_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_four_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_one_joint": [
+    -1.1999999284744263,
+    0.9999998807907104
+   ],
+   "right_six_joint": [
+    0.0,
+    1.839999794960022
+   ],
+   "right_three_joint": [
+    -0.29999998211860657,
+    1.839999794960022
+   ],
+   "right_two_joint": [
+    -1.839999794960022,
+    0.0
+   ],
+   "right_zero_joint": [
+    -0.5235978960990906,
+    0.5235978960990906
+   ]
+  },
+  "n_joints": 14,
+  "untouched_joints": [
+   "left_hip_pitch_joint",
+   "left_hip_roll_joint",
+   "left_hip_yaw_joint",
+   "left_knee_joint",
+   "left_ankle_pitch_joint",
+   "left_ankle_roll_joint",
+   "right_hip_pitch_joint",
+   "right_hip_roll_joint",
+   "right_hip_yaw_joint",
+   "right_knee_joint",
+   "right_ankle_pitch_joint",
+   "right_ankle_roll_joint",
+   "torso_joint",
+   "left_shoulder_pitch_joint",
+   "left_shoulder_roll_joint",
+   "left_shoulder_yaw_joint",
+   "left_elbow_pitch_joint",
+   "left_elbow_roll_joint",
+   "right_shoulder_pitch_joint",
+   "right_shoulder_roll_joint",
+   "right_shoulder_yaw_joint",
+   "right_elbow_pitch_joint",
+   "right_elbow_roll_joint"
+  ],
+  "bound_problems": [],
+  "residual_excess_rad": {
+   "left_five_joint": 0.0,
+   "left_four_joint": 0.0,
+   "left_one_joint": 0.0,
+   "left_six_joint": 0.0,
+   "left_three_joint": 0.0,
+   "left_two_joint": 0.0,
+   "left_zero_joint": 0.0,
+   "right_five_joint": 0.0,
+   "right_four_joint": 0.0,
+   "right_one_joint": 0.0,
+   "right_six_joint": 0.0,
+   "right_three_joint": 0.0,
+   "right_two_joint": 0.0,
+   "right_zero_joint": 0.0
+  },
+  "train_eval_mismatch_expected_rad": 2.03e-06,
+  "train_eval_mismatch_note": "[확실] R1은 D416의 **둥근** 경계로 배웠고 여기서는 D418의 고친 경계로 잰다. 손 관절마다 최대 2.03e-06 rad 어긋나고 토크로는 40 × 2.03e-06 = 8.1e-05 N·m다. 지시서 §2가 'USD 기반 고친 한계를 쓰라'고 했으므로 고친 쪽을 쓰고, 어긋남을 `train_eval_clip_check`로 **자동 기록**한다"
+ },
+ "prerun_checks": [
+  "① 자르기 경계는 D418의 **USD 기반 고친 값**이다 (`f4_joint_limits.json`)",
+  "② 손 관절 **14개만** 자른다 · 비대상 **23개**는 `(−inf, +inf)`로 남는다",
+  "③ 관측 310차원 · 행동 37차원을 그대로 둔다",
+  "④ 체크포인트 SHA-256이 D417의 기록과 같다",
+  "⑤ R0·R1을 **같은 평가 환경·같은 시드·같은 명령 계획**으로 돌린다",
+  "⑥ `cfg.clip`의 실제 적용 여부를 실행 기록에 남긴다 (`action_term_clip_present`·`action_term_clip_finite_joints`)",
+  "⑦ 학습 환경과 평가 환경의 자르기 설정을 **자동으로 맞댄다** (`train_eval_clip_check`) - 어긋나면 크기를 적는다",
+  "⑧ 자르기가 들었는지 **측정값으로** 확인한다 - 설정이 ON이라는 이유만으로 판정하지 않는다 (`hand_post_clip_excess_max_rad` · `hand_torque_abs_max_nm` · `hand_clip_step_share`)"
+ ],
+ "clip_evidence_rules": {
+  "post_clip_excess_max_rad": 0.0,
+  "post_clip_excess_rule": "자르기 뒤 손 목표 초과량이 **정확히 0**이어야 한다",
+  "hand_torque_ceiling_nm": 73.6,
+  "hand_torque_rule": "손 토크 최대가 **40 × 1.84 = 73.6 N·m 이하**여야 한다. 자르기가 없으면 300 N·m에 닿는다",
+  "clip_step_share_min": 0.5,
+  "clip_step_share_rule": "자르기 발생 비율이 0.5를 넘어야 한다 - 정책이 한계 밖을 계속 겨누므로 켜져 있으면 거의 매 걸음 걸린다",
+  "off_rule": "자르기 OFF 조건에서는 발생 비율이 **정확히 0**이고 손 토크가 73.6 N·m를 넘어야 한다 (D417에서 300.00이었다)"
+ },
+ "metrics": [
+  {
+   "id": "M1",
+   "metric": "foot_travel_median_m",
+   "what": "정지 발 이동 중앙값"
+  },
+  {
+   "id": "M2",
+   "metric": "foot_travel_p95_m",
+   "what": "정지 발 이동 p95"
+  },
+  {
+   "id": "M3",
+   "metric": "runaway_share",
+   "what": "폭주 환경 비율 (정확 95 % 구간)"
+  },
+  {
+   "id": "M4",
+   "metric": "airborne_share_of_samples",
+   "what": "양발 동시 공중 비율 (분모를 함께 적는다)"
+  },
+  {
+   "id": "M5",
+   "metric": "head_rate_rms_median",
+   "what": "머리 흔들림"
+  },
+  {
+   "id": "M6",
+   "metric": "base_speed_median",
+   "what": "몸통 흔들림"
+  },
+  {
+   "id": "M7",
+   "metric": "clear_0p22_s_median",
+   "what": "0.22 m 회피시간"
+  },
+  {
+   "id": "M8",
+   "metric": "clear_0p37_s_median",
+   "what": "0.37 m 회피시간"
+  },
+  {
+   "id": "M9",
+   "metric": "first_command_to_2cm_s_median",
+   "what": "첫 2 cm"
+  },
+  {
+   "id": "M10",
+   "metric": "reversal_clear_0p22_s_median",
+   "what": "방향 반전시간"
+  },
+  {
+   "id": "M11",
+   "metric": "recovery_to_standstill_s_median",
+   "what": "정지 복귀시간"
+  },
+  {
+   "id": "M12",
+   "metric": "fall_rate",
+   "what": "넘어짐률"
+  },
+  {
+   "id": "M13",
+   "metric": "recovery_fail_rate",
+   "what": "복귀 실패율"
+  },
+  {
+   "id": "M14",
+   "metric": "hand_torque_abs_max_nm",
+   "what": "손 관절 실제 토크 최대"
+  },
+  {
+   "id": "M15",
+   "metric": "hand_saturated_step_share",
+   "what": "손 관절 포화율"
+  },
+  {
+   "id": "M16",
+   "metric": "hand_clip_step_share",
+   "what": "손 자르기 빈도"
+  },
+  {
+   "id": "M17",
+   "metric": "hand_clip_longest_run_ms",
+   "what": "손 자르기 연속 지속시간"
+  },
+  {
+   "id": "M18",
+   "metric": "hand_raw_action_abs_max",
+   "what": "원시 행동 최대"
+  },
+  {
+   "id": "M19",
+   "metric": "hand_post_clip_excess_max_rad",
+   "what": "실제 PD 목표각의 한계 초과량 (자르기 뒤)"
+  },
+  {
+   "id": "M20",
+   "metric": "hand_pre_clip_excess_max_rad",
+   "what": "자르기 **전** 목표각 초과량"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "ask": "자르기만 적용해도 정지·회피 성능이 달라지는가",
+   "answered_by": "② − ① (가중치 고정)"
+  },
+  {
+   "id": "Q2",
+   "ask": "자르기 ON에서 R1이 R0보다 개선되는가",
+   "answered_by": "③ − ② (자르기 고정)"
+  },
+  {
+   "id": "Q3",
+   "ask": "D417의 정지 악화는 학습된 정책의 문제였는가, 평가 조건 불일치의 영향이었는가",
+   "answered_by": "③ 대 ④ (가중치 고정, 자르기만 다르다)"
+  },
+  {
+   "id": "Q4",
+   "ask": "손 제어를 정상화하면서 정지·회피를 유지할 수 있는가",
+   "answered_by": "② 또는 ③이 ①의 정지·회피 수준을 지키는가"
+  }
+ ],
+ "result_paths": {
+  "cell2_segment": "reports/f4_stand_dodge_R0clip_val20261119.json",
+  "cell2_chain": "reports/f4_clip_audit_R0clip_s20261119.json",
+  "cell3_segment": "reports/f4_stand_dodge_R1clip_val20261119.json",
+  "comparison": "reports/f4/f4_pilot3b_comparison.json"
+ },
+ "existing_paths": {
+  "cell1_segment": "reports/f4_stand_dodge_R0_val20261119.json",
+  "cell1_chain": "reports/f4_clip_audit_R0_s20261119.json",
+  "cell4_segment": "reports/f4_stand_dodge_R1_val20261119.json",
+  "cell4_chain": "reports/f4_clip_audit_R1_s20261119.json"
+ },
+ "runs": [
+  {
+   "run": "셀 ② 구간 평가",
+   "cell": "②",
+   "weights": "R0",
+   "clip": true,
+   "script": "scripts/f4_stand_dodge_eval.py",
+   "envs": 512,
+   "seconds": 120,
+   "out": "reports/f4_stand_dodge_R0clip_val20261119.json"
+  },
+  {
+   "run": "셀 ② 제어 사슬 감사",
+   "cell": "②",
+   "weights": "R0",
+   "clip": true,
+   "script": "scripts/f4_clip_audit.py",
+   "envs": 128,
+   "seconds": 62,
+   "out": "reports/f4_clip_audit_R0clip_s20261119.json"
+  },
+  {
+   "run": "셀 ③ 구간 평가",
+   "cell": "③",
+   "weights": "R1",
+   "clip": true,
+   "script": "scripts/f4_stand_dodge_eval.py",
+   "envs": 512,
+   "seconds": 120,
+   "out": "reports/f4_stand_dodge_R1clip_val20261119.json"
+  }
+ ],
+ "budget": {
+  "total_seconds": 302,
+  "total_gpu_hours": 0.0839,
+  "training_runs": 0,
+  "note": "[추정] D417의 실측(구간 119~120 s · 사슬 61~62 s)에서 환산"
+ },
+ "judgement": {
+  "relative_margin": 1.1,
+  "runaway_definition_m": 0.1,
+  "runaway_ceiling": 0.02,
+  "confidence": 0.95,
+  "baseline": "① (R0 + 자르기 OFF)",
+  "note": "[확실] 이번 실험의 목적은 **성능 판정이 아니라 원인 분리**다. 그래서 새 선정 관문을 등록하지 않고, D416의 관문 정의를 **같은 자**로 네 칸에 적용해 비교만 한다. 1시드이므로 일반적 성능 우월성을 단정하지 않는다"
+ },
+ "out_of_scope": [
+  "D417의 수치와 판정 - **소급 변경하지 않는다**",
+  "D403 논문과 `paper/numbers.csv`",
+  "기존 체크포인트와 원시 실험 결과 (읽기만 한다)",
+  "P0~P5 파일럿의 결과·판정",
+  "상류 Isaac Lab 자산",
+  "최종 평가 시드 20271119 - 쓰지 않는다",
+  "PPO 재학습 · R2~R5 추가 학습 · 3시드 본학습 - 승인되지 않았다"
+ ],
+ "d417_untouched": "[확실] D417의 수치와 판정은 **소급 변경하지 않는다**. 기존 R1 평가에 자르기가 적용되지 않았다는 사실을 따로 적고, D419의 수치를 **별도로** 제시한다",
+ "note": "[확실] 이 파일을 쓰는 동안 아무것도 돌리지 않았다. 평가 스크립트가 이 파일의 경계를 읽어 쓰므로 손으로 적은 값과 돌아간 값이 갈라질 수 없다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3b_registration.json",
+  "script": "scripts/f4_pilot3b_register.py",
+  "run_id": "f4_pilot3b_registration",
+  "generating_commit_inferred": "44451c3280cd",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "35c51c605fd954be8f48ad6261d840f9ce846a245f4ed7e3a94c14d817921037",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+ "measured": {
+  "t05_terminations": {
+   "0.005": 0,
+   "0.00125": 0
+  },
+  "cleared_fraction": {
+   "left": 1.0,
+   "right": 1.0
+  },
+  "steady_vy": {
+   "left": 0.966,
+   "right": -0.9536
+  },
+  "forward_0p8_m": 0.4611,
+  "fall_rate_lateral": 0.0,
+  "_both_steps": {
+   "0.005": {
+    "vy_left": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": 0.9688,
+     "disp_0p8s": 0.6043,
+     "fall_tilt45": 0.0
+    },
+    "vy_right": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": -0.9629,
+     "disp_0p8s": 0.5889,
+     "fall_tilt45": 0.0
+    },
+    "vy_half_left": {
+     "cleared_within_0p6s": 0.0742,
+     "steady_vy": 0.4816,
+     "disp_0p8s": 0.3318,
+     "fall_tilt45": 0.0
+    },
+    "vx_forward": {
+     "cleared_within_0p6s": 0.9844,
+     "steady_vy": 0.0085,
+     "disp_0p8s": 0.4524,
+     "fall_tilt45": 0.0
+    },
+    "yaw_left": {
+     "cleared_within_0p6s": 0.0,
+     "steady_vy": 0.1139,
+     "disp_0p8s": 0.0599,
+     "fall_tilt45": 0.0
+    },
+    "vx_and_yaw": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": 0.0055,
+     "disp_0p8s": 0.4778,
+     "fall_tilt45": 0.0
+    }
+   },
+   "0.00125": {
+    "vy_left": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": 0.966,
+     "disp_0p8s": 0.5994,
+     "fall_tilt45": 0.0
+    },
+    "vy_right": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": -0.9536,
+     "disp_0p8s": 0.5652,
+     "fall_tilt45": 0.0
+    },
+    "vy_half_left": {
+     "cleared_within_0p6s": 0.0,
+     "steady_vy": 0.4743,
+     "disp_0p8s": 0.3253,
+     "fall_tilt45": 0.0
+    },
+    "vx_forward": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": 0.009,
+     "disp_0p8s": 0.4611,
+     "fall_tilt45": 0.0
+    },
+    "yaw_left": {
+     "cleared_within_0p6s": 0.0,
+     "steady_vy": 0.1105,
+     "disp_0p8s": 0.0434,
+     "fall_tilt45": 0.0
+    },
+    "vx_and_yaw": {
+     "cleared_within_0p6s": 1.0,
+     "steady_vy": 0.0037,
+     "disp_0p8s": 0.4794,
+     "fall_tilt45": 0.0
+    }
+   }
+  }
+ },
+ "verdict": {
+  "criteria": {
+   "T05": true,
+   "횡속도 추종": true,
+   "전진 성능 보전": true,
+   "횡걸음 중 넘어짐": true
+  },
+  "passed": true,
+  "thresholds": {
+   "clear_m": 0.248,
+   "clear_s": 0.6,
+   "fraction": 0.9,
+   "steady_vy": 0.6,
+   "asymmetry": 0.25,
+   "forward_0p8_m": 0.45,
+   "fall_rate": 0.05
+  }
+ },
+ "criteria_source": "docs/decisions.md D79 (실행 전 커밋)",
+ "_provenance": {
+  "source": "reports/retrain_verdict.json",
+  "script": "scripts/f1_retrain_check.py",
+  "run_id": "retrain_verdict",
+  "generating_commit_inferred": "65544dd05541",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "433584cb593d9f8f3baec4b6e06117ae29fc1e7816bc4c9d3e8fa4ce579af2ce",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

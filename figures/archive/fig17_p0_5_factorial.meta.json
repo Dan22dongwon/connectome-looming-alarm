@@ -1,0 +1,21 @@
+{
+ "figure": "fig17_p0_5_factorial",
+ "caption": "경보 × 방향 2 × 2 — ⑥·⑧은 기존 실행, X2·X3는 이번 회차에 같은 공에서 새로 돌린 교차 팔이다. 두 판독을 같은 프레임에서 함께 돌리고 경보와 쪽만 바꿔 넣었다(재생이 아니다).",
+ "note": "[확실] 네 칸은 네 팔이 **모두 같은 공**을 본 에피소드에서 잰다. 구간은 칸 안에서 공을 짝으로 재표집한 부트스트랩 95 %이고, 효과는 판정 7칸의 칸 평균(D311 가중)이다. **구간이 0선을 걸치면 결정적이지 않다는 뜻이고 효과가 없다는 뜻이 아니다**(D399). 회색 막대가 그런 칸이다. 신호를 바꾸면 경보 분포뿐 아니라 그 뒤의 로봇 상태도 달라지므로 칸 차이를 인과로 읽지 않는다. 재계산 없음",
+ "inputs": [
+  {
+   "path": "results/p0/p0_5_factorial.json",
+   "run_id": "p0_5_factorial",
+   "script": "scripts/p0_5_factorial.py",
+   "generating_commit_inferred": "ac0d968d91b9",
+   "sha256": "03ef1b392ba9873d48d13c200fc47df003d5ccdeefb77b229a83e398a1ef0141",
+   "source_sha256_12": "d30a6da880a6"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig17*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:14+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

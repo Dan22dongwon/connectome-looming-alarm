@@ -1,0 +1,8 @@
+{
+  "confidence": "[\ud655\uc2e4]",
+  "status": "PASS",
+  "images": 27,
+  "video_files": 111,
+  "findings": [],
+  "scope": "PNG/JPEG embedded metadata and mp4 format/stream tags. NPZ numeric/member checks are in public-raw-hit-crosscheck.json."
+}

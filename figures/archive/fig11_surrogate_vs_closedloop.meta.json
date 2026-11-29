@@ -1,0 +1,45 @@
+{
+ "figure": "fig11_surrogate_vs_closedloop",
+ "caption": "대리 신호와 폐루프의 차이: 사람 규칙(왼쪽)과 학습된 정책(가운데), 그리고 개방 루프 순위와의 관계(오른쪽)",
+ "note": "왼쪽 둘은 **같은 그림을 다른 정책으로** 그린 것이다 - 사람 규칙은 학습이 없고, 가운데는 2단계가 고른 체크포인트다. 간격이 기준값을 넘는 입력에는 *를 붙였다. **왼쪽 칸의 ④·⑦은 D322가 고친 재측정**이고(바꿔 그린 입력: ④ η 함수 감지기, ⑦ 단순 적분), **가운데 칸의 해칭한 ④·⑦은 D315·D321 결함이 닿은 값**이며 학습 표는 다시 재지 않았다 - 판정에 쓰지 않는다(D326 ①). D178 판정: 발동 False · 초과 []",
+ "inputs": [
+  {
+   "path": "results/f3_main/f3_rule_gate.json",
+   "run_id": "f3_rule_gate",
+   "script": "scripts/f3_rule_gate.py",
+   "generating_commit_inferred": "2685f3eaa8d4",
+   "sha256": "6d511aef72b407763b4c4974e586f83e782e586c1eee66710f98745f2e8a9c2c",
+   "source_sha256_12": "30d7fd844a29"
+  },
+  {
+   "path": "results/f3_v2/f3_d321_tables.json",
+   "run_id": "f3_d321_tables",
+   "script": "scripts/f3_d321_tables.py",
+   "generating_commit_inferred": "c4d69ab2ee45",
+   "sha256": "79ea321199c90f6903d644df44aa0b7438a32293e97539d54beb0da75a36b0cf",
+   "source_sha256_12": "67c25411de96"
+  },
+  {
+   "path": "results/f3_main/f3_loopc_table.json",
+   "run_id": "f3_loop_table",
+   "script": "scripts/f3_loop_table.py",
+   "generating_commit_inferred": "0824b16e4104",
+   "sha256": "f9dc2fc2492246833b710aa9c625aa2b8c5ce44fc579abb328a85b859d03a009",
+   "source_sha256_12": "43b68fcad4af"
+  },
+  {
+   "path": "results/f3_detect/f3_clip_records.json",
+   "run_id": "f3_clip_records",
+   "script": "scripts/f3_alarm_timing.py",
+   "generating_commit_inferred": "5a6cbf9fb5bf",
+   "sha256": "d221205c5f303e99be8f75850db8b27e625f08f0cff1296c191c78e7adf69c95",
+   "source_sha256_12": "0435e0efb01d"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig11*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:06+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

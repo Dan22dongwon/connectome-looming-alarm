@@ -1,0 +1,1288 @@
+{
+ "stage": "f4_lastckpt_summary",
+ "descriptive_not_selected": true,
+ "registered": "D408 (본학습 조건·선택·보고 규칙)",
+ "final_seed": 20271231,
+ "baseline_label": "v5_final20271231",
+ "baseline_present": true,
+ "seeds": [
+  20271101,
+  20240312,
+  20250615
+ ],
+ "chosen": {
+  "20271101": 9998,
+  "20240312": 9998,
+  "20250615": 9998
+ },
+ "n_seeds_reported": 3,
+ "rows": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.07,
+     "per_seed": {
+      "20271101": 0.86,
+      "20240312": 1.04,
+      "20250615": 1.04
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.98,
+      "variance": 0.010800000000000006,
+      "sd": 0.10392304845413267,
+      "min": 0.86,
+      "max": 1.04,
+      "values": [
+       0.86,
+       1.04,
+       1.04
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.09는 시드 사이 흩어짐(±0.10392)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_contact_keep_rate",
+   "unit": "비율",
+   "lower_is_better": false,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.0,
+     "per_seed": {
+      "20271101": 1.0,
+      "20240312": 1.0,
+      "20250615": 1.0
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 1.0,
+      "variance": 0.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0 (상대 0.00%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "정지",
+   "metric": "foot_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "mean": {
+     "baseline_v5": 0.03460951312263205,
+     "per_seed": {
+      "20271101": 0.028367961953335907,
+      "20240312": 0.0253774726188567,
+      "20250615": 0.06912314276996767
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.04095619244738676,
+      "variance": 0.0005972685744709642,
+      "sd": 0.02443907883842933,
+      "min": 0.0253774726188567,
+      "max": 0.06912314276996767,
+      "values": [
+       0.028367961953335907,
+       0.0253774726188567,
+       0.06912314276996767
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.0063467는 시드 사이 흩어짐(±0.024439)보다 작다 - **구분되지 않는다**"
+    },
+    "median": {
+     "baseline_v5": 0.024415881372988224,
+     "per_seed": {
+      "20271101": 0.028546573594212532,
+      "20240312": 0.02473064325749874,
+      "20250615": 0.03660675324499607
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.029961323365569115,
+      "variance": 3.676163479544858e-05,
+      "sd": 0.0060631373723055776,
+      "min": 0.02473064325749874,
+      "max": 0.03660675324499607,
+      "values": [
+       0.028546573594212532,
+       0.02473064325749874,
+       0.03660675324499607
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.0055454는 시드 사이 흩어짐(±0.0060631)보다 작다 - **구분되지 않는다**"
+    },
+    "p95": {
+     "baseline_v5": 0.0338627602905035,
+     "per_seed": {
+      "20271101": 0.033067560754716396,
+      "20240312": 0.034176262095570564,
+      "20250615": 0.046889713034033775
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.03804451196144024,
+      "variance": 5.898549117676025e-05,
+      "sd": 0.007680201245850284,
+      "min": 0.033067560754716396,
+      "max": 0.046889713034033775,
+      "values": [
+       0.033067560754716396,
+       0.034176262095570564,
+       0.046889713034033775
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.0041818는 시드 사이 흩어짐(±0.0076802)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "base_speed_m_s",
+   "unit": "m/s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.00037393019596735635,
+     "per_seed": {
+      "20271101": 0.0002955062389373779,
+      "20240312": 0.0003742795586585999,
+      "20250615": 0.00039242311318715413
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.00035406963692771065,
+      "variance": 2.6545508308632352e-09,
+      "sd": 5.152233332122328e-05,
+      "min": 0.0002955062389373779,
+      "max": 0.00039242311318715413,
+      "values": [
+       0.0002955062389373779,
+       0.0003742795586585999,
+       0.00039242311318715413
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -1.9861e-05는 시드 사이 흩어짐(±5.1522e-05)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "자세",
+   "metric": "head_rate_rms_rad_s",
+   "unit": "rad/s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0012922022134857804,
+     "per_seed": {
+      "20271101": 0.0007335883088943199,
+      "20240312": 0.0012526879809352039,
+      "20250615": 0.0010101778959151096
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.0009988180619148778,
+      "variance": 6.746290174962294e-08,
+      "sd": 0.0002597362157066722,
+      "min": 0.0007335883088943199,
+      "max": 0.0012526879809352039,
+      "values": [
+       0.0007335883088943199,
+       0.0012526879809352039,
+       0.0010101778959151096
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.00029338 (상대 22.70%) - 좋아졌다"
+    }
+   }
+  },
+  {
+   "group": "초기 이동",
+   "metric": "first_command_to_2cm_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0925,
+     "per_seed": {
+      "20271101": 0.0925,
+      "20240312": 0.095,
+      "20250615": 0.09125
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.09291666666666666,
+      "variance": 3.64583333333334e-06,
+      "sd": 0.001909406539564935,
+      "min": 0.09125,
+      "max": 0.095,
+      "values": [
+       0.0925,
+       0.095,
+       0.09125
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.00041667는 시드 사이 흩어짐(±0.0019094)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.38875,
+     "per_seed": {
+      "20271101": 0.38875,
+      "20240312": 0.381875,
+      "20250615": 0.38375000000000004
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.38479166666666664,
+      "variance": 1.2630208333333176e-05,
+      "sd": 0.0035539004394233072,
+      "min": 0.381875,
+      "max": 0.38875,
+      "values": [
+       0.38875,
+       0.381875,
+       0.38375000000000004
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.0039583 (상대 1.02%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.51,
+     "per_seed": {
+      "20271101": 0.51,
+      "20240312": 0.503125,
+      "20250615": 0.505625
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.50625,
+      "variance": 1.21093749999999e-05,
+      "sd": 0.003479852726768749,
+      "min": 0.503125,
+      "max": 0.51,
+      "values": [
+       0.51,
+       0.503125,
+       0.505625
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.00375 (상대 0.74%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0,
+     "per_seed": {
+      "20271101": 0.0,
+      "20240312": 0.0,
+      "20250615": 0.0
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.0,
+      "variance": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "values": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0 (상대 0.00%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_fall_rate",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.0,
+     "per_seed": {
+      "20271101": 0.0,
+      "20240312": 0.0,
+      "20250615": 0.0
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.0,
+      "variance": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "values": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0 (상대 0.00%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "reversal_clear_0p22_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.118125,
+     "per_seed": {
+      "20271101": 1.0025,
+      "20240312": 1.0462500000000001,
+      "20250615": 1.0375
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 1.02875,
+      "variance": 0.0005359375000000044,
+      "sd": 0.023150323971815264,
+      "min": 1.0025,
+      "max": 1.0462500000000001,
+      "values": [
+       1.0025,
+       1.0462500000000001,
+       1.0375
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.089375 (상대 7.99%) - 좋아졌다"
+    }
+   }
+  },
+  {
+   "group": "균형",
+   "metric": "airborne_longest_ms",
+   "unit": "ms",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 126.875,
+     "per_seed": {
+      "20271101": 123.75,
+      "20240312": 117.50000000000001,
+      "20250615": 117.50000000000001
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 119.58333333333333,
+      "variance": 13.020833333333274,
+      "sd": 3.608439182435153,
+      "min": 117.50000000000001,
+      "max": 123.75,
+      "values": [
+       123.75,
+       117.50000000000001,
+       117.50000000000001
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -7.2917 (상대 5.75%) - 좋아졌다"
+    }
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "unit": "s",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.77,
+     "per_seed": {
+      "20271101": 1.34,
+      "20240312": 1.6,
+      "20250615": 1.56
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 1.5,
+      "variance": 0.0196,
+      "sd": 0.13999999999999999,
+      "min": 1.34,
+      "max": 1.6,
+      "values": [
+       1.34,
+       1.6,
+       1.56
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.27 (상대 15.25%) - 좋아졌다"
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "false_alarm_travel_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 2.2696768045425415,
+     "per_seed": {
+      "20271101": 2.2723653316497803,
+      "20240312": 2.272660732269287,
+      "20250615": 2.266743302345276
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 2.2705897887547812,
+      "variance": 1.1118408655382458e-05,
+      "sd": 0.0033344277853002693,
+      "min": 2.266743302345276,
+      "max": 2.272660732269287,
+      "values": [
+       2.2723653316497803,
+       2.272660732269287,
+       2.266743302345276
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.00091298는 시드 사이 흩어짐(±0.0033344)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "종합",
+   "metric": "coast_after_release_m",
+   "unit": "m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.5743149518966675,
+     "per_seed": {
+      "20271101": 0.5601205825805664,
+      "20240312": 0.5795581340789795,
+      "20250615": 0.520599365234375
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.5534260272979736,
+      "variance": 0.0009026469087416444,
+      "sd": 0.03004408275753554,
+      "min": 0.520599365234375,
+      "max": 0.5795581340789795,
+      "values": [
+       0.5601205825805664,
+       0.5795581340789795,
+       0.520599365234375
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.020889는 시드 사이 흩어짐(±0.030044)보다 작다 - **구분되지 않는다**"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "command_step_gap_legs_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.7467871606349945,
+     "per_seed": {
+      "20271101": 0.8069721758365631,
+      "20240312": 0.9120977520942688,
+      "20250615": 0.806626558303833
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.8418988287448883,
+      "variance": 0.003695946492428881,
+      "sd": 0.06079429654522602,
+      "min": 0.806626558303833,
+      "max": 0.9120977520942688,
+      "values": [
+       0.8069721758365631,
+       0.9120977520942688,
+       0.806626558303833
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.095112 (상대 12.74%) - 나빠졌다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "torque_abs_max_nm",
+   "unit": "N·m",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 236.9494857788086,
+     "per_seed": {
+      "20271101": 300.0,
+      "20240312": 300.0,
+      "20250615": 300.0
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 300.0,
+      "variance": 0.0,
+      "sd": 0.0,
+      "min": 300.0,
+      "max": 300.0,
+      "values": [
+       300.0,
+       300.0,
+       300.0
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +63.051 (상대 26.61%) - 나빠졌다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "knee_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.3398171067237854,
+     "per_seed": {
+      "20271101": 1.4974095821380615,
+      "20240312": 1.4963786602020264,
+      "20250615": 1.4402583241462708
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 1.4780155221621196,
+      "variance": 0.0010694702015155617,
+      "sd": 0.03270275525877845,
+      "min": 1.4402583241462708,
+      "max": 1.4974095821380615,
+      "values": [
+       1.4974095821380615,
+       1.4963786602020264,
+       1.4402583241462708
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.1382 (상대 10.31%) - 나빠졌다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "ankle_abs_max_rad",
+   "unit": "rad",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.4684913903474808,
+     "per_seed": {
+      "20271101": 0.5228690505027771,
+      "20240312": 0.5264837443828583,
+      "20250615": 0.5103974938392639
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.5199167629082998,
+      "variance": 7.122886566820104e-05,
+      "sd": 0.00843971952544639,
+      "min": 0.5103974938392639,
+      "max": 0.5264837443828583,
+      "values": [
+       0.5228690505027771,
+       0.5264837443828583,
+       0.5103974938392639
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0.051425 (상대 10.98%) - 나빠졌다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "root_z_min_m",
+   "unit": "m",
+   "lower_is_better": false,
+   "statistics": {
+    "median": {
+     "baseline_v5": 0.6712757050991058,
+     "per_seed": {
+      "20271101": 0.6656416058540344,
+      "20240312": 0.65788334608078,
+      "20250615": 0.6611131727695465
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 0.6615460415681204,
+      "variance": 1.5188180224908384e-05,
+      "sd": 0.003897201588949228,
+      "min": 0.65788334608078,
+      "max": 0.6656416058540344,
+      "values": [
+       0.6656416058540344,
+       0.65788334608078,
+       0.6611131727695465
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -0.0097297 (상대 1.45%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "tilt_max_deg",
+   "unit": "°",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 12.843763828277588,
+     "per_seed": {
+      "20271101": 11.113375663757324,
+      "20240312": 9.429995059967041,
+      "20250615": 10.958925247192383
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 10.500765323638916,
+      "variance": 0.8658754509672235,
+      "sd": 0.9305242882199387,
+      "min": 9.429995059967041,
+      "max": 11.113375663757324,
+      "values": [
+       11.113375663757324,
+       9.429995059967041,
+       10.958925247192383
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 -2.343 (상대 18.24%) - 좋아졌다"
+    }
+   }
+  },
+  {
+   "group": "안전",
+   "metric": "soft_limit_violation_share",
+   "unit": "비율",
+   "lower_is_better": true,
+   "statistics": {
+    "median": {
+     "baseline_v5": 1.0,
+     "per_seed": {
+      "20271101": 1.0,
+      "20240312": 1.0,
+      "20250615": 1.0
+     },
+     "across_seeds": {
+      "n": 3,
+      "n_ok": 3,
+      "n_missing": 0,
+      "mean": 1.0,
+      "variance": 0.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "values": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+     },
+     "reading": "차 +0 (상대 0.00%) - **사실상 같다**, 개선으로 단정하지 않는다"
+    }
+   }
+  }
+ ],
+ "failure_rates": [
+  {
+   "group": "정지",
+   "metric": "standstill_reached_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": 0.0,
+    "20240312": 0.0,
+    "20250615": 0.003906
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 3,
+    "n_missing": 0,
+    "mean": 0.001302,
+    "variance": 5.085612000000001e-06,
+    "sd": 0.0022551301514546784,
+    "min": 0.0,
+    "max": 0.003906,
+    "values": [
+     0.0,
+     0.0,
+     0.003906
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "복귀",
+   "metric": "recovery_to_standstill_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": 0.0,
+    "20240312": 0.0,
+    "20250615": 0.0
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 3,
+    "n_missing": 0,
+    "mean": 0.0,
+    "variance": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p22_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": 0.0,
+    "20240312": 0.0,
+    "20250615": 0.0
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 3,
+    "n_missing": 0,
+    "mean": 0.0,
+    "variance": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  },
+  {
+   "group": "회피",
+   "metric": "clear_0p37_s",
+   "baseline_v5": 0.0,
+   "per_seed": {
+    "20271101": 0.0,
+    "20240312": 0.0,
+    "20250615": 0.0
+   },
+   "across_seeds": {
+    "n": 3,
+    "n_ok": 3,
+    "n_missing": 0,
+    "mean": 0.0,
+    "variance": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "values": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "note": "[확실] 시드 셋의 표본 분산이다. 셋으로 구간을 내지 않고, 시드 하나를 골라 전체 성공을 주장하지 않는다 (D408 ㅅ)"
+   }
+  }
+ ],
+ "safety": {
+  "per_seed_posture_problems": {
+   "20271101": [
+    "무릎 1.5802 rad > 한계 0.6",
+    "몸통 높이 0.6432 m < 한계 0.7"
+   ],
+   "20240312": [
+    "무릎 1.6459 rad > 한계 0.6",
+    "몸통 높이 0.6292 m < 한계 0.7"
+   ],
+   "20250615": [
+    "무릎 1.9123 rad > 한계 0.6",
+    "몸통 높이 0.5530 m < 한계 0.7"
+   ]
+  },
+  "baseline_posture_problems": [
+   "무릎 1.5676 rad > 한계 0.6",
+   "몸통 높이 0.6333 m < 한계 0.7"
+  ],
+  "rule": "[확실] 기존 v5보다 위험한 동작이 늘면 **정지 성능이 좋아져도 최종 성공으로 적지 않는다** (지시서 §6)"
+ },
+ "registered_verdict": {
+  "stage": "f1_v2_verdict",
+  "criteria_source": "docs/decisions.md D235 (기준 ①~⑤) · D236 ② · D239 · D241",
+  "baseline": {
+   "clear_s": 0.43330078125,
+   "head_shake_rms": 1.0671337287280418,
+   "deployed_command": null,
+   "source": "reports/f1_controller_eval_v1.json"
+  },
+  "rows": [
+   {
+    "label": "f4mlast_s20271101",
+    "exploratory": false,
+    "measurements": {
+     "clear_time_s": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.41216796875,
+      "median": 0.41375,
+      "n_cleared": 256,
+      "ci95": [
+       0.410322265625,
+       0.4140625
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_2.0_left",
+      "command": 2.0
+     },
+     "clear_time_same_command_1p0": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.4668505859375,
+      "median": 0.47000000000000003,
+      "n_cleared": 256,
+      "ci95": [
+       0.46541992187500003,
+       0.46826171875
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_1.0_left",
+      "command": 1.0
+     },
+     "deployed_command": 2.0,
+     "pass_distance_m": 0.248,
+     "standing": {
+      "both_feet_airborne_count": 0,
+      "foot_travel_m": 0.02844442054629326,
+      "foot_travel_max_env_m": 0.08263467252254486,
+      "head_shake_rms": 0.0022973796547332585,
+      "window_s": 30.0,
+      "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+      "head_shake_rms_v1": 1.0671337287280418
+     },
+     "posture_standing": {
+      "root_z_m": 0.7198050618171692,
+      "knee_rad": 0.4130028486251831,
+      "tilt_deg": 1.9998316764831543
+     },
+     "dodge_falls": {
+      "burst_start": 0.0,
+      "burst_stop": 0.0,
+      "reversal": 0.0
+     },
+     "max_lateral_vy": 2.4445932006835935,
+     "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+     "t05_terminations": {
+      "0.005": 0,
+      "0.00125": 0
+     }
+    },
+    "verdict": {
+     "criteria": {
+      "① T05": true,
+      "② 비우는 시간": true,
+      "③ 정지 모드": true,
+      "④ 회피 중 균형": true,
+      "⑥ 자세": true
+     },
+     "passed": true,
+     "baseline_clear_s": 0.43330078125,
+     "target_met": false,
+     "target_clear_s": 0.35,
+     "max_lateral_vy": 2.4445932006835935,
+     "thresholds": {
+      "foot_travel_m": 0.05,
+      "dodge_fall_rate": 0.01
+     },
+     "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)",
+     "posture_thresholds": {
+      "knee_rad_max": 0.6,
+      "root_z_min_m": 0.7,
+      "nominal": "G1 기본 선 자세 무릎 0.42 rad · 높이 0.74 m"
+     }
+    },
+    "baseline_clear_s": 0.43330078125,
+    "baseline_source": "reports/f1_controller_eval_v1.json",
+    "deployed_command": 2.0
+   },
+   {
+    "label": "f4mlast_s20240312",
+    "exploratory": false,
+    "measurements": {
+     "clear_time_s": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.3941748046875,
+      "median": 0.39625,
+      "n_cleared": 256,
+      "ci95": [
+       0.39328125,
+       0.395078125
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_2.0_left",
+      "command": 2.0
+     },
+     "clear_time_same_command_1p0": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.448525390625,
+      "median": 0.45,
+      "n_cleared": 256,
+      "ci95": [
+       0.447646484375,
+       0.4493603515625
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_1.0_left",
+      "command": 1.0
+     },
+     "deployed_command": 2.0,
+     "pass_distance_m": 0.248,
+     "standing": {
+      "both_feet_airborne_count": 0,
+      "foot_travel_m": 0.025250859558582306,
+      "foot_travel_max_env_m": 0.04131700098514557,
+      "head_shake_rms": 0.0015778713767206334,
+      "window_s": 30.0,
+      "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+      "head_shake_rms_v1": 1.0671337287280418
+     },
+     "posture_standing": {
+      "root_z_m": 0.7200043797492981,
+      "knee_rad": 0.4118078947067261,
+      "tilt_deg": 0.32729026675224304
+     },
+     "dodge_falls": {
+      "burst_start": 0.0,
+      "burst_stop": 0.0039,
+      "reversal": 0.0
+     },
+     "max_lateral_vy": 2.427579040527344,
+     "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+     "t05_terminations": {
+      "0.005": 0,
+      "0.00125": 0
+     }
+    },
+    "verdict": {
+     "criteria": {
+      "① T05": true,
+      "② 비우는 시간": true,
+      "③ 정지 모드": true,
+      "④ 회피 중 균형": true,
+      "⑥ 자세": true
+     },
+     "passed": true,
+     "baseline_clear_s": 0.43330078125,
+     "target_met": false,
+     "target_clear_s": 0.35,
+     "max_lateral_vy": 2.427579040527344,
+     "thresholds": {
+      "foot_travel_m": 0.05,
+      "dodge_fall_rate": 0.01
+     },
+     "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)",
+     "posture_thresholds": {
+      "knee_rad_max": 0.6,
+      "root_z_min_m": 0.7,
+      "nominal": "G1 기본 선 자세 무릎 0.42 rad · 높이 0.74 m"
+     }
+    },
+    "baseline_clear_s": 0.43330078125,
+    "baseline_source": "reports/f1_controller_eval_v1.json",
+    "deployed_command": 2.0
+   },
+   {
+    "label": "f4mlast_s20250615",
+    "exploratory": false,
+    "measurements": {
+     "clear_time_s": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.409189453125,
+      "median": 0.41125,
+      "n_cleared": 256,
+      "ci95": [
+       0.40615234375000003,
+       0.4117626953125
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_2.0_left",
+      "command": 2.0
+     },
+     "clear_time_same_command_1p0": {
+      "n_envs": 256,
+      "n_missing": 0,
+      "mean": 0.46126953125000003,
+      "median": 0.4625,
+      "n_cleared": 256,
+      "ci95": [
+       0.459609375,
+       0.46315917968750003
+      ],
+      "usable_for_verdict": true,
+      "cluster": "환경",
+      "iters": 10000,
+      "bootstrap_seed": 20271101,
+      "reason": null,
+      "stage": "sweep_1.0_left",
+      "command": 1.0
+     },
+     "deployed_command": 2.0,
+     "pass_distance_m": 0.248,
+     "standing": {
+      "both_feet_airborne_count": 0,
+      "foot_travel_m": 0.037169113755226135,
+      "foot_travel_max_env_m": 0.05485578626394272,
+      "head_shake_rms": 0.001997227982967711,
+      "window_s": 30.0,
+      "note": "[확실] 동시 공중은 (환경 × 스텝) 수다. 발 이동은 창 시작 위치에서의 최대 변위 중 두 발의 큰 쪽이다",
+      "head_shake_rms_v1": 1.0671337287280418
+     },
+     "posture_standing": {
+      "root_z_m": 0.718305766582489,
+      "knee_rad": 0.41807591915130615,
+      "tilt_deg": 3.4746007919311523
+     },
+     "dodge_falls": {
+      "burst_start": 0.0,
+      "burst_stop": 0.0,
+      "reversal": 0.0
+     },
+     "max_lateral_vy": 2.4140218353271483,
+     "note": "기준 ②는 **정지 출발·좌 명령 1.0**(1차와 같은 조건)으로 판정한다. ①(T05)은 이 보고에 없다 - 판정 때 합친다",
+     "t05_terminations": {
+      "0.005": 0,
+      "0.00125": 0
+     }
+    },
+    "verdict": {
+     "criteria": {
+      "① T05": true,
+      "② 비우는 시간": true,
+      "③ 정지 모드": true,
+      "④ 회피 중 균형": true,
+      "⑥ 자세": true
+     },
+     "passed": true,
+     "baseline_clear_s": 0.43330078125,
+     "target_met": false,
+     "target_clear_s": 0.35,
+     "max_lateral_vy": 2.4140218353271483,
+     "thresholds": {
+      "foot_travel_m": 0.05,
+      "dodge_fall_rate": 0.01
+     },
+     "note": "⑤ 실현 최대 횡속도는 측정값으로만 적는다 (기준 아님, D235)",
+     "posture_thresholds": {
+      "knee_rad_max": 0.6,
+      "root_z_min_m": 0.7,
+      "nominal": "G1 기본 선 자세 무릎 0.42 rad · 높이 0.74 m"
+     }
+    },
+    "baseline_clear_s": 0.43330078125,
+    "baseline_source": "reports/f1_controller_eval_v1.json",
+    "deployed_command": 2.0
+   }
+  ],
+  "choice": {
+   "chosen_seed": "f4mlast_s20240312",
+   "reported_seeds": [
+    "f4mlast_s20271101",
+    "f4mlast_s20240312",
+    "f4mlast_s20250615"
+   ],
+   "fallback_to_v1": false,
+   "note": "합격한 시드가 없으면 기준을 낮추지 않고 v1을 쓴다 (D235)"
+  },
+  "note": "[확실] 하나도 통과하지 못하면 기준을 낮추지 않고 v1을 쓴다 (D235). 탐색 시드(±3.0)는 값은 적지만 선택 대상이 아니다 (D236 ①)"
+ },
+ "training_cost": {
+  "per_seed": {
+   "20271101": {
+    "runtime_s": 2602.5,
+    "runtime_h": 0.7229,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "3633a77729ac2a7edf71546da7b2111cc7db51bc2ed3651ed403009cff3483fd"
+   },
+   "20240312": {
+    "runtime_s": 2603.4,
+    "runtime_h": 0.7232,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "77282dc41a126e4aab0e85b7b8f719b5def9879af6deab46d57eeadf1c7d7cf7"
+   },
+   "20250615": {
+    "runtime_s": 2598.5,
+    "runtime_h": 0.7218,
+    "iterations": 5000,
+    "num_envs": 4096,
+    "last_checkpoint_sha256": "89a957575254e3980ba4790051f829f79b3d2a5ef37a63f7bfa9316ea1c6d12c"
+   }
+  },
+  "total_s": 7804.4,
+  "total_h": 2.1679,
+  "estimate": {
+   "lower_bound_s": 2549.5,
+   "upper_bound_s": 2549.5,
+   "lower_bound_h": 0.708,
+   "upper_bound_h": 0.708,
+   "reference": {
+    "seconds": 2549.5,
+    "num_envs": 4096,
+    "iterations": 5000,
+    "source": "runs/f1_v5_seed20250615/train.json"
+   },
+   "note": "[추정] 하한은 환경 수에 선형 비례, 상한은 반복당 시간이 그대로일 때. 환경을 줄이면 GPU 점유가 낮아 실제는 둘 사이다"
+  }
+ },
+ "reporting_rule": "[확실] 발 이동은 **평균·중앙값·p95를 따로** 적는다. 회피시간 0.00182 s 차이를 유의한 개선으로 단정하지 않는다. 가장 좋은 시드 하나로 전체 성공을 주장하지 않는다 (지시서 §4·§5)",
+ "note": "[확실] 기준선은 **같은 평가 시드에서 다시 잰 v5**다. 발 이동은 평균·중앙값·p95를 따로 적었다. 작은 차는 시드 사이 흩어짐과 견주어 '구분되지 않는다'까지만 적는다",
+ "_provenance": {
+  "source": "reports/f4/f4_lastckpt_summary.json",
+  "script": "scripts/f4_seed_summary.py",
+  "run_id": "f4_lastckpt_summary",
+  "generating_commit_inferred": "47d1d327c73e",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "14cf90f44f40ca82fff545c35c465726715830d8e4eff78759619de150a7aa7d",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

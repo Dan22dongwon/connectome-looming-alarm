@@ -1,0 +1,101 @@
+{
+ "_provenance": {
+  "source": "data/derived/d452_main/*.npz · reports/d452/confirm_main.json (계획)",
+  "script": "scripts/d453_recount.py",
+  "run_id": "d453_recount",
+  "generating_commit_inferred": "938fdb01",
+  "collected_at_commit": "938fdb01",
+  "collected_at": "2026-11-23T22:14:09+00:00"
+ },
+ "raw_vs_record_hit_disagreements": 0,
+ "pairs": 96,
+ "side_avoid": {
+  "G0|left": {
+   "avoid": 95,
+   "n": 96
+  },
+  "G0|right": {
+   "avoid": 40,
+   "n": 96
+  },
+  "G1sym|left": {
+   "avoid": 94,
+   "n": 96
+  },
+  "G1sym|right": {
+   "avoid": 93,
+   "n": 96
+  },
+  "TTC_d321|left": {
+   "avoid": 63,
+   "n": 96
+  },
+  "TTC_d321|right": {
+   "avoid": 75,
+   "n": 96
+  }
+ },
+ "asymmetry": {
+  "G0": {
+   "A_left_minus_right": 0.5729166666666666,
+   "t_ci95": [
+    0.47216420601118636,
+    0.6736691273221469
+   ]
+  },
+  "G1sym": {
+   "A_left_minus_right": 0.010416666666666666,
+   "t_ci95": [
+    -0.025527079355780115,
+    0.046360412689113444
+   ]
+  },
+  "TTC_d321": {
+   "A_left_minus_right": -0.125,
+   "t_ci95": [
+    -0.25398772106910134,
+    0.003987721069101335
+   ]
+  }
+ },
+ "interaction": {
+  "H1": {
+   "delta": 0.6979166666666666,
+   "t_ci95": [
+    0.5339138362457377,
+    0.8619194970875955
+   ],
+   "p_exact_signflip_sum": 1.4182370555726465e-12,
+   "t": 8.448267381973782
+  },
+  "H2": {
+   "delta": 0.5625,
+   "t_ci95": [
+    0.4572674869039519,
+    0.6677325130960481
+   ],
+   "p_exact_signflip_sum": 1.582067810090848e-15,
+   "t": 10.611774408531353
+  }
+ },
+ "g0_lead_left_minus_right": {
+  "pairs": 95,
+  "mean_s": 0.10252631578947367,
+  "t_ci95": [
+   0.08642305131456685,
+   0.1186295802643805
+  ]
+ },
+ "check_vs_registered_analysis": {
+  "side_avoid": true,
+  "asymmetry_point": true,
+  "delta": true,
+  "t_stat": true,
+  "exact_p_rel": true,
+  "t_ci95": true,
+  "g0_lead_mean": true,
+  "g0_lead_pairs": true,
+  "raw_hit_matches_record": true
+ },
+ "all_match": true
+}

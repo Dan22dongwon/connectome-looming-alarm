@@ -1,0 +1,117 @@
+{
+ "stage": "p0_family_stats",
+ "registered": "P1-1 · P1-2",
+ "date": "2026-11-16",
+ "n_wiring_pairs_for_multiplicity": 15,
+ "source": "reports/p0/paired_reanalysis.json",
+ "families": {
+  "global": {
+   "label": "전역 섞기 (좌우 분리 깸 + 가중치 전역 순열)",
+   "n_realisations": 5,
+   "values": [
+    0.1514,
+    0.1162,
+    0.2102,
+    0.1068,
+    0.1024
+   ],
+   "mean": 0.1374,
+   "sd_between_realisations": 0.045,
+   "min": 0.1024,
+   "max": 0.2102,
+   "t_ci95_over_realisations": [
+    0.0815,
+    0.1933
+   ],
+   "excludes_zero_realisation_level": true,
+   "excludes_zero_ball_level_all": true,
+   "excludes_zero_bonferroni_mcnemar": true,
+   "needed_n_for_effects": {
+    "0.02": 40,
+    "0.03": 18,
+    "0.05": 9,
+    "0.1": 2
+   }
+  },
+  "keepw": {
+   "label": "가중치 보존 전역 섞기 (좌우 분리만 깸)",
+   "n_realisations": 5,
+   "values": [
+    0.1198,
+    0.1339,
+    0.1164,
+    0.0995,
+    0.0882
+   ],
+   "mean": 0.1116,
+   "sd_between_realisations": 0.0179,
+   "min": 0.0882,
+   "max": 0.1339,
+   "t_ci95_over_realisations": [
+    0.0893,
+    0.1338
+   ],
+   "excludes_zero_realisation_level": true,
+   "excludes_zero_ball_level_all": true,
+   "excludes_zero_bonferroni_mcnemar": true,
+   "needed_n_for_effects": {
+    "0.02": 8,
+    "0.03": 5,
+    "0.05": 2,
+    "0.1": 2
+   }
+  },
+  "hemi": {
+   "label": "반구 보존 섞기 (좌우 분리 지킴)",
+   "n_realisations": 5,
+   "values": [
+    -0.0336,
+    -0.0527,
+    -0.0186,
+    -0.0579,
+    -0.0538
+   ],
+   "mean": -0.0433,
+   "sd_between_realisations": 0.0167,
+   "min": -0.0579,
+   "max": -0.0186,
+   "t_ci95_over_realisations": [
+    -0.0641,
+    -0.0226
+   ],
+   "excludes_zero_realisation_level": true,
+   "excludes_zero_ball_level_all": true,
+   "excludes_zero_bonferroni_mcnemar": false,
+   "needed_n_for_effects": {
+    "0.02": 8,
+    "0.03": 4,
+    "0.05": 2,
+    "0.1": 2
+   }
+  },
+  "separation_share": {
+   "keepw_mean": 0.1116,
+   "global_mean": 0.1374,
+   "share_of_global": 0.8119,
+   "per_seed_share": [
+    0.7913,
+    1.1523,
+    0.5538,
+    0.9316,
+    0.8613
+   ],
+   "note": "[확실] 같은 시드의 두 그래프는 위상이 같고 가중치 배치만 다르다. 따라서 시드별 비는 같은 위상 위에서 잰 값이다. 다만 비의 분모가 작을 때 비가 크게 흔들리므로 계열 평균의 비를 함께 적는다 [추정]"
+  }
+ },
+ "_provenance": {
+  "source": "reports/p0/family_stats.json",
+  "script": "scripts/p0_family_stats.py",
+  "run_id": "p0_family_stats",
+  "generating_commit_inferred": "32c438c87da6",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "2f717f3f552c82f293e38ab00d51830da1b8c1bb16c6a28e702b3db4e0ded60e",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,1044 @@
+{
+ "split": "dev",
+ "tuning_budget": 20,
+ "objective": "[추정] hit_rate - false_alarm_rate, 동률이면 선행시간 중앙값",
+ "learned_seeds": [
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "shuffle_seeds": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "n_folds": 5,
+ "input_mapping_version": "e0_feature_rate_v1",
+ "models": [
+  {
+   "model": "ttc",
+   "params": {
+    "ttc_s": 0.9,
+    "min_frames": 3
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 127,
+   "n_miss": 17,
+   "n_false_alarm": 79,
+   "hit_rate": 0.8819444444444444,
+   "false_alarm_rate": 0.2743055555555556,
+   "n_lead_defined": 108,
+   "lead_median_s": 0.425,
+   "lead_p25_s": 0.31666666666666665,
+   "lead_p75_s": 0.5458333333333334,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 10,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 67,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 43,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 0,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 60,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 26,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 20
+  },
+  {
+   "model": "lplc2_functional",
+   "params": {
+    "alpha": 3.0,
+    "threshold": 0.2
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 126,
+   "n_miss": 18,
+   "n_false_alarm": 97,
+   "hit_rate": 0.875,
+   "false_alarm_rate": 0.3368055555555556,
+   "n_lead_defined": 106,
+   "lead_median_s": 0.35833333333333334,
+   "lead_p25_s": 0.2833333333333333,
+   "lead_p75_s": 0.49583333333333324,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 10,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 68,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 55,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 58,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 27,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 20
+  },
+  {
+   "model": "learned",
+   "params": {
+    "l2": 0.0001,
+    "threshold": 0.7
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 116,
+   "n_miss": 28,
+   "n_false_alarm": 84,
+   "hit_rate": 0.8055555555555556,
+   "false_alarm_rate": 0.2916666666666667,
+   "n_lead_defined": 98,
+   "lead_median_s": 0.325,
+   "lead_p25_s": 0.2333333333333334,
+   "lead_p75_s": 0.44999999999999996,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 4,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 57,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 46,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 17,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 59,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 17,
+     "is_approach": false
+    }
+   },
+   "per_seed": [
+    {
+     "seed": 11,
+     "hit_rate": 0.8125,
+     "false_alarm_rate": 0.3020833333333333,
+     "n_hit": 117,
+     "n_false_alarm": 87,
+     "lead_median_s": 0.3,
+     "n_late_trigger": 0
+    },
+    {
+     "seed": 12,
+     "hit_rate": 0.8333333333333334,
+     "false_alarm_rate": 0.2951388888888889,
+     "n_hit": 120,
+     "n_false_alarm": 85,
+     "lead_median_s": 0.32500000000000007,
+     "n_late_trigger": 0
+    },
+    {
+     "seed": 13,
+     "hit_rate": 0.7916666666666666,
+     "false_alarm_rate": 0.2986111111111111,
+     "n_hit": 114,
+     "n_false_alarm": 86,
+     "lead_median_s": 0.3166666666666667,
+     "n_late_trigger": 0
+    },
+    {
+     "seed": 14,
+     "hit_rate": 0.8402777777777778,
+     "false_alarm_rate": 0.3020833333333333,
+     "n_hit": 121,
+     "n_false_alarm": 87,
+     "lead_median_s": 0.30000000000000004,
+     "n_late_trigger": 0
+    },
+    {
+     "seed": 15,
+     "hit_rate": 0.8055555555555556,
+     "false_alarm_rate": 0.2916666666666667,
+     "n_hit": 116,
+     "n_false_alarm": 84,
+     "lead_median_s": 0.325,
+     "n_late_trigger": 0
+    }
+   ],
+   "n_candidates": 20,
+   "n_seeds": 5
+  },
+  {
+   "model": "connectome_pathB",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 83,
+   "n_miss": 61,
+   "n_false_alarm": 32,
+   "hit_rate": 0.5763888888888888,
+   "false_alarm_rate": 0.1111111111111111,
+   "n_lead_defined": 71,
+   "lead_median_s": 0.14166666666666672,
+   "lead_p25_s": 0.05833333333333335,
+   "lead_p75_s": 0.3203333333333333,
+   "n_late_trigger": 2,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 9,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 33,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 13,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 50,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 5,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 20
+  },
+  {
+   "model": "connectome_pathB_default",
+   "params": {
+    "window_ms": 20.0,
+    "on_spikes": 2,
+    "off_spikes": 1,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 139,
+   "n_miss": 5,
+   "n_false_alarm": 209,
+   "hit_rate": 0.9652777777777778,
+   "false_alarm_rate": 0.7256944444444444,
+   "n_lead_defined": 115,
+   "lead_median_s": 0.479,
+   "lead_p25_s": 0.3556666666666667,
+   "lead_p75_s": 0.6228333333333333,
+   "n_late_trigger": 0,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 72,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 70,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 53,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 69,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 68,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  },
+  {
+   "model": "shuffled_seed1",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 82,
+   "n_miss": 62,
+   "n_false_alarm": 43,
+   "hit_rate": 0.5694444444444444,
+   "false_alarm_rate": 0.14930555555555555,
+   "n_lead_defined": 70,
+   "lead_median_s": 0.1464999999999999,
+   "lead_p25_s": 0.06483333333333335,
+   "lead_p75_s": 0.29474999999999996,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 13,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 33,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 49,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 7,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  },
+  {
+   "model": "shuffled_seed2",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 86,
+   "n_miss": 58,
+   "n_false_alarm": 32,
+   "hit_rate": 0.5972222222222222,
+   "false_alarm_rate": 0.1111111111111111,
+   "n_lead_defined": 74,
+   "lead_median_s": 0.13733333333333336,
+   "lead_p25_s": 0.0769166666666668,
+   "lead_p75_s": 0.2666666666666666,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 39,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 16,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 47,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 4,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  },
+  {
+   "model": "shuffled_seed3",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 87,
+   "n_miss": 57,
+   "n_false_alarm": 32,
+   "hit_rate": 0.6041666666666666,
+   "false_alarm_rate": 0.1111111111111111,
+   "n_lead_defined": 74,
+   "lead_median_s": 0.14966666666666673,
+   "lead_p25_s": 0.08033333333333337,
+   "lead_p75_s": 0.26616666666666666,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 9,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 36,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 15,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 51,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 3,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  },
+  {
+   "model": "shuffled_seed4",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 84,
+   "n_miss": 60,
+   "n_false_alarm": 50,
+   "hit_rate": 0.5833333333333334,
+   "false_alarm_rate": 0.1736111111111111,
+   "n_lead_defined": 71,
+   "lead_median_s": 0.20299999999999996,
+   "lead_p25_s": 0.07066666666666666,
+   "lead_p75_s": 0.31533333333333335,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 31,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 6,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 53,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 8,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  },
+  {
+   "model": "shuffled_seed5",
+   "params": {
+    "window_ms": 40.0,
+    "on_spikes": 8,
+    "off_spikes": 7,
+    "refractory_ms": 100.0
+   },
+   "n_clips": 432,
+   "n_approach": 144,
+   "n_non_approach": 288,
+   "n_hit": 85,
+   "n_miss": 59,
+   "n_false_alarm": 35,
+   "hit_rate": 0.5902777777777778,
+   "false_alarm_rate": 0.12152777777777778,
+   "n_lead_defined": 73,
+   "lead_median_s": 0.133,
+   "lead_p25_s": 0.06766666666666676,
+   "lead_p75_s": 0.2746666666666666,
+   "n_late_trigger": 1,
+   "by_stimulus": {
+    "ego_rotation": {
+     "n": 72,
+     "triggered": 7,
+     "is_approach": false
+    },
+    "looming": {
+     "n": 73,
+     "triggered": 36,
+     "is_approach": true
+    },
+    "luminance": {
+     "n": 74,
+     "triggered": 18,
+     "is_approach": false
+    },
+    "receding": {
+     "n": 74,
+     "triggered": 5,
+     "is_approach": false
+    },
+    "rotation_with_approach": {
+     "n": 71,
+     "triggered": 49,
+     "is_approach": true
+    },
+    "translating": {
+     "n": 68,
+     "triggered": 5,
+     "is_approach": false
+    }
+   },
+   "n_candidates": 1
+  }
+ ],
+ "structure_controls": {
+  "graphs": [
+   {
+    "seed": 1,
+    "n_edges": 188,
+    "n_swaps_attempted": 3760,
+    "n_swaps_applied": 1827,
+    "edges_changed": 94,
+    "edges_changed_fraction": 0.5,
+    "weights_permuted": true,
+    "weight_positions_changed": 168,
+    "degree_preserved": true,
+    "sign_multiset_preserved": true,
+    "weight_multiset_preserved": true,
+    "reaches_output": true,
+    "n_sources_reaching_output": 188,
+    "max_possible_rewirings": 188,
+    "note": "",
+    "laterality_original": {
+     "n_edges": 188,
+     "n_ipsilateral": 188,
+     "ipsilateral_fraction": 1.0
+    },
+    "laterality_shuffled": {
+     "n_edges": 188,
+     "n_ipsilateral": 94,
+     "ipsilateral_fraction": 0.5
+    }
+   },
+   {
+    "seed": 2,
+    "n_edges": 188,
+    "n_swaps_attempted": 3760,
+    "n_swaps_applied": 1839,
+    "edges_changed": 90,
+    "edges_changed_fraction": 0.4787234042553192,
+    "weights_permuted": true,
+    "weight_positions_changed": 167,
+    "degree_preserved": true,
+    "sign_multiset_preserved": true,
+    "weight_multiset_preserved": true,
+    "reaches_output": true,
+    "n_sources_reaching_output": 188,
+    "max_possible_rewirings": 188,
+    "note": "",
+    "laterality_original": {
+     "n_edges": 188,
+     "n_ipsilateral": 188,
+     "ipsilateral_fraction": 1.0
+    },
+    "laterality_shuffled": {
+     "n_edges": 188,
+     "n_ipsilateral": 98,
+     "ipsilateral_fraction": 0.5212765957446809
+    }
+   },
+   {
+    "seed": 3,
+    "n_edges": 188,
+    "n_swaps_attempted": 3760,
+    "n_swaps_applied": 1799,
+    "edges_changed": 106,
+    "edges_changed_fraction": 0.5638297872340425,
+    "weights_permuted": true,
+    "weight_positions_changed": 163,
+    "degree_preserved": true,
+    "sign_multiset_preserved": true,
+    "weight_multiset_preserved": true,
+    "reaches_output": true,
+    "n_sources_reaching_output": 188,
+    "max_possible_rewirings": 188,
+    "note": "",
+    "laterality_original": {
+     "n_edges": 188,
+     "n_ipsilateral": 188,
+     "ipsilateral_fraction": 1.0
+    },
+    "laterality_shuffled": {
+     "n_edges": 188,
+     "n_ipsilateral": 82,
+     "ipsilateral_fraction": 0.43617021276595747
+    }
+   },
+   {
+    "seed": 4,
+    "n_edges": 188,
+    "n_swaps_attempted": 3760,
+    "n_swaps_applied": 1893,
+    "edges_changed": 94,
+    "edges_changed_fraction": 0.5,
+    "weights_permuted": true,
+    "weight_positions_changed": 165,
+    "degree_preserved": true,
+    "sign_multiset_preserved": true,
+    "weight_multiset_preserved": true,
+    "reaches_output": true,
+    "n_sources_reaching_output": 188,
+    "max_possible_rewirings": 188,
+    "note": "",
+    "laterality_original": {
+     "n_edges": 188,
+     "n_ipsilateral": 188,
+     "ipsilateral_fraction": 1.0
+    },
+    "laterality_shuffled": {
+     "n_edges": 188,
+     "n_ipsilateral": 94,
+     "ipsilateral_fraction": 0.5
+    }
+   },
+   {
+    "seed": 5,
+    "n_edges": 188,
+    "n_swaps_attempted": 3760,
+    "n_swaps_applied": 1812,
+    "edges_changed": 92,
+    "edges_changed_fraction": 0.48936170212765956,
+    "weights_permuted": true,
+    "weight_positions_changed": 167,
+    "degree_preserved": true,
+    "sign_multiset_preserved": true,
+    "weight_multiset_preserved": true,
+    "reaches_output": true,
+    "n_sources_reaching_output": 188,
+    "max_possible_rewirings": 188,
+    "note": "",
+    "laterality_original": {
+     "n_edges": 188,
+     "n_ipsilateral": 188,
+     "ipsilateral_fraction": 1.0
+    },
+    "laterality_shuffled": {
+     "n_edges": 188,
+     "n_ipsilateral": 96,
+     "ipsilateral_fraction": 0.5106382978723404
+    }
+   }
+  ],
+  "tuned": [
+   {
+    "model": "shuffled_seed1_tuned",
+    "params": {
+     "window_ms": 40.0,
+     "on_spikes": 8,
+     "off_spikes": 7,
+     "refractory_ms": 100.0
+    },
+    "n_clips": 432,
+    "n_approach": 144,
+    "n_non_approach": 288,
+    "n_hit": 82,
+    "n_miss": 62,
+    "n_false_alarm": 43,
+    "hit_rate": 0.5694444444444444,
+    "false_alarm_rate": 0.14930555555555555,
+    "n_lead_defined": 70,
+    "lead_median_s": 0.1464999999999999,
+    "lead_p25_s": 0.06483333333333335,
+    "lead_p75_s": 0.29474999999999996,
+    "n_late_trigger": 1,
+    "by_stimulus": {
+     "ego_rotation": {
+      "n": 72,
+      "triggered": 13,
+      "is_approach": false
+     },
+     "looming": {
+      "n": 73,
+      "triggered": 33,
+      "is_approach": true
+     },
+     "luminance": {
+      "n": 74,
+      "triggered": 18,
+      "is_approach": false
+     },
+     "receding": {
+      "n": 74,
+      "triggered": 5,
+      "is_approach": false
+     },
+     "rotation_with_approach": {
+      "n": 71,
+      "triggered": 49,
+      "is_approach": true
+     },
+     "translating": {
+      "n": 68,
+      "triggered": 7,
+      "is_approach": false
+     }
+    },
+    "n_candidates": 20
+   },
+   {
+    "model": "shuffled_seed2_tuned",
+    "params": {
+     "window_ms": 40.0,
+     "on_spikes": 8,
+     "off_spikes": 7,
+     "refractory_ms": 100.0
+    },
+    "n_clips": 432,
+    "n_approach": 144,
+    "n_non_approach": 288,
+    "n_hit": 86,
+    "n_miss": 58,
+    "n_false_alarm": 32,
+    "hit_rate": 0.5972222222222222,
+    "false_alarm_rate": 0.1111111111111111,
+    "n_lead_defined": 74,
+    "lead_median_s": 0.13733333333333336,
+    "lead_p25_s": 0.0769166666666668,
+    "lead_p75_s": 0.2666666666666666,
+    "n_late_trigger": 1,
+    "by_stimulus": {
+     "ego_rotation": {
+      "n": 72,
+      "triggered": 7,
+      "is_approach": false
+     },
+     "looming": {
+      "n": 73,
+      "triggered": 39,
+      "is_approach": true
+     },
+     "luminance": {
+      "n": 74,
+      "triggered": 16,
+      "is_approach": false
+     },
+     "receding": {
+      "n": 74,
+      "triggered": 5,
+      "is_approach": false
+     },
+     "rotation_with_approach": {
+      "n": 71,
+      "triggered": 47,
+      "is_approach": true
+     },
+     "translating": {
+      "n": 68,
+      "triggered": 4,
+      "is_approach": false
+     }
+    },
+    "n_candidates": 20
+   },
+   {
+    "model": "shuffled_seed3_tuned",
+    "params": {
+     "window_ms": 40.0,
+     "on_spikes": 8,
+     "off_spikes": 7,
+     "refractory_ms": 100.0
+    },
+    "n_clips": 432,
+    "n_approach": 144,
+    "n_non_approach": 288,
+    "n_hit": 87,
+    "n_miss": 57,
+    "n_false_alarm": 32,
+    "hit_rate": 0.6041666666666666,
+    "false_alarm_rate": 0.1111111111111111,
+    "n_lead_defined": 74,
+    "lead_median_s": 0.14966666666666673,
+    "lead_p25_s": 0.08033333333333337,
+    "lead_p75_s": 0.26616666666666666,
+    "n_late_trigger": 1,
+    "by_stimulus": {
+     "ego_rotation": {
+      "n": 72,
+      "triggered": 9,
+      "is_approach": false
+     },
+     "looming": {
+      "n": 73,
+      "triggered": 36,
+      "is_approach": true
+     },
+     "luminance": {
+      "n": 74,
+      "triggered": 15,
+      "is_approach": false
+     },
+     "receding": {
+      "n": 74,
+      "triggered": 5,
+      "is_approach": false
+     },
+     "rotation_with_approach": {
+      "n": 71,
+      "triggered": 51,
+      "is_approach": true
+     },
+     "translating": {
+      "n": 68,
+      "triggered": 3,
+      "is_approach": false
+     }
+    },
+    "n_candidates": 20
+   },
+   {
+    "model": "shuffled_seed4_tuned",
+    "params": {
+     "window_ms": 10.0,
+     "on_spikes": 3,
+     "off_spikes": 2,
+     "refractory_ms": 100.0
+    },
+    "n_clips": 432,
+    "n_approach": 144,
+    "n_non_approach": 288,
+    "n_hit": 88,
+    "n_miss": 56,
+    "n_false_alarm": 53,
+    "hit_rate": 0.6111111111111112,
+    "false_alarm_rate": 0.1840277777777778,
+    "n_lead_defined": 74,
+    "lead_median_s": 0.1541666666666667,
+    "lead_p25_s": 0.07966666666666664,
+    "lead_p75_s": 0.3220833333333333,
+    "n_late_trigger": 1,
+    "by_stimulus": {
+     "ego_rotation": {
+      "n": 72,
+      "triggered": 17,
+      "is_approach": false
+     },
+     "looming": {
+      "n": 73,
+      "triggered": 35,
+      "is_approach": true
+     },
+     "luminance": {
+      "n": 74,
+      "triggered": 19,
+      "is_approach": false
+     },
+     "receding": {
+      "n": 74,
+      "triggered": 7,
+      "is_approach": false
+     },
+     "rotation_with_approach": {
+      "n": 71,
+      "triggered": 53,
+      "is_approach": true
+     },
+     "translating": {
+      "n": 68,
+      "triggered": 10,
+      "is_approach": false
+     }
+    },
+    "n_candidates": 20
+   },
+   {
+    "model": "shuffled_seed5_tuned",
+    "params": {
+     "window_ms": 40.0,
+     "on_spikes": 8,
+     "off_spikes": 7,
+     "refractory_ms": 100.0
+    },
+    "n_clips": 432,
+    "n_approach": 144,
+    "n_non_approach": 288,
+    "n_hit": 85,
+    "n_miss": 59,
+    "n_false_alarm": 35,
+    "hit_rate": 0.5902777777777778,
+    "false_alarm_rate": 0.12152777777777778,
+    "n_lead_defined": 73,
+    "lead_median_s": 0.133,
+    "lead_p25_s": 0.06766666666666676,
+    "lead_p75_s": 0.2746666666666666,
+    "n_late_trigger": 1,
+    "by_stimulus": {
+     "ego_rotation": {
+      "n": 72,
+      "triggered": 7,
+      "is_approach": false
+     },
+     "looming": {
+      "n": 73,
+      "triggered": 36,
+      "is_approach": true
+     },
+     "luminance": {
+      "n": 74,
+      "triggered": 18,
+      "is_approach": false
+     },
+     "receding": {
+      "n": 74,
+      "triggered": 5,
+      "is_approach": false
+     },
+     "rotation_with_approach": {
+      "n": 71,
+      "triggered": 49,
+      "is_approach": true
+     },
+     "translating": {
+      "n": 68,
+      "triggered": 5,
+      "is_approach": false
+     }
+    },
+    "n_candidates": 20
+   }
+  ]
+ },
+ "runtime_s": 1487.832288095,
+ "note": "[확실] dev에서만 골랐고 val·test는 쓰지 않았다. 합격 판정 없음. 기본 판독 설정(튜닝 전) 행도 참고로 포함.",
+ "_provenance": {
+  "source": "reports/model_comparison_dev.json",
+  "script": "src/eval/compare.py",
+  "run_id": "model_comparison_dev",
+  "generating_commit_inferred": "3e82fea2f475",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "9648c999663aa8da9ac78c9fddb59ab2bcaad69b9859e492dc6cd02e24b2dfdc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

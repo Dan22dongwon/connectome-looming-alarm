@@ -1,0 +1,671 @@
+{
+ "stage": "f4_joint_limits",
+ "registered": "D418 §1 (정밀도 고침 - 다음 실행에만 쓴다)",
+ "source": "data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+ "rule": "USD의 도 값 → 라디안 → float32 → `nextafter`로 한 눈금 **안쪽**. 실행 시 `robot.data.joint_pos_limits`와 정확히 맞댄다",
+ "n_joints": 37,
+ "joints": [
+  {
+   "name": "left_ankle_pitch_joint",
+   "usd_lower_deg": -38.96112823486328,
+   "usd_upper_deg": 41.8259162902832,
+   "lower_rad_f64": -0.6799999679900909,
+   "upper_rad_f64": 0.7299999519289743,
+   "lower_rad_f32": -0.6799999475479126,
+   "upper_rad_f32": 0.7299999594688416,
+   "clip_lower_rad": -0.6799998879432678,
+   "clip_upper_rad": 0.7299998998641968,
+   "is_hand": false
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "usd_lower_deg": -15.000033378601074,
+   "usd_upper_deg": 15.000033378601074,
+   "lower_rad_f64": -0.2617999703656379,
+   "upper_rad_f64": 0.2617999703656379,
+   "lower_rad_f32": -0.26179996132850647,
+   "upper_rad_f32": 0.26179996132850647,
+   "clip_lower_rad": -0.2617999315261841,
+   "clip_upper_rad": 0.2617999315261841,
+   "is_hand": false
+  },
+  {
+   "name": "left_elbow_pitch_joint",
+   "usd_lower_deg": -12.994681358337402,
+   "usd_upper_deg": 195.9973907470703,
+   "lower_rad_f64": -0.22679997495051676,
+   "upper_rad_f64": 3.4207997938542456,
+   "lower_rad_f32": -0.22679997980594635,
+   "upper_rad_f32": 3.420799732208252,
+   "clip_lower_rad": -0.22679996490478516,
+   "clip_upper_rad": 3.420799493789673,
+   "is_hand": false
+  },
+  {
+   "name": "left_elbow_roll_joint",
+   "usd_lower_deg": -119.99454498291016,
+   "usd_upper_deg": 119.99454498291016,
+   "lower_rad_f64": -2.0942998943842253,
+   "upper_rad_f64": 2.0942998943842253,
+   "lower_rad_f32": -2.094299793243408,
+   "upper_rad_f32": 2.094299793243408,
+   "clip_lower_rad": -2.094299554824829,
+   "clip_upper_rad": 2.094299554824829,
+   "is_hand": false
+  },
+  {
+   "name": "left_five_joint",
+   "usd_lower_deg": -105.42423248291016,
+   "usd_upper_deg": 17.18873405456543,
+   "lower_rad_f64": -1.8399999682147388,
+   "upper_rad_f64": 0.3000000035018414,
+   "lower_rad_f32": -1.8399999141693115,
+   "upper_rad_f32": 0.30000001192092896,
+   "clip_lower_rad": -1.839999794960022,
+   "clip_upper_rad": 0.29999998211860657,
+   "is_hand": true
+  },
+  {
+   "name": "left_four_joint",
+   "usd_lower_deg": -105.42423248291016,
+   "usd_upper_deg": 0.0,
+   "lower_rad_f64": -1.8399999682147388,
+   "upper_rad_f64": 0.0,
+   "lower_rad_f32": -1.8399999141693115,
+   "upper_rad_f32": 0.0,
+   "clip_lower_rad": -1.839999794960022,
+   "clip_upper_rad": 0.0,
+   "is_hand": true
+  },
+  {
+   "name": "left_hip_pitch_joint",
+   "usd_lower_deg": -134.6450653076172,
+   "usd_upper_deg": 174.7521209716797,
+   "lower_rad_f64": -2.3499997111807116,
+   "upper_rad_f64": 3.049999885799243,
+   "lower_rad_f32": -2.3499996662139893,
+   "upper_rad_f32": 3.049999952316284,
+   "clip_lower_rad": -2.34999942779541,
+   "clip_upper_rad": 3.049999713897705,
+   "is_hand": false
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "usd_lower_deg": -14.89690113067627,
+   "usd_upper_deg": 144.95831298828125,
+   "lower_rad_f64": -0.25999997307436695,
+   "upper_rad_f64": 2.529999839781968,
+   "lower_rad_f32": -0.25999996066093445,
+   "upper_rad_f32": 2.5299997329711914,
+   "clip_lower_rad": -0.25999993085861206,
+   "clip_upper_rad": 2.5299994945526123,
+   "is_hand": false
+  },
+  {
+   "name": "left_hip_yaw_joint",
+   "usd_lower_deg": -157.56338500976562,
+   "usd_upper_deg": 157.56338500976562,
+   "lower_rad_f64": -2.749999849007888,
+   "upper_rad_f64": 2.749999849007888,
+   "lower_rad_f32": -2.749999761581421,
+   "upper_rad_f32": 2.749999761581421,
+   "clip_lower_rad": -2.749999523162842,
+   "clip_upper_rad": 2.749999523162842,
+   "is_hand": false
+  },
+  {
+   "name": "left_knee_joint",
+   "usd_lower_deg": -19.187782287597656,
+   "usd_upper_deg": 145.81201171875,
+   "lower_rad_f64": -0.33488997707442864,
+   "upper_rad_f64": 2.5448996934487433,
+   "lower_rad_f32": -0.3348899781703949,
+   "upper_rad_f32": 2.5448997020721436,
+   "clip_lower_rad": -0.3348899483680725,
+   "clip_upper_rad": 2.5448994636535645,
+   "is_hand": false
+  },
+  {
+   "name": "left_one_joint",
+   "usd_lower_deg": -57.2957763671875,
+   "usd_upper_deg": 68.75493621826172,
+   "lower_rad_f64": -0.9999999450937774,
+   "upper_rad_f64": 1.2000000140073657,
+   "lower_rad_f32": -0.9999999403953552,
+   "upper_rad_f32": 1.2000000476837158,
+   "clip_lower_rad": -0.9999998807907104,
+   "clip_upper_rad": 1.1999999284744263,
+   "is_hand": true
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "usd_lower_deg": -170.00228881835938,
+   "usd_upper_deg": 159.9984588623047,
+   "lower_rad_f64": -2.9670996758067116,
+   "upper_rad_f64": 2.7924999052639174,
+   "lower_rad_f32": -2.967099666595459,
+   "upper_rad_f32": 2.7925000190734863,
+   "clip_lower_rad": -2.96709942817688,
+   "clip_upper_rad": 2.7924997806549072,
+   "is_hand": false
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "usd_lower_deg": -90.99715423583984,
+   "usd_upper_deg": 129.00143432617188,
+   "lower_rad_f64": -1.5881999513605098,
+   "upper_rad_f64": 2.251499768786932,
+   "lower_rad_f32": -1.5881999731063843,
+   "upper_rad_f32": 2.251499652862549,
+   "clip_lower_rad": -1.5881998538970947,
+   "clip_upper_rad": 2.2514994144439697,
+   "is_hand": false
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "usd_lower_deg": -150.00035095214844,
+   "usd_upper_deg": 150.00035095214844,
+   "lower_rad_f64": -2.6180000032620017,
+   "upper_rad_f64": 2.6180000032620017,
+   "lower_rad_f32": -2.618000030517578,
+   "upper_rad_f32": 2.618000030517578,
+   "clip_lower_rad": -2.617999792098999,
+   "clip_upper_rad": 2.617999792098999,
+   "is_hand": false
+  },
+  {
+   "name": "left_six_joint",
+   "usd_lower_deg": -105.42423248291016,
+   "usd_upper_deg": 0.0,
+   "lower_rad_f64": -1.8399999682147388,
+   "upper_rad_f64": 0.0,
+   "lower_rad_f32": -1.8399999141693115,
+   "upper_rad_f32": 0.0,
+   "clip_lower_rad": -1.839999794960022,
+   "clip_upper_rad": 0.0,
+   "is_hand": true
+  },
+  {
+   "name": "left_three_joint",
+   "usd_lower_deg": -105.42423248291016,
+   "usd_upper_deg": 17.18873405456543,
+   "lower_rad_f64": -1.8399999682147388,
+   "upper_rad_f64": 0.3000000035018414,
+   "lower_rad_f32": -1.8399999141693115,
+   "upper_rad_f32": 0.30000001192092896,
+   "clip_lower_rad": -1.839999794960022,
+   "clip_upper_rad": 0.29999998211860657,
+   "is_hand": true
+  },
+  {
+   "name": "left_two_joint",
+   "usd_lower_deg": 0.0,
+   "usd_upper_deg": 105.42423248291016,
+   "lower_rad_f64": 0.0,
+   "upper_rad_f64": 1.8399999682147388,
+   "lower_rad_f32": 0.0,
+   "upper_rad_f32": 1.8399999141693115,
+   "clip_lower_rad": 0.0,
+   "clip_upper_rad": 1.839999794960022,
+   "is_hand": true
+  },
+  {
+   "name": "left_zero_joint",
+   "usd_lower_deg": -29.999954223632812,
+   "usd_upper_deg": 29.999954223632812,
+   "lower_rad_f64": -0.5235979766499719,
+   "upper_rad_f64": 0.5235979766499719,
+   "lower_rad_f32": -0.5235979557037354,
+   "upper_rad_f32": 0.5235979557037354,
+   "clip_lower_rad": -0.5235978960990906,
+   "clip_upper_rad": 0.5235978960990906,
+   "is_hand": true
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "usd_lower_deg": -38.96112823486328,
+   "usd_upper_deg": 41.8259162902832,
+   "lower_rad_f64": -0.6799999679900909,
+   "upper_rad_f64": 0.7299999519289743,
+   "lower_rad_f32": -0.6799999475479126,
+   "upper_rad_f32": 0.7299999594688416,
+   "clip_lower_rad": -0.6799998879432678,
+   "clip_upper_rad": 0.7299998998641968,
+   "is_hand": false
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "usd_lower_deg": -15.000033378601074,
+   "usd_upper_deg": 15.000033378601074,
+   "lower_rad_f64": -0.2617999703656379,
+   "upper_rad_f64": 0.2617999703656379,
+   "lower_rad_f32": -0.26179996132850647,
+   "upper_rad_f32": 0.26179996132850647,
+   "clip_lower_rad": -0.2617999315261841,
+   "clip_upper_rad": 0.2617999315261841,
+   "is_hand": false
+  },
+  {
+   "name": "right_elbow_pitch_joint",
+   "usd_lower_deg": -12.994681358337402,
+   "usd_upper_deg": 195.9973907470703,
+   "lower_rad_f64": -0.22679997495051676,
+   "upper_rad_f64": 3.4207997938542456,
+   "lower_rad_f32": -0.22679997980594635,
+   "upper_rad_f32": 3.420799732208252,
+   "clip_lower_rad": -0.22679996490478516,
+   "clip_upper_rad": 3.420799493789673,
+   "is_hand": false
+  },
+  {
+   "name": "right_elbow_roll_joint",
+   "usd_lower_deg": -119.99454498291016,
+   "usd_upper_deg": 119.99454498291016,
+   "lower_rad_f64": -2.0942998943842253,
+   "upper_rad_f64": 2.0942998943842253,
+   "lower_rad_f32": -2.094299793243408,
+   "upper_rad_f32": 2.094299793243408,
+   "clip_lower_rad": -2.094299554824829,
+   "clip_upper_rad": 2.094299554824829,
+   "is_hand": false
+  },
+  {
+   "name": "right_five_joint",
+   "usd_lower_deg": -17.18873405456543,
+   "usd_upper_deg": 105.42423248291016,
+   "lower_rad_f64": -0.3000000035018414,
+   "upper_rad_f64": 1.8399999682147388,
+   "lower_rad_f32": -0.30000001192092896,
+   "upper_rad_f32": 1.8399999141693115,
+   "clip_lower_rad": -0.29999998211860657,
+   "clip_upper_rad": 1.839999794960022,
+   "is_hand": true
+  },
+  {
+   "name": "right_four_joint",
+   "usd_lower_deg": 0.0,
+   "usd_upper_deg": 105.42423248291016,
+   "lower_rad_f64": 0.0,
+   "upper_rad_f64": 1.8399999682147388,
+   "lower_rad_f32": 0.0,
+   "upper_rad_f32": 1.8399999141693115,
+   "clip_lower_rad": 0.0,
+   "clip_upper_rad": 1.839999794960022,
+   "is_hand": true
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "usd_lower_deg": -134.6450653076172,
+   "usd_upper_deg": 174.7521209716797,
+   "lower_rad_f64": -2.3499997111807116,
+   "upper_rad_f64": 3.049999885799243,
+   "lower_rad_f32": -2.3499996662139893,
+   "upper_rad_f32": 3.049999952316284,
+   "clip_lower_rad": -2.34999942779541,
+   "clip_upper_rad": 3.049999713897705,
+   "is_hand": false
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "usd_lower_deg": -144.95831298828125,
+   "usd_upper_deg": 14.89690113067627,
+   "lower_rad_f64": -2.529999839781968,
+   "upper_rad_f64": 0.25999997307436695,
+   "lower_rad_f32": -2.5299997329711914,
+   "upper_rad_f32": 0.25999996066093445,
+   "clip_lower_rad": -2.5299994945526123,
+   "clip_upper_rad": 0.25999993085861206,
+   "is_hand": false
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "usd_lower_deg": -157.56338500976562,
+   "usd_upper_deg": 157.56338500976562,
+   "lower_rad_f64": -2.749999849007888,
+   "upper_rad_f64": 2.749999849007888,
+   "lower_rad_f32": -2.749999761581421,
+   "upper_rad_f32": 2.749999761581421,
+   "clip_lower_rad": -2.749999523162842,
+   "clip_upper_rad": 2.749999523162842,
+   "is_hand": false
+  },
+  {
+   "name": "right_knee_joint",
+   "usd_lower_deg": -19.187782287597656,
+   "usd_upper_deg": 145.81201171875,
+   "lower_rad_f64": -0.33488997707442864,
+   "upper_rad_f64": 2.5448996934487433,
+   "lower_rad_f32": -0.3348899781703949,
+   "upper_rad_f32": 2.5448997020721436,
+   "clip_lower_rad": -0.3348899483680725,
+   "clip_upper_rad": 2.5448994636535645,
+   "is_hand": false
+  },
+  {
+   "name": "right_one_joint",
+   "usd_lower_deg": -68.75493621826172,
+   "usd_upper_deg": 57.2957763671875,
+   "lower_rad_f64": -1.2000000140073657,
+   "upper_rad_f64": 0.9999999450937774,
+   "lower_rad_f32": -1.2000000476837158,
+   "upper_rad_f32": 0.9999999403953552,
+   "clip_lower_rad": -1.1999999284744263,
+   "clip_upper_rad": 0.9999998807907104,
+   "is_hand": true
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "usd_lower_deg": -170.00228881835938,
+   "usd_upper_deg": 159.9984588623047,
+   "lower_rad_f64": -2.9670996758067116,
+   "upper_rad_f64": 2.7924999052639174,
+   "lower_rad_f32": -2.967099666595459,
+   "upper_rad_f32": 2.7925000190734863,
+   "clip_lower_rad": -2.96709942817688,
+   "clip_upper_rad": 2.7924997806549072,
+   "is_hand": false
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "usd_lower_deg": -129.00143432617188,
+   "usd_upper_deg": 90.99715423583984,
+   "lower_rad_f64": -2.251499768786932,
+   "upper_rad_f64": 1.5881999513605098,
+   "lower_rad_f32": -2.251499652862549,
+   "upper_rad_f32": 1.5881999731063843,
+   "clip_lower_rad": -2.2514994144439697,
+   "clip_upper_rad": 1.5881998538970947,
+   "is_hand": false
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "usd_lower_deg": -150.00035095214844,
+   "usd_upper_deg": 150.00035095214844,
+   "lower_rad_f64": -2.6180000032620017,
+   "upper_rad_f64": 2.6180000032620017,
+   "lower_rad_f32": -2.618000030517578,
+   "upper_rad_f32": 2.618000030517578,
+   "clip_lower_rad": -2.617999792098999,
+   "clip_upper_rad": 2.617999792098999,
+   "is_hand": false
+  },
+  {
+   "name": "right_six_joint",
+   "usd_lower_deg": 0.0,
+   "usd_upper_deg": 105.42423248291016,
+   "lower_rad_f64": 0.0,
+   "upper_rad_f64": 1.8399999682147388,
+   "lower_rad_f32": 0.0,
+   "upper_rad_f32": 1.8399999141693115,
+   "clip_lower_rad": 0.0,
+   "clip_upper_rad": 1.839999794960022,
+   "is_hand": true
+  },
+  {
+   "name": "right_three_joint",
+   "usd_lower_deg": -17.18873405456543,
+   "usd_upper_deg": 105.42423248291016,
+   "lower_rad_f64": -0.3000000035018414,
+   "upper_rad_f64": 1.8399999682147388,
+   "lower_rad_f32": -0.30000001192092896,
+   "upper_rad_f32": 1.8399999141693115,
+   "clip_lower_rad": -0.29999998211860657,
+   "clip_upper_rad": 1.839999794960022,
+   "is_hand": true
+  },
+  {
+   "name": "right_two_joint",
+   "usd_lower_deg": -105.42423248291016,
+   "usd_upper_deg": 0.0,
+   "lower_rad_f64": -1.8399999682147388,
+   "upper_rad_f64": 0.0,
+   "lower_rad_f32": -1.8399999141693115,
+   "upper_rad_f32": 0.0,
+   "clip_lower_rad": -1.839999794960022,
+   "clip_upper_rad": 0.0,
+   "is_hand": true
+  },
+  {
+   "name": "right_zero_joint",
+   "usd_lower_deg": -29.999954223632812,
+   "usd_upper_deg": 29.999954223632812,
+   "lower_rad_f64": -0.5235979766499719,
+   "upper_rad_f64": 0.5235979766499719,
+   "lower_rad_f32": -0.5235979557037354,
+   "upper_rad_f32": 0.5235979557037354,
+   "clip_lower_rad": -0.5235978960990906,
+   "clip_upper_rad": 0.5235978960990906,
+   "is_hand": true
+  },
+  {
+   "name": "torso_joint",
+   "usd_lower_deg": -150.00035095214844,
+   "usd_upper_deg": 150.00035095214844,
+   "lower_rad_f64": -2.6180000032620017,
+   "upper_rad_f64": 2.6180000032620017,
+   "lower_rad_f32": -2.618000030517578,
+   "upper_rad_f32": 2.618000030517578,
+   "clip_lower_rad": -2.617999792098999,
+   "clip_upper_rad": 2.617999792098999,
+   "is_hand": false
+  }
+ ],
+ "hand_clip_cfg": {
+  "left_five_joint": [
+   -1.839999794960022,
+   0.29999998211860657
+  ],
+  "left_four_joint": [
+   -1.839999794960022,
+   0.0
+  ],
+  "left_one_joint": [
+   -0.9999998807907104,
+   1.1999999284744263
+  ],
+  "left_six_joint": [
+   -1.839999794960022,
+   0.0
+  ],
+  "left_three_joint": [
+   -1.839999794960022,
+   0.29999998211860657
+  ],
+  "left_two_joint": [
+   0.0,
+   1.839999794960022
+  ],
+  "left_zero_joint": [
+   -0.5235978960990906,
+   0.5235978960990906
+  ],
+  "right_five_joint": [
+   -0.29999998211860657,
+   1.839999794960022
+  ],
+  "right_four_joint": [
+   0.0,
+   1.839999794960022
+  ],
+  "right_one_joint": [
+   -1.1999999284744263,
+   0.9999998807907104
+  ],
+  "right_six_joint": [
+   0.0,
+   1.839999794960022
+  ],
+  "right_three_joint": [
+   -0.29999998211860657,
+   1.839999794960022
+  ],
+  "right_two_joint": [
+   -1.839999794960022,
+   0.0
+  ],
+  "right_zero_joint": [
+   -0.5235978960990906,
+   0.5235978960990906
+  ]
+ },
+ "d416_clip_cfg": {
+  "left_five_joint": [
+   -1.84,
+   0.3
+  ],
+  "left_six_joint": [
+   -1.84,
+   0.0
+  ],
+  "left_three_joint": [
+   -1.84,
+   0.3
+  ],
+  "left_four_joint": [
+   -1.84,
+   0.0
+  ],
+  "left_zero_joint": [
+   -0.5236,
+   0.5236
+  ],
+  "left_one_joint": [
+   -1.0,
+   1.2
+  ],
+  "left_two_joint": [
+   0.0,
+   1.84
+  ],
+  "right_five_joint": [
+   -0.3,
+   1.84
+  ],
+  "right_six_joint": [
+   0.0,
+   1.84
+  ],
+  "right_three_joint": [
+   -0.3,
+   1.84
+  ],
+  "right_four_joint": [
+   0.0,
+   1.84
+  ],
+  "right_zero_joint": [
+   -0.5236,
+   0.5236
+  ],
+  "right_one_joint": [
+   -1.2,
+   1.0
+  ],
+  "right_two_joint": [
+   -1.84,
+   0.0
+  ]
+ },
+ "d416_residual_excess_rad": {
+  "left_five_joint": 1.1920928955078125e-07,
+  "left_six_joint": 1.1920928955078125e-07,
+  "left_three_joint": 1.1920928955078125e-07,
+  "left_four_joint": 1.1920928955078125e-07,
+  "left_zero_joint": 2.0265579223632812e-06,
+  "left_one_joint": 5.960464477539063e-08,
+  "left_two_joint": 1.1920928955078125e-07,
+  "right_five_joint": 1.1920928955078125e-07,
+  "right_six_joint": 1.1920928955078125e-07,
+  "right_three_joint": 1.1920928955078125e-07,
+  "right_four_joint": 1.1920928955078125e-07,
+  "right_zero_joint": 2.0265579223632812e-06,
+  "right_one_joint": 5.960464477539063e-08,
+  "right_two_joint": 1.1920928955078125e-07
+ },
+ "d416_residual_max_rad": 2.0265579223632812e-06,
+ "fixed_residual_excess_rad": {
+  "left_five_joint": 0.0,
+  "left_four_joint": 0.0,
+  "left_one_joint": 0.0,
+  "left_six_joint": 0.0,
+  "left_three_joint": 0.0,
+  "left_two_joint": 0.0,
+  "left_zero_joint": 0.0,
+  "right_five_joint": 0.0,
+  "right_four_joint": 0.0,
+  "right_one_joint": 0.0,
+  "right_six_joint": 0.0,
+  "right_three_joint": 0.0,
+  "right_two_joint": 0.0,
+  "right_zero_joint": 0.0
+ },
+ "fixed_residual_max_rad": 0.0,
+ "rounded_bound_problems": [],
+ "d416_rounded_bound_problems": [
+  "left_five_joint: 경계 (-1.84, 0.3)가 시뮬레이터 한계 (-1.8399999141693115, 0.30000001192092896) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_five_joint 하한: -1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_five_joint 상한: 0.3가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_six_joint: 경계 (-1.84, 0.0)가 시뮬레이터 한계 (-1.8399999141693115, 0.0) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_six_joint 하한: -1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_three_joint: 경계 (-1.84, 0.3)가 시뮬레이터 한계 (-1.8399999141693115, 0.30000001192092896) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_three_joint 하한: -1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_three_joint 상한: 0.3가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_four_joint: 경계 (-1.84, 0.0)가 시뮬레이터 한계 (-1.8399999141693115, 0.0) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_four_joint 하한: -1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_zero_joint: 경계 (-0.5236, 0.5236)가 시뮬레이터 한계 (-0.5235979557037354, 0.5235979557037354) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_zero_joint 하한: -0.5236가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_zero_joint 상한: 0.5236가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_one_joint: 경계 (-1.0, 1.2)가 시뮬레이터 한계 (-0.9999999403953552, 1.2000000476837158) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_one_joint 하한: -1.0가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_one_joint 상한: 1.2가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "left_two_joint: 경계 (0.0, 1.84)가 시뮬레이터 한계 (0.0, 1.8399999141693115) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "left_two_joint 상한: 1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_five_joint: 경계 (-0.3, 1.84)가 시뮬레이터 한계 (-0.30000001192092896, 1.8399999141693115) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_five_joint 하한: -0.3가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_five_joint 상한: 1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_six_joint: 경계 (0.0, 1.84)가 시뮬레이터 한계 (0.0, 1.8399999141693115) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_six_joint 상한: 1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_three_joint: 경계 (-0.3, 1.84)가 시뮬레이터 한계 (-0.30000001192092896, 1.8399999141693115) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_three_joint 하한: -0.3가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_three_joint 상한: 1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_four_joint: 경계 (0.0, 1.84)가 시뮬레이터 한계 (0.0, 1.8399999141693115) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_four_joint 상한: 1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_zero_joint: 경계 (-0.5236, 0.5236)가 시뮬레이터 한계 (-0.5235979557037354, 0.5235979557037354) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_zero_joint 하한: -0.5236가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_zero_joint 상한: 0.5236가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_one_joint: 경계 (-1.2, 1.0)가 시뮬레이터 한계 (-1.2000000476837158, 0.9999999403953552) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_one_joint 하한: -1.2가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_one_joint 상한: 1.0가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)",
+  "right_two_joint: 경계 (-1.84, 0.0)가 시뮬레이터 한계 (-1.8399999141693115, 0.0) **밖**이다 - 자른 뒤에도 초과량이 남는다 (D417 ㄹ)",
+  "right_two_joint 하한: -1.84가 소수 5자리로 딱 끊긴다 - 둥근 값을 쓴 것이 아닌지 확인한다 (D416의 잘못)"
+ ],
+ "inward_step_rad": {
+  "left_five_joint": 2.9802e-08,
+  "left_four_joint": 0.0,
+  "left_one_joint": 1.19209e-07,
+  "left_six_joint": 0.0,
+  "left_three_joint": 2.9802e-08,
+  "left_two_joint": 1.19209e-07,
+  "left_zero_joint": 5.9605e-08,
+  "right_five_joint": 1.19209e-07,
+  "right_four_joint": 1.19209e-07,
+  "right_one_joint": 5.9605e-08,
+  "right_six_joint": 1.19209e-07,
+  "right_three_joint": 1.19209e-07,
+  "right_two_joint": 0.0,
+  "right_zero_joint": 5.9605e-08
+ },
+ "d417_untouched": "[확실] D417의 판정은 둥근 경계로 내렸고 **바꾸지 않는다**. 이 고침은 다음 실행에만 쓴다",
+ "note": "[확실] USD를 읽기만 했다 - 시뮬레이터를 띄우지 않았고 GPU를 쓰지 않았다. 상류 자산은 고치지 않았다",
+ "_provenance": {
+  "source": "reports/f4/f4_joint_limits.json",
+  "script": "scripts/f4_joint_limits.py",
+  "run_id": "f4_joint_limits",
+  "generating_commit_inferred": "cfbb7fb0e009",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "d9187615de0413bc7f19f285b7595907e477543be66e9ed4d5d8631ee010f5bc",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

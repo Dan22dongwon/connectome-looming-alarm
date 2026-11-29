@@ -1,0 +1,714 @@
+{
+ "stage": "f3_dn_profile",
+ "registered": "D226",
+ "dataset": "FlyWire v783 · 주석 v3.2.0",
+ "scope": "[확실] v783 연결표는 **뇌**다 - 하강 뉴런의 배신경삭(VNC) 표적은 이 표에 없다. '출력'은 **뇌 안 출력뿐**이다",
+ "no_experiment": true,
+ "types": {
+  "DNp04": {
+   "cell_type": "DNp04",
+   "n_cells": 2,
+   "cells": [
+    {
+     "root_id": 720575940604954289,
+     "side": "left",
+     "super_class": "descending",
+     "cell_class": null,
+     "cell_sub_class": null,
+     "flow": "efferent",
+     "nerve": "CV",
+     "top_nt": "acetylcholine",
+     "top_nt_conf": 0.8238746816343888,
+     "known_nt": "acetylcholine",
+     "known_nt_source": "Cheong et al., 2023 (EASI-FISH)",
+     "ito_lee_hemilineage": "SMPpv2_ventral",
+     "hartenstein_hemilineage": "CP1_ventral",
+     "soma_x": 106232.0,
+     "soma_y": 48536.0,
+     "soma_z": 5312.0,
+     "pos_x": 105433.0,
+     "pos_y": 58522.0,
+     "pos_z": 3430.0,
+     "vfb_id": "fw010350",
+     "fbbt_id": "FBbt_00047637",
+     "status": null,
+     "hemibrain_type": "DNp04"
+    },
+    {
+     "root_id": 720575940629757036,
+     "side": "right",
+     "super_class": "descending",
+     "cell_class": null,
+     "cell_sub_class": null,
+     "flow": "efferent",
+     "nerve": "CV",
+     "top_nt": "acetylcholine",
+     "top_nt_conf": 0.8588369833814634,
+     "known_nt": "acetylcholine",
+     "known_nt_source": "Cheong et al., 2023 (EASI-FISH)",
+     "ito_lee_hemilineage": "SMPpv2_ventral",
+     "hartenstein_hemilineage": "CP1_ventral",
+     "soma_x": 154360.0,
+     "soma_y": 53416.0,
+     "soma_z": 5211.0,
+     "pos_x": 154360.0,
+     "pos_y": 53416.0,
+     "pos_z": 5211.0,
+     "vfb_id": "fw036303",
+     "fbbt_id": "FBbt_00047637",
+     "status": null,
+     "hemibrain_type": "DNp04"
+    }
+   ],
+   "annotations": "./data/raw/flywire_annotations_v3.2.0/Supplemental_file1_neuron_annotations.tsv",
+   "connections": "./data/raw/flywire_783/proofread_connections_783.feather",
+   "scope": "[확실] v783 연결표는 **뇌**다 - 하강 뉴런의 배신경삭(VNC) 표적은 이 표에 없다. '출력'은 **뇌 안 출력뿐**이다",
+   "inputs": {
+    "n_edges": 940,
+    "n_synapses": 5535,
+    "n_partner_cells": 683,
+    "n_partner_cells_ge5": 336,
+    "by_cell_type": [
+     {
+      "name": "LC4",
+      "synapses": 1854,
+      "share": 0.335
+     },
+     {
+      "name": "LPLC2",
+      "synapses": 1212,
+      "share": 0.219
+     },
+     {
+      "name": "cM19",
+      "synapses": 327,
+      "share": 0.0591
+     },
+     {
+      "name": "MTe41",
+      "synapses": 311,
+      "share": 0.0562
+     },
+     {
+      "name": "SAD017",
+      "synapses": 141,
+      "share": 0.0255
+     },
+     {
+      "name": "PVLP025",
+      "synapses": 120,
+      "share": 0.0217
+     },
+     {
+      "name": "CB4176",
+      "synapses": 117,
+      "share": 0.0211
+     },
+     {
+      "name": "PVLP130",
+      "synapses": 83,
+      "share": 0.015
+     },
+     {
+      "name": "CB0158",
+      "synapses": 77,
+      "share": 0.0139
+     },
+     {
+      "name": "PVLP151",
+      "synapses": 73,
+      "share": 0.0132
+     }
+    ],
+    "by_super_class": [
+     {
+      "name": "visual_projection",
+      "synapses": 3454,
+      "share": 0.624
+     },
+     {
+      "name": "central",
+      "synapses": 1701,
+      "share": 0.3073
+     },
+     {
+      "name": "visual_centrifugal",
+      "synapses": 330,
+      "share": 0.0596
+     },
+     {
+      "name": "ascending",
+      "synapses": 30,
+      "share": 0.0054
+     },
+     {
+      "name": "descending",
+      "synapses": 20,
+      "share": 0.0036
+     }
+    ],
+    "by_neuropil": [
+     {
+      "name": "PVLP_L",
+      "synapses": 2600,
+      "share": 0.4697
+     },
+     {
+      "name": "PVLP_R",
+      "synapses": 1909,
+      "share": 0.3449
+     },
+     {
+      "name": "AVLP_R",
+      "synapses": 391,
+      "share": 0.0706
+     },
+     {
+      "name": "AVLP_L",
+      "synapses": 214,
+      "share": 0.0387
+     },
+     {
+      "name": "PLP_R",
+      "synapses": 178,
+      "share": 0.0322
+     },
+     {
+      "name": "PLP_L",
+      "synapses": 80,
+      "share": 0.0145
+     },
+     {
+      "name": "GOR_L",
+      "synapses": 43,
+      "share": 0.0078
+     },
+     {
+      "name": "SPS_R",
+      "synapses": 42,
+      "share": 0.0076
+     },
+     {
+      "name": "GOR_R",
+      "synapses": 38,
+      "share": 0.0069
+     },
+     {
+      "name": "WED_R",
+      "synapses": 15,
+      "share": 0.0027
+     }
+    ]
+   },
+   "outputs": {
+    "n_edges": 1353,
+    "n_synapses": 8098,
+    "n_partner_cells": 940,
+    "n_partner_cells_ge5": 268,
+    "by_cell_type": [
+     {
+      "name": "PVLP010",
+      "synapses": 375,
+      "share": 0.0463
+     },
+     {
+      "name": "WED116",
+      "synapses": 353,
+      "share": 0.0436
+     },
+     {
+      "name": "AVLP429",
+      "synapses": 266,
+      "share": 0.0328
+     },
+     {
+      "name": "PVLP122b",
+      "synapses": 237,
+      "share": 0.0293
+     },
+     {
+      "name": "DNg108",
+      "synapses": 210,
+      "share": 0.0259
+     },
+     {
+      "name": "CB3885",
+      "synapses": 209,
+      "share": 0.0258
+     },
+     {
+      "name": "cML01",
+      "synapses": 209,
+      "share": 0.0258
+     },
+     {
+      "name": "DNp35",
+      "synapses": 200,
+      "share": 0.0247
+     },
+     {
+      "name": "AVLP077",
+      "synapses": 196,
+      "share": 0.0242
+     },
+     {
+      "name": "CB1340",
+      "synapses": 181,
+      "share": 0.0224
+     }
+    ],
+    "by_super_class": [
+     {
+      "name": "central",
+      "synapses": 6224,
+      "share": 0.7686
+     },
+     {
+      "name": "descending",
+      "synapses": 1216,
+      "share": 0.1502
+     },
+     {
+      "name": "visual_centrifugal",
+      "synapses": 360,
+      "share": 0.0445
+     },
+     {
+      "name": "visual_projection",
+      "synapses": 278,
+      "share": 0.0343
+     },
+     {
+      "name": "ascending",
+      "synapses": 19,
+      "share": 0.0023
+     },
+     {
+      "name": "motor",
+      "synapses": 1,
+      "share": 0.0001
+     }
+    ],
+    "by_neuropil": [
+     {
+      "name": "PVLP_L",
+      "synapses": 2251,
+      "share": 0.278
+     },
+     {
+      "name": "AVLP_R",
+      "synapses": 1918,
+      "share": 0.2368
+     },
+     {
+      "name": "GNG",
+      "synapses": 1537,
+      "share": 0.1898
+     },
+     {
+      "name": "PVLP_R",
+      "synapses": 1303,
+      "share": 0.1609
+     },
+     {
+      "name": "AVLP_L",
+      "synapses": 677,
+      "share": 0.0836
+     },
+     {
+      "name": "GOR_R",
+      "synapses": 145,
+      "share": 0.0179
+     },
+     {
+      "name": "EPA_R",
+      "synapses": 79,
+      "share": 0.0098
+     },
+     {
+      "name": "GOR_L",
+      "synapses": 73,
+      "share": 0.009
+     },
+     {
+      "name": "PLP_L",
+      "synapses": 52,
+      "share": 0.0064
+     },
+     {
+      "name": "SPS_R",
+      "synapses": 38,
+      "share": 0.0047
+     }
+    ]
+   },
+   "seed_input_share": {
+    "LC4": 1854,
+    "LPLC2": 1212,
+    "share_of_all_input": 0.5539,
+    "note": "LC4 + LPLC2가 **뇌 안 입력 시냅스**에서 차지하는 비중"
+   }
+  },
+  "DNp01": {
+   "cell_type": "DNp01",
+   "n_cells": 2,
+   "cells": [
+    {
+     "root_id": 720575940632499757,
+     "side": "right",
+     "super_class": "descending",
+     "cell_class": null,
+     "cell_sub_class": null,
+     "flow": "efferent",
+     "nerve": "CV",
+     "top_nt": "glutamate",
+     "top_nt_conf": 0.2656982194621511,
+     "known_nt": null,
+     "known_nt_source": null,
+     "ito_lee_hemilineage": "putative_primary",
+     "hartenstein_hemilineage": "putative_primary",
+     "soma_x": 158752.0,
+     "soma_y": 46432.0,
+     "soma_z": 4776.0,
+     "pos_x": 158752.0,
+     "pos_y": 46432.0,
+     "pos_z": 4776.0,
+     "vfb_id": "fw036980",
+     "fbbt_id": "FBbt_00047634, FBbt_00004020",
+     "status": null,
+     "hemibrain_type": "Giant Fiber"
+    },
+    {
+     "root_id": 720575940622838154,
+     "side": "left",
+     "super_class": "descending",
+     "cell_class": null,
+     "cell_sub_class": null,
+     "flow": "efferent",
+     "nerve": "CV",
+     "top_nt": "acetylcholine",
+     "top_nt_conf": 0.3171494291445193,
+     "known_nt": null,
+     "known_nt_source": null,
+     "ito_lee_hemilineage": "putative_primary",
+     "hartenstein_hemilineage": "putative_primary",
+     "soma_x": 110952.0,
+     "soma_y": 50688.0,
+     "soma_z": 5282.0,
+     "pos_x": 110241.0,
+     "pos_y": 59613.0,
+     "pos_z": 3393.0,
+     "vfb_id": "fw036981",
+     "fbbt_id": "FBbt_00047634, FBbt_00004020",
+     "status": null,
+     "hemibrain_type": "Giant Fiber"
+    }
+   ],
+   "annotations": "./data/raw/flywire_annotations_v3.2.0/Supplemental_file1_neuron_annotations.tsv",
+   "connections": "./data/raw/flywire_783/proofread_connections_783.feather",
+   "scope": "[확실] v783 연결표는 **뇌**다 - 하강 뉴런의 배신경삭(VNC) 표적은 이 표에 없다. '출력'은 **뇌 안 출력뿐**이다",
+   "inputs": {
+    "n_edges": 1577,
+    "n_synapses": 9474,
+    "n_partner_cells": 862,
+    "n_partner_cells_ge5": 464,
+    "by_cell_type": [
+     {
+      "name": "LPLC2",
+      "synapses": 1080,
+      "share": 0.114
+     },
+     {
+      "name": "LC4",
+      "synapses": 805,
+      "share": 0.085
+     },
+     {
+      "name": "CB3707",
+      "synapses": 633,
+      "share": 0.0668
+     },
+     {
+      "name": "DNp70",
+      "synapses": 587,
+      "share": 0.062
+     },
+     {
+      "name": "SAD014",
+      "synapses": 292,
+      "share": 0.0308
+     },
+     {
+      "name": "PVLP122b",
+      "synapses": 281,
+      "share": 0.0297
+     },
+     {
+      "name": "LHAD1g1",
+      "synapses": 254,
+      "share": 0.0268
+     },
+     {
+      "name": "PVLP010",
+      "synapses": 250,
+      "share": 0.0264
+     },
+     {
+      "name": "CL038",
+      "synapses": 249,
+      "share": 0.0263
+     },
+     {
+      "name": "CB0010",
+      "synapses": 223,
+      "share": 0.0235
+     }
+    ],
+    "by_super_class": [
+     {
+      "name": "central",
+      "synapses": 6403,
+      "share": 0.6758
+     },
+     {
+      "name": "visual_projection",
+      "synapses": 1899,
+      "share": 0.2004
+     },
+     {
+      "name": "descending",
+      "synapses": 831,
+      "share": 0.0877
+     },
+     {
+      "name": "sensory",
+      "synapses": 187,
+      "share": 0.0197
+     },
+     {
+      "name": "ascending",
+      "synapses": 127,
+      "share": 0.0134
+     },
+     {
+      "name": "visual_centrifugal",
+      "synapses": 27,
+      "share": 0.0028
+     }
+    ],
+    "by_neuropil": [
+     {
+      "name": "PVLP_L",
+      "synapses": 1965,
+      "share": 0.2074
+     },
+     {
+      "name": "PVLP_R",
+      "synapses": 1835,
+      "share": 0.1937
+     },
+     {
+      "name": "AMMC_L",
+      "synapses": 993,
+      "share": 0.1048
+     },
+     {
+      "name": "AMMC_R",
+      "synapses": 962,
+      "share": 0.1015
+     },
+     {
+      "name": "AVLP_R",
+      "synapses": 812,
+      "share": 0.0857
+     },
+     {
+      "name": "GOR_R",
+      "synapses": 804,
+      "share": 0.0849
+     },
+     {
+      "name": "GOR_L",
+      "synapses": 667,
+      "share": 0.0704
+     },
+     {
+      "name": "SAD",
+      "synapses": 369,
+      "share": 0.0389
+     },
+     {
+      "name": "EPA_R",
+      "synapses": 358,
+      "share": 0.0378
+     },
+     {
+      "name": "EPA_L",
+      "synapses": 243,
+      "share": 0.0256
+     }
+    ]
+   },
+   "outputs": {
+    "n_edges": 684,
+    "n_synapses": 1416,
+    "n_partner_cells": 501,
+    "n_partner_cells_ge5": 79,
+    "by_cell_type": [
+     {
+      "name": "LPLC2",
+      "synapses": 428,
+      "share": 0.3023
+     },
+     {
+      "name": "LC4",
+      "synapses": 92,
+      "share": 0.065
+     },
+     {
+      "name": "DNpe042",
+      "synapses": 83,
+      "share": 0.0586
+     },
+     {
+      "name": "DNp70",
+      "synapses": 57,
+      "share": 0.0403
+     },
+     {
+      "name": "PVLP122b",
+      "synapses": 48,
+      "share": 0.0339
+     },
+     {
+      "name": "DNp103",
+      "synapses": 37,
+      "share": 0.0261
+     },
+     {
+      "name": "CB3707",
+      "synapses": 34,
+      "share": 0.024
+     },
+     {
+      "name": "PVLP151",
+      "synapses": 24,
+      "share": 0.0169
+     },
+     {
+      "name": "PVLP011",
+      "synapses": 19,
+      "share": 0.0134
+     },
+     {
+      "name": "DNg40",
+      "synapses": 19,
+      "share": 0.0134
+     }
+    ],
+    "by_super_class": [
+     {
+      "name": "central",
+      "synapses": 659,
+      "share": 0.4654
+     },
+     {
+      "name": "visual_projection",
+      "synapses": 525,
+      "share": 0.3708
+     },
+     {
+      "name": "descending",
+      "synapses": 226,
+      "share": 0.1596
+     },
+     {
+      "name": "sensory",
+      "synapses": 3,
+      "share": 0.0021
+     },
+     {
+      "name": "visual_centrifugal",
+      "synapses": 2,
+      "share": 0.0014
+     },
+     {
+      "name": "ascending",
+      "synapses": 1,
+      "share": 0.0007
+     }
+    ],
+    "by_neuropil": [
+     {
+      "name": "PVLP_L",
+      "synapses": 465,
+      "share": 0.3284
+     },
+     {
+      "name": "PVLP_R",
+      "synapses": 385,
+      "share": 0.2719
+     },
+     {
+      "name": "AVLP_R",
+      "synapses": 117,
+      "share": 0.0826
+     },
+     {
+      "name": "GOR_L",
+      "synapses": 93,
+      "share": 0.0657
+     },
+     {
+      "name": "AMMC_L",
+      "synapses": 74,
+      "share": 0.0523
+     },
+     {
+      "name": "GOR_R",
+      "synapses": 72,
+      "share": 0.0508
+     },
+     {
+      "name": "EPA_R",
+      "synapses": 53,
+      "share": 0.0374
+     },
+     {
+      "name": "EPA_L",
+      "synapses": 49,
+      "share": 0.0346
+     },
+     {
+      "name": "WED_L",
+      "synapses": 42,
+      "share": 0.0297
+     },
+     {
+      "name": "SAD",
+      "synapses": 24,
+      "share": 0.0169
+     }
+    ]
+   },
+   "seed_input_share": {
+    "LC4": 805,
+    "LPLC2": 1080,
+    "share_of_all_input": 0.199,
+    "note": "LC4 + LPLC2가 **뇌 안 입력 시냅스**에서 차지하는 비중"
+   }
+  }
+ },
+ "note": "[확실] 추출값만이다 - 문헌 진술은 `docs/dnp04_review.md`에 따로 적고 출처를 붙인다 (규칙 2·6)",
+ "_provenance": {
+  "source": "reports/f3_dn_profile.json",
+  "script": "scripts/f3_dn_profile.py",
+  "run_id": "f3_dn_profile",
+  "generating_commit_inferred": "ce8696524189",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "2cee7ffc89c989530387b4eed173e1aa6e2530628c01871a2410a87fd3690ab5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

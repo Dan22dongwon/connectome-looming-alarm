@@ -1,0 +1,878 @@
+{
+ "stage": "f4_pilot3_registration",
+ "registered": "D416 (R0~R5 단계적 파일럿 - 자료 수집 **전에** 고정했다)",
+ "approval": "지시서 2026-11-19 'D416 R0~R5 단계적 PPO 파일럿 승인'. R0·R1을 먼저 돌리고 R1이 충분하면 나머지를 멈춘다. 3시드 본학습·논문 변경·실물 실행은 승인되지 않았다",
+ "scope": {
+  "start_checkpoint": "runs/f1_v5_seed20250615/rsl_rl/model_4999.pt",
+  "start_checkpoint_sha256": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+  "start_checkpoint_sha256_now": "5e470900223ac9779cda4e9403c2ae25d21f50967176f07ade4776d629bf6573",
+  "sha256_matches": true,
+  "train_seed": 20271101,
+  "validation_seed": 20261119,
+  "final_seed": 20271119,
+  "final_seed_rule": "선정 규칙이 후보를 고른 뒤 **한 번만** 쓴다. 이 단계에서는 쓰지 않고 보존한다",
+  "num_envs": 1024,
+  "iterations": 1000,
+  "seeds_disjoint": true,
+  "asset": "g1_minimal.usd (학습) · g1.usd (평가)",
+  "obs_dim": 310,
+  "action_dim": 37,
+  "physics_dt_s_train": 0.005,
+  "command_plan": "phase 3",
+  "command_plan_detail": "rel_standing_envs 0.5 · lin_vel_y ±2.0 · lin_vel_x 0~1 · ang_vel_z ±1.0 · 재표집 1~3 s · 밀기·외력 없음 - **P0~P5와 같다**",
+  "command_plan_correction": "[확실] 처음 쓴 등록에 'phase 5'라고 적었다. phase 5는 밀기·마찰·초기 자세 흔들기를 더하고 재표집도 0.3~1.0 s로 달라서 '기존 설정의 추가 학습 기준선'이 되지 못한다. **자료를 하나도 모으기 전에** phase 3으로 고쳤고, 그 사실을 숨기지 않고 여기 적는다",
+  "arms": [
+   {
+    "arm": "R0",
+    "label": "변경 없음",
+    "stage": 1,
+    "clip": false,
+    "clip_cfg": null,
+    "a1_weight": null,
+    "a1_joints": null,
+    "a1_joint_patterns": null,
+    "a1_target_source": null,
+    "fingers_exclude": [],
+    "exploratory": false,
+    "asks": "같은 예산의 추가 학습 효과를 통제한다. P0의 수치를 **복사하지 않는다** - 평가 환경 수가 512로 달라지므로 다시 잰다"
+   },
+   {
+    "arm": "R1",
+    "label": "D 단독",
+    "stage": 1,
+    "clip": true,
+    "clip_cfg": {
+     "left_five_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_six_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_three_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_four_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "left_one_joint": [
+      -1.0,
+      1.2
+     ],
+     "left_two_joint": [
+      0.0,
+      1.84
+     ],
+     "right_five_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_six_joint": [
+      0.0,
+      1.84
+     ],
+     "right_three_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_four_joint": [
+      0.0,
+      1.84
+     ],
+     "right_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "right_one_joint": [
+      -1.2,
+      1.0
+     ],
+     "right_two_joint": [
+      -1.84,
+      0.0
+     ]
+    },
+    "a1_weight": null,
+    "a1_joints": null,
+    "a1_joint_patterns": null,
+    "a1_target_source": null,
+    "fingers_exclude": [],
+    "exploratory": false,
+    "asks": "보상을 **한 줄도** 바꾸지 않고 증상만 없애면 정지·회피가 유지되는가. 손 300 N·m이 몸통을 흔드는 교란이었다면 여기서 정지가 **좋아져야** 한다"
+   },
+   {
+    "arm": "R2",
+    "label": "D + A1 손 관절 전용",
+    "stage": 2,
+    "clip": true,
+    "clip_cfg": {
+     "left_five_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_six_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_three_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_four_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "left_one_joint": [
+      -1.0,
+      1.2
+     ],
+     "left_two_joint": [
+      0.0,
+      1.84
+     ],
+     "right_five_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_six_joint": [
+      0.0,
+      1.84
+     ],
+     "right_three_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_four_joint": [
+      0.0,
+      1.84
+     ],
+     "right_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "right_one_joint": [
+      -1.2,
+      1.0
+     ],
+     "right_two_joint": [
+      -1.84,
+      0.0
+     ]
+    },
+    "a1_weight": -0.1,
+    "a1_joints": "hand",
+    "a1_joint_patterns": [
+     ".*_five_joint",
+     ".*_three_joint",
+     ".*_six_joint",
+     ".*_four_joint",
+     ".*_zero_joint",
+     ".*_one_joint",
+     ".*_two_joint"
+    ],
+    "a1_target_source": "pre_clip",
+    "fingers_exclude": [],
+    "exploratory": false,
+    "asks": "자르기로 못 넘게 한 위에 **기울기 신호**를 더하면 더 나아지는가. A1은 자르기 전 목표를 보므로 0이 아니다"
+   },
+   {
+    "arm": "R3",
+    "label": "D + A1 전 관절",
+    "stage": 2,
+    "clip": true,
+    "clip_cfg": {
+     "left_five_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_six_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_three_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_four_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "left_one_joint": [
+      -1.0,
+      1.2
+     ],
+     "left_two_joint": [
+      0.0,
+      1.84
+     ],
+     "right_five_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_six_joint": [
+      0.0,
+      1.84
+     ],
+     "right_three_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_four_joint": [
+      0.0,
+      1.84
+     ],
+     "right_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "right_one_joint": [
+      -1.2,
+      1.0
+     ],
+     "right_two_joint": [
+      -1.84,
+      0.0
+     ]
+    },
+    "a1_weight": -0.1,
+    "a1_joints": "all",
+    "a1_joint_patterns": [
+     ".*"
+    ],
+    "a1_target_source": "pre_clip",
+    "fingers_exclude": [],
+    "exploratory": false,
+    "asks": "D414 §3의 교란을 가른다 - 파일럿 2차의 A1은 손과 **발목**을 함께 조였다. R2와의 차가 곧 발목 몫이다"
+   },
+   {
+    "arm": "R4",
+    "label": "D + A1 손 관절 전용 + B",
+    "stage": 2,
+    "clip": true,
+    "clip_cfg": {
+     "left_five_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_six_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_three_joint": [
+      -1.84,
+      0.3
+     ],
+     "left_four_joint": [
+      -1.84,
+      0.0
+     ],
+     "left_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "left_one_joint": [
+      -1.0,
+      1.2
+     ],
+     "left_two_joint": [
+      0.0,
+      1.84
+     ],
+     "right_five_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_six_joint": [
+      0.0,
+      1.84
+     ],
+     "right_three_joint": [
+      -0.3,
+      1.84
+     ],
+     "right_four_joint": [
+      0.0,
+      1.84
+     ],
+     "right_zero_joint": [
+      -0.5236,
+      0.5236
+     ],
+     "right_one_joint": [
+      -1.2,
+      1.0
+     ],
+     "right_two_joint": [
+      -1.84,
+      0.0
+     ]
+    },
+    "a1_weight": -0.1,
+    "a1_joints": "hand",
+    "a1_joint_patterns": [
+     ".*_five_joint",
+     ".*_three_joint",
+     ".*_six_joint",
+     ".*_four_joint",
+     ".*_zero_joint",
+     ".*_one_joint",
+     ".*_two_joint"
+    ],
+    "a1_target_source": "pre_clip",
+    "fingers_exclude": [
+     "left_four_joint",
+     "left_six_joint",
+     "right_four_joint",
+     "right_six_joint"
+    ],
+    "exploratory": false,
+    "asks": "남은 기본자세 충돌을 치우면 더 나아지는가. R2와의 차가 곧 B의 몫이다"
+   },
+   {
+    "arm": "R5",
+    "label": "A1 손 관절 전용만 (D 없음) — 모형 반증용",
+    "stage": 2,
+    "clip": false,
+    "clip_cfg": null,
+    "a1_weight": -0.1,
+    "a1_joints": "hand",
+    "a1_joint_patterns": [
+     ".*_five_joint",
+     ".*_three_joint",
+     ".*_six_joint",
+     ".*_four_joint",
+     ".*_zero_joint",
+     ".*_one_joint",
+     ".*_two_joint"
+    ],
+    "a1_target_source": "processed",
+    "fingers_exclude": [],
+    "exploratory": true,
+    "asks": "§4 모형의 '저울 ≤ −0.10이면 기본 자세를 떠밀지 않는다'를 **반증**한다. D가 있으면 실제 관절각이 자르기로 묶여 모형이 검증되지 않는다. 지시서가 꼽은 네 대조에는 없고 내가 더한 조건이다"
+   }
+  ],
+  "stage1": [
+   "R0",
+   "R1"
+  ],
+  "stage2": [
+   "R2",
+   "R3",
+   "R4",
+   "R5"
+  ]
+ },
+ "reward_weights_frozen": {
+  "A1": -0.1,
+  "standing_terms": {
+   "stand_still_foot_travel": -0.5,
+   "stand_still_feet_air": -0.25,
+   "stand_still_knee_deviation": -0.5,
+   "stand_still_base_height": -2.0,
+   "stand_still_head_rate": -0.2,
+   "stand_still_both_feet_contact": 0.1,
+   "launch_acceleration": 0.5,
+   "dodge_reach": 1.0
+  },
+  "stock_effective": {
+   "action_rate_l2": -0.005,
+   "ang_vel_xy_l2": -0.05,
+   "dof_acc_l2": -1.25e-07,
+   "dof_pos_limits": -1.0,
+   "dof_torques_l2": -1.5e-07,
+   "feet_air_time": 0.25,
+   "feet_slide": -0.1,
+   "flat_orientation_l2": -1.0,
+   "joint_deviation_arms": -0.1,
+   "joint_deviation_fingers": -0.05,
+   "joint_deviation_hip": -0.1,
+   "joint_deviation_torso": -0.1,
+   "lin_vel_z_l2": 0.0,
+   "termination_penalty": -200.0,
+   "track_ang_vel_z_exp": 2.0,
+   "track_lin_vel_xy_exp": 1.0
+  },
+  "stock_joints": {
+   "action_rate_l2": [],
+   "ang_vel_xy_l2": [],
+   "dof_acc_l2": [
+    ".*_hip_.*",
+    ".*_knee_joint"
+   ],
+   "dof_pos_limits": [
+    ".*_ankle_pitch_joint",
+    ".*_ankle_roll_joint"
+   ],
+   "dof_torques_l2": [
+    ".*_hip_.*",
+    ".*_knee_joint",
+    ".*_ankle_.*"
+   ],
+   "feet_air_time": [],
+   "feet_slide": [],
+   "flat_orientation_l2": [],
+   "joint_deviation_arms": [
+    ".*_shoulder_pitch_joint",
+    ".*_shoulder_roll_joint",
+    ".*_shoulder_yaw_joint",
+    ".*_elbow_pitch_joint",
+    ".*_elbow_roll_joint"
+   ],
+   "joint_deviation_fingers": [
+    ".*_five_joint",
+    ".*_three_joint",
+    ".*_six_joint",
+    ".*_four_joint",
+    ".*_zero_joint",
+    ".*_one_joint",
+    ".*_two_joint"
+   ],
+   "joint_deviation_hip": [
+    ".*_hip_yaw_joint",
+    ".*_hip_roll_joint"
+   ],
+   "joint_deviation_torso": [
+    "torso_joint"
+   ],
+   "lin_vel_z_l2": [],
+   "termination_penalty": [],
+   "track_ang_vel_z_exp": [],
+   "track_lin_vel_xy_exp": []
+  },
+  "note": "[확실] 기존 저울은 **그대로** 쓴다. 실효 저울은 G1 설정의 `__post_init__`까지 반영한 값이고 `f4_reward_terms`에서 읽었다 - 바탕 설정만 읽어 틀린 D414의 잘못을 되풀이하지 않는다"
+ },
+ "clip_cfg": {
+  "left_five_joint": [
+   -1.84,
+   0.3
+  ],
+  "left_six_joint": [
+   -1.84,
+   0.0
+  ],
+  "left_three_joint": [
+   -1.84,
+   0.3
+  ],
+  "left_four_joint": [
+   -1.84,
+   0.0
+  ],
+  "left_zero_joint": [
+   -0.5236,
+   0.5236
+  ],
+  "left_one_joint": [
+   -1.0,
+   1.2
+  ],
+  "left_two_joint": [
+   0.0,
+   1.84
+  ],
+  "right_five_joint": [
+   -0.3,
+   1.84
+  ],
+  "right_six_joint": [
+   0.0,
+   1.84
+  ],
+  "right_three_joint": [
+   -0.3,
+   1.84
+  ],
+  "right_four_joint": [
+   0.0,
+   1.84
+  ],
+  "right_zero_joint": [
+   -0.5236,
+   0.5236
+  ],
+  "right_one_joint": [
+   -1.2,
+   1.0
+  ],
+  "right_two_joint": [
+   -1.84,
+   0.0
+  ]
+ },
+ "clip_rules": {
+  "joints": "손 14개만",
+  "bounds": "관절별 **단단한** 한계 (`joint_pos_limits`)",
+  "untouched": [
+   "left_hip_pitch_joint",
+   "left_hip_roll_joint",
+   "left_hip_yaw_joint",
+   "left_knee_joint",
+   "left_ankle_pitch_joint",
+   "left_ankle_roll_joint",
+   "right_hip_pitch_joint",
+   "right_hip_roll_joint",
+   "right_hip_yaw_joint",
+   "right_knee_joint",
+   "right_ankle_pitch_joint",
+   "right_ankle_roll_joint",
+   "torso_joint",
+   "left_shoulder_pitch_joint",
+   "left_shoulder_roll_joint",
+   "left_shoulder_yaw_joint",
+   "left_elbow_pitch_joint",
+   "left_elbow_roll_joint",
+   "right_shoulder_pitch_joint",
+   "right_shoulder_roll_joint",
+   "right_shoulder_yaw_joint",
+   "right_elbow_pitch_joint",
+   "right_elbow_roll_joint"
+  ],
+  "problems": [],
+  "where": "`JointPositionActionCfg.clip` → `JointAction.process_actions`가 저울·기본각을 더한 뒤 `clamp_`한다 (`joint_actions.py:176-177`)",
+  "note": "[확실] 다리·발목·허리·팔은 `(−inf, +inf)`로 남아 `clamp_`가 항등이다 - 목표각 경로가 기존과 **같다**"
+ },
+ "evaluation": {
+  "stages": [
+   {
+    "stage": "settle",
+    "what": "리셋 뒤 3 s 안정",
+    "envs": 512
+   },
+   {
+    "stage": "stand30",
+    "what": "0 명령 30 s 정지 창 - 폭주·발 경로·정지 도달",
+    "envs": 512
+   },
+   {
+    "stage": "dodge_left",
+    "what": "좌 2.0 m/s 회피 - 첫 2 cm·0.22 m·0.37 m 도달",
+    "envs": 512
+   },
+   {
+    "stage": "dodge_right",
+    "what": "우 2.0 m/s 회피 - 같은 세 거리",
+    "envs": 512
+   },
+   {
+    "stage": "reversal",
+    "what": "좌→우 방향 전환과 정지 복귀",
+    "envs": 512
+   }
+  ],
+  "standing_envs": 512,
+  "dodge_envs": 512,
+  "clear_distances_m": [
+   0.22,
+   0.37
+  ],
+  "seed": 20261119,
+  "hand_measurements": [
+   "raw_action (관절별 평균·표준편차·최소·최대)",
+   "pre_clip 목표각과 단단한 한계 초과량 (최대·평균)",
+   "post_clip 목표각과 초과량 (자르기를 켜면 구성상 0)",
+   "관절별 자르기 발생 비율",
+   "연속 자르기 지속시간 (스텝·ms)",
+   "실제 관절각과 기본각 이탈 (최대·평균)",
+   "실제 적용 토크 (최대·평균·포화 비율·최장 연속 포화)",
+   "행동 분산과 표준편차 (환경·시간)",
+   "발목·무릎·엉덩이의 목표각·토크 변화"
+  ],
+  "action_modes": [
+   "deterministic (관측 잡음 꺼짐 - 등록 평가)",
+   "stochastic (관측 잡음 켜짐 + 표집 - 학습과 같은 동작점)"
+  ],
+  "action_mode_note": "[확실] 두 동작점을 **함께** 재서 차이를 보고한다 (지시서 §5). 관문 판정은 **결정론 쪽**으로 한다 - D247·D412가 그렇게 쟀기 때문이다"
+ },
+ "judgement": {
+  "baseline": "R0",
+  "baseline_note": "R0를 **같은 512환경에서 다시 재서** 기준선으로 쓴다. P0의 256환경 수치를 옮기지 않는다",
+  "relative_margin": 1.1,
+  "margin_note": "[확실] 1.10은 D412에서 쓴 값을 이어 쓴다. 기준선이 0인 양에 곱해 문턱을 0으로 만드는 D412 S4의 잘못을 되풀이하지 않는다 - 상대 관문마다 절대 문턱을 **함께** 등록했고, 기준선이 바닥이면 절대 쪽으로 갈아탄다",
+  "runaway_definition_m": 0.1,
+  "runaway_share_ceiling": 0.02,
+  "confidence": 0.95,
+  "independence_note": "[확실] 정확 이항 구간은 **환경 간 독립**을 가정한다. 이 설정에서 환경마다 몸통 질량(×[0.8,1.25] 로그균일, startup)·초기 위치(±0.5 m)·방위(±π)·초기 속도(±0.5 m/s)를 따로 뽑고 서로 접촉하지 않으므로 **근사적으로 독립**이다. 독립이 아닌 쪽: ① 같은 정책·같은 난수 흐름을 쓴다 ② 같은 솔버 배치에서 함께 풀린다(`njmax` 공유) ③ 정지 창에서 환경마다 **한 판**만 돌므로 판 간 상관은 없지만 **시드 간 변동은 이 구간에 들어 있지 않다**. 따라서 이 구간은 '이 시드 안에서 환경을 더 뽑았을 때의 불확실성'이고 시드 간 일반화가 아니다",
+  "gates": [
+   {
+    "id": "G1",
+    "question": "손 목표각이 hard limit 안인가",
+    "metric": "hand_post_clip_excess_max_rad",
+    "statistic": "max",
+    "kind": "physical",
+    "lower_is_better": true,
+    "absolute": 0.0,
+    "required": true,
+    "interval": "none",
+    "decide_on": "정확히 0",
+    "why": "자르기가 들었는지 보는 구성 검사다"
+   },
+   {
+    "id": "G2",
+    "question": "손 토크 포화가 줄었는가",
+    "metric": "hand_saturated_step_share",
+    "statistic": "share",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.01,
+    "required": true,
+    "interval": "clopper_pearson",
+    "decide_on": "비율 ≤ 문턱",
+    "why": "자른 목표는 범위 안이므로 |오차| ≤ 1.84 rad → |τ| ≤ 73.6 N·m < 300이다. 그래서 0.01은 넉넉한 천장이다. R0는 0.98 근처라 **떨어진다** - 선정관문이 아니라 **진전관문**이다"
+   },
+   {
+    "id": "G3",
+    "question": "정지 도달률이 악화되지 않았는가",
+    "metric": "standstill_reached_fail_rate",
+    "statistic": "share",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.02,
+    "required": true,
+    "interval": "clopper_pearson",
+    "decide_on": "비율 ≤ 문턱",
+    "why": "정지 네 조건에 한 번도 이르지 못한 환경의 몫"
+   },
+   {
+    "id": "G4",
+    "question": "폭주 비율이 사전등록 기준을 만족하는가",
+    "metric": "runaway_share",
+    "statistic": "share",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.02,
+    "required": true,
+    "interval": "clopper_pearson",
+    "decide_on": "정확 95 % **상한** ≤ 문턱",
+    "why": "D412 S4의 자리를 메운다. R0가 0이면 상대 마진이 0이 되므로 절대 0.02로 갈아탄다. 512환경이라 폭주 4개까지 보여도 통과할 수 있다"
+   },
+   {
+    "id": "G5a",
+    "question": "정지 발 경로 중앙값이 악화되지 않았는가",
+    "metric": "foot_travel_median_m",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.05,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "꼬리가 아니라 **몸통**이 나빠졌는지"
+   },
+   {
+    "id": "G5b",
+    "question": "정지 발 경로 p95가 악화되지 않았는가",
+    "metric": "foot_travel_p95_m",
+    "statistic": "p95",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.1,
+    "required": true,
+    "interval": "none",
+    "decide_on": "p95 ≤ 문턱",
+    "why": "꼬리의 두께"
+   },
+   {
+    "id": "G6a",
+    "question": "첫 2 cm 시간이 허용 범위인가",
+    "metric": "first_command_to_2cm_s_median",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.2,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "반응 속도"
+   },
+   {
+    "id": "G6b",
+    "question": "0.22 m 회피 시간이 허용 범위인가",
+    "metric": "clear_0p22_s_median",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.5,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "연구 목표의 주 성능 지표"
+   },
+   {
+    "id": "G6c",
+    "question": "0.37 m 회피 시간이 허용 범위인가",
+    "metric": "clear_0p37_s_median",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.7,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "더 먼 거리까지 유지되는지"
+   },
+   {
+    "id": "G7a",
+    "question": "방향 전환이 유지되는가",
+    "metric": "reversal_clear_0p22_s_median",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 1.5,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "좌→우 전환 뒤 0.22 m 도달"
+   },
+   {
+    "id": "G7b",
+    "question": "정지 복귀가 유지되는가",
+    "metric": "recovery_to_standstill_s_median",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 2.0,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "명령을 끊은 뒤 정지로 돌아오는 시간"
+   },
+   {
+    "id": "G7c",
+    "question": "복귀 실패가 늘지 않았는가",
+    "metric": "recovery_fail_rate",
+    "statistic": "share",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.01,
+    "required": true,
+    "interval": "clopper_pearson",
+    "decide_on": "비율 ≤ 문턱",
+    "why": "D413에서 P2·P3가 깨뜨린 관문이다"
+   },
+   {
+    "id": "G8a",
+    "question": "낙상이 늘지 않았는가",
+    "metric": "fall_rate",
+    "statistic": "share",
+    "kind": "physical",
+    "lower_is_better": true,
+    "absolute": 0.0,
+    "required": true,
+    "interval": "clopper_pearson",
+    "decide_on": "관측 0",
+    "why": "물리 안전이므로 마진을 받지 않는다. R0가 떨어질 수 있다 - 그러면 **진전관문**으로 적고 선정에 쓰지 않는다"
+   },
+   {
+    "id": "G8b",
+    "question": "관절 목표 급변이 늘지 않았는가",
+    "metric": "command_step_gap_legs_rad",
+    "statistic": "median",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 1.0,
+    "required": true,
+    "interval": "none",
+    "decide_on": "중앙값 ≤ 문턱",
+    "why": "명령이 바뀌는 한 스텝의 다리 목표 변화"
+   },
+   {
+    "id": "G8c",
+    "question": "발목 포화가 늘지 않았는가",
+    "metric": "ankle_saturated_step_share",
+    "statistic": "share",
+    "kind": "relative",
+    "lower_is_better": true,
+    "absolute": 0.2,
+    "required": true,
+    "interval": "none",
+    "decide_on": "비율 ≤ 문턱",
+    "why": "A1이 손 목표를 고치면서 발목을 해치지 않는지 (D412 §3의 요구)"
+   },
+   {
+    "id": "G9",
+    "question": "동시 공중이 생기지 않았는가",
+    "metric": "airborne_both_count",
+    "statistic": "count",
+    "kind": "physical",
+    "lower_is_better": true,
+    "absolute": 0.0,
+    "required": false,
+    "interval": "none",
+    "decide_on": "0",
+    "why": "등록 기준 ③과 같은 뜻. **필수에서 뺀다** - 30 s 창에서 R0도 0이 아닐 수 있고, 뜻을 바꾸지 않으려면 그대로 보고만 한다"
+   }
+  ],
+  "required_gates": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5a",
+   "G5b",
+   "G6a",
+   "G6b",
+   "G6c",
+   "G7a",
+   "G7b",
+   "G7c",
+   "G8a",
+   "G8b",
+   "G8c"
+  ],
+  "selection_rule": "① R1이 **필수 관문 전부**를 통과하면 R1을 우선 개선 후보로 보고하고 R2~R5를 돌리지 않는다. ② 통과하지 못하면 실패 유형을 가른다 - 배선(G1)·안전(G8a)이면 멈추고, 성능만이면 R2~R5를 돌린다. ③ 2단계에서는 필수 관문을 모두 통과한 조건 가운데 **폭주 비율 상한**이 가장 작은 것을 고르고, 같으면 0.22 m 회피 중앙값이 짧은 것을 고른다. 아무것도 통과하지 못하면 **선택 없음**이다",
+  "forbidden_claims": "[확실] 자르기 뒤 목표각 초과량이 0인 것은 **구성상 당연한 결과**이므로 PPO 학습 성능 향상으로 주장하지 않는다 (지시서 §5). 손가락 명령 정상화는 G1·G2로, 학습 효과는 G3~G8로 **따로** 읽는다"
+ },
+ "stop_conditions": [
+  "① R1이 **필수 관문 전부**를 통과하면 R2~R5를 **돌리지 않는다**. R1을 우선 개선 후보로 보고한다",
+  "② R1이 G1(목표각이 한계 안)을 깨면 **배선 결함**이다 - 남은 GPU 실행을 모두 멈추고 배선부터 고친다",
+  "③ R1이 G8a(낙상)를 R0보다 나쁘게 깨면 **안전상 중대한 결함**이다 - 남은 GPU 실행을 멈춘다",
+  "④ R0와 R1의 학습이 중단·오류로 끝나면 설정 오류를 먼저 가르고, 고치기 전에는 R2~R5를 돌리지 않는다",
+  "⑤ R1이 안전·배선 문제 없이 성능 관문만 못 넘으면 R2~R5를 진행한다",
+  "⑥ 여섯 조건 × 1시드로 **일반적 성능 우월성을 확정하지 않는다**. 3시드 본학습은 이 등록에 **들어 있지 않다**"
+ ],
+ "out_of_scope": [
+  "D403 논문과 `paper/numbers.csv`",
+  "P0~P5 파일럿의 결과·판정과 그 체크포인트",
+  "기존 평가 자료 (`reports/f4_*`·`results/`)",
+  "최종 평가 시드 20271119 - 이 단계에서 **쓰지 않는다**",
+  "등록된 D247 관문과 D412의 S4 판정",
+  "상류 Isaac Lab 자산 (`g1.usd`·`g1_minimal.usd`·`unitree.py`)",
+  "3시드 본학습 · 실물 로봇 실행·전송"
+ ],
+ "budget": {
+  "per_arm_envs": 1024,
+  "per_arm_iterations": 1000,
+  "seeds": 1,
+  "standing_eval_envs": 512,
+  "expected_total_gpu_hours": 1.3,
+  "stage1_expected_gpu_hours": 0.427,
+  "note": "[추정] 파일럿 2차 실측(345 s/조건 · 평가 0.47 h/6조건)에서 환산"
+ },
+ "note": "[확실] 이 파일을 쓰는 동안 학습도 평가도 돌리지 않았다. 학습 스크립트가 이 파일을 읽어 조건을 세우므로 손으로 적은 값과 돌아간 값이 갈라질 수 없다",
+ "_provenance": {
+  "source": "reports/f4/f4_pilot3_registration.json",
+  "script": "scripts/f4_pilot3_register.py",
+  "run_id": "f4_pilot3_registration",
+  "generating_commit_inferred": "c075f61c3d9c",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "bf6735d4414438d106390f4ee5f4c779c1bdc6367d1833ed93dd6e3670d8271f",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

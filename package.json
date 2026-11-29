@@ -1,0 +1,11 @@
+{
+  "name": "connectome-looming-alarm",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:web": "node tests/web_dom.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "31.0.1"
+  }
+}

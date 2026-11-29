@@ -1,0 +1,304 @@
+{
+ "stage": "p0_comparison_table",
+ "source": "지시 8 (2026-11-17)",
+ "registered": "D395 (P0-2) · D396 (P0-4) · D397 (재분석, 새 측정 없음)",
+ "inputs": {
+  "arms": "reports/p0/new_arms_table.json",
+  "families": "reports/p0/family_stats.json"
+ },
+ "n_wiring_pairs_for_multiplicity": 15,
+ "rows": [
+  {
+   "key": "reference",
+   "label": "⑥ 원래 커넥톰 (기준)",
+   "family": null,
+   "claim_verified": "기준 자체다 - 다른 줄은 모두 이 줄과 **같은 공**에서 맞댄 차다 `[확실]`",
+   "claim_open": "이 표는 ⑥의 이득이 **어디서** 오는지 가르지 않는다 - 줄 사이의 차만 보여준다 `[확실]`",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5342,
+   "arm": {
+    "dodge": 0.3733,
+    "direction_accuracy": 0.9067,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "pool_note": "[확실] ⑧ 좌우 전용 기준선 (각크기 경보 + 덩어리 방위)과 짝지은 묶음의 ⑥이다"
+  },
+  {
+   "key": "camera_side",
+   "label": "⑧ 단순 좌우 기준선 (각크기 경보 + 덩어리 방위)",
+   "family": null,
+   "claim_verified": "⑥의 이득은 **좌우 정보 하나로 설명되지 않는다** `[확실: 실측]` - ⑧은 좌우를 ⑥보다 더 정확히 알고 헛경보도 더 적은데 회피는 훨씬 낮다",
+   "claim_open": "**시점이 원인인지**는 아직 아니다 `[확실]` - ⑧은 경보 **규칙 자체**가 달라 시점만 바꾼 비교가 아니다. 시점 × 방향 2 × 2 교차 통제(P0-5)가 필요하다",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5342,
+   "reference": {
+    "dodge": 0.3733,
+    "direction_accuracy": 0.9067,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "arm": {
+    "dodge": 0.0197,
+    "direction_accuracy": 0.9469,
+    "lead_median_s": 0.22,
+    "false_alarm_rate": 0.0013
+   },
+   "paired_cell_mean": 0.3618,
+   "paired_ci95": [
+    0.3508,
+    0.373
+   ],
+   "plan_mismatch": 0,
+   "n_cells": 7
+  },
+  {
+   "key": "gfio",
+   "label": "(g) 입력량 보존 좌우 교차 섞기 (실현 5개)",
+   "family": "gfio",
+   "claim_verified": "**PENDING** - 결과를 보기 전에 해석을 적지 않는다. 등록된 갈래는 §3에 있다",
+   "claim_open": "**PENDING**",
+   "n_realisations_done": 5,
+   "n_realisations_planned": 5,
+   "seeds": {
+    "circuit_gfio_gf_s1": "완료",
+    "circuit_gfio_gf_s2": "완료",
+    "circuit_gfio_gf_s3": "완료",
+    "circuit_gfio_gf_s4": "완료",
+    "circuit_gfio_gf_s5": "완료"
+   },
+   "status": "완료",
+   "status_text": "완료 5/5",
+   "realisation_values": [
+    0.0813,
+    0.0069,
+    0.0064,
+    0.0156,
+    0.1029
+   ],
+   "realisation_mean": 0.0426,
+   "realisation_t_ci95": [
+    -0.0144,
+    0.0997
+   ],
+   "n_paired_balls_mean": 5336.0,
+   "reference": {
+    "dodge": 0.3736,
+    "direction_accuracy": 0.9068,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "arm": {
+    "dodge": 0.332,
+    "direction_accuracy": 0.6705,
+    "lead_median_s": 0.472,
+    "false_alarm_rate": 0.0083
+   },
+   "per_seed": {
+    "circuit_gfio_gf_s1": {
+     "paired_cell_mean": 0.0813,
+     "paired_ci95": [
+      0.0677,
+      0.0945
+     ],
+     "dodge": 0.2934,
+     "direction_accuracy": 0.59,
+     "lead_median_s": 0.46,
+     "false_alarm_rate": 0.0055
+    },
+    "circuit_gfio_gf_s2": {
+     "paired_cell_mean": 0.0069,
+     "paired_ci95": [
+      -0.0068,
+      0.0206
+     ],
+     "dodge": 0.3676,
+     "direction_accuracy": 0.7159,
+     "lead_median_s": 0.48,
+     "false_alarm_rate": 0.0106
+    },
+    "circuit_gfio_gf_s3": {
+     "paired_cell_mean": 0.0064,
+     "paired_ci95": [
+      -0.0075,
+      0.0202
+     ],
+     "dodge": 0.3679,
+     "direction_accuracy": 0.736,
+     "lead_median_s": 0.48,
+     "false_alarm_rate": 0.0072
+    },
+    "circuit_gfio_gf_s4": {
+     "paired_cell_mean": 0.0156,
+     "paired_ci95": [
+      0.0015,
+      0.0297
+     ],
+     "dodge": 0.3588,
+     "direction_accuracy": 0.7177,
+     "lead_median_s": 0.48,
+     "false_alarm_rate": 0.0111
+    },
+    "circuit_gfio_gf_s5": {
+     "paired_cell_mean": 0.1029,
+     "paired_ci95": [
+      0.0894,
+      0.1163
+     ],
+     "dodge": 0.2723,
+     "direction_accuracy": 0.5929,
+     "lead_median_s": 0.46,
+     "false_alarm_rate": 0.0072
+    }
+   },
+   "note": "[확실] 네 축은 실현 5개의 **평균**이고 짝 차는 실현을 표본으로 본 t 구간(자유도 4)이다 - 공 단위 구간보다 넓다"
+  },
+  {
+   "key": "circuit_shuffled_gf_s3",
+   "label": "전역 섞기 (맥락, 표의 수는 s3 = 최대 차)",
+   "family": "global",
+   "claim_verified": "배선을 전역으로 섞으면 회피가 떨어진다 `[확실: 실측]` - 실현 5개 전부 실현 단위·공 단위·본페로니에서 0을 제외한다",
+   "claim_open": "**무엇이** 떨어뜨렸는지는 아니다 `[확실]` - 좌우 분리와 가중치 분포가 함께 바뀐다. 아래 두 줄이 그 몫을 가르려는 통제다",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5342,
+   "reference": {
+    "dodge": 0.3733,
+    "direction_accuracy": 0.9067,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "arm": {
+    "dodge": 0.1668,
+    "direction_accuracy": 0.5472,
+    "lead_median_s": 0.38,
+    "false_alarm_rate": 0.0038
+   },
+   "paired_cell_mean": 0.2102,
+   "paired_ci95": [
+    0.1973,
+    0.2231
+   ],
+   "plan_mismatch": 0,
+   "n_cells": 7,
+   "family_realisation_mean": 0.1374,
+   "family_t_ci95": [
+    0.0815,
+    0.1933
+   ],
+   "family_excludes_zero_bonferroni": true
+  },
+  {
+   "key": "circuit_keepw_gf_s2",
+   "label": "가중치 보존 전역 섞기 (맥락, s2 = 최대 차)",
+   "family": "keepw",
+   "claim_verified": "**좌우 분리만** 깨도 손실이 생긴다 `[확실: 실측]` - 가중치 다중집합을 지킨 채 섞어도 회피가 떨어지고, 실현 5개가 본페로니에서도 0을 제외한다",
+   "claim_open": "**입력 총량**은 보존되지 않는다 `[확실: 실측, 결함 A1 정정값]` - GF 입력합이 ⑥보다 커진다. 그래서 (g)가 입력합을 정확히 보존한 채 좌우만 교차한다",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5341,
+   "reference": {
+    "dodge": 0.3733,
+    "direction_accuracy": 0.9067,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "arm": {
+    "dodge": 0.2421,
+    "direction_accuracy": 0.5082,
+    "lead_median_s": 0.46,
+    "false_alarm_rate": 0.0041
+   },
+   "paired_cell_mean": 0.1339,
+   "paired_ci95": [
+    0.1203,
+    0.1474
+   ],
+   "plan_mismatch": 0,
+   "n_cells": 7,
+   "family_realisation_mean": 0.1116,
+   "family_t_ci95": [
+    0.0893,
+    0.1338
+   ],
+   "family_excludes_zero_bonferroni": true
+  },
+  {
+   "key": "circuit_hemi_gf_s4",
+   "label": "반구 보존 섞기 (맥락, s4)",
+   "family": "hemi",
+   "claim_verified": "좌우 분리를 **지키면** 회피가 ⑥보다 낮아지지 않는다 `[확실: 실측]` - 부호가 뒤집히고, 손실이 섞기 자체가 아니라 좌우 분리에 달렸다는 쪽을 받친다",
+   "claim_open": "이 줄은 다중 비교에서 **유지되지 않는다** `[확실: 실측]` - 실현 단위 구간은 0을 제외하지만 배선 쌍 전체 보정에서는 제외하지 못한다. 방향만 읽고 크기는 주장하지 않는다",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5327,
+   "reference": {
+    "dodge": 0.3739,
+    "direction_accuracy": 0.9071,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0039
+   },
+   "arm": {
+    "dodge": 0.4314,
+    "direction_accuracy": 0.6762,
+    "lead_median_s": 0.48,
+    "false_alarm_rate": 0.0186
+   },
+   "paired_cell_mean": -0.0579,
+   "paired_ci95": [
+    -0.0719,
+    -0.0441
+   ],
+   "plan_mismatch": 0,
+   "n_cells": 7,
+   "family_realisation_mean": -0.0433,
+   "family_t_ci95": [
+    -0.0641,
+    -0.0226
+   ],
+   "family_excludes_zero_bonferroni": false
+  },
+  {
+   "key": "engineered",
+   "label": "④ η 함수 감지기 (커넥톰 없음, D378 짝)",
+   "family": null,
+   "claim_verified": "커넥톰 없이 만든 감지기가 ⑥보다 **더** 피한다 `[확실: 실측]` - 이 과제에서 \"커넥톰이어야 한다\"는 주장은 이 자료로 지지되지 않는다",
+   "claim_open": "⑥ 값이 **다른 실행(D378)의 짝 묶음**에서 왔다 `[확실]` - 같은 줄 안에서만 맞댈 수 있고 다른 줄의 ⑥ 값과 비교하면 안 된다",
+   "status": "완료",
+   "status_text": "완료",
+   "n_paired_balls": 5305,
+   "reference": {
+    "dodge": 0.2826,
+    "direction_accuracy": 0.9176,
+    "lead_median_s": 0.4,
+    "false_alarm_rate": 0.0023
+   },
+   "arm": {
+    "dodge": 0.3385,
+    "direction_accuracy": 0.9326,
+    "lead_median_s": 0.44,
+    "false_alarm_rate": 0.0018
+   },
+   "paired_cell_mean": -0.0604,
+   "paired_ci95": [
+    -0.0729,
+    -0.0477
+   ],
+   "plan_mismatch": 0,
+   "n_cells": 7
+  }
+ ],
+ "_provenance": {
+  "source": "reports/p0/comparison_table.json",
+  "script": "scripts/p0_comparison_table.py",
+  "run_id": "p0_comparison_table",
+  "generating_commit_inferred": "46d32faaf987",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "68af4660a5a8a7a2259cb7a02b14dd0ce773bf762f8052fc00e4861f14ca7021",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

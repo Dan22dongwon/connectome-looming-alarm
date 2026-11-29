@@ -1,0 +1,1888 @@
+{
+ "stage": "f3_rule_gate",
+ "registered": "D160",
+ "rows": [
+  {
+   "detector": "circuit_gf",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 37,
+   "n_null": 29,
+   "command_sum_mean": 19.833,
+   "command_sum_mean_null": 0.0,
+   "false_alarm_episodes": 0,
+   "false_alarm_rate_per_episode": 0.0,
+   "side_flips_mean": 0.152,
+   "signal_report": {
+    "detector": "circuit_gf",
+    "threshold": 0.210976,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 최댓값",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 2760,
+     "n_edges": 9280,
+     "n_envs": 8,
+     "weights": {
+      "n_edges": 9280,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 9280,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 95696.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20291101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 1009
+    },
+    "calibration": {
+     "threshold": 0.210976,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.043,
+     "source": "reports/f3_alarm_timing_v5c_pooled_fa010.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "signal_stats": {
+     "n_episode_resets": 66,
+     "alarm_rate_per_episode": 0.5606,
+     "pre_launch_share": 0.027,
+     "lead_median_s": 0.48,
+     "lead_fraction_ge_0p43": 0.8056,
+     "n_leads": 36,
+     "side_flips_mean": 0.152,
+     "side_flips_share_positive": 0.0909,
+     "note": "대리 분포의 재료와 **같은 축**이다 - 결과가 아니라 신호를 맞대 본다"
+    },
+    "n_episode_rows": 66,
+    "swap": null,
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.210976,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.043,
+    "source": "reports/f3_alarm_timing_v5c_pooled_fa010.json"
+   },
+   "avoid_rate": 0.7568,
+   "ci95": [
+    0.5988,
+    0.8664
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_shuffled_gf_s3",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 37,
+   "n_null": 29,
+   "command_sum_mean": 12.455,
+   "command_sum_mean_null": 0.0,
+   "false_alarm_episodes": 0,
+   "false_alarm_rate_per_episode": 0.0,
+   "side_flips_mean": 0.0,
+   "signal_report": {
+    "detector": "circuit_shuffled_gf_s3",
+    "threshold": 0.255501,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 평균 방위",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 2760,
+     "n_edges": 9280,
+     "n_envs": 8,
+     "weights": {
+      "n_edges": 9280,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 9280,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 95696.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20291101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 1009
+    },
+    "calibration": {
+     "threshold": 0.255501,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.0195,
+     "registered": "D200",
+     "source": "reports/f3_gf_readouts_v5c.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "signal_stats": {
+     "n_episode_resets": 66,
+     "alarm_rate_per_episode": 0.5606,
+     "pre_launch_share": 0.0,
+     "lead_median_s": 0.4,
+     "lead_fraction_ge_0p43": 0.4054,
+     "n_leads": 37,
+     "side_flips_mean": 0.0,
+     "side_flips_share_positive": 0.0,
+     "note": "대리 분포의 재료와 **같은 축**이다 - 결과가 아니라 신호를 맞대 본다"
+    },
+    "n_episode_rows": 66,
+    "swap": null,
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.255501,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.0195,
+    "registered": "D200",
+    "source": "reports/f3_gf_readouts_v5c.json"
+   },
+   "avoid_rate": 0.3514,
+   "ci95": [
+    0.2183,
+    0.5124
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  },
+  {
+   "detector": "circuit_shuffled_gf_s5",
+   "signal": "폐루프 (실제 감지기)",
+   "n_ball": 37,
+   "n_null": 29,
+   "command_sum_mean": 17.924,
+   "command_sum_mean_null": 0.0,
+   "false_alarm_episodes": 0,
+   "false_alarm_rate_per_episode": 0.0,
+   "side_flips_mean": 0.03,
+   "signal_report": {
+    "detector": "circuit_shuffled_gf_s5",
+    "threshold": 0.208105,
+    "min_frames": 2,
+    "window_ms": 80.0,
+    "encoder": "streaming v3 (= encode_frames)",
+    "alarm_reading": "해독기 확률",
+    "direction_feature": "인과 누적 평균 방위",
+    "direction_encoding": "(0, ±1) - 쪽만 (D166)",
+    "circuit": {
+     "n_neurons": 2760,
+     "n_edges": 9280,
+     "n_envs": 8,
+     "weights": {
+      "n_edges": 9280,
+      "n_unknown_sign": 0,
+      "unknown_sign_policy": "zero",
+      "n_inhibitory": 0,
+      "n_excitatory": 9280,
+      "n_zero_weight": 0,
+      "synapse_count_sum": 95696.0,
+      "mean_weight_mV": 2.8358189655172414
+     },
+     "rng_seed": 20291101,
+     "dt_ms": 0.1,
+     "step_ms": 20.0,
+     "window_ms": 80.0,
+     "n_dropped_coincident": 0
+    },
+    "warmup_steps": 1,
+    "counters": {
+     "steps": 1009
+    },
+    "calibration": {
+     "threshold": 0.208105,
+     "reading": "해독기 확률",
+     "false_alarm_rate": 0.0664,
+     "registered": "D200",
+     "source": "reports/f3_gf_readouts_v5c.json"
+    },
+    "graph_version": "v0.3.0",
+    "graph_hash": "b6c0c83c79593fcde907aeff47fc620190e23db604bb1176eeda1ca3d4f8e6fd",
+    "process": "별 프로세스 (.venv) - Isaac 쪽에는 pandas·brian2가 없다",
+    "signal_stats": {
+     "n_episode_resets": 66,
+     "alarm_rate_per_episode": 0.5758,
+     "pre_launch_share": 0.0263,
+     "lead_median_s": 0.48,
+     "lead_fraction_ge_0p43": 0.9189,
+     "n_leads": 37,
+     "side_flips_mean": 0.03,
+     "side_flips_share_positive": 0.0152,
+     "note": "대리 분포의 재료와 **같은 축**이다 - 결과가 아니라 신호를 맞대 본다"
+    },
+    "n_episode_rows": 66,
+    "swap": null,
+    "transport": "파이프 (프레임 → 경보·쪽)"
+   },
+   "calibration": {
+    "threshold": 0.208105,
+    "reading": "해독기 확률",
+    "false_alarm_rate": 0.0664,
+    "registered": "D200",
+    "source": "reports/f3_gf_readouts_v5c.json"
+   },
+   "avoid_rate": 0.5676,
+   "ci95": [
+    0.4091,
+    0.7133
+   ],
+   "floor_ci95": [
+    0.0007,
+    0.0045
+   ],
+   "qualifies": true,
+   "reason": "하한 구간보다 위로 비중첩"
+  }
+ ],
+ "recordings": [
+  {
+   "detector": "circuit_gf",
+   "record_envs": 8,
+   "written": [
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_minus_1.mp4",
+     "n_frames": 139,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 160306,
+     "cell": "circuit_gf|맞음|방위−",
+     "env_id": 1,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_minus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_plus_1.mp4",
+     "n_frames": 168,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 205968,
+     "cell": "circuit_gf|피함|방위+",
+     "env_id": 4,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_minus_1.mp4",
+     "n_frames": 172,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 194585,
+     "cell": "circuit_gf|피함|방위−",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_minus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_plus_2.mp4",
+     "n_frames": 179,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 228156,
+     "cell": "circuit_gf|피함|방위+",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_plus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_minus_2.mp4",
+     "n_frames": 156,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 164163,
+     "cell": "circuit_gf|피함|방위−",
+     "env_id": 5,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_bearing_minus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_minus_2.mp4",
+     "n_frames": 165,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 164020,
+     "cell": "circuit_gf|맞음|방위−",
+     "env_id": 0,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_minus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_frontal_1.mp4",
+     "n_frames": 185,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 190675,
+     "cell": "circuit_gf|피함|정면",
+     "env_id": 2,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_plus_1.mp4",
+     "n_frames": 130,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 155661,
+     "cell": "circuit_gf|맞음|방위+",
+     "env_id": 3,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_frontal_2.mp4",
+     "n_frames": 192,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 214493,
+     "cell": "circuit_gf|피함|정면",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_avoid_frontal_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_plus_2.mp4",
+     "n_frames": 158,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 169328,
+     "cell": "circuit_gf|맞음|방위+",
+     "env_id": 0,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_hit_bearing_plus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_wrong_side_hit_frontal_1.mp4",
+     "n_frames": 137,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 154240,
+     "cell": "circuit_gf|틀린방향·맞음|정면",
+     "env_id": 5,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_wrong_side_hit_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_wrong_side_hit_bearing_minus_1.mp4",
+     "n_frames": 216,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 217788,
+     "cell": "circuit_gf|틀린방향·맞음|방위−",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_gf_wrong_side_hit_bearing_minus_1_timeline.json"
+    }
+   ],
+   "selection": {
+    "rule": "녹화 전용 난수 흐름(seed + 20000)에서 칸마다 앞 2개 - 예시이며 통계가 아니다",
+    "scene_seed": 20311101,
+    "per_cell": 2,
+    "cells": {
+     "circuit_gf|맞음|방위+": 2,
+     "circuit_gf|맞음|방위−": 2,
+     "circuit_gf|틀린방향·맞음|방위−": 1,
+     "circuit_gf|틀린방향·맞음|정면": 1,
+     "circuit_gf|피함|방위+": 2,
+     "circuit_gf|피함|방위−": 2,
+     "circuit_gf|피함|정면": 2
+    },
+    "scenes": [
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_minus_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -20.15,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 156
+     },
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_minus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": -21.2,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 165
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 1,
+      "file": "circuit_gf_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 130
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 2,
+      "file": "circuit_gf_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_plus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": 10.37,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 158
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_frontal_1.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 216
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 159
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 163
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 170
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 20.75,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 175
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_2.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_1.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 182
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_frontal_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 2.11,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 188
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_minus_1.mp4",
+      "env_id": 2,
+      "bearing_deg": -26.19,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 166
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 162
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 176
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 10.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_2.mp4",
+      "env_id": 1,
+      "bearing_deg": 7.51,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 203
+     }
+    ],
+    "registered": "D179"
+   },
+   "note": "[확실] 예시 장면이다 - 통계가 아니다 (D179)"
+  },
+  {
+   "detector": "circuit_shuffled_gf_s3",
+   "record_envs": 8,
+   "written": [
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_1.mp4",
+     "n_frames": 137,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 168310,
+     "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+     "env_id": 1,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_plus_1.mp4",
+     "n_frames": 159,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 196688,
+     "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+     "env_id": 4,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_2.mp4",
+     "n_frames": 163,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 173493,
+     "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_plus_2.mp4",
+     "n_frames": 170,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 199221,
+     "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_plus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_bearing_plus_1.mp4",
+     "n_frames": 192,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 227473,
+     "cell": "circuit_shuffled_gf_s3|피함|방위+",
+     "env_id": 3,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_frontal_1.mp4",
+     "n_frames": 175,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 178697,
+     "cell": "circuit_shuffled_gf_s3|맞음|정면",
+     "env_id": 2,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_bearing_plus_2.mp4",
+     "n_frames": 139,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 156979,
+     "cell": "circuit_shuffled_gf_s3|피함|방위+",
+     "env_id": 3,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_bearing_plus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_frontal_1.mp4",
+     "n_frames": 182,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 199807,
+     "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_frontal_2.mp4",
+     "n_frames": 137,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 154355,
+     "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+     "env_id": 5,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_wrong_side_hit_frontal_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_frontal_1.mp4",
+     "n_frames": 188,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 214203,
+     "cell": "circuit_shuffled_gf_s3|피함|정면",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_avoid_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_minus_1.mp4",
+     "n_frames": 166,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 168754,
+     "cell": "circuit_shuffled_gf_s3|맞음|방위−",
+     "env_id": 2,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s3_hit_bearing_minus_1_timeline.json"
+    }
+   ],
+   "selection": {
+    "rule": "녹화 전용 난수 흐름(seed + 20000)에서 칸마다 앞 2개 - 예시이며 통계가 아니다",
+    "scene_seed": 20311101,
+    "per_cell": 2,
+    "cells": {
+     "circuit_gf|맞음|방위+": 2,
+     "circuit_gf|맞음|방위−": 2,
+     "circuit_gf|틀린방향·맞음|방위−": 1,
+     "circuit_gf|틀린방향·맞음|정면": 1,
+     "circuit_gf|피함|방위+": 2,
+     "circuit_gf|피함|방위−": 2,
+     "circuit_gf|피함|정면": 2,
+     "circuit_shuffled_gf_s3|맞음|방위+": 2,
+     "circuit_shuffled_gf_s3|맞음|방위−": 1,
+     "circuit_shuffled_gf_s3|맞음|정면": 1,
+     "circuit_shuffled_gf_s3|틀린방향·맞음|방위−": 2,
+     "circuit_shuffled_gf_s3|틀린방향·맞음|정면": 2,
+     "circuit_shuffled_gf_s3|피함|방위+": 2,
+     "circuit_shuffled_gf_s3|피함|정면": 1
+    },
+    "scenes": [
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_minus_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -20.15,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 156
+     },
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_minus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": -21.2,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 165
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 1,
+      "file": "circuit_gf_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 130
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 2,
+      "file": "circuit_gf_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_plus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": 10.37,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 158
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_frontal_1.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 216
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 159
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 163
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 170
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 20.75,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 175
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_2.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_1.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 182
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_frontal_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 2.11,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 188
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_minus_1.mp4",
+      "env_id": 2,
+      "bearing_deg": -26.19,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 166
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 162
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 176
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 10.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_2.mp4",
+      "env_id": 1,
+      "bearing_deg": 7.51,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 203
+     }
+    ],
+    "registered": "D179"
+   },
+   "note": "[확실] 예시 장면이다 - 통계가 아니다 (D179)"
+  },
+  {
+   "detector": "circuit_shuffled_gf_s5",
+   "record_envs": 8,
+   "written": [
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_1.mp4",
+     "n_frames": 137,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 175098,
+     "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+     "env_id": 1,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_2.mp4",
+     "n_frames": 162,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 177999,
+     "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_bearing_plus_1.mp4",
+     "n_frames": 168,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 206281,
+     "cell": "circuit_shuffled_gf_s5|피함|방위+",
+     "env_id": 4,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_bearing_plus_2.mp4",
+     "n_frames": 179,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 216547,
+     "cell": "circuit_shuffled_gf_s5|피함|방위+",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_bearing_plus_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_frontal_1.mp4",
+     "n_frames": 185,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 196346,
+     "cell": "circuit_shuffled_gf_s5|피함|정면",
+     "env_id": 2,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_frontal_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_frontal_2.mp4",
+     "n_frames": 192,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 207749,
+     "cell": "circuit_shuffled_gf_s5|피함|정면",
+     "env_id": 7,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_avoid_frontal_2_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_hit_bearing_plus_1.mp4",
+     "n_frames": 176,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 200036,
+     "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+     "env_id": 6,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_hit_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_plus_1.mp4",
+     "n_frames": 172,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 264308,
+     "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위+",
+     "env_id": 3,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_wrong_side_hit_bearing_plus_1_timeline.json"
+    },
+    {
+     "file": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_hit_bearing_plus_2.mp4",
+     "n_frames": 203,
+     "fps": 50.0,
+     "size": [
+      960,
+      360
+     ],
+     "written": true,
+     "bytes": 230276,
+     "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+     "env_id": 1,
+     "timeline": "reports/video/f3_v2_env8/20261109T022019Z_seed20291101/circuit_shuffled_gf_s5_hit_bearing_plus_2_timeline.json"
+    }
+   ],
+   "selection": {
+    "rule": "녹화 전용 난수 흐름(seed + 20000)에서 칸마다 앞 2개 - 예시이며 통계가 아니다",
+    "scene_seed": 20311101,
+    "per_cell": 2,
+    "cells": {
+     "circuit_gf|맞음|방위+": 2,
+     "circuit_gf|맞음|방위−": 2,
+     "circuit_gf|틀린방향·맞음|방위−": 1,
+     "circuit_gf|틀린방향·맞음|정면": 1,
+     "circuit_gf|피함|방위+": 2,
+     "circuit_gf|피함|방위−": 2,
+     "circuit_gf|피함|정면": 2,
+     "circuit_shuffled_gf_s3|맞음|방위+": 2,
+     "circuit_shuffled_gf_s3|맞음|방위−": 1,
+     "circuit_shuffled_gf_s3|맞음|정면": 1,
+     "circuit_shuffled_gf_s3|틀린방향·맞음|방위−": 2,
+     "circuit_shuffled_gf_s3|틀린방향·맞음|정면": 2,
+     "circuit_shuffled_gf_s3|피함|방위+": 2,
+     "circuit_shuffled_gf_s3|피함|정면": 1,
+     "circuit_shuffled_gf_s5|맞음|방위+": 2,
+     "circuit_shuffled_gf_s5|틀린방향·맞음|방위+": 1,
+     "circuit_shuffled_gf_s5|틀린방향·맞음|방위−": 2,
+     "circuit_shuffled_gf_s5|피함|방위+": 2,
+     "circuit_shuffled_gf_s5|피함|정면": 2
+    },
+    "scenes": [
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 1,
+      "file": "circuit_gf_avoid_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_gf|피함|방위+",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_gf|피함|방위−",
+      "index": 2,
+      "file": "circuit_gf_avoid_bearing_minus_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -20.15,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 156
+     },
+     {
+      "cell": "circuit_gf|맞음|방위−",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_minus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": -21.2,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 165
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 1,
+      "file": "circuit_gf_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 1,
+      "file": "circuit_gf_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 130
+     },
+     {
+      "cell": "circuit_gf|피함|정면",
+      "index": 2,
+      "file": "circuit_gf_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_gf|맞음|방위+",
+      "index": 2,
+      "file": "circuit_gf_hit_bearing_plus_2.mp4",
+      "env_id": 0,
+      "bearing_deg": 10.37,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 158
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_frontal_1.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_gf|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_gf_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": -9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 216
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 159
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 163
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 170
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 20.75,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 175
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_avoid_bearing_plus_2.mp4",
+      "env_id": 3,
+      "bearing_deg": 6.27,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 139
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_1.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 182
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|틀린방향·맞음|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s3_wrong_side_hit_frontal_2.mp4",
+      "env_id": 5,
+      "bearing_deg": -1.22,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_avoid_frontal_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 2.11,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 188
+     },
+     {
+      "cell": "circuit_shuffled_gf_s3|맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s3_hit_bearing_minus_1.mp4",
+      "env_id": 2,
+      "bearing_deg": -26.19,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 166
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_1.mp4",
+      "env_id": 1,
+      "bearing_deg": -20.48,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 137
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위−",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_minus_2.mp4",
+      "env_id": 6,
+      "bearing_deg": -27.73,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 162
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_1.mp4",
+      "env_id": 4,
+      "bearing_deg": 21.55,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 168
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_bearing_plus_2.mp4",
+      "env_id": 7,
+      "bearing_deg": 6.42,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 179
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_1.mp4",
+      "env_id": 2,
+      "bearing_deg": 2.23,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 185
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|피함|정면",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_avoid_frontal_2.mp4",
+      "env_id": 7,
+      "bearing_deg": -1.09,
+      "hit": false,
+      "has_ball": true,
+      "n_frames": 192
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_1.mp4",
+      "env_id": 6,
+      "bearing_deg": 9.91,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 176
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|틀린방향·맞음|방위+",
+      "index": 1,
+      "file": "circuit_shuffled_gf_s5_wrong_side_hit_bearing_plus_1.mp4",
+      "env_id": 3,
+      "bearing_deg": 10.42,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 172
+     },
+     {
+      "cell": "circuit_shuffled_gf_s5|맞음|방위+",
+      "index": 2,
+      "file": "circuit_shuffled_gf_s5_hit_bearing_plus_2.mp4",
+      "env_id": 1,
+      "bearing_deg": 7.51,
+      "hit": true,
+      "has_ball": true,
+      "n_frames": 203
+     }
+    ],
+    "registered": "D179"
+   },
+   "note": "[확실] 예시 장면이다 - 통계가 아니다 (D179)"
+  }
+ ],
+ "floor": {
+  "signal": "constant_silent",
+  "avoid_rate": 0.0018,
+  "ci95": [
+   0.0007,
+   0.0045
+  ]
+ },
+ "num_envs": 8,
+ "episodes": 4,
+ "seed": 20291101,
+ "setup": {
+  "task": "Isaac-Velocity-Rough-G1",
+  "policy": "rough",
+  "seed": 20291101,
+  "mass_randomisation": "on",
+  "heading_command_kept": false,
+  "heading_factor_note": "[확실] `_update_command`가 heading으로 ang_vel을 계산한 뒤 **정지 환경의 명령을 0으로 덮는다**(`isaaclab/envs/mdp/commands/velocity_command.py:196`). 따라서 heading_command 요인은 명령 경로로 아무것도 바꾸지 못하고, 재표집 때 난수를 더 뽑아 **난수 흐름만** 달라진다. 두 수준의 차이는 실행 간 분산의 추정치로 읽는다.",
+  "num_envs": 8,
+  "episode_length_s": 1000.0,
+  "usd_path": "./data/raw/isaac/g1/Robots/Unitree/G1/g1.usd",
+  "physics": "NewtonCfg",
+  "physics_dt_s": 0.005,
+  "decimation": 4,
+  "physics_solver": "MJWarpSolverCfg",
+  "push_robot_event": null,
+  "reset_force_event": null,
+  "command_ranges": {
+   "lin_vel_x": [
+    0.0,
+    0.0
+   ],
+   "lin_vel_y": [
+    0.0,
+    0.0
+   ],
+   "ang_vel_z": [
+    0.0,
+    0.0
+   ],
+   "rel_standing_envs": 1.0
+  },
+  "ball": {
+   "radius_m": 0.12,
+   "mass_kg": 0.6,
+   "ghost": false,
+   "physics_material": "기본값 (설정하지 않음, 실행 시 기록)",
+   "note": "[확실] 환경마다 공 하나. 발사 전에는 멀리 치워 둔다. 피격은 공을 거른 접촉 행렬로 센다. 지면 필터 센서도 함께 만든다"
+  },
+  "f3": {
+   "dodge_command_m_s": {
+    "configured_controller": "v1",
+    "per_controller": {
+     "v1": 1.0,
+     "v5": 2.0
+    }
+   },
+   "physics_dt_s": 0.00125,
+   "policy_dt_s": 0.02,
+   "train_speed_m_s": 10.0,
+   "view_limit_deg": 30.8,
+   "eval_bearings_deg": [
+    -25.0,
+    0.0,
+    25.0
+   ],
+   "settle_s": 1.0,
+   "launch_window_s": 1.0,
+   "observe_s": 0.6,
+   "episode_steps": 160,
+   "null_episode_ratio": 0.5,
+   "coupling": "coincide",
+   "limit_coupling": "independent",
+   "lead_window_s": 0.3,
+   "aim_noise_sigma_m": 0.05,
+   "zigzag_period_s": 0.4,
+   "frontal_bearing_deg": 5.0,
+   "reward": {
+    "avoid": 1.0,
+    "fall": -1.0,
+    "move_per_step": -0.002
+   },
+   "obs_dim": 42,
+   "base_obs_dim": 15,
+   "signal_history_s": 0.2,
+   "signal_history_steps": 10,
+   "action_dim": 3,
+   "decisions": [
+    "D86",
+    "D90",
+    "D99",
+    "D102",
+    "D103",
+    "D120",
+    "D131"
+   ]
+  },
+  "camera": {
+   "width": 160,
+   "height": 120,
+   "fps": 50.0,
+   "mount": "매 정책 스텝 수동 포즈 (D96)"
+  },
+  "checkpoint": "<LOCAL_HOME>/isaacsim/IsaacLab/logs/rsl_rl/g1_rough/2026-10-20_13-34-40/model_4999.pt",
+  "checkpoint_sha256": "91507a3a8aebca6ae2b8067adb01188861b9ec2d8ced60055528c35f67454531"
+ },
+ "graph_version": "v0.3.0",
+ "closed_loop": "이번 실행",
+ "clip_records": "reports/f3_clip_records_v5c_pooled_fa010.json",
+ "runtime_s": 503.5925846369937,
+ "note": "[확실] 학습 없음 - 사람 규칙을 그대로 돌렸다. 이 값이 그 입력의 **실현 가능 상한**이다. test 분할과 무관하다",
+ "_provenance": {
+  "source": "reports/f3_d341_video_wiring_d6p4_env8.json",
+  "script": "scripts/d341_video_chain.sh",
+  "run_id": "f3_rule_gate",
+  "generating_commit_inferred": "639d2e719e88",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "708142f18ce2df4a865a488836a571d8c5aae777d88b6b1d4c6aa24c66e1a8b5",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

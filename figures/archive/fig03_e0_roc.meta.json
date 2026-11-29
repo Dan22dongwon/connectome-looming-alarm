@@ -1,0 +1,29 @@
+{
+ "figure": "fig03_e0_roc",
+ "caption": "E0 dev ROC와 AUC. 커넥톰 경로 B가 최하위이고 적분 대조가 가장 높다 (판정 없음, H2 부정적 결과의 근거)",
+ "note": "고정 헛경보 작동점 0.1, 0.2, 0.3 은 results/e0/fixed_fa_dev.csv",
+ "inputs": [
+  {
+   "path": "results/e0/roc_dev.json",
+   "run_id": "roc_dev",
+   "script": "src/eval/compare.py",
+   "generating_commit_inferred": "0785a9a9d888",
+   "sha256": "88e52a81228d82e46f9d129a4963fdf3f46948d1f05a2270d5992bfcef9cbc7f",
+   "source_sha256_12": "80926e875918"
+  },
+  {
+   "path": "results/e0/fixed_fa_dev.csv",
+   "run_id": "",
+   "script": "",
+   "generating_commit_inferred": "",
+   "sha256": "1445bcc9b3f58c93108c17c4e9e3ab672c695a7574ac788467aa1cba8ddfe821",
+   "source_sha256_12": "1445bcc9b3f5"
+  }
+ ],
+ "missing_inputs": [],
+ "script": "figures/fig03*.py",
+ "commit": "982bd6e1",
+ "created_at": "2026-11-25T21:09:00+00:00",
+ "rule": "입력은 results/ 파일만, 재계산 없음, 빈 칸은 '결과 대기'",
+ "language": "en"
+}

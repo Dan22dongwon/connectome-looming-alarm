@@ -1,0 +1,2139 @@
+{
+ "_provenance": {
+  "source": "results/f4/f4_gf_closed_loop_d441.json · reports/d441/v3_main.json · reports/d442/*.json",
+  "script": "scripts/d442_audit.py · d442_mirror_replay.py · d442_gf_sides.py · d440_hit_geometry.py --bearings",
+  "run_id": "d442_cpu",
+  "generating_commit_inferred": "ba26a629",
+  "collected_at_commit": "ba26a629",
+  "collected_at": "2026-11-23T11:37:38+00:00",
+  "source_sha256": "630045f05068c60af108ca163e94258aef99cd4c845e5e3082b503ae06e9c829",
+  "note": "[확실] D441 결과 파일은 바꾸지 않았다"
+ },
+ "registered": "D442 (CPU 감사 · GPU 0)",
+ "counts": {
+  "unit": "[확실] 모든 수는 **에피소드**(환경 하나 · 에피소드 하나) 단위다. 카메라 프레임 단위 수는 없다. 실행은 본 실행 1회(label main)이고 연기 실행(label smoke)은 집계에서 뺐다",
+  "runs": {
+   "main": "reports/d441/v3_main.json (1회, 재시도 없음)",
+   "smoke": "reports/d441/v3_smoke.json (배선·시간 측정, 사전등록대로 결과 제외)"
+  },
+  "init_failures": {
+   "pose1_gate_problems_total": 0,
+   "runtime_problems": [],
+   "invalid_or_retried_episodes": 0
+  },
+  "gf_ball_episodes": {
+   "gf_A_0.00": 32,
+   "gf_A_0.15": 32,
+   "gf_B_0.00": 32,
+   "gf_B_0.15": 32
+  },
+  "gf_ball_total": 128,
+  "gf_null_total": 128,
+  "no_dodge": {
+   "gate_aim0.00": {
+    "hit": 32,
+    "of": 32
+   },
+   "gate_aim0.15": {
+    "hit": 32,
+    "of": 32
+   },
+   "gate_far0.80": {
+    "hit": 0,
+    "of": 32
+   }
+  },
+  "alarm_in_ball_episodes": {
+   "after_launch_and_before_arrival": 127,
+   "before_launch": 1,
+   "none": 0,
+   "of": 128
+  },
+  "null_false_alarm": {
+   "alarm": 1,
+   "of": 128
+  },
+  "avoid": {
+   "avoid": 58,
+   "hit": 70,
+   "of": 128
+  },
+  "erratum_d441_report": {
+   "79": "[확실] D441 보고·결정 줄의 '실패 79건(49/79)'은 **틀린 산수**다. 실패 = 128 − 58 = **70**이고 49+12+6+3 = 70이다",
+   "255/256": "[확실] D441의 '경보율 255/256'은 **틀린 분모**다. 공 에피소드는 128개다: 발사 뒤 경보 127 · 발사 전 경보 1 · 무경보 0. 무공 128개 중 헛경보 1"
+  }
+ },
+ "causes": {
+  "registered_classification": {
+   "counts": {
+    "운동 능력·시간 (올바른 쪽으로 움직였으나 맞음)": 49,
+    "운동 능력·시간 (정면 - 조준 반대쪽 또는 중앙 조준)": 12,
+    "방향 선택 (GF 쪽 판독 오류)": 3,
+    "방향 선택 (정면 - 조준 쪽으로 이동)": 6
+   },
+   "total": 70,
+   "exclusive": true,
+   "note": "[확실] f4_v3_plan.failure_cause는 공 하나에 이름 하나를 돌려준다(상호 배타). 합 70 = 피격 70"
+  },
+  "secondary_kinematic_classification": {
+   "note": "[확실] 사후·탐색 분류. '필요 선행' = D440 ③ 운동학 모형(D435 R0clip 궤적 · USD 볼록 껍질)으로 그 공(방위·조준)과 **실제로 움직인 쪽**에서 잰 최소 선행. 사전등록 지표가 아니다",
+   "by_category": {
+    "늦은 경보 (선행 < 운동학 필요 선행)": {
+     "hit": 61,
+     "avoid": 3
+    },
+    "방향 오류 (GF 쪽 판독)": {
+     "hit": 3,
+     "avoid": 1
+    },
+    "제때 경보 (선행 ≥ 필요 선행)": {
+     "hit": 0,
+     "avoid": 53
+    },
+    "발사 전 헛경보로 미리 이동": {
+     "hit": 0,
+     "avoid": 1
+    },
+    "방향 (정면 · 조준 쪽으로 이동)": {
+     "hit": 6,
+     "avoid": 0
+    }
+   },
+   "rows": [
+    {
+     "block": "gf_A_0.00",
+     "env": 0,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.04,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 2,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 4,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 6,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3999999999999997,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.78,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 8,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.32000000000000006,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.02,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 10,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3800000000000001,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.08,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 12,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.0,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 14,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 16,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2799999999999998,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 18,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "방향 오류 (GF 쪽 판독)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.86,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 20,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 22,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3800000000000001,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.68,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 24,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.33999999999999986,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 26,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4600000000000002,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 28,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999974,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 30,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.98,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 1,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3800000000000001,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.62,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 3,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.37999999999999967,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.76,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 5,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 7,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.84,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 9,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.23999999999999977,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 11,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3999999999999999,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.96,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 13,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 15,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4999999999999998,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 17,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.26,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.6,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 19,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.42000000000000015,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.7,
+     "hit_body": "right_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 21,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 23,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.48,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.96,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 25,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.98,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 27,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4199999999999997,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.78,
+     "hit_body": "right_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 29,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.0,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.00",
+     "env": 31,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.45999999999999974,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.84,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 0,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.04,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 2,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 4,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3999999999999999,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 6,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.78,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 8,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.02,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 10,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 2.1,
+     "hit_body": "right_elbow_pitch_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 12,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.0,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 14,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 16,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.11999999999999988,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 18,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "방향 오류 (GF 쪽 판독)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 20,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 22,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4600000000000002,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.7,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 24,
+     "bearing_deg": -25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2799999999999998,
+     "needed_lead_s": 0.52,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.84,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 26,
+     "bearing_deg": -8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3600000000000001,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.7,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 28,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.86,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 30,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.5,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 1,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.42000000000000015,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.62,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 3,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 5,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 7,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.84,
+     "hit_body": "left_elbow_pitch_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 9,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3599999999999999,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 11,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3599999999999999,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.96,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 13,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 15,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "발사 전 헛경보로 미리 이동",
+     "lead_s": 1.7399999999999998,
+     "needed_lead_s": 0.44,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 17,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3400000000000001,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.6,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 19,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.40000000000000013,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.7,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 21,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 23,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.5,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 25,
+     "bearing_deg": -15.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3599999999999999,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.98,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 27,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3999999999999997,
+     "needed_lead_s": 0.48,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.78,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 29,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.0,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.46,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 2.0,
+     "hit_body": "left_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.00",
+     "env": 31,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.0,
+     "hit": false,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.5,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 0,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.33999999999999986,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.92,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 2,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.33999999999999986,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.78,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 4,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 6,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 8,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 10,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2799999999999998,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.86,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 12,
+     "bearing_deg": 2.5,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.9000000000000001,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 14,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.48,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 16,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 18,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.42000000000000015,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 20,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.40000000000000013,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 22,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 24,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 26,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "방향 오류 (GF 쪽 판독)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.86,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 28,
+     "bearing_deg": 2.5,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.3999999999999999,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 30,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4800000000000002,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 1,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.3999999999999999,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 3,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.3999999999999997,
+     "needed_lead_s": 0.58,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 5,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4800000000000002,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 7,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4800000000000002,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 9,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.28000000000000025,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.72,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 11,
+     "bearing_deg": -2.5,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.40000000000000013,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 13,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 15,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.5,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 17,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.33999999999999986,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.9000000000000001,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 19,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 21,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 23,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.5,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 25,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2599999999999998,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 27,
+     "bearing_deg": -2.5,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.44000000000000017,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 29,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_B_0.15",
+     "env": 31,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.47999999999999976,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 0,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.23999999999999977,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.9000000000000001,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 2,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 4,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 6,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4399999999999997,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 8,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2599999999999998,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.9000000000000001,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 10,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.41999999999999993,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 12,
+     "bearing_deg": 2.5,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.9000000000000001,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 14,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 16,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.2999999999999998,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.76,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 18,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.40000000000000013,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 20,
+     "bearing_deg": 2.5,
+     "aim_dy_m": 0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.3800000000000001,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.6600000000000001,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 22,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 24,
+     "bearing_deg": -25.0,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.3799999999999999,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 26,
+     "bearing_deg": -8.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "방향 오류 (GF 쪽 판독)",
+     "lead_s": 0.45999999999999974,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.86,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 28,
+     "bearing_deg": 2.5,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.43999999999999995,
+     "needed_lead_s": 0.56,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 30,
+     "bearing_deg": 15.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4600000000000002,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 1,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.21999999999999997,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": 0.0,
+     "t_first_contact_s": 1.96,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 3,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.15,
+     "hit": true,
+     "category": "방향 (정면 · 조준 쪽으로 이동)",
+     "lead_s": 0.3999999999999997,
+     "needed_lead_s": 0.58,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8,
+     "hit_body": "torso_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 5,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4800000000000002,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 7,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4600000000000002,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 9,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3400000000000001,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.74,
+     "hit_body": "right_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 11,
+     "bearing_deg": -2.5,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.42000000000000015,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 13,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 15,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 17,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.23999999999999977,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.0,
+     "t_first_contact_s": 1.8800000000000001,
+     "hit_body": "right_shoulder_yaw_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 19,
+     "bearing_deg": -2.5,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 21,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 23,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999996,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 25,
+     "bearing_deg": -15.0,
+     "aim_dy_m": -0.15,
+     "hit": true,
+     "category": "늦은 경보 (선행 < 운동학 필요 선행)",
+     "lead_s": 0.3599999999999999,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": -0.02,
+     "t_first_contact_s": 1.82,
+     "hit_body": "right_elbow_pitch_link"
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 27,
+     "bearing_deg": -2.5,
+     "aim_dy_m": -0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.44000000000000017,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 29,
+     "bearing_deg": 8.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.4199999999999997,
+     "needed_lead_s": 0.36,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    },
+    {
+     "block": "gf_A_0.15",
+     "env": 31,
+     "bearing_deg": 25.0,
+     "aim_dy_m": 0.15,
+     "hit": false,
+     "category": "제때 경보 (선행 ≥ 필요 선행)",
+     "lead_s": 0.45999999999999974,
+     "needed_lead_s": 0.38,
+     "t_arrive_minus_contact_s": null,
+     "t_first_contact_s": null,
+     "hit_body": null
+    }
+   ]
+  },
+  "contact_sensor_timing": {
+   "arrival_minus_first_contact_s": {
+    "min": -0.02,
+    "max": 0.0,
+    "median": 0.0,
+    "n": 70
+   },
+   "note": "[확실] 첫 물리 접촉 시각은 정책 스텝(20 ms) 해상도. 조준점 도착 전후 수십 ms 안"
+  }
+ },
+ "motor_given_lead": {
+  "aim0.00_lead[0.00,0.40)_from_left": [
+   0,
+   4
+  ],
+  "aim0.00_lead[0.00,0.40)_from_right": [
+   0,
+   17
+  ],
+  "aim0.00_lead[0.40,0.44)_from_left": [
+   0,
+   6
+  ],
+  "aim0.00_lead[0.40,0.44)_from_right": [
+   0,
+   4
+  ],
+  "aim0.00_lead[0.44,1.00)_from_left": [
+   8,
+   13
+  ],
+  "aim0.00_lead[0.44,1.00)_from_right": [
+   2,
+   3
+  ],
+  "aim0.15_lead[0.00,0.40)_from_left": [
+   0,
+   0
+  ],
+  "aim0.15_lead[0.00,0.40)_from_right": [
+   3,
+   16
+  ],
+  "aim0.15_lead[0.40,0.44)_from_left": [
+   6,
+   6
+  ],
+  "aim0.15_lead[0.40,0.44)_from_right": [
+   6,
+   7
+  ],
+  "aim0.15_lead[0.44,1.00)_from_left": [
+   18,
+   18
+  ],
+  "aim0.15_lead[0.44,1.00)_from_right": [
+   0,
+   1
+  ]
+ },
+ "paired_A_vs_B": {
+  "0.00": {
+   "registered": {
+    "pairs": 32,
+    "both_avoid": 3,
+    "A_only": 2,
+    "B_only": 7,
+    "both_hit": 20,
+    "A_avoid": 5,
+    "B_avoid": 10,
+    "diff_B_minus_A": 0.15625,
+    "diff_ci95_bootstrap": [
+     -0.03125,
+     0.34375
+    ],
+    "mcnemar_exact_p": 0.1796875,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_as_failure": {
+    "pairs": 32,
+    "both_avoid": 2,
+    "A_only": 3,
+    "B_only": 7,
+    "both_hit": 20,
+    "A_avoid": 5,
+    "B_avoid": 9,
+    "diff_B_minus_A": 0.125,
+    "diff_ci95_bootstrap": [
+     -0.0625,
+     0.3125
+    ],
+    "mcnemar_exact_p": 0.34375,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_pair_dropped": {
+    "pairs": 31,
+    "both_avoid": 2,
+    "A_only": 2,
+    "B_only": 7,
+    "both_hit": 20,
+    "A_avoid": 4,
+    "B_avoid": 9,
+    "diff_B_minus_A": 0.16129032258064516,
+    "diff_ci95_bootstrap": [
+     0.0,
+     0.3548387096774194
+    ],
+    "mcnemar_exact_p": 0.1796875,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "prelaunch_pairs": [
+    [
+     0.0,
+     15,
+     "B"
+    ]
+   ]
+  },
+  "0.15": {
+   "registered": {
+    "pairs": 32,
+    "both_avoid": 18,
+    "A_only": 2,
+    "B_only": 5,
+    "both_hit": 7,
+    "A_avoid": 20,
+    "B_avoid": 23,
+    "diff_B_minus_A": 0.09375,
+    "diff_ci95_bootstrap": [
+     -0.0625,
+     0.25
+    ],
+    "mcnemar_exact_p": 0.453125,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_as_failure": {
+    "pairs": 32,
+    "both_avoid": 18,
+    "A_only": 2,
+    "B_only": 5,
+    "both_hit": 7,
+    "A_avoid": 20,
+    "B_avoid": 23,
+    "diff_B_minus_A": 0.09375,
+    "diff_ci95_bootstrap": [
+     -0.0625,
+     0.25
+    ],
+    "mcnemar_exact_p": 0.453125,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_pair_dropped": {
+    "pairs": 32,
+    "both_avoid": 18,
+    "A_only": 2,
+    "B_only": 5,
+    "both_hit": 7,
+    "A_avoid": 20,
+    "B_avoid": 23,
+    "diff_B_minus_A": 0.09375,
+    "diff_ci95_bootstrap": [
+     -0.0625,
+     0.25
+    ],
+    "mcnemar_exact_p": 0.453125,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "prelaunch_pairs": []
+  },
+  "pooled": {
+   "registered": {
+    "pairs": 64,
+    "both_avoid": 21,
+    "A_only": 4,
+    "B_only": 12,
+    "both_hit": 27,
+    "A_avoid": 25,
+    "B_avoid": 33,
+    "diff_B_minus_A": 0.125,
+    "diff_ci95_bootstrap": [
+     0.015625,
+     0.25
+    ],
+    "mcnemar_exact_p": 0.076812744140625,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_as_failure": {
+    "pairs": 64,
+    "both_avoid": 20,
+    "A_only": 5,
+    "B_only": 12,
+    "both_hit": 27,
+    "A_avoid": 25,
+    "B_avoid": 32,
+    "diff_B_minus_A": 0.109375,
+    "diff_ci95_bootstrap": [
+     -0.015625,
+     0.234375
+    ],
+    "mcnemar_exact_p": 0.143463134765625,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "sens_prelaunch_pair_dropped": {
+    "pairs": 63,
+    "both_avoid": 20,
+    "A_only": 4,
+    "B_only": 12,
+    "both_hit": 27,
+    "A_avoid": 24,
+    "B_avoid": 32,
+    "diff_B_minus_A": 0.12698412698412698,
+    "diff_ci95_bootstrap": [
+     0.0,
+     0.25396825396825395
+    ],
+    "mcnemar_exact_p": 0.076812744140625,
+    "note": "[탐색] 사전등록에 우열 판정 없음 - 유의해도 각도 B의 우월성을 주장하지 않는다"
+   },
+   "prelaunch_pairs": [
+    [
+     0.0,
+     15,
+     "B"
+    ]
+   ]
+  }
+ },
+ "asymmetry": {
+  "d441_lead_by_side": {
+   "from_left": 0.45999999999999996,
+   "from_right": 0.3799999999999999
+  },
+  "mirror_replay_e1": {
+   "ball_from_left(b>0)": {
+    "n": 32,
+    "orig_lead": [
+     0.43999999999999995,
+     32
+    ],
+    "mirror_lead": [
+     0.33999999999999997,
+     32
+    ],
+    "paired_mirror_minus_orig": [
+     -0.09999999999999998,
+     32
+    ]
+   },
+   "ball_from_right(b<0)": {
+    "n": 32,
+    "orig_lead": [
+     0.33999999999999997,
+     31
+    ],
+    "mirror_lead": [
+     0.45999999999999996,
+     32
+    ],
+    "paired_mirror_minus_orig": [
+     0.12,
+     31
+    ]
+   },
+   "frontal(b=0)": {
+    "n": 16,
+    "orig_lead": [
+     0.39999999999999997,
+     16
+    ],
+    "mirror_lead": [
+     0.38,
+     16
+    ],
+    "paired_mirror_minus_orig": [
+     -0.019999999999999962,
+     16
+    ]
+   }
+  },
+  "gf_cells": {
+   "column_sides": [
+    "right",
+    "left"
+   ],
+   "decoder_weights": [
+    -0.0048065283085528465,
+    0.284430540443419
+   ],
+   "mean_window_counts_0_0.3s": {
+    "from_left": {
+     "right": 1.1375,
+     "left": 2.160416666666667
+    },
+    "from_right": {
+     "right": 3.0708333333333333,
+     "left": 0.5583333333333333
+    },
+    "frontal": {
+     "right": 1.5333333333333334,
+     "left": 0.975
+    }
+   },
+   "counterfactual_leads": {
+    "registered": {
+     "from_left": {
+      "median_lead_s": 0.43999999999999995,
+      "n_alarm": 32,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "from_right": {
+      "median_lead_s": 0.33999999999999997,
+      "n_alarm": 31,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "frontal": {
+      "median_lead_s": 0.39999999999999997,
+      "n_alarm": 16,
+      "n": 16,
+      "pre_launch": 0
+     }
+    },
+    "mean_abs_both": {
+     "from_left": {
+      "median_lead_s": 0.42,
+      "n_alarm": 32,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "from_right": {
+      "median_lead_s": 0.43999999999999995,
+      "n_alarm": 32,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "frontal": {
+      "median_lead_s": 0.38,
+      "n_alarm": 16,
+      "n": 16,
+      "pre_launch": 0
+     }
+    },
+    "swapped": {
+     "from_left": {
+      "median_lead_s": 0.38,
+      "n_alarm": 32,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "from_right": {
+      "median_lead_s": 0.44999999999999996,
+      "n_alarm": 32,
+      "n": 32,
+      "pre_launch": 0
+     },
+     "frontal": {
+      "median_lead_s": 0.38,
+      "n_alarm": 16,
+      "n": 16,
+      "pre_launch": 0
+     }
+    }
+   },
+   "recompute_matches_worker": [
+    80,
+    80
+   ]
+  }
+ }
+}

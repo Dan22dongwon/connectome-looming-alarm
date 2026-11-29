@@ -1,0 +1,551 @@
+{
+ "stage": "f3_q3_wiring",
+ "registered": "D204 (실행 전 커밋)",
+ "statistic": "두 실행의 회피율 차이 (진짜 − 섞기), 군집 = 환경 (D202). 에피소드 짝은 쓰지 않는다",
+ "real": {
+  "readout": "circuit_pattern_hemi2",
+  "avoid_rate": 0.646,
+  "ci95": [
+   0.6176,
+   0.6733
+  ],
+  "n_ball": 1127,
+  "capture_threshold": 0.192187
+ },
+ "run_to_run": {
+  "n_repeated": 7,
+  "repeats": [
+   {
+    "readout": "circuit_dn_DNg40",
+    "first": 0.0925,
+    "second": 0.0923,
+    "abs_diff": 0.0002
+   },
+   {
+    "readout": "circuit_dn_DNp01",
+    "first": 0.5883,
+    "second": 0.5724,
+    "abs_diff": 0.0159
+   },
+   {
+    "readout": "circuit_dn_DNp02",
+    "first": 0.3549,
+    "second": 0.3601,
+    "abs_diff": 0.0052
+   },
+   {
+    "readout": "circuit_dn_DNp04",
+    "first": 0.4068,
+    "second": 0.3962,
+    "abs_diff": 0.0106
+   },
+   {
+    "readout": "circuit_dn_DNp05",
+    "first": 0.3419,
+    "second": 0.3483,
+    "abs_diff": 0.0064
+   },
+   {
+    "readout": "circuit_dn_DNp06",
+    "first": 0.1744,
+    "second": 0.205,
+    "abs_diff": 0.0306
+   },
+   {
+    "readout": "circuit_gf",
+    "first": 0.543,
+    "second": 0.5727,
+    "abs_diff": 0.0297
+   }
+  ],
+  "max_abs_diff": 0.0306,
+  "median_abs_diff": 0.0106,
+  "spread_used": 0.0306,
+  "rule": "같은 판독·같은 시드를 두 번 돌린 **최대 |차|**를 실행 간 퍼짐으로 쓴다 (D202). 폐루프는 결정적이지 않다 - 감지기가 에피소드 길이를 바꾸면 뒤의 공 뽑기가 달라진다",
+  "source": "./runs/f3_spec/no_pair_keys"
+ },
+ "per_realisation": [
+  {
+   "readout": "circuit_pattern_hemi2_s1",
+   "shuffle_seed": 1,
+   "graph": "shuffled",
+   "fit": {
+    "alarm_status": "적합",
+    "dev_cv_alarm": 0.7789
+   },
+   "capture": {
+    "threshold": 0.193944,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0128
+   },
+   "avoid_rate": 0.348,
+   "ci95": [
+    0.3211,
+    0.3758
+   ],
+   "n_ball": 1161,
+   "qualifies": true,
+   "status": "측정",
+   "diff": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.646,
+    "rate_b": 0.348,
+    "point": 0.298,
+    "ci95": [
+     0.2562,
+     0.3379
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_pattern_hemi2_s2",
+   "shuffle_seed": 2,
+   "graph": "shuffled",
+   "fit": {
+    "alarm_status": "적합",
+    "dev_cv_alarm": 0.7784
+   },
+   "capture": {
+    "threshold": 0.197685,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0256
+   },
+   "avoid_rate": 0.2823,
+   "ci95": [
+    0.2571,
+    0.3088
+   ],
+   "n_ball": 1162,
+   "qualifies": true,
+   "status": "측정",
+   "diff": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.646,
+    "rate_b": 0.2823,
+    "point": 0.3637,
+    "ci95": [
+     0.3276,
+     0.4004
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_pattern_hemi2_s3",
+   "shuffle_seed": 3,
+   "graph": "shuffled",
+   "fit": {
+    "alarm_status": "적합",
+    "dev_cv_alarm": 0.7771
+   },
+   "capture": {
+    "threshold": 0.191274,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0641
+   },
+   "avoid_rate": 0.3934,
+   "ci95": [
+    0.3657,
+    0.4219
+   ],
+   "n_ball": 1159,
+   "qualifies": true,
+   "status": "측정",
+   "diff": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.646,
+    "rate_b": 0.3934,
+    "point": 0.2525,
+    "ci95": [
+     0.2052,
+     0.301
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 31,
+    "direction_phrase": "31/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_pattern_hemi2_s4",
+   "shuffle_seed": 4,
+   "graph": "shuffled",
+   "fit": {
+    "alarm_status": "적합",
+    "dev_cv_alarm": 0.7771
+   },
+   "capture": {
+    "threshold": 0.198032,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0128
+   },
+   "avoid_rate": 0.3302,
+   "ci95": [
+    0.3036,
+    0.3578
+   ],
+   "n_ball": 1154,
+   "qualifies": true,
+   "status": "측정",
+   "diff": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.646,
+    "rate_b": 0.3302,
+    "point": 0.3158,
+    "ci95": [
+     0.2814,
+     0.3503
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  },
+  {
+   "readout": "circuit_pattern_hemi2_s5",
+   "shuffle_seed": 5,
+   "graph": "shuffled",
+   "fit": {
+    "alarm_status": "적합",
+    "dev_cv_alarm": 0.7762
+   },
+   "capture": {
+    "threshold": 0.189894,
+    "alarm_rate": 1.0,
+    "false_alarm_rate": 0.0385
+   },
+   "avoid_rate": 0.3711,
+   "ci95": [
+    0.3437,
+    0.3993
+   ],
+   "n_ball": 1156,
+   "qualifies": true,
+   "status": "측정",
+   "diff": {
+    "n_envs": 32,
+    "cluster": "환경",
+    "iters": 10000,
+    "bootstrap_seed": 20271101,
+    "statistic": "두 실행의 회피율 차이 (A − B), 군집 = 환경 (D202)",
+    "pairing": "환경 번호로만 맞췄다 - **같은 공의 짝이 아니다**",
+    "n_envs_only_a": 0,
+    "n_envs_only_b": 0,
+    "limit": "판독마다 **한 번** 돌았다 - 이 구간에 실행 간 분산은 들어 있지 않다. `separable`로 따로 적는다",
+    "rate_a": 0.646,
+    "rate_b": 0.3711,
+    "point": 0.2749,
+    "ci95": [
+     0.2384,
+     0.3107
+    ],
+    "excludes_zero": true,
+    "n_envs_same_direction": 32,
+    "direction_phrase": "32/32 환경 같은 방향",
+    "run_to_run_spread": 0.0306,
+    "separable": true,
+    "order_claimable": true,
+    "direction": "A > B",
+    "n_without_outcome": 0
+   }
+  }
+ ],
+ "verdict": {
+  "registered": "D204 (실행 전 커밋)",
+  "criterion": "진짜 hemi2가 섞기 실현 **5개 전부**보다 높다 - 각 차이의 구간이 0을 빼고 그리고 |차이| > 실행 간 퍼짐 (D204)",
+  "n_realisations": 5,
+  "n_higher": 5,
+  "higher_than": [
+   "circuit_pattern_hemi2_s1",
+   "circuit_pattern_hemi2_s2",
+   "circuit_pattern_hemi2_s3",
+   "circuit_pattern_hemi2_s4",
+   "circuit_pattern_hemi2_s5"
+  ],
+  "not_higher": [],
+  "missing": [],
+  "run_to_run_spread": 0.0306,
+  "holds": true,
+  "reason": "섞기 실현 5개 전부보다 높다",
+  "claim_if_holds": "집단 판독(Q3)의 우위도 **배선에서 온다** - 판정 (다)와 같은 꼴 (D204)"
+ },
+ "multiplicity": {
+  "exploratory": true,
+  "marking": "[탐색]",
+  "alpha": 0.05,
+  "n_comparisons": 5,
+  "cluster": "환경",
+  "pairs": [
+   {
+    "a": "circuit_pattern_hemi2",
+    "b": "circuit_pattern_hemi2_s1",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": 0.298,
+    "registered_ci95": [
+     0.2562,
+     0.3379
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2568,
+     0.3402
+    ],
+    "bonferroni_alpha": 0.01,
+    "bonferroni_ci95": [
+     0.2445,
+     0.3534
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 1,
+     "threshold": 0.01,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_pattern_hemi2",
+    "b": "circuit_pattern_hemi2_s2",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": 0.3637,
+    "registered_ci95": [
+     0.3276,
+     0.4004
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.3299,
+     0.4023
+    ],
+    "bonferroni_alpha": 0.01,
+    "bonferroni_ci95": [
+     0.3194,
+     0.4136
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 2,
+     "threshold": 0.0125,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_pattern_hemi2",
+    "b": "circuit_pattern_hemi2_s3",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": 0.2525,
+    "registered_ci95": [
+     0.2052,
+     0.301
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2071,
+     0.303
+    ],
+    "bonferroni_alpha": 0.01,
+    "bonferroni_ci95": [
+     0.1919,
+     0.3188
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 3,
+     "threshold": 0.016667,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_pattern_hemi2",
+    "b": "circuit_pattern_hemi2_s4",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": 0.3158,
+    "registered_ci95": [
+     0.2814,
+     0.3503
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2834,
+     0.3517
+    ],
+    "bonferroni_alpha": 0.01,
+    "bonferroni_ci95": [
+     0.273,
+     0.3621
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 4,
+     "threshold": 0.025,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   },
+   {
+    "a": "circuit_pattern_hemi2",
+    "b": "circuit_pattern_hemi2_s5",
+    "question": "Q3",
+    "n_envs": 32,
+    "point": 0.2749,
+    "registered_ci95": [
+     0.2384,
+     0.3107
+    ],
+    "registered_excludes_zero": true,
+    "uncorrected_ci95": [
+     0.2395,
+     0.3123
+    ],
+    "bonferroni_alpha": 0.01,
+    "bonferroni_ci95": [
+     0.229,
+     0.3234
+    ],
+    "bootstrap_p": {
+     "p": 0.0,
+     "n_draws": 10000,
+     "n_at_or_below_zero": 0,
+     "n_at_or_above_zero": 10000,
+     "at_resolution_floor": true,
+     "note": "시드 전부가 같은 부호여서 0을 넘는 뽑기가 없다 - p 0은 '더 못 가른다'는 뜻이다 (군집 5개의 한계)"
+    },
+    "bonferroni_excludes_zero": true,
+    "holm": {
+     "rank": 5,
+     "threshold": 0.05,
+     "adjusted_p": 0.0,
+     "reject": true
+    },
+    "changed_by_correction": false,
+    "changed_how": null
+   }
+  ],
+  "changed": [],
+  "registered": "D200의 등록 판정은 **보정 없는** 구간이고 그대로 남는다 - 보정은 병기이고 `[탐색]`이다",
+  "method": "Bonferroni 동시 구간 + Holm (부트스트랩 양측 p)",
+  "no_exact_test": "군집 32개에서는 부호뒤집기 2³² 배정을 다 셀 수 없다 - 정확 검정은 쓰지 않았다. 시드 5개 표의 최소 p 0.0625 한계(D198)는 이 표에 적용되지 않는다"
+ },
+ "calibration": {
+  "mark": "[확실]",
+  "source": "./reports/f3_gf_readouts.json",
+  "capture_dir": "./data/derived/f3_capture",
+  "note": "진짜와 섞기를 **같은 자**로 쟀다. 그 자는 D121 **재촬영 전** 캡처(독립 결합 144편)에서 온 보정이다 - D203이 보고한 불일치의 범위에 이 판정도 든다. 판정은 그 보정 **안에서** 일관되고, 보정을 통일한 뒤의 재측정은 따로 등록한다"
+ },
+ "readout_report": "./reports/f3_gf_readouts.json",
+ "spec_dir": "./reports/f3_spec",
+ "note": "[확실] 학습 없음 - 사람 규칙을 판독마다 그대로 돌렸다. 실현마다 **한 번** 돌았으므로 구간에 실행 간 분산은 없다 - 그래서 `separable`로 퍼짐과 견준다. test 분할은 열지 않았다",
+ "_provenance": {
+  "source": "reports/f3_q3_wiring.json",
+  "script": "scripts/f3_q3_wiring.py",
+  "run_id": "f3_q3_wiring",
+  "generating_commit_inferred": "1dc272412e33",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "10d470cf4b0035a07ce083bfa3f63094d016c129bbe84f826eb54584034e4666",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

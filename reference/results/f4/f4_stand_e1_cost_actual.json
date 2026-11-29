@@ -1,0 +1,42 @@
+{
+ "stage": "f4_stand_e1_cost_actual",
+ "registered": "D425 §4",
+ "runs": [
+  {
+   "what": "배선 확인 (6 s · 등록 밖 창)",
+   "wall_s": 26.18,
+   "internal_runtime_s": 22.0
+  },
+  {
+   "what": "1차 본 실행 (60 s · 에피소드 38 s - **폐기**)",
+   "wall_s": 151.97,
+   "internal_runtime_s": 147.6
+  },
+  {
+   "what": "2차 본 실행 (60 s · 에피소드 65 s - **유효**)",
+   "wall_s": 151.78,
+   "internal_runtime_s": 147.5
+  }
+ ],
+ "total_wall_s": 329.93,
+ "total_gpu_h": 0.09165,
+ "predicted_main_run_s": 140.6,
+ "actual_main_run_s": 151.78,
+ "prediction_error_share": 0.0737,
+ "reference_gpu_h": 0.04,
+ "over_reference_gpu_h": 0.05165,
+ "why_over": "[확실] 기준 0.04 h은 **본 실행 하나**의 값이고 실제로 2차 본 실행 하나는 0.0422 h이다. 넘은 까닭 둘: ① 배선 확인 실행 0.0073 h(지시서가 요구한 사전 비용 확인) ② 1차 실행 0.0422 h이 **내 등록 설계의 흠**(에피소드 38 s < 관찰 60 s)으로 폐기되어 다시 돌았다",
+ "training_runs": 0,
+ "final_seed_used": false,
+ "_provenance": {
+  "source": "reports/f4/f4_stand_e1_cost_actual.json",
+  "script": "scripts/f4_stand_e1_report.py",
+  "run_id": "f4_stand_e1_cost_actual",
+  "generating_commit_inferred": "f9dffec27436",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "113c0ffc05fa760b5761193aa8bfea2854d97241a053207a7a3caa262d996145",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

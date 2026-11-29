@@ -1,0 +1,108 @@
+{
+ "stage": "f3_rule_pairs",
+ "source": "reports/f3_rule_gate_v1c_fa010.json",
+ "note": "[확실] 점추정은 그 표의 값이다. [추정] 구간은 **독립 가정** 정규 근사이고 같은 공 짝 비교가 아니다 - 2차는 같은 공으로 짝 비교한다 (D263 · D269)",
+ "rates": {
+  "engineered": 0.2269,
+  "circuit_gf": 0.5123,
+  "circuit_pattern": 0.2612,
+  "circuit_shuffled": 0.271,
+  "ttc_integrator": 0.1522
+ },
+ "n_ball": {
+  "engineered": 573,
+  "circuit_gf": 570,
+  "circuit_pattern": 578,
+  "circuit_shuffled": 572,
+  "ttc_integrator": 578
+ },
+ "pairs": {
+  "circuit_pattern-circuit_shuffled": {
+   "a": "circuit_pattern",
+   "b": "circuit_shuffled",
+   "p_a": 0.2612,
+   "p_b": 0.271,
+   "n_a": 578,
+   "n_b": 572,
+   "point": -0.0098,
+   "se": 0.0261,
+   "ci95": [
+    -0.0609,
+    0.0413
+   ],
+   "excludes_zero": false,
+   "label": "②−③ (H2 배선 구조)",
+   "balls_needed_per_detector": 15623
+  },
+  "circuit_gf-circuit_pattern": {
+   "a": "circuit_gf",
+   "b": "circuit_pattern",
+   "p_a": 0.5123,
+   "p_b": 0.2612,
+   "n_a": 570,
+   "n_b": 578,
+   "point": 0.2511,
+   "se": 0.0278,
+   "ci95": [
+    0.1966,
+    0.3056
+   ],
+   "excludes_zero": true,
+   "label": "⑥−② (판독 차이)",
+   "balls_needed_per_detector": 29
+  },
+  "engineered-circuit_pattern": {
+   "a": "engineered",
+   "b": "circuit_pattern",
+   "p_a": 0.2269,
+   "p_b": 0.2612,
+   "n_a": 573,
+   "n_b": 578,
+   "point": -0.0343,
+   "se": 0.0253,
+   "ci95": [
+    -0.0839,
+    0.0153
+   ],
+   "excludes_zero": false,
+   "label": "④−② (공학 대 생물)",
+   "balls_needed_per_detector": 1205
+  },
+  "circuit_gf-circuit_shuffled": {
+   "a": "circuit_gf",
+   "b": "circuit_shuffled",
+   "p_a": 0.5123,
+   "p_b": 0.271,
+   "n_a": 570,
+   "n_b": 572,
+   "point": 0.2413,
+   "se": 0.028,
+   "ci95": [
+    0.1864,
+    0.2962
+   ],
+   "excludes_zero": true,
+   "label": "⑥−③ (GF 대 구조 대조)",
+   "balls_needed_per_detector": 31
+  }
+ },
+ "pooled_resolution": {
+  "cells_8_balls_4600": {
+   "n_balls": 4600,
+   "se_diff": 0.0082,
+   "half_width_95": 0.016
+  }
+ },
+ "registered": "D269",
+ "_provenance": {
+  "source": "reports/f3_rule_pairs_v1c_fa010.json",
+  "script": "scripts/f3_rule_pairs.py",
+  "run_id": "f3_rule_pairs",
+  "generating_commit_inferred": "ef604fcc7216",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "fe59b3458936649868aa767a2c7bf47c45753b19e13aac2f62ce0c33c3e3c951",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

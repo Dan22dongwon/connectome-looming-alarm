@@ -1,0 +1,171 @@
+{
+ "stage": "f3_pick_weight",
+ "registered": "D171 (규칙) · D182 (꼴) · D184 (퇴화 제외)",
+ "tag": "sweep",
+ "seed": 20271101,
+ "rows": [
+  {
+   "label": "0.01",
+   "weight": 0.01,
+   "selected_iteration": "100",
+   "reward": 0.3519,
+   "ci_plus": [
+    0.924,
+    0.9816
+   ],
+   "ci_minus": [
+    0.973,
+    0.9991
+   ],
+   "eval_avoid_rate": 0.9119,
+   "eval_ci95": null,
+   "symmetry_form": "kl",
+   "run": "./runs/f3_oracle_seed20271101_sweep",
+   "checkpoint_rule_recheck": "100",
+   "qualified_checkpoints": [
+    "100"
+   ]
+  },
+  {
+   "label": "0.1",
+   "weight": 0.1,
+   "selected_iteration": "400",
+   "reward": -0.1255,
+   "ci_plus": [
+    0.0,
+    0.0188
+   ],
+   "ci_minus": [
+    0.0,
+    0.0169
+   ],
+   "eval_avoid_rate": 0.0009,
+   "eval_ci95": null,
+   "symmetry_form": "kl",
+   "run": "./runs/f3_oracle_seed20271101_sweep_w0.1",
+   "checkpoint_rule_recheck": null,
+   "qualified_checkpoints": []
+  },
+  {
+   "label": "1",
+   "weight": 1.0,
+   "selected_iteration": "600",
+   "reward": 0.3689,
+   "ci_plus": [
+    0.9338,
+    0.9857
+   ],
+   "ci_minus": [
+    0.9664,
+    0.9974
+   ],
+   "eval_avoid_rate": 0.8725,
+   "eval_ci95": null,
+   "symmetry_form": "kl",
+   "run": "./runs/f3_oracle_seed20271101_sweep_w1",
+   "checkpoint_rule_recheck": "600",
+   "qualified_checkpoints": [
+    "0",
+    "600"
+   ]
+  }
+ ],
+ "candidate_rows": [
+  "0.01",
+  "1"
+ ],
+ "excluded_runs": [
+  {
+   "weight": "0.1",
+   "recorded": "400",
+   "reason": "등록된 규칙(D171 균형 + D184 퇴화 제외)을 통과한 체크포인트가 없다 - 후보가 아니다"
+  }
+ ],
+ "choice": {
+  "what": "가중치",
+  "n_candidates": 2,
+  "balanced": [
+   "0.01",
+   "1"
+  ],
+  "above_floor": [
+   "0.01",
+   "1"
+  ],
+  "qualified": [
+   "0.01",
+   "1"
+  ],
+  "rule": "1) 방위 ± 구간 겹침 1b) 방위 ± 각각의 구간 하한 > 0.0045 (⑤b 하한 관문 상한, D184) 2) 검증 평균 보상 최대 3) 같으면 먼저 나온 것",
+  "floor_ceiling": 0.0045,
+  "legacy_rule": false,
+  "validation_seed_offset": 10000,
+  "chosen": "1",
+  "chosen_index": 1,
+  "reward": 0.3689,
+  "ci_plus": [
+   0.9338,
+   0.9857
+  ],
+  "ci_minus": [
+   0.9664,
+   0.9974
+  ],
+  "reason": "균형 + 퇴화 제외를 통과한 것 중 검증 보상이 가장 높다"
+ },
+ "choice_legacy_D171": {
+  "what": "가중치",
+  "n_candidates": 3,
+  "balanced": [
+   "0.01",
+   "0.1",
+   "1"
+  ],
+  "above_floor": [
+   "0.01",
+   "1"
+  ],
+  "qualified": [
+   "0.01",
+   "0.1",
+   "1"
+  ],
+  "rule": "[탐색] D184 이전 규칙: 1) 방위 ± 구간 겹침 2) 검증 평균 보상 최대 3) 같으면 먼저 나온 것",
+  "floor_ceiling": 0.0045,
+  "legacy_rule": true,
+  "validation_seed_offset": 10000,
+  "chosen": "1",
+  "chosen_index": 2,
+  "reward": 0.3689,
+  "ci_plus": [
+   0.9338,
+   0.9857
+  ],
+  "ci_minus": [
+   0.9664,
+   0.9974
+  ],
+  "reason": "균형을 통과한 것 중 검증 보상이 가장 높다",
+  "exploratory": true,
+  "note": "[탐색] D184 이전 규칙 - 주 결과 아님"
+ },
+ "degenerate_candidates": [
+  "0.1"
+ ],
+ "degenerate_ceiling": 0.05,
+ "floor_ceiling": 0.0045,
+ "stale_checkpoint_selection": [],
+ "main_result": false,
+ "note": "[확실] 규칙은 실행 전에 커밋한 `f3_select.pick`이다(D171 균형 + D184 퇴화 제외). 변경 전 규칙의 결과를 `choice_legacy_D171`에 `[탐색]`으로 병기한다. `stale_checkpoint_selection`이 비어 있지 않으면 그 회는 옛 규칙으로 체크포인트를 골랐다는 뜻이고, 그때는 가중치를 고르지 않는다. tag=sweep은 KL 꼴이라 기록용이다(D182)",
+ "_provenance": {
+  "source": "reports/f3_weight_choice_sweep.json",
+  "script": "scripts/f3_pick_weight.py",
+  "run_id": "f3_pick_weight",
+  "generating_commit_inferred": "3fe7bb00244f",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "17cea0add12f0422977a672475085c399e4f1bc0518adc721fbd1a15ee650305",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

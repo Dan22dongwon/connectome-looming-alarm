@@ -1,0 +1,600 @@
+{
+ "stage": "f4_a1_audit",
+ "registered": "D414 (파일럿 2차 사후 감사 - 분석 전용, 학습 없다)",
+ "corrects": {
+  "record": "D413 (ㅁ)",
+  "wrong": "'A1은 손 목표를 연한 범위 [0.0920, 1.7480] 안으로 밀고 재고 항은 한계 밖인 기본 자세를 요구한다'",
+  "why_wrong": "A1은 `reward_limits`를 받지 않았으므로 **단단한** 한계만 본다. 기본 자세에서 A1 벌점은 정확히 0이고, 연한 한계는 A1 계산에 들어가지 않는다",
+  "right": "충돌은 실재하지만 기전이 다르다 - 네 관절의 기본각이 단단한 한계와 **같아서** 벌점 0 영역이 한쪽만 열려 있고, 확률적 정책의 평균이 범위 중앙으로 밀린다. 이탈량은 σ와 두 저울의 비로 정해진다"
+ },
+ "a1_limit_source": {
+  "value": "joint_pos_limits (단단한 한계)",
+  "evidence": "scripts/f4_rewards2.py:86-103 - `reward_limits`를 주면 `limit_source`가 바뀌는데 scripts/f4_train.py:208-211의 params는 `{'action_term': 'joint_pos'}`뿐이다",
+  "soft_limit_used": false,
+  "penalty_at_default_pose_rad": 0.0
+ },
+ "probe": [
+  {
+   "joint": "left_six_joint",
+   "hard": [
+    -1.84,
+    0.0
+   ],
+   "soft": [
+    -1.748,
+    -0.092
+   ],
+   "default_rad": 0.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.05,
+    "0.092": 0.092,
+    "1.748": 1.748,
+    "1.84": 1.84
+   },
+   "penalty_at_default_rad": 0.0
+  },
+  {
+   "joint": "left_four_joint",
+   "hard": [
+    -1.84,
+    0.0
+   ],
+   "soft": [
+    -1.748,
+    -0.092
+   ],
+   "default_rad": 0.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.05,
+    "0.092": 0.092,
+    "1.748": 1.748,
+    "1.84": 1.84
+   },
+   "penalty_at_default_rad": 0.0
+  },
+  {
+   "joint": "left_one_joint",
+   "hard": [
+    -1.0,
+    1.2
+   ],
+   "soft": [
+    -0.89,
+    1.09
+   ],
+   "default_rad": 1.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.0,
+    "0.092": 0.0,
+    "1.748": 0.548,
+    "1.84": 0.64
+   },
+   "penalty_at_default_rad": 0.0
+  },
+  {
+   "joint": "right_six_joint",
+   "hard": [
+    0.0,
+    1.84
+   ],
+   "soft": [
+    0.092,
+    1.748
+   ],
+   "default_rad": 0.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.0,
+    "0.092": 0.0,
+    "1.748": 0.0,
+    "1.84": 0.0
+   },
+   "penalty_at_default_rad": 0.0
+  },
+  {
+   "joint": "right_four_joint",
+   "hard": [
+    0.0,
+    1.84
+   ],
+   "soft": [
+    0.092,
+    1.748
+   ],
+   "default_rad": 0.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.0,
+    "0.092": 0.0,
+    "1.748": 0.0,
+    "1.84": 0.0
+   },
+   "penalty_at_default_rad": 0.0
+  },
+  {
+   "joint": "right_one_joint",
+   "hard": [
+    -1.2,
+    1.0
+   ],
+   "soft": [
+    -1.09,
+    0.89
+   ],
+   "default_rad": -1.0,
+   "penalty_by_target_rad": {
+    "0": 0.0,
+    "0.05": 0.0,
+    "0.092": 0.0,
+    "1.748": 0.748,
+    "1.84": 0.84
+   },
+   "penalty_at_default_rad": 0.0
+  }
+ ],
+ "conflict_model": {
+  "finger_deviation_weight": -0.05,
+  "a1_weight": -0.5,
+  "weight_ratio": 0.1,
+  "offset_sigmas": 1.2816,
+  "conflict_free_weight": -0.1,
+  "baseline_p0_term": -0.0874,
+  "baseline_p0_l1_rad": 1.748,
+  "full_centre_l1_rad": 9.36,
+  "per_arm": [
+   {
+    "arm": "P1",
+    "predicted_l1_rad": 5.8781,
+    "predicted_term": -0.2939,
+    "measured_l1_rad": 6.326,
+    "measured_term": -0.3163,
+    "ratio_measured_over_model": 1.0762
+   },
+   {
+    "arm": "P2",
+    "predicted_l1_rad": 5.8404,
+    "predicted_term": -0.292,
+    "measured_l1_rad": 6.12,
+    "measured_term": -0.306,
+    "ratio_measured_over_model": 1.0479
+   },
+   {
+    "arm": "P3",
+    "predicted_l1_rad": 5.9103,
+    "predicted_term": -0.2955,
+    "measured_l1_rad": 6.548,
+    "measured_term": -0.3274,
+    "ratio_measured_over_model": 1.1079
+   },
+   {
+    "arm": "P4",
+    "predicted_l1_rad": 5.9724,
+    "predicted_term": -0.2986,
+    "measured_l1_rad": 6.214,
+    "measured_term": -0.3107,
+    "ratio_measured_over_model": 1.0404
+   },
+   {
+    "arm": "P5",
+    "predicted_l1_rad": 5.9075,
+    "predicted_term": -0.2954,
+    "measured_l1_rad": 6.31,
+    "measured_term": -0.3155,
+    "ratio_measured_over_model": 1.0681
+   }
+  ],
+  "weight_sweep": [
+   {
+    "a1_weight": -0.5,
+    "offset_sigmas": 1.2816,
+    "predicted_l1_rad": 5.8781,
+    "predicted_fingers_term": -0.2939,
+    "penalty_for_8p6rad_runaway": -4.3
+   },
+   {
+    "a1_weight": -0.3,
+    "offset_sigmas": 0.9674,
+    "predicted_l1_rad": 3.8266,
+    "predicted_fingers_term": -0.1913,
+    "penalty_for_8p6rad_runaway": -2.58
+   },
+   {
+    "a1_weight": -0.2,
+    "offset_sigmas": 0.6745,
+    "predicted_l1_rad": 2.1834,
+    "predicted_fingers_term": -0.1092,
+    "penalty_for_8p6rad_runaway": -1.72
+   },
+   {
+    "a1_weight": -0.15,
+    "offset_sigmas": 0.4307,
+    "predicted_l1_rad": 1.0586,
+    "predicted_fingers_term": -0.0529,
+    "penalty_for_8p6rad_runaway": -1.29
+   },
+   {
+    "a1_weight": -0.11,
+    "offset_sigmas": 0.1142,
+    "predicted_l1_rad": 0.2556,
+    "predicted_fingers_term": -0.0128,
+    "penalty_for_8p6rad_runaway": -0.946
+   },
+   {
+    "a1_weight": -0.1,
+    "offset_sigmas": 0.0,
+    "predicted_l1_rad": 0.0,
+    "predicted_fingers_term": -0.0,
+    "penalty_for_8p6rad_runaway": -0.86
+   },
+   {
+    "a1_weight": -0.05,
+    "offset_sigmas": 0.0,
+    "predicted_l1_rad": 0.0,
+    "predicted_fingers_term": -0.0,
+    "penalty_for_8p6rad_runaway": -0.43
+   }
+  ]
+ },
+ "torque_term_resolved": {
+  "corrects": "D414 (ㄷ)",
+  "wrong": "'학습 로그 `dof_torques_l2`가 평가 계기와 1,000배 다르다 → 이 연구의 모든 학습에서 토크 벌점이 사실상 작동하지 않았다'",
+  "why_wrong": "저울과 관절 묶음을 **바탕 설정**에서 읽었다. G1 설정의 `__post_init__`이 `dof_torques_l2`를 **−1.5e-7 · 엉덩이·무릎·발목 12개**로 덮는다 (`config/g1/rough_env_cfg.py:135-139`). 바탕 −1e-5와 66.7배 차이고, 내가 견준 평가 쪽 합에는 **손이 들어 있었는데** 항은 손을 보지 않는다",
+  "right": "바로잡으면 어긋남이 **없다**. 학습 Στ² = 3,333이고 같은 12관절의 평가 Σ(평균|τ|)² = 961~1,510으로 2.4~3.5배다 - 학습은 제곱의 평균, 평가 쪽은 평균의 제곱 합이므로(옌센) 학습이 큰 것이 맞는 방향이고 학습의 절반은 걷는 구간이라 더 크다",
+  "checked": {
+   "aggregation": "`f × 저울 × step_dt`를 쌓고 `episode_sums / episode_length_s`로 적는다 → 로그값 = 저울 × 평균 원값. 0~1 항 둘로 확인했다",
+   "joint_selection": "`dof_torques_l2` 엉덩이·무릎·발목 12 · `dof_acc_l2` 엉덩이·무릎 8 · `dof_pos_limits` 발목 4. **손은 어디에도 없다**",
+   "normalisation": "step_dt는 episode_length_s와 상쇄된다 - 흠 없다",
+   "scale": "**여기가 원인이다** - 저울 66.7배",
+   "clipping": "보상이 읽는 `actuators.applied_effort`와 감사가 읽는 `data.applied_torque`는 **같은 배열**이다 (`base_articulation_data.py:81·100`, 별칭이다). 둘 다 ±`joint_effort_limit`로 잘린 값이다",
+   "timing": "둘 다 한 걸음의 마지막 `write_data_to_sim` 뒤에 읽는다 - 차이 없다"
+  },
+  "remaining": "**남는 사실은 더 날카롭다**: G1 설정의 어떤 항도 손 관절의 토크·가속·한계를 보지 않는다. 손은 `joint_deviation_fingers`(−0.05)와 행동 벡터를 통한 `action_rate_l2`(−0.005)에만 들어간다. P0는 손에서 Σ(평균τ)² ≈ 2.0×10⁵를 쓰는데 벌점이 **0**이다",
+  "term": "dof_torques_l2",
+  "effective_weight": -1.5e-07,
+  "base_weight": -1e-05,
+  "term_joints": [
+   ".*_hip_.*",
+   ".*_knee_joint",
+   ".*_ankle_.*"
+  ],
+  "hand_coverage": {
+   "right_four_joint": [
+    "joint_deviation_fingers"
+   ],
+   "right_six_joint": [
+    "joint_deviation_fingers"
+   ],
+   "left_four_joint": [
+    "joint_deviation_fingers"
+   ],
+   "left_six_joint": [
+    "joint_deviation_fingers"
+   ]
+  },
+  "ankle_coverage": [
+   "dof_pos_limits",
+   "dof_torques_l2"
+  ],
+  "knee_coverage": [
+   "dof_acc_l2",
+   "dof_torques_l2"
+  ],
+  "joint_axis_free_terms": [
+   "action_rate_l2",
+   "ang_vel_xy_l2",
+   "feet_air_time",
+   "feet_slide",
+   "flat_orientation_l2",
+   "termination_penalty",
+   "track_ang_vel_z_exp",
+   "track_lin_vel_xy_exp"
+  ],
+  "per_arm": [
+   {
+    "arm": "P0",
+    "training_logged": -0.0005,
+    "training_sum_tau_squared": 3333.3,
+    "eval_sum_mean_tau_squared_same_joints": 960.7,
+    "ratio_train_over_eval": 3.47,
+    "eval_sum_mean_tau_squared_all": 204581.9,
+    "eval_sum_mean_tau_squared_hand": 203616.8,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.980067
+   },
+   {
+    "arm": "P1",
+    "training_logged": -0.0005,
+    "training_sum_tau_squared": 3333.3,
+    "eval_sum_mean_tau_squared_same_joints": 1206.9,
+    "ratio_train_over_eval": 2.762,
+    "eval_sum_mean_tau_squared_all": 1210.7,
+    "eval_sum_mean_tau_squared_hand": 0.0,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.0
+   },
+   {
+    "arm": "P2",
+    "training_logged": -0.0006,
+    "training_sum_tau_squared": 4000.0,
+    "eval_sum_mean_tau_squared_same_joints": 1509.5,
+    "ratio_train_over_eval": 2.65,
+    "eval_sum_mean_tau_squared_all": 1513.9,
+    "eval_sum_mean_tau_squared_hand": 0.0,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.0
+   },
+   {
+    "arm": "P3",
+    "training_logged": -0.0005,
+    "training_sum_tau_squared": 3333.3,
+    "eval_sum_mean_tau_squared_same_joints": 1383.7,
+    "ratio_train_over_eval": 2.409,
+    "eval_sum_mean_tau_squared_all": 1387.4,
+    "eval_sum_mean_tau_squared_hand": 0.0,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.0
+   },
+   {
+    "arm": "P4",
+    "training_logged": -0.0005,
+    "training_sum_tau_squared": 3333.3,
+    "eval_sum_mean_tau_squared_same_joints": 1297.6,
+    "ratio_train_over_eval": 2.569,
+    "eval_sum_mean_tau_squared_all": 1303.3,
+    "eval_sum_mean_tau_squared_hand": 0.0,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.0
+   },
+   {
+    "arm": "P5",
+    "training_logged": -0.0005,
+    "training_sum_tau_squared": 3333.3,
+    "eval_sum_mean_tau_squared_same_joints": 1378.7,
+    "ratio_train_over_eval": 2.418,
+    "eval_sum_mean_tau_squared_all": 1382.2,
+    "eval_sum_mean_tau_squared_hand": 0.0,
+    "hand_in_term": false,
+    "eval_hand_saturated_share_max": 0.0
+   }
+  ],
+  "note": "[확실] 평가와 학습의 동작점은 여전히 다르다 - 학습은 관측 잡음 **켜짐**(`enable_corruption=True`)에 표집 행동이고, 평가는 `play_mode=True`로 관측 잡음 **꺼짐**에 평균 행동이다. 그러나 토크 항의 수치 차이는 그 때문이 아니라 저울·관절 때문이었다"
+ },
+ "asset_provenance": {
+  "hand_default_rad": {
+   "source": "isaaclab_assets/robots/unitree.py :: G1_CFG.init_state.joint_pos",
+   "value": "left/right_one_joint ±1.0 · left/right_two_joint ±0.52 · 나머지 10개는 **적지 않아** 0.0",
+   "confidence": "[확실]"
+  },
+  "hand_hard_limit": {
+   "source": "data/raw/isaac/g1/Robots/Unitree/G1/g1.usd (UsdPhysics.RevoluteJoint lower/upper, 度)",
+   "value": "four·six ±105.42424° = ±1.84 rad · zero ±30° · one −57.3~68.8° · two 0~105.42°",
+   "confidence": "[확실]",
+   "note": "g1_minimal.usd도 **같다** - 37개 회전 관절의 상·하한이 한 자리도 다르지 않다"
+  },
+  "hand_soft_limit": {
+   "source": "G1_CFG.soft_joint_pos_limit_factor = 0.9 (중점 기준 축소)",
+   "value": "four·six → [0.092, 1.748] (부호는 좌우 반대)",
+   "confidence": "[확실]",
+   "note": "기본각 0.0이 이 범위 **밖**이다. 재고 `dof_pos_limits`가 연한 한계를 쓰지만 G1 설정은 그 항을 **발목에만** 걸어서 손은 벌점을 받지 않는다"
+  },
+  "hand_action_scale": {
+   "source": "velocity_env_cfg.py:155 JointPositionActionCfg(joint_names=['.*'], scale=0.5, use_default_offset=True)",
+   "value": "37관절 **모두 0.5** - 관절별 구분이 없다",
+   "confidence": "[확실]"
+  },
+  "hand_pd_gain": {
+   "source": "G1_CFG.actuators['arms'] (ImplicitActuatorCfg)",
+   "value": "stiffness 40 · damping 10 - 어깨·팔꿈치와 **같은 값**",
+   "confidence": "[확실]"
+  },
+  "hand_effort_limit": {
+   "source": "G1_CFG.actuators['arms'].joint_effort_limit = 300",
+   "value": "300 N·m (손 관절 14개가 팔 묶음에서 **상속**)",
+   "confidence": "[확실]",
+   "note": "같은 묶음의 `armature`는 손 0.001 · 어깨·팔꿈치 0.01로 **갈라 적었다** - 작성자가 손을 구분할 뜻은 있었고 토크 상한만 묶음 값으로 남았다"
+  },
+  "out_of_limit_target": {
+   "source": "joint_actions.py:169-177 (`cfg.clip`가 None) · 196-198 (`set_joint_position_target`)",
+   "value": "목표각은 **자르지 않는다**. RSL-RL의 `clip_actions`도 None이다",
+   "confidence": "[확실]"
+  },
+  "torque_chain": {
+   "source": "actuator_pd.py :: ImplicitActuator.compute",
+   "value": "τ = stiffness × (목표 − 실제) + damping × (0 − 속도), ±joint_effort_limit로 자른다",
+   "confidence": "[확실]",
+   "note": "D411 검산: 목표 −10.8408 · 실제 −0.0300 → 40 × 10.8108 = 432.43 → 300으로 잘려 측정 −300.00 N·m, 차 0.00"
+  }
+ },
+ "unitree_reference": {
+  "dex3_1_dof": {
+   "value": "손 하나에 7자유도 (직결 6 + 감속 1), 엄지 3 · 검지 2 · 중지 2",
+   "source": "unitree.com/Dex3-1 (공식 제품 페이지)",
+   "confidence": "[확실]",
+   "asset_match": "자산의 zero·one·two(엄지) / three·four / five·six = 7개 ✓"
+  },
+  "dex3_1_torque_nm": {
+   "value": "이상 최대 0.76 N·m (1:108) · 1.498 N·m (1:214) · 실측 0.49 / 1.37 N·m",
+   "source": "unitree.com/Dex3-1 (이상값) · 판매사 표 (실측값)",
+   "confidence": "[추정] 이상값은 공식, 실측값은 판매사 표이고 어느 관절이 어느 모터인지는 자료에 없다",
+   "asset_match": "자산 300 N·m은 공식 이상 최대의 **200~395배**다"
+  },
+  "dex3_1_range_deg": {
+   "value": "검지·중지 joint0 0~90° · joint1 0~100° · 엄지 −60~60 / −35~60 / 0~100°",
+   "source": "unitree.com/Dex3-1 · 판매사 표",
+   "confidence": "[추정]",
+   "asset_match": "four·six 0~105.42°는 공식 joint1 0~100°에 가깝다. three·five(−17.2~105.4°)와 zero(±30°)는 공식 0~90°·±60°와 **다르다** - 자산 판이 다르다는 뜻이다"
+  },
+  "g1_knee_torque_nm": {
+   "value": "최대 90 N·m (표준) · 120 N·m (EDU)",
+   "source": "unitree.com G1 제품 페이지 · G1 User Manual",
+   "confidence": "[확실]",
+   "asset_match": "자산 `legs` 묶음은 300 N·m - 공식 최대의 **2.5~3.3배**다"
+  },
+  "g1_hip_ankle_torque_nm": {
+   "value": "[모름]",
+   "source": "공식 자료에서 엉덩이·발목 토크 수치를 찾지 못했다",
+   "confidence": "[모름]",
+   "asset_match": "자산은 엉덩이·허리 300 N·m · 발목 20 N·m. 어느 쪽도 공식 수치와 대조하지 못했다"
+  },
+  "g1_dof_variant": {
+   "value": "23자유도 = 다리 12 + 허리 yaw 1 + 팔 5×2. 29자유도는 허리 3 + 팔 7×2",
+   "source": "Unitree G1 개발자 문서 · 판매사 표 (서로 어긋나는 대목이 있다)",
+   "confidence": "[추정]",
+   "asset_match": "자산은 12 + 1 + 10 + 손 14 = 37로 **23자유도 몸체 + Dex3-1 두 손**이다. 다만 팔 다섯째 관절을 자산은 `elbow_roll`로, 공식 23자유도 표는 `wrist yaw`로 부른다 - 이름이 다른 **옛 판**이다"
+  }
+ },
+ "strategies": [
+  {
+   "id": "A",
+   "what": "A1 저울을 낮춘다",
+   "mechanism": "기울기 맞섬을 기본 자세 쪽으로 돌린다",
+   "quantified": "저울 ≤ 2 × 기본자세항 저울(= −0.10)이면 예측 이탈량이 **정확히 0**이다. −0.10에서도 8.6 rad 폭주는 −0.86을 치르는데, 기본자세항이 손 전체를 중앙으로 옮겨 얻을 수 있는 이득은 최대 0.05 × 9.36 = 0.47뿐이다 - 폭주는 여전히 막힌다",
+   "side_effects": "벌점이 작아져 **얼마나 빨리** 줄어드는지는 보장되지 않는다. 저울이 작으면 수렴이 느리고 1000반복으로 부족할 수 있다",
+   "reuse_v5": true,
+   "comparable": "보상 집합이 P1~P5와 같아 **파일럿과 직접 비교된다**",
+   "risk": "[추정] 저울-이탈량 모형은 측정과 5~10 % 안에서 맞았지만 1시드 5조건이 근거다"
+  },
+  {
+   "id": "B",
+   "what": "충돌하는 기본 자세 보상을 고친다",
+   "mechanism": "`joint_deviation_fingers`에서 기본각이 한계와 같은 네 관절을 빼거나, 그 관절의 기준값을 범위 중앙으로 옮긴다",
+   "quantified": "네 관절을 빼면 예측 이탈량의 **2.87 rad/5.88 rad = 49 %**가 값을 잃는다. 나머지 51 %는 one·two·three·five에서 오므로 충돌이 **절반만** 사라진다 - A와 함께 써야 한다",
+   "side_effects": "재고 보상을 건드리므로 보상 총합이 v5·F4와 다른 저울이 된다 - `Episode_Reward` 값으로는 비교할 수 없고 **측정값으로만** 비교된다",
+   "reuse_v5": true,
+   "comparable": "측정값은 비교 가능 · 보상 곡선은 비교 불가",
+   "risk": "[확실] 손 자세는 과제에 쓰이지 않으므로 성능 부작용은 작을 것이다"
+  },
+  {
+   "id": "C",
+   "what": "손 기본각·구동기를 고친 **별도 자산**을 쓴다",
+   "mechanism": "손 묶음을 팔에서 떼어 자기 `joint_effort_limit`(공식 이상 최대 1.5 N·m 쪽)과 자기 PD 게인을 주고, 네 관절 기본각을 한계 안으로 옮긴다",
+   "quantified": "근본 고침이다 - 300 N·m이 사라지면 목표 과주행이 토크로 바뀌지 못한다. 공식 수치가 있는 항목은 손(0.49~1.5 N·m)과 무릎(90/120 N·m)뿐이고 엉덩이·발목은 `[모름]`이라 **자산 전체를 고칠 근거는 없다**",
+   "side_effects": "물리가 달라지므로 **다른 로봇**이 된다. v5는 초기화로만 쓸 수 있고 D403 논문의 수치·D247 관문 판정과 **직접 비교되지 않는다**. 손 상한을 1.5 N·m로 내리면 손이 사실상 늘어지므로 질량 분포도 바뀐다",
+   "reuse_v5": "초기화로만",
+   "comparable": "기존 측정과 **비교 불가** - 새 기준선을 다시 깔아야 한다",
+   "risk": "[확실] 가장 옳은 고침이지만 이번 비교 축을 버린다. 별도 실험 ID로만"
+  },
+  {
+   "id": "D",
+   "what": "손 관절의 **정책 출력만** 자른다 (310/37 그대로)",
+   "mechanism": "`JointPositionActionCfg.clip = {'.*_four_joint': (0.0, 1.84), ...}`. `JointAction.process_actions`가 **저울·기본각을 더한 뒤**(= rad 단위 목표각) 잘라서 `set_joint_position_target`에 넣는다",
+   "quantified": "목표각이 한계를 벗어날 **수가 없다**. 보상 한 줄도 바꾸지 않으므로 기울기 충돌이 **구성상 생기지 않는다**. 설정 한 줄이고 관측 310 · 행동 37은 그대로다",
+   "side_effects": "자른 구간에서 기울기가 0이라 정책은 한계를 **피우는 법을 배우지 않는다** - 못 넘을 뿐이다. 그래서 A1의 주 지표(목표 초과량)가 **구성상 0**이 되어 지표로 쓸 수 없다. 판정은 실제 관절각·토크로 옮겨야 한다. 관측의 `last_action` 칸은 자르기 **전** 행동이므로 폭주가 관측에는 남는다",
+   "reuse_v5": true,
+   "comparable": "측정값·보상 저울 **모두 비교 가능** (보상을 건드리지 않는다)",
+   "risk": "[추정] 가장 확실하게 증상을 없애지만 원인(300 N·m 상한)은 그대로 남는다"
+  }
+ ],
+ "strategy_problems": [],
+ "evidence": [
+  {
+   "claim": "A1은 단단한 관절 한계만 본다 · 기본 자세에서 벌점이 정확히 0이다",
+   "grade": "code",
+   "marker": "[확실]",
+   "source": "scripts/f4_rewards2.py:86-103 · scripts/f4_train.py:208-211 · 순수 커널을 37칸 기본 자세에 돌린 값 0.0"
+  },
+  {
+   "claim": "`joint_deviation_fingers` 원값이 P0 1.748 rad에서 A1 조건 6.12~6.55 rad로 커졌다",
+   "grade": "measured",
+   "marker": "[확실]",
+   "source": "학습 로그 `Episode_Reward/joint_deviation_fingers` ÷ 저울 0.05"
+  },
+  {
+   "claim": "A1 벌점이 줄어드는 동안 손가락 편차 벌점이 커졌고, P0는 같은 예산에서 움직이지 않았다",
+   "grade": "measured",
+   "marker": "[확실]",
+   "source": "반복 50~1,000의 두 곡선 (P0 −0.0866 → −0.0874)"
+  },
+  {
+   "claim": "A1이 손(1.567→1.07)과 발목(0.700→0.397~0.492)에서만 행동 σ를 줄였다",
+   "grade": "measured",
+   "marker": "[확실]",
+   "source": "체크포인트 `distribution.std_param` (reports/f4/f4_policy_std.json)"
+  },
+  {
+   "claim": "손가락 토크 포화가 0.98 → 0, 손 목표 초과량이 23.98 → 0.006 rad",
+   "grade": "measured",
+   "marker": "[확실]",
+   "source": "reports/f4_safety_audit_P*_val20261119.json · **평균 행동 · 관측 잡음 꺼짐**의 동작점이다"
+  },
+  {
+   "claim": "폭주 환경이 0 → 8~24/256이고 45개 환경에 몰리며 겹침이 우연보다 크다",
+   "grade": "measured",
+   "marker": "[확실]",
+   "source": "reports/f4/f4_runaway_audit.json"
+  },
+  {
+   "claim": "G1 설정의 어떤 보상 항도 손 관절의 토크·가속·한계를 보지 않는다",
+   "grade": "code",
+   "marker": "[확실]",
+   "source": "config/g1/rough_env_cfg.py:53-57·135-139 → scripts/f4_reward_terms.py"
+  },
+  {
+   "claim": "`cfg.clip`은 저울·기본각을 더한 뒤의 rad 단위 목표각을 자르고, 정규식에 걸리지 않은 관절은 (−inf, +inf)로 남아 항등이다",
+   "grade": "code",
+   "marker": "[확실]",
+   "source": "envs/mdp/actions/joint_actions.py:77-85·169-177 → scripts/f4_control_chain.py (시험 29건)"
+  },
+  {
+   "claim": "벽에 평균을 둔 확률적 정책이 범위 중앙으로 밀리고, 이탈량은 `Φ⁻¹(1 − w_d/w₁) · 0.5σ`다",
+   "grade": "model",
+   "marker": "[추정]",
+   "assumes": "① 행동 잡음이 등방 가우스이고 σ가 상태와 무관하다 ② 실제 관절각이 목표 평균을 따라간다 ③ 관절끼리 독립이다 ④ 정책이 **이 두 항만의** 한 걸음 기대보상 최적점에 앉는다 (가치함수·신뢰구간·다른 22개 항을 무시한다) ⑤ 벌점이 선형이다",
+   "support": "다섯 조건에서 예측 5.84~5.97 rad 대 측정 6.12~6.55 rad. 다만 **한쪽으로 4~11 % 낮은 치우친 오차**이므로 맞춘 것이 아니라 하한에 가깝다",
+   "falsifier": "저울 −0.10으로 돌리면 모형은 이탈 0, 곧 손가락 항 원값이 **P0 수준 1.748 rad(항값 −0.087)**로 돌아간다고 **자유 모수 없이** 예측한다. −0.5에서 −0.316이었으므로 3.6배 차이고 한 조건으로 갈린다 (R2·R5)"
+  },
+  {
+   "claim": "A1 저울이 기본자세항 저울의 두 배를 넘지 않으면 이탈이 없다",
+   "grade": "model",
+   "marker": "[추정]",
+   "assumes": "잡음이 **대칭이고 0에서 밀도가 양수**이면 되고 가우스까지는 필요하지 않다. 벽에서 Φ(0) = ½ 하나만 쓰므로 위 모형보다 **가정이 약하다** - 이탈량의 크기보다 경계의 위치가 더 믿을 만하다",
+   "support": "−0.5(경계의 5배)에서 큰 이탈이 실제로 나왔다 (위 항목)",
+   "falsifier": "R2·R5가 −0.10에서 이탈을 보이면 이 규칙이 틀린 것이다"
+  },
+  {
+   "claim": "A1 → 발목 탐색 축소 → 무거운 환경의 정지 퇴화",
+   "grade": "model",
+   "marker": "[추정]",
+   "assumes": "σ 감소가 학습 중 탐색을 줄여 최종 정책을 바꾼다는 인과. A1이 손과 발목을 **함께** 조였으므로 둘의 몫을 가를 수 없다",
+   "support": "폭주 소질 환경이 P0에서 발목을 가장 크게 쓰던 환경이다(z=+6.05)",
+   "falsifier": "조건 간 단조성이 **없다**(P4 σ 0.397 → 24개 · P5 0.489 → 11개 · P2 0.489 → 20개). R2(손만) 대 R3(37개)가 가른다"
+  },
+  {
+   "claim": "폭주 소질 환경은 몸통 질량이 무거운 쪽이다",
+   "grade": "model",
+   "marker": "[추정]",
+   "assumes": "대리 지표 넷(낮은 높이·큰 발목각·큰 무릎각·큰 머리 요동)의 일치",
+   "support": "네 지표가 모두 같은 방향이고 |z| = 3.4~6.1이다",
+   "falsifier": "환경별 질량이 **기록되지 않았다**. 다음 계기가 `add_base_mass`의 환경별 배수를 적으면 바로 갈린다"
+  },
+  {
+   "claim": "손 관절 13.9 g에 300 N·m을 주면 몸통 균형을 흔든다",
+   "grade": "model",
+   "marker": "[불확실]",
+   "assumes": "한계에 눌린 관절에서는 모터 토크가 **같은 관절의 한계 구속력**과 맞서므로 부모 링크로 가는 알짜 렌치는 거의 0일 수 있다. 즉 이 주장은 솔버의 한계 처리에 달려 있다",
+   "support": "A1 조건에서 발목 포화가 0.140 → 0.018~0.080으로 줄었다 - 교란이 줄어든 것과 **맞는 방향**이지만 다른 설명도 된다",
+   "falsifier": "R1(D만, 보상 무변경)이 정지를 **좋게** 하면 교란 쪽이고, 그대로면 교란이 아니었다는 뜻이다"
+  }
+ ],
+ "evidence_problems": [],
+ "evidence_counts": {
+  "measured": 5,
+  "code": 3,
+  "model": 5
+ },
+ "note": "[확실] 새 학습도 새 GPU 측정도 없다. 쓴 자료는 기존 체크포인트의 모수, 기존 tfevents 로그, 기존 평가·감사 JSON뿐이다",
+ "_provenance": {
+  "source": "reports/f4/f4_a1_audit.json",
+  "script": "scripts/f4_a1_audit.py",
+  "run_id": "f4_a1_audit",
+  "generating_commit_inferred": "a7c429031edb",
+  "collected_at_commit": "f9dffec",
+  "collected_at": "2026-11-19T17:20:08+00:00",
+  "source_sha256": "78a89905b83d71f7406d9bd7cdea5c845c09691cb9c5db12ca70bcb7e7241d5b",
+  "trimmed_keys": [],
+  "note": "원본은 reports/(git 제외). 재계산하지 않고 복사했다"
+ }
+}

@@ -1,0 +1,109 @@
+{
+ "stage": "d463_run_conditions",
+ "note": "[확실] `_apply_common`이 setup을 **덮어쓰기 전에** 적으므로 기록의 `physics_dt_s` · `decimation`은 **옛 값**이다. 실제 값은 호출 코드에서 읽었고, D450 · D452가 적은 `hold`가 그 값을 확인해 준다",
+ "code_constants": {
+  "f3_logic.PHYSICS_DT_S": 0.00125,
+  "f3_logic.POLICY_DT_S": 0.02,
+  "f3_smoke.build.sets_sim_dt": "f3.PHYSICS_DT_S",
+  "f3_smoke.build.sets_decimation": 1,
+  "f1_logic.physics_steps_per_decision": "policy_dt / sim.dt",
+  "f1_logic.MAX_LIN_VEL_m_s": 1.0,
+  "f1_logic.FALL_FORCE_N": 1.0,
+  "f1_logic.FALL_TILT_DEG": 45.0,
+  "f1_logic.BALL_RADIUS_M": 0.12,
+  "f1_logic.GROUND_MARGIN_M": 0.02,
+  "f4_gf_control.VY_MAX_M_S": 2.0,
+  "f4_gf_control.DRIVE_S": 1.5,
+  "run_preflight.RULE_GATE_PITCH_DEG": 8.2,
+  "f4_v3_plan.ANGLES_DEG": {
+   "A": -2.6,
+   "B": -3.4
+  },
+  "camera": {
+   "width": 160,
+   "height": 120,
+   "update_period_s": 0.02,
+   "focal_length_mm": 15.0,
+   "horizontal_aperture_mm": 20.0,
+   "clipping_range_m": [
+    0.05,
+    60.0
+   ]
+  },
+  "ball_launch": {
+   "horizontal_m_s": "speed toward the aim point (10.0)",
+   "vertical_m_s": "0.5 * 9.81 * flight_s (gravity cancelled)",
+   "flight_s": "distance_m / speed_m_s",
+   "gravity": "on (disable_gravity=False)"
+  },
+  "hit_rule": "ball-filtered contact force > 1 N on ANY body link (HIT_BODIES_WHOLE_BODY = () means all links), counted only while not grounded",
+  "grounded_rule": "ball ROOT (centre) height <= BALL_RADIUS_M + GROUND_MARGIN_M = 0.14 m; updated BEFORE the contact read within the same physics step",
+  "fall_rule": "tilt > 45 deg from projected gravity; contact sensor not used",
+  "aim_height": "root z + HIT_COLLIDERS[0]['centre_z'] (torso box centre) - aiming geometry only"
+ },
+ "executed": {
+  "f3_closed_loop_both_studies": {
+   "sim_dt_s": 0.00125,
+   "env_decimation": 1,
+   "action_hold_steps": 16,
+   "policy_dt_s": 0.02,
+   "camera_pitch_deg": 8.2,
+   "lateral_cap_m_s": 1.0,
+   "checkpoint": "v1 91507a3a",
+   "terminate_on_outcome": true
+  },
+  "f1_experiment_a_and_standstill": {
+   "sim_dt_s": 0.00125,
+   "env_decimation": 1,
+   "action_hold_steps": 16,
+   "policy_dt_s": 0.02,
+   "checkpoint": "v5 5e470900 / v1 91507a3a",
+   "terminate_on_outcome": "n/a (no ball detector arm)"
+  },
+  "f4_d450_d452": {
+   "sim_dt_s": 0.00125,
+   "env_decimation": 1,
+   "action_hold_steps": 16,
+   "policy_dt_s": 0.02,
+   "camera_pitch_deg": -2.6,
+   "lateral_cap_m_s": 2.0,
+   "dodge_drive_s": 1.5,
+   "flight_s": 0.6,
+   "checkpoint": "R0clip f7d9a189 + pose1 + reset kick off",
+   "terminate_on_outcome": false,
+   "lead_aim": false,
+   "aim_noise_m": 0.0
+  }
+ },
+ "stale_record_fields": {
+  "where": [
+   "reports/d450/confirm_main.json:/setup/physics_dt_s",
+   "reports/d452/confirm_main.json:/setup/physics_dt_s",
+   "results/f3_main/f3_rule_gate.json:/setup/physics_dt_s",
+   "results/f3_main/f3_rule_gate_v1c.json:/setup/physics_dt_s"
+  ],
+  "recorded_physics_dt_s": 0.005,
+  "recorded_decimation": 4,
+  "why": "`p1_env_check._apply_common`이 setup을 만들고 **그 뒤** `f3_smoke.build`가 sim.dt를 0.00125로, decimation을 1로 덮는다",
+  "cross_check": {
+   "d450_hold": 16,
+   "d452_hold": 16,
+   "implied_sim_dt_s": 0.00125
+  }
+ },
+ "_provenance": {
+  "source": "results/p0/d460_run_conditions.json + scripts/{f3_env,f1_logic,f4_d450_confirm,f4_d452_confirm}.py (호출 코드 재확인)",
+  "script": "scripts/d463_run_conditions.py",
+  "run_id": "d463_run_conditions",
+  "generating_commit_inferred": "982bd6e1301d",
+  "collected_at_commit": "982bd6e",
+  "collected_at": "2026-11-25T20:58:49+00:00",
+  "trimmed_keys": [],
+  "note": "[확실] 새 측정이 아니다. D460 파일의 피격 규칙 오류를 고친 정정판이다"
+ },
+ "supersedes": {
+  "file": "results/p0/d460_run_conditions.json",
+  "what_was_wrong": "D460이 `hit_rule`을 '몸통 · 머리 충돌체의 공 거른 접촉력 > 1 N'으로 적었다. 실제 코드는 `HIT_BODIES_WHOLE_BODY = ()` → `hit_body_ids`가 **모든 링크**를 돌려주므로 **전신** 접촉이다. 몸통 · 머리 상자(HIT_COLLIDERS)는 조준 높이 기하이고, 몸통 · 머리만 세는 HIT_BODIES는 보조 지표다",
+  "note": "[확실] 옛 파일은 그대로 둔다 — 이 파일이 그 항목을 대신한다"
+ }
+}
