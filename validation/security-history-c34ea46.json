@@ -1,0 +1,11 @@
+{
+  "confidence": "[확실]",
+  "status": "PASS",
+  "files_scanned": 2893,
+  "git_objects_scanned": 2870,
+  "commits_scanned": 1,
+  "findings": [],
+  "files_over_10MB": [],
+  "scope": "Known credential forms, private email, home paths, private endpoints and internal hostnames; gzip decoded. Network-base constants and public business contact are not private endpoints. Not an exhaustive legal or secret-absence guarantee.",
+  "release_head_scanned": "c34ea462f492559fec771d7551495f730288ccdf"
+}

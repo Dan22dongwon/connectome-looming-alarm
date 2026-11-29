@@ -24,3 +24,13 @@
 [확실] L2 coverage is intentionally PARTIAL at record level because not every mechanism/sensitivity field was recomputed. The registered endpoint outputs that were tested match. First-study/rewiring/factorial plots retain archived aggregation rather than implying new neural/physics measurements.
 
 [확실] Final linked-file check: 2,775 required relative artifact paths exist in the built site. Eight representative HTTP HEAD requests (index, JS, CSS, manifest, CSV, video, graph, README) returned 200. Final DOM check count: 17. See validation/site-links.json and validation/web-dom.json.
+
+## Resume verification — 2026-11-29
+
+[확실] Repeated the complete 18-test Python suite and 17-check web DOM suite, 2,807 export hashes, 988 paper-number bindings, all 2,112 episode outcomes against 66 NPZ files, D450/D452 registered reaggregation and byte-identical regeneration of 96 trajectories. All passed. The original research HEAD remains 53c833f23ec958aae718705f0c674b6f70a342a6 with a clean working tree. Evidence: [resume-20261129.json](../validation/resume-20261129.json).
+
+[확실] Fresh public Git history at c34ea462f492559fec771d7551495f730288ccdf was scanned: 2,870 blobs/commits, one commit, no findings. The file scan covered 2,893 files and found no file larger than 10 MB. Evidence: [security-history-c34ea46.json](../validation/security-history-c34ea46.json). This attests the named snapshot; rerun `python scripts/security_scan.py --history` on the exact release HEAD immediately before publication.
+
+[확실] SHA256SUMS covers the release's tracked files except itself. Run `sha256sum --check --strict SHA256SUMS` from the repository root. Both workflows now require checksums, full-history scanning and built-site artifact links to pass. Cloud workflow execution and rendered PC/mobile video playback remain untested until the required services are available; local DOM tests are not a substitute.
+
+[확실] After the final workflow/download changes, both regression suites passed again; 2,778 built-site artifact paths and eight representative local HTTP responses passed. Evidence: [final-local-20261129.json](../validation/final-local-20261129.json). The full-tree checksum list is regenerated together with this report.

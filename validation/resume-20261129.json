@@ -1,0 +1,333 @@
+{
+  "confidence": "[확실]",
+  "verified_at": "2026-11-29T09:14:19.079Z",
+  "source_baseline": "53c833f23ec958aae718705f0c674b6f70a342a6",
+  "release_baseline": "c34ea462f492559fec771d7551495f730288ccdf",
+  "checks": [
+    {
+      "name": "integrity",
+      "exit_code": 0,
+      "stdout": "{\n  \"confidence\": \"[확실]\",\n  \"status\": \"PASS\",\n  \"hashes_checked\": 2807,\n  \"paper_numbers_checked\": 988,\n  \"pending_ledger_rows\": 0,\n  \"errors\": [],\n  \"scope\": \"Integrity and paper/result numeric bindings only; not a simulation rerun or proof of scientific validity.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "python-tests",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_d450_registered_primary_negative_and_secondary (test_release.ReleaseTests.test_d450_registered_primary_negative_and_secondary) ... ok\ntest_d452_registered_reaggregation (test_release.ReleaseTests.test_d452_registered_reaggregation) ... ok\ntest_duplicate_and_unknown_outcomes_fail (test_release.ReleaseTests.test_duplicate_and_unknown_outcomes_fail) ... ok\ntest_gzip_archives_integrity (test_release.ReleaseTests.test_gzip_archives_integrity) ... ok\ntest_integrity_and_paper_numbers (test_release.ReleaseTests.test_integrity_and_paper_numbers) ... ok\ntest_manifest_is_exhaustive_for_archived_results (test_release.ReleaseTests.test_manifest_is_exhaustive_for_archived_results) ... ok\ntest_media_have_source_and_verified_pairing (test_release.ReleaseTests.test_media_have_source_and_verified_pairing) ... ok\ntest_missing_row_fails_not_silently_dropped (test_release.ReleaseTests.test_missing_row_fails_not_silently_dropped) ... ok\ntest_no_restricted_binaries_in_release (test_release.ReleaseTests.test_no_restricted_binaries_in_release) ... ok\ntest_no_unexecuted_simulation_pass (test_release.ReleaseTests.test_no_unexecuted_simulation_pass) ... ok\ntest_recorded_trajectory_coverage (test_release.ReleaseTests.test_recorded_trajectory_coverage) ... ok\ntest_reproduction_never_overwrites_output (test_release.ReleaseTests.test_reproduction_never_overwrites_output) ... ok\ntest_unique_ids_and_links (test_release.ReleaseTests.test_unique_ids_and_links) ... ok\ntest_wrong_outcome_fails_stored_comparison (test_release.ReleaseTests.test_wrong_outcome_fails_stored_comparison) ... ok\ntest_compressed_private_email_is_detected (test_security.SecurityTests.test_compressed_private_email_is_detected) ... ok\ntest_credential_is_detected (test_security.SecurityTests.test_credential_is_detected) ... ok\ntest_public_source_url_and_loopback_are_allowed (test_security.SecurityTests.test_public_source_url_and_loopback_are_allowed) ... ok\ntest_truncated_gzip_fails_closed (test_security.SecurityTests.test_truncated_gzip_fails_closed) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 1.663s\n\nOK\n"
+    },
+    {
+      "name": "web-dom",
+      "exit_code": 0,
+      "stdout": "\n> test:web\n> node tests/web_dom.mjs\n\n{\"status\":\"PASS\",\"checks\":17,\"fetches\":7,\"canvas_operations\":8594,\"scope\":\"DOM navigation/search/detail/pagination/archive switch/trajectory selection and time/synchronized play requests/26 figures/internal files; no rendered-browser or actual video-playback claim\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "history-security",
+      "exit_code": 0,
+      "stdout": "{\n  \"confidence\": \"[\\ud655\\uc2e4]\",\n  \"status\": \"PASS\",\n  \"files_scanned\": 2893,\n  \"git_objects_scanned\": 2870,\n  \"commits_scanned\": 1,\n  \"findings\": [],\n  \"files_over_10MB\": [],\n  \"scope\": \"Known credential forms, private email, home paths, private endpoints and internal hostnames; gzip decoded. Network-base constants and public business contact are not private endpoints. Not an exhaustive legal or secret-absence guarantee.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "doctor",
+      "exit_code": 0,
+      "stdout": "{\n  \"python\": \"3.12.15\",\n  \"python_family_ok\": true,\n  \"recorded_python\": \"3.12.15\",\n  \"quick_d450\": \"standard library only\",\n  \"gpu_used\": false,\n  \"packages\": {\n    \"numpy\": {\n      \"expected\": \"2.5.4\",\n      \"installed\": \"2.5.4\",\n      \"match\": true\n    },\n    \"matplotlib\": {\n      \"expected\": \"3.11.2\",\n      \"installed\": \"3.11.2\",\n      \"match\": true\n    }\n  },\n  \"inputs\": {\n    \"data/d450_episodes.csv\": true,\n    \"data/d452_episodes.csv\": true,\n    \"experiments/manifest.json\": true\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "raw-data",
+      "exit_code": 0,
+      "stdout": "{\"confidence\": \"[\\ud655\\uc2e4]\", \"rows_checked\": 2112, \"npz_files_checked\": 66, \"errors\": [], \"status\": \"PASS\", \"scope\": \"All D450/D452 CSV raw/registered hit outcomes checked against existing NPZ hit arrays. Other signal extraction fields were not all rederived.\"}\n",
+      "stderr": ""
+    }
+  ],
+  "registered_reaggregation": {
+    "confidence": "[확실]",
+    "status": "PASS",
+    "new_experiment": false,
+    "results": {
+      "d450": {
+        "per_arm": {
+          "G0": {
+            "ball_episodes": 256,
+            "avoid": 178,
+            "avoid_rate": 0.6953125,
+            "avoid_cp95": [
+              0.6349444578880348,
+              0.751091554839582
+            ]
+          },
+          "G1sym": {
+            "ball_episodes": 256,
+            "avoid": 231,
+            "avoid_rate": 0.90234375,
+            "avoid_cp95": [
+              0.8592195701659697,
+              0.9358003643543249
+            ]
+          },
+          "TTC_d321": {
+            "ball_episodes": 256,
+            "avoid": 169,
+            "avoid_rate": 0.66015625,
+            "avoid_cp95": [
+              0.5985808582829606,
+              0.717973127210171
+            ]
+          }
+        },
+        "comparisons": {
+          "primary": {
+            "arms": [
+              "G0",
+              "TTC_d321"
+            ],
+            "pairs": 256,
+            "both": 123,
+            "only1": 55,
+            "only2": 46,
+            "neither": 32,
+            "diff_2_minus_1": -0.03515625,
+            "mcnemar_exact_p": 0.4261600154669939,
+            "theta_only2_share": 0.45544554455445546,
+            "theta_ci95_exact": [
+              0.35600159811478516,
+              0.5575710554396796
+            ],
+            "diff_ci95_conditional_exact": [
+              -0.11362373898755233,
+              0.04542716093287215
+            ],
+            "newcombe_ci95_supplementary": [
+              -0.11167679961057855,
+              0.04194535813275965
+            ]
+          },
+          "secondary": {
+            "arms": [
+              "G1sym",
+              "TTC_d321"
+            ],
+            "pairs": 256,
+            "both": 160,
+            "only1": 71,
+            "only2": 9,
+            "neither": 16,
+            "diff_2_minus_1": -0.2421875,
+            "mcnemar_exact_p": 4.3739781822391746e-13,
+            "theta_only2_share": 0.1125,
+            "theta_ci95_exact": [
+              0.052751513145687545,
+              0.20284659191699012
+            ],
+            "diff_ci95_conditional_exact": [
+              -0.27953030428394526,
+              -0.18572088005188117
+            ],
+            "newcombe_ci95_supplementary": [
+              -0.3040252549461613,
+              -0.17934710080097327
+            ]
+          },
+          "exploratory": {
+            "arms": [
+              "G0",
+              "G1sym"
+            ],
+            "pairs": 256,
+            "both": 164,
+            "only1": 14,
+            "only2": 67,
+            "neither": 11,
+            "diff_2_minus_1": 0.20703125,
+            "mcnemar_exact_p": 1.8890284038209312e-9,
+            "theta_only2_share": 0.8271604938271605,
+            "theta_ci95_exact": [
+              0.7270412562776685,
+              0.9021581614840006
+            ],
+            "diff_ci95_conditional_exact": [
+              0.14367454498821208,
+              0.25449071156409414
+            ],
+            "newcombe_ci95_supplementary": [
+              0.14175386088311767,
+              0.27116468372195335
+            ]
+          }
+        },
+        "coverage": "All three paired tables, McNemar p, conditional CP and supplementary Newcombe intervals; per-arm counts and CP intervals. Null-event timing and cluster sensitivity are retained in archived results, not rerun by this command."
+      },
+      "d452": {
+        "H1": {
+          "pairs": 96,
+          "missing_pairs": 0,
+          "delta_right_minus_left": 0.6979166666666666,
+          "p_studentized_signflip": 0.0000049999750001249995,
+          "mc_se": 0.0000049999750001249995,
+          "t": 8.448267381973782,
+          "p_exact_signflip_sum": 1.4182370555726465e-12,
+          "t_ci95": [
+            0.5339097886067041,
+            0.8619235447266291
+          ],
+          "bootstrap_ci95": [
+            0.53125,
+            0.8645833333333334
+          ],
+          "by_block": {
+            "0": 0.625,
+            "1": 1,
+            "2": 0.75,
+            "3": 0.5,
+            "4": 0.5,
+            "5": 0.8125
+          },
+          "block_signflip_exact_p": 0.03125,
+          "block_cluster_t_ci95": [
+            0.4929363884888861,
+            0.9028969448444472
+          ],
+          "by_stratum": {
+            "0": {
+              "n": 30,
+              "delta": 0.5666666666666667
+            },
+            "1": {
+              "n": 30,
+              "delta": 0.6333333333333333
+            },
+            "2": {
+              "n": 36,
+              "delta": 0.8611111111111112
+            }
+          },
+          "p_holm": 0.000009999950000249999
+        },
+        "H2": {
+          "pairs": 96,
+          "missing_pairs": 0,
+          "delta_right_minus_left": 0.5625,
+          "p_studentized_signflip": 0.0000049999750001249995,
+          "mc_se": 0.0000049999750001249995,
+          "t": 10.611774408531353,
+          "p_exact_signflip_sum": 1.582067810090848e-15,
+          "t_ci95": [
+            0.45726488973397306,
+            0.6677351102660269
+          ],
+          "bootstrap_ci95": [
+            0.4583333333333333,
+            0.6666666666666666
+          ],
+          "by_block": {
+            "0": 0.4375,
+            "1": 0.6875,
+            "2": 0.625,
+            "3": 0.625,
+            "4": 0.5,
+            "5": 0.5
+          },
+          "block_signflip_exact_p": 0.03125,
+          "block_cluster_t_ci95": [
+            0.4608881130846395,
+            0.6641118869153605
+          ],
+          "by_stratum": {
+            "0": {
+              "n": 30,
+              "delta": 0.4
+            },
+            "1": {
+              "n": 30,
+              "delta": 0.5666666666666667
+            },
+            "2": {
+              "n": 36,
+              "delta": 0.6944444444444444
+            }
+          },
+          "p_holm": 0.000009999950000249999
+        },
+        "asymmetry": {
+          "G0": {
+            "A_left_minus_right": 0.5729166666666666,
+            "t_ci95": [
+              0.4721617194102451,
+              0.6736716139230882
+            ],
+            "bootstrap_ci95": [
+              0.46875,
+              0.6666666666666666
+            ],
+            "pairs": 96
+          },
+          "G1sym": {
+            "A_left_minus_right": 0.010416666666666666,
+            "t_ci95": [
+              -0.025527966458210267,
+              0.046361299791543596
+            ],
+            "bootstrap_ci95": [
+              -0.020833333333333332,
+              0.041666666666666664
+            ],
+            "pairs": 96
+          },
+          "TTC_d321": {
+            "A_left_minus_right": -0.125,
+            "t_ci95": [
+              -0.2539909045247364,
+              0.003990904524736383
+            ],
+            "bootstrap_ci95": [
+              -0.25,
+              0
+            ],
+            "pairs": 96
+          }
+        },
+        "side_avoid": {
+          "G0|left": {
+            "avoid": 95,
+            "n": 96
+          },
+          "G0|right": {
+            "avoid": 40,
+            "n": 96
+          },
+          "G1sym|left": {
+            "avoid": 94,
+            "n": 96
+          },
+          "G1sym|right": {
+            "avoid": 93,
+            "n": 96
+          },
+          "TTC_d321|left": {
+            "avoid": 63,
+            "n": 96
+          },
+          "TTC_d321|right": {
+            "avoid": 75,
+            "n": 96
+          }
+        },
+        "coverage": "H1/H2 registered 200,000-draw studentized sign flips, Holm(2), exact supplementary sign flips, bootstrap/t/cluster intervals, side counts, asymmetry. Mechanism signals remain archived; not recalculated here."
+      }
+    },
+    "source_sha256": {
+      "d450": "cba1a57ebdbe9febcc6d0495e3a25754e64e202b59c258135c082fc402d42b1b",
+      "d452": "58eaacb4033d4abad647a6315557df054f82c50df9272a6e4ece1853b01f53de"
+    }
+  },
+  "trajectory": {
+    "status": "PASS",
+    "traces": 96,
+    "byte_identical": true,
+    "sha256": "c395ba73f3ca2a63bb42b2fda9dc2100e98c319398bd044dfbc305b63ecba99b"
+  },
+  "original_git_status_clean": true,
+  "rendered_browser": "NOT TESTED: no connected browser",
+  "public_deployment": "NOT RUN: final user approval pending"
+}

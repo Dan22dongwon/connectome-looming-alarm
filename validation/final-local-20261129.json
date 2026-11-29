@@ -1,0 +1,39 @@
+{
+  "confidence": "[확실]",
+  "verified_at": "2026-11-29T09:15:39.384Z",
+  "checks": [
+    {
+      "name": "release_checksums",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "built_site_links_http",
+      "exit_code": 0,
+      "stdout": "{\n  \"confidence\": \"[\\ud655\\uc2e4]\",\n  \"status\": \"PASS\",\n  \"existing_artifact_paths_checked\": 2778,\n  \"errors\": [],\n  \"http\": [\n    {\n      \"path\": \"index.html\",\n      \"status\": 200,\n      \"bytes\": \"1375\"\n    },\n    {\n      \"path\": \"app.js\",\n      \"status\": 200,\n      \"bytes\": \"26992\"\n    },\n    {\n      \"path\": \"style.css\",\n      \"status\": 200,\n      \"bytes\": \"7415\"\n    },\n    {\n      \"path\": \"experiments/manifest.json\",\n      \"status\": 200,\n      \"bytes\": \"2793033\"\n    },\n    {\n      \"path\": \"data/d450_episodes.csv\",\n      \"status\": 200,\n      \"bytes\": \"141570\"\n    },\n    {\n      \"path\": \"media/featured.mp4\",\n      \"status\": 200,\n      \"bytes\": \"175561\"\n    },\n    {\n      \"path\": \"figures/d450-avoid.svg\",\n      \"status\": 200,\n      \"bytes\": \"32875\"\n    },\n    {\n      \"path\": \"README.md\",\n      \"status\": 200,\n      \"bytes\": \"7166\"\n    }\n  ],\n  \"scope\": \"Manifest-linked existing files and representative HTTP responses; DOM tests cover rendered-link construction. Not browser rendering.\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "web_dom",
+      "exit_code": 0,
+      "stdout": "\n> test:web\n> node tests/web_dom.mjs\n\n{\"status\":\"PASS\",\"checks\":17,\"fetches\":7,\"canvas_operations\":8594,\"scope\":\"DOM navigation/search/detail/pagination/archive switch/trajectory selection and time/synchronized play requests/26 figures/internal files; no rendered-browser or actual video-playback claim\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "git_diff_check",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "python_tests",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_d450_registered_primary_negative_and_secondary (test_release.ReleaseTests.test_d450_registered_primary_negative_and_secondary) ... ok\ntest_d452_registered_reaggregation (test_release.ReleaseTests.test_d452_registered_reaggregation) ... ok\ntest_duplicate_and_unknown_outcomes_fail (test_release.ReleaseTests.test_duplicate_and_unknown_outcomes_fail) ... ok\ntest_gzip_archives_integrity (test_release.ReleaseTests.test_gzip_archives_integrity) ... ok\ntest_integrity_and_paper_numbers (test_release.ReleaseTests.test_integrity_and_paper_numbers) ... ok\ntest_manifest_is_exhaustive_for_archived_results (test_release.ReleaseTests.test_manifest_is_exhaustive_for_archived_results) ... ok\ntest_media_have_source_and_verified_pairing (test_release.ReleaseTests.test_media_have_source_and_verified_pairing) ... ok\ntest_missing_row_fails_not_silently_dropped (test_release.ReleaseTests.test_missing_row_fails_not_silently_dropped) ... ok\ntest_no_restricted_binaries_in_release (test_release.ReleaseTests.test_no_restricted_binaries_in_release) ... ok\ntest_no_unexecuted_simulation_pass (test_release.ReleaseTests.test_no_unexecuted_simulation_pass) ... ok\ntest_recorded_trajectory_coverage (test_release.ReleaseTests.test_recorded_trajectory_coverage) ... ok\ntest_reproduction_never_overwrites_output (test_release.ReleaseTests.test_reproduction_never_overwrites_output) ... ok\ntest_unique_ids_and_links (test_release.ReleaseTests.test_unique_ids_and_links) ... ok\ntest_wrong_outcome_fails_stored_comparison (test_release.ReleaseTests.test_wrong_outcome_fails_stored_comparison) ... ok\ntest_compressed_private_email_is_detected (test_security.SecurityTests.test_compressed_private_email_is_detected) ... ok\ntest_credential_is_detected (test_security.SecurityTests.test_credential_is_detected) ... ok\ntest_public_source_url_and_loopback_are_allowed (test_security.SecurityTests.test_public_source_url_and_loopback_are_allowed) ... ok\ntest_truncated_gzip_fails_closed (test_security.SecurityTests.test_truncated_gzip_fails_closed) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 1.622s\n\nOK\n"
+    }
+  ],
+  "rendered_browser": "NOT TESTED",
+  "cloud_actions": "NOT TESTED",
+  "public_deployment": "NOT RUN"
+}

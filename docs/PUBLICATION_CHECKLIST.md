@@ -10,7 +10,8 @@
 - [x] Private endpoint/account findings redacted in the release copy, never in the original.
 - [x] File scan, CPU/DOM/link/video checks recorded in SECURITY_LICENSE_REVIEW.md and VALIDATION.md.
 - [ ] Actual rendered-browser and mobile playback inspection (no UI browser connected).
-- [ ] Final fresh-Git-history scan attestation after committing.
+- [x] Fresh-Git-history scan of snapshot c34ea46: 2,870 blobs/commits, one commit, no findings (validation/security-history-c34ea46.json). Recheck the exact final HEAD before publication.
+- [x] SHA256SUMS prepared for the complete release tree; CPU and Pages workflows verify checksums, full history and site links before passing.
 - [ ] User approves the named, non-blind public release, recorded-video distribution and new repository name.
 - [ ] Create a new repository only; never change visibility of the original private repository.
 - [ ] Publish the audited snapshot and set PUBLICATION_APPROVED=true for the manual Pages workflow.

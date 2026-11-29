@@ -87,3 +87,5 @@ See [CITATION.cff](CITATION.cff). No DOI/preprint URL is invented. Code: MIT. Re
 ~~~bash
 .venv/bin/python -I -B scripts/verify_raw.py --out output/raw-hit-check.json
 ~~~
+
+[확실] Verify the complete cloned release with `sha256sum --check --strict SHA256SUMS`. [Release checksums](SHA256SUMS) and the [latest local validation](validation/resume-20261129.json) accompany the snapshot. CPU and Pages workflows enforce checksums, full public-history scanning and artifact-link checks before passing.

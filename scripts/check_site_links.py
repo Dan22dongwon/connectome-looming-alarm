@@ -2,7 +2,7 @@
 import argparse,json,re,urllib.request
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1];SITE=ROOT/'dist'
-paths=set();errors=[]
+paths={'SHA256SUMS','validation/resume-20261129.json','validation/security-history-c34ea46.json'};errors=[]
 m=json.loads((ROOT/'experiments/manifest.json').read_text())
 for r in m['records']:
  paths.update([r['result'],*r['code'],*r['media'],*r.get('input_files',[]),*[f['file'] for f in r['figures']]])

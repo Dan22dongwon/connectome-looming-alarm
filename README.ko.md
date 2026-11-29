@@ -67,3 +67,5 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 [확실] 코드 MIT, 연구 결과·그림·영상 CC BY-NC 4.0. 제3자 권리는 [NOTICE](NOTICE)를 따릅니다. 공개 전환·Pages 배포·원고 PDF 공개는 아직 실행하지 않았습니다. 새 독립 과학 실험도 수행하지 않았습니다.
 
 [확실] 원본 수치 NPZ 66개(106.1 MB)도 data/recorded_npz/에 바이트 동일하게 포함했습니다. `python -I -B scripts/verify_raw.py --out output/raw-hit-check.json`으로 2,112행 전체를 직접 대조할 수 있습니다. 로봇 자산·정책 가중치는 포함하지 않습니다.
+
+[확실] 전체 공개본 무결성은 저장소 루트에서 `sha256sum --check --strict SHA256SUMS`로 검사한다. [파일별 해시](SHA256SUMS)와 [2026-11-29 재검증 기록](validation/resume-20261129.json)을 제공하며, CPU·Pages 작업은 해시·전체 공개 Git 이력·산출물 링크 검사 통과를 요구한다.
