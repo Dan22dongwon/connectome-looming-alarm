@@ -1,6 +1,6 @@
 # External inputs, licenses and access
 
-[확실] Reviewed against primary sources on 2026-11-29. This package ships research outputs and project code, not upstream asset binaries. Publication remains pending user approval.
+[확실] Reviewed against primary sources on 2026-11-29. This package ships research outputs and project code, not upstream asset binaries. The public artifact is scoped to noncommercial research.
 
 | Input | Recorded source / access | Treatment |
 |---|---|---|
@@ -23,4 +23,4 @@
 
 [추정] A research site may identify the author's company as an affiliation. Use that primarily seeks commercial advantage, including marketing a company, selling a product or generating sales leads, requires a separate permission assessment. Free access and an academic label alone do not establish noncommercial use. The release is prepared for research and independent verification. Obtain written permission from the applicable rights holders before reusing covered material for company promotion.
 
-[확실] The 110 indexed D336/D341 clips are existing project-generated Isaac Sim recordings. They include a rendered Unitree robot. The Unitree [BSD-3-Clause notice](https://github.com/isaac-sim/IsaacLab/blob/main/docs/licenses/assets/unitree-license.txt) is retained and does not permit implying endorsement. The [NVIDIA Isaac Sim license FAQ](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/common/license-faq.html) distinguishes distribution of simulation outputs such as videos from redistribution of the simulator and additional assets. Only the captured outputs are in the local candidate. Runtime, robot models and policy checkpoints stay outside this release. Publication of all 110 recordings remains pending explicit approval.
+[확실] The 110 indexed D336/D341 clips are existing project-generated Isaac Sim recordings. They include a rendered Unitree robot. The Unitree [BSD-3-Clause notice](https://github.com/isaac-sim/IsaacLab/blob/main/docs/licenses/assets/unitree-license.txt) is retained and does not permit implying endorsement. The [NVIDIA Isaac Sim license FAQ](https://docs.isaacsim.omniverse.nvidia.com/6.2.0/common/license-faq.html) distinguishes distribution of simulation outputs such as videos from redistribution of the simulator and additional assets. Only the captured outputs are in the local candidate. Runtime, robot models and policy checkpoints stay outside this release. The research release includes all 110 recordings under the approved noncommercial publication scope.

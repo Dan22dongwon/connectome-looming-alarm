@@ -1,6 +1,6 @@
 # Deployment after explicit approval
 
-[확실] Prepared for a new public repository named connectome-looming-alarm. Existing private repository visibility and history must remain unchanged. No repository has been created or pushed for this task.
+[확실] The approved snapshot is maintained in the separate [public repository](https://github.com/Dan22dongwon/connectome-looming-alarm) and [GitHub Pages site](https://dan22dongwon.github.io/connectome-looming-alarm/). These instructions apply to that repository.
 
 The GitHub connector verified the account but exposes no repository-creation or Pages-configuration tool. The local GitHub CLI successfully authenticated; observed scopes include repo and workflow. Personal-repository creation is expected to be available, but no creation mutation was used to test it. Organization permissions were not established. Authentication evidence is recorded without tokens or private email.
 

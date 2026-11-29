@@ -2,7 +2,7 @@
 
 [확실] 논문: **A connectome-derived looming alarm in a humanoid dodging loop: alarm source, decoder symmetry, and the limits of a hemisphere-level input model**. 저자: Dongwon Park, EMSYS Robotics(D365 공개 저자 정보 확정 기록). 기준 과학 감사 커밋은 **53c833f23ec958aae718705f0c674b6f70a342a6**입니다.
 
-이 디렉터리는 기존 비공개 저장소의 이력을 복제하지 않은 별도 공개 준비본입니다. 기존 논문·원자료·결과·사전등록은 수정하지 않았습니다. **공개 GitHub·웹사이트 주소는 아직 없으며 최종 공개 승인을 기다립니다.**
+이 디렉터리는 기존 비공개 저장소의 이력을 복제하지 않은 별도 공개 스냅숏입니다. [공개 연구 사이트](https://dan22dongwon.github.io/connectome-looming-alarm/) · [GitHub 저장소](https://github.com/Dan22dongwon/connectome-looming-alarm) · [검토 기준 릴리스](https://github.com/Dan22dongwon/connectome-looming-alarm/releases/tag/v1.0.0).
 
 ![기존 물리 시뮬레이션 녹화](media/poster.jpg)
 
@@ -64,7 +64,7 @@ python3 scripts/preview_site.py
 
 [외부 자산](docs/EXTERNAL_ASSETS.md)의 접근 절차·권리 제한을 확인하십시오. 원래 정책 체크포인트, 주석 유래 그래프 표, 시뮬레이터 자산은 포함하지 않습니다. reference 코드는 경로를 가린 역사적 스냅숏이며, 모든 과거 실행기가 즉시 실행된다고 보장하지 않습니다.
 
-[확실] 코드 MIT, 연구 결과·그림·영상 CC BY-NC 4.0. 제3자 권리는 [NOTICE](NOTICE)를 따릅니다. 공개 전환·Pages 배포·원고 PDF 공개는 아직 실행하지 않았습니다. 새 독립 과학 실험도 수행하지 않았습니다.
+[확실] 코드 MIT, 연구 결과·그림·영상 CC BY-NC 4.0. 제3자 권리는 [NOTICE](NOTICE)를 따릅니다. 공개 사이트에서 기존 실험 기록과 재현 명령을 제공합니다. 원고 PDF는 별도 배포 대상입니다. 새 독립 과학 실험도 수행하지 않았습니다.
 
 [확실] 원본 수치 NPZ 66개(106.1 MB)도 data/recorded_npz/에 바이트 동일하게 포함했습니다. `python -I -B scripts/verify_raw.py --out output/raw-hit-check.json`으로 2,112행 전체를 직접 대조할 수 있습니다. 로봇 자산·정책 가중치는 포함하지 않습니다.
 

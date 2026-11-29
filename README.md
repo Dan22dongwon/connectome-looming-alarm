@@ -9,7 +9,7 @@ A pre-registered closed-loop study with a fixed readout *procedure*.
 
 [Watch an existing simulator recording](media/featured.mp4) · [Browse the local website](#website) · [한국어](README.ko.md)
 
-**Public website and repository URLs: pending final publication approval.** No public URL is claimed. The project is prepared for GitHub Pages with relative URLs and no external CDN.
+[Open the public research atlas](https://dan22dongwon.github.io/connectome-looming-alarm/) · [GitHub repository](https://github.com/Dan22dongwon/connectome-looming-alarm) · [Immutable reviewed snapshot](https://github.com/Dan22dongwon/connectome-looming-alarm/releases/tag/v1.0.0).
 
 ## What the evidence says
 

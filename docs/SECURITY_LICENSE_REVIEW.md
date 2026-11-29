@@ -1,6 +1,6 @@
 # Prepublication security and license review
 
-[확실] The original research repository is read-only for this task. This package has separate files and will have fresh Git history. Publication is pending explicit final approval.
+[확실] The original research repository is read-only for this task. The public snapshot has separate files and its own Git history. The author approved the named noncommercial research release.
 
 Initial scan covered 2,601 text/decompressed files. It found five private-account mentions and six concrete private-network endpoint mentions in six files; the remaining three IP matches were the public CGNAT CIDR constant in networking code. The concrete endpoints/account mentions were redacted in the public copy. No credential-shaped value was found in that scan. A final scan including all new files, decompressed reports, Git blobs and commit metadata is required below before publication.
 
@@ -10,8 +10,8 @@ Initial scan covered 2,601 text/decompressed files. It found five private-accoun
 
 [불확실] Pattern scans cannot establish absence of every possible secret or contractual restriction. Scope and actual findings are documented; no claim of exhaustive legal certification is made. The reference snapshot includes historical scientific plans and decisions, not original private Git objects. A public commit hash cannot independently prove the time of an earlier private preregistration.
 
-Final file scan: PASS, 2,889 files inspected including decompressed reports, no findings, no file over 10 MB (validation/security-files.json). All 66 NPZ payloads were numeric-only and their ZIP member metadata was checked. PNG/JPEG metadata (27 files) and mp4 tags (111 files including the featured alias) had no findings. Full fresh-Git-history scanning follows the snapshot commit; its attestation is recorded separately. No public upload has occurred.
+Final file scan: PASS, 2,889 files inspected including decompressed reports, no findings, no file over 10 MB (validation/security-files.json). All 66 NPZ payloads were numeric-only and their ZIP member metadata was checked. PNG/JPEG metadata (27 files) and mp4 tags (111 files including the featured alias) had no findings. Full fresh-Git-history scanning follows the snapshot commit; its attestation is recorded separately. That scan preceded publication.
 
 [확실] Resume scan on 2026-11-29: PASS, 2,893 files and all 2,870 blobs/commits reachable from the one-commit public snapshot c34ea462f492559fec771d7551495f730288ccdf. Zero findings and zero files over 10 MB. See validation/security-history-c34ea46.json. CPU and Pages workflows now fetch full public history and run the same scan. New commits require a new scan before publication; this report does not silently cover future changes.
 
-[확실] The author explicitly approved the business email already stored in the candidate Git history. The existing two commits and their authorship remain intact. This approval covers that contact only; creating a public repository, pushing the candidate, publishing Pages and distributing the 110 recordings still require explicit authorization.
+[확실] The author explicitly approved the business email already stored in the candidate Git history. The existing two commits and their authorship remain intact. The subsequent publication approval covered the separate public repository, Git push, Pages and the 110 recordings for noncommercial research.
