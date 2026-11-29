@@ -48,10 +48,10 @@ This recalculates D450 endpoints and D452 registered statistics, including 200,0
 
 ~~~bash
 python3 scripts/build_site.py
-python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
+python3 scripts/preview_site.py
 ~~~
 
-Then open **http://127.0.0.1:8765/**. Seven views: Home, Experiments, Compare, Results, Reproduce, Data & Code, Limitations. Compare includes 110 existing physics recordings and recorded-state visualizations of all 32 D450 block-0 ball pairs, each under G0/G1sym/TTC. The latter are clearly labelled trajectories, not simulator renders.
+Then open **http://127.0.0.1:8767/connectome-looming-alarm/**. Seven views: Home, Experiments, Compare, Results, Reproduce, Data & Code, Limitations. Compare includes 110 existing physics recordings and recorded-state visualizations of all 32 D450 block-0 ball pairs, each under G0/G1sym/TTC. The latter are clearly labelled trajectories, not simulator renders.
 
 ## Data → code → paper
 

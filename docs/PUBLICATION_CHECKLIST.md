@@ -6,13 +6,13 @@
 - [x] Full tracked-result and complete report inventories; failed/negative/historical records retained.
 - [x] D450/D452 supported CPU reaggregation matches stored outputs; new-environment run completed.
 - [x] Excluded pretrained policies, robot/simulator binaries, raw FlyWire/annotation parquet and manuscript PDFs.
-- [x] Approved author identity traced to the D365 decision record. Personal email is not published.
+- [x] Author identity and business email expressly approved. The approved address remains in public-candidate Git metadata.
 - [x] Private endpoint/account findings redacted in the release copy, never in the original.
 - [x] File scan, CPU/DOM/link/video checks recorded in SECURITY_LICENSE_REVIEW.md and VALIDATION.md.
-- [ ] Actual rendered-browser and mobile playback inspection (no UI browser connected).
+- [x] Actual Chromium inspection at 1440/768/390 px; keyboard skip/menu/controls and sampled play, pause, seek and restart on the official local preview.
 - [x] Fresh-Git-history scan of snapshot c34ea46: 2,870 blobs/commits, one commit, no findings (validation/security-history-c34ea46.json). Recheck the exact final HEAD before publication.
 - [x] SHA256SUMS prepared for the complete release tree; CPU and Pages workflows verify checksums, full history and site links before passing.
-- [ ] User approves the named, non-blind public release, recorded-video distribution and new repository name.
+- [ ] User authorizes the named non-blind release, all 110 recordings, the new repository, Git push and GitHub Pages for noncommercial research.
 - [ ] Create a new repository only; never change visibility of the original private repository.
 - [ ] Publish the audited snapshot and set PUBLICATION_APPROVED=true for the manual Pages workflow.
 - [ ] Confirm public URL, videos, downloads and mobile page after deployment; record only actual URLs.
