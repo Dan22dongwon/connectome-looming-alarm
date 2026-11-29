@@ -49,6 +49,8 @@ python3 scripts/preview_site.py
 
 브라우저에서 **http://127.0.0.1:8767/connectome-looming-alarm/** 를 엽니다. 실험 검색, 같은 에피소드 비교, 통계·출처·재현 안내를 제공합니다. 기존 물리 시뮬레이션 녹화 110편과 D450의 32개 동일 에피소드에 대한 세 조건의 기록 궤적이 있습니다. 궤적 시각화는 새 물리 시뮬레이터 영상으로 소개하지 않습니다.
 
+**인터랙티브 실험실 (로컬 전용).** 여덟 번째 화면 `#lab`에서 3D로 공을 배치하고 발사하면, 본인 컴퓨터에서 실제 폐루프(Isaac Lab 물리, 연구 GF/TTC 작업자, R0clip G1 정책)가 돕니다. 실행 명령은 `python3 lab/backend/lab_server.py`입니다. 발사할 때마다 탐색적 실행으로 표시되며 D450/D452 결과와 섞이지 않습니다. 정적 호스트에서는 계산하지 않고, 화면에도 그렇게 밝힙니다. [lab/README.md](lab/README.md)와 [lab/PAGES_FEASIBILITY.md](lab/PAGES_FEASIBILITY.md)를 보십시오.
+
 ## 전수 목록과 검증 기록
 
 [목록](experiments/manifest.json)은 19개 저장 계열의 결과 기록 441개를 포함합니다. 독립 실험 441회로 세지 않습니다. [보고서 목록](experiments/report-inventory.json)은 초기 P1~P4 기록 62개를 포함한 JSON/CSV 1,554개를 보존합니다. 성공·실패·정정 전 분석을 삭제하지 않습니다.

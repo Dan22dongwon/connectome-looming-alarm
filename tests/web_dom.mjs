@@ -12,6 +12,7 @@ w.HTMLCanvasElement.prototype.getContext=()=>new Proxy({}, {get:(_,k)=>(...args)
 w.HTMLMediaElement.prototype.play=function(){this.dataset.playRequested='yes';return Promise.resolve()};
 w.fetch=async p=>{const u=new URL(p,w.location.href);assert.equal(u.origin,w.location.origin);const f=path.resolve(dist,'.'+u.pathname);assert.ok(f.startsWith(dist+path.sep));requests.push(u.pathname);try{const b=await fs.readFile(f);return {ok:true,status:200,json:async()=>JSON.parse(b)}}catch{return {ok:false,status:404}}};
 w.addEventListener('error',e=>errors.push(e.message));
+w.eval(await fs.readFile(path.join(dist,'lab.js'),'utf8'));
 const js=await fs.readFile(path.join(dist,'app.js'),'utf8');
 await w.eval('(async()=>{'+js+'\n})()');
 const tick=()=>new Promise(r=>setTimeout(r,20));
@@ -36,6 +37,11 @@ Object.defineProperty(w,'innerWidth',{value:390,configurable:true});w.dispatchEv
 await route('results');assert.equal(doc.querySelectorAll('.plot-card img').length,26);checks++;
 for(const routeName of ['reproduce','data','limitations','home']){await route(routeName);assert.ok(doc.querySelector('h1').textContent.length>10);checks++}
 await route('data');assert.equal(doc.querySelectorAll('a[href^="data/recorded_npz/"]').length,66);checks++;
+// [확실] Interactive Lab in static mode: no server answers, so launching must be disabled and labelled as no computation
+await route('lab');await wait(()=>/STATIC PAGE · NO COMPUTATION/.test(doc.querySelector('#lab-mode')?.textContent||''));
+assert.equal(doc.querySelector('#lab-launch').disabled,true);assert.ok(doc.querySelector('#lab-results').hidden);
+assert.ok(doc.querySelector('.lab-pages').textContent.includes('No, not the same computation'));checks++;
+const bd=doc.querySelector('#bearing_deg');bd.value='40';bd.dispatchEvent(new w.Event('input'));assert.match(doc.querySelector('#lab-envelope').textContent,/may never be seen/);checks++;
 assert.deepEqual(errors,[]);checks++;
 const links=new Set([...doc.querySelectorAll('[href],[src]')].map(e=>e.getAttribute('href')||e.getAttribute('src')).filter(x=>x&&!x.startsWith('#')&&!x.includes(':')));
 for(const p of links)await fs.access(path.join(dist,p));checks++;
