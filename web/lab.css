@@ -50,3 +50,8 @@
 .lab-h3{font-size:17px;margin-top:22px}
 .lab-run-pick{display:flex;gap:10px;align-items:center;font-size:14px;margin:0 0 12px}.lab-run-pick select{padding:6px 8px}
 .badge-btn{font:11px var(--mono);padding:4px 8px;margin:0 5px 7px 0;border-color:#b9a7dc;background:#fff}
+.rp-asked{border:1px solid #e0c27a;background:#fdf7e8;border-radius:6px;padding:10px 14px;margin:0 0 10px;font-size:14px}
+.rp-asked.ok{border-color:#b9a7dc;background:#f4f0fb}
+.rp-stale{border:2px solid #b3261e;background:#fbeeee;border-radius:6px;padding:10px 14px;margin:0 0 10px;font-size:14px}
+.rp-dim{opacity:.45;filter:grayscale(.6)}
+.lab-run-pick{flex-wrap:wrap}.lab-run-pick select{max-width:100%;min-width:0}

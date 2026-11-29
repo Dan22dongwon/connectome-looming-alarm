@@ -64,12 +64,13 @@ function view() {
     <div class="lab-results-head"><div><p class="eyebrow replay">Recorded replay · registered run · not a new computation</p><h2 id="rp-title">Recorded balls</h2></div><div id="rp-links" class="lab-downloads"></div></div>
     <label class="lab-run-pick">Recorded run <select id="rp-run"><option value="d450">D450 confirmation run · 256 balls</option><option value="d452">D452 mirror-pair run · 96 pairs = 192 balls</option></select></label>
     <div id="rp-match" class="lab-match" aria-live="polite"></div>
+    <div id="rp-stale" class="rp-stale" role="status" hidden></div>
     <div id="rp-table"></div>
     <div class="lab-grid2">
       <figure class="frame lab-camera"><figcaption><strong>Recorded launch conditions</strong> <span class="muted" id="rp-map-n">recorded balls · colour = outcome of</span> <select id="rp-map-arm"></select><br><small>Every point is an archived episode (10 m/s, 6 m, aim ±0.15 m). The cross is your setting. Click a point to replay it.</small></figcaption><canvas id="rp-map" width="560" height="360" aria-label="Map of recorded launch conditions"></canvas></figure>
       <div class="frame lab-now" id="rp-now"><p class="muted">Pick a recorded ball to see its signals.</p></div>
     </div>
-    <figure class="frame lab-timeline"><figcaption><strong>Recorded signals</strong> <span class="muted">condition:</span> <select id="rp-arm"></select></figcaption>
+    <figure class="frame lab-timeline lab-replay-signals"><figcaption><strong>Recorded signals</strong> <span class="muted">condition:</span> <select id="rp-arm"></select></figcaption>
       <canvas id="rp-timeline" width="1200" height="470" aria-label="Recorded time series"></canvas>
       <p class="caption">Archived per-step values (20 ms) of the registered run: alarm score, latch, decoded side, L4 command, robot root and ball contact. Camera crops, instantaneous GF spikes and limb positions were not recorded in that run, so they are not shown. Nothing here is recomputed.</p></figure>
   </section>
@@ -494,7 +495,7 @@ function setMode(m, push = true) {
   document.querySelectorAll('input[name=arm]').forEach(cb => { cb.disabled = m === 'replay'; });
   $('#lab-mode-note').textContent = m === 'replay' ? 'Recorded replay always shows the three registered conditions on the same ball (NO-DODGE was not part of D450/D452). The seed is fixed by the registered plan.' :
     m === 'local' ? 'Each launch runs the frozen research loop on this machine and is labelled exploratory.' : 'Not available: no remote service is deployed.';
-  $('#lab-3d-caption').textContent = m === 'replay' ? 'Recorded replay: the figure is a schematic placed by the recorded root pose (limb positions were not recorded). Ball positions are the recorded PhysX ball.' :
+  $('#lab-3d-caption').textContent = m === 'replay' ? 'Recorded replay: each condition is a neutral marker at the recorded robot root position, with a tick for its heading. Limb motion was not recorded, so none is drawn. Ball positions are the recorded PhysX ball.' :
     'Before a run, the robot is a placeholder marker. After a run, the figure is drawn from recorded simulator body positions (a skeleton, not a mesh render).';
   const slider = $('#lab-time'), act = active();
   slider.disabled = !act; $('#lab-playbtn').disabled = !act; slider.max = act ? maxStep() : 0;
@@ -526,8 +527,18 @@ function unsupported(c) {
   return why;
 }
 
+function refreshStale() {
+  const p = S.replayParams, c = S.cfg, el = $('#rp-stale');
+  if (!el) return;
+  const stale = !!(S.replay && p && ['bearing_deg', 'aim_dy_m', 'distance_m', 'speed_m_s', 'launch_s'].some(k => Math.abs(c[k] - p[k]) > 1e-6));
+  el.hidden = !stale;
+  document.querySelectorAll('#rp-table, #rp-now, .lab-replay-signals').forEach(n => n.classList.toggle('rp-dim', stale));
+  if (stale) el.innerHTML = `<b>Settings changed. The panels below still show recorded ball b${S.replay.block}·e${S.replay.env}</b> (bearing ${fmt(p.bearing_deg, 2)}°, aim ${fmt(p.aim_dy_m, 2)} m, launch ${fmt(p.launch_s, 2)} s). They are not results for your new setting.`;
+}
+
 function refreshMatch() {
   if (!S.rindex) return;
+  refreshStale();
   const c = S.cfg, why = unsupported(c), box = $('#rp-match');
   if (why.length) {
     S.matches = {ok: false, why};
@@ -546,18 +557,25 @@ function refreshMatch() {
 }
 const outcomeMark = o => o === 'avoid' ? '<span class="good">avoid</span>' : '<span class="bad">hit</span>';
 
-async function loadBall(file) {
+async function loadBall(file, requested = {...S.cfg}) {
   const r = await fetch(rbase() + file).catch(() => null);
   if (!r || !r.ok || !S.alive()) { $('#rp-match').insertAdjacentHTML('afterbegin', '<p class="bad">Could not load ' + esc(file) + '</p>'); return; }
   const d = await r.json();
   d.steps = d.arms.G0.alarm.length; d.file = file;
   S.replay = d; S.step = Math.max(0, d.launch_step - 10); S.playing = false;
+  // [확실] the editor now shows the recorded ball's own parameters; what the visitor had set is kept for comparison
+  S.replayParams = {bearing_deg: d.bearing_deg, aim_dy_m: d.aim_dy_m, distance_m: d.distance_m, speed_m_s: d.speed_m_s, launch_s: round(d.launch_step * 0.02, 2)};
+  const asked = requested, diffs = [];
+  if (Math.abs(asked.bearing_deg - d.bearing_deg) > 1e-6) diffs.push(`bearing ${fmt(asked.bearing_deg, 2)}° → ${fmt(d.bearing_deg, 2)}°`);
+  if (Math.abs(asked.launch_s - S.replayParams.launch_s) > 1e-6) diffs.push(`launch ${fmt(asked.launch_s, 2)} s → ${fmt(S.replayParams.launch_s, 2)} s`);
+  if (Math.abs(asked.aim_dy_m - d.aim_dy_m) > 1e-6) diffs.push(`aim ${fmt(asked.aim_dy_m, 2)} m → ${fmt(d.aim_dy_m, 2)} m`);
+  setCfg(S.replayParams, false);
   const slider = $('#lab-time'); slider.max = d.steps - 1; slider.disabled = false; $('#lab-playbtn').disabled = false;
   $('#rp-title').textContent = `${d.run ? d.run.toUpperCase() + ' · ' : ''}Recorded ball b${d.block}·e${d.env}${d.pair ? ' · pair ' + d.pair : ''} · bearing ${fmt(d.bearing_deg, 2)}° · aim ${fmt(d.aim_dy_m, 2)} m · launch ${fmt(d.launch_step * 0.02, 2)} s`;
   $('#rp-links').innerHTML = `<a class="button" href="${rbase() + esc(file)}" download>Replay data (JSON)</a>` + RARMS.map(a => `<a class="button" href="${esc(d.arms[a].source.npz)}" download>${ARM_NAME[a]} source npz</a>`).join('');
   const thr = S.rindex.thresholds;
   const partner = d.pair ? S.rindex.balls.find(b => b.pair === d.pair && b.file !== file) : null;
-  $('#rp-table').innerHTML = `<div class="lab-badges"><span class="badge replaybadge">Recorded replay · registered ${esc((d.run || S.rrun).toUpperCase())} run</span>${partner ? `<button class="badge-btn" id="rp-partner">Open mirror partner (${esc(partner.side)}, ${fmt(partner.bearing_deg, 2)}°)</button>` : ''}<span class="badge">Not a new computation</span><span class="badge">Same ball for all three conditions</span></div>
+  $('#rp-table').innerHTML = (diffs.length ? `<div class="rp-asked"><b>Shown: a recorded ball, not your setting.</b> No recorded ball has exactly the setting you chose; the nearest one differs in ${diffs.map(esc).join(', ')}. The editor now shows the recorded ball's own values. Every outcome and curve below belongs to that recorded episode. None of it is a result for the setting you chose, which would need a new computation.</div>` : `<div class="rp-asked ok"><b>Shown: the recorded ball that matches your setting.</b></div>`) + `<div class="lab-badges"><span class="badge replaybadge">Recorded replay · registered ${esc((d.run || S.rrun).toUpperCase())} run</span>${partner ? `<button class="badge-btn" id="rp-partner">Open mirror partner (${esc(partner.side)}, ${fmt(partner.bearing_deg, 2)}°)</button>` : ''}<span class="badge">Not a new computation</span><span class="badge">Same ball for all three conditions</span></div>
   <div class="table-wrap"><table><thead><tr><th>Condition</th><th>Recorded outcome</th><th>Alarm</th><th>Lead</th><th>Decoded ball side</th><th>Dodge</th><th>Threshold</th><th>Source (env ${d.env})</th></tr></thead><tbody>${RARMS.map(a => { const x = d.arms[a], i = x.alarm.indexOf(1), ci = x.cmd_cms.findIndex(v => v !== 0);
     return `<tr><td><span class="swatch" style="background:${ARM_COLOR[a]}"></span>${ARM_NAME[a]}</td><td>${x.outcome === 'hit' ? '<b class="bad">HIT</b>' : '<b class="good">avoided</b>'}${x.fell ? ' · fell' : ''}</td><td>${x.first_alarm_step == null ? '—' : fmt(x.first_alarm_step * 0.02, 2, ' s')}</td><td>${fmt(x.lead_s, 2, ' s')}</td><td>${i < 0 ? '—' : x.side[i] > 0 ? 'left' : x.side[i] < 0 ? 'right' : '—'}</td><td>${ci < 0 ? '—' : x.cmd_cms[ci] > 0 ? 'left (+y)' : 'right (−y)'}</td><td>${fmt(thr[a].value, 6)}</td><td><code>${esc(x.source.npz.split('/').pop())}</code> <small class="muted">sha ${esc(x.source.sha256.slice(0, 10))}…</small></td></tr>`; }).join('')}</tbody></table></div>
   <p class="caption">Outcome, alarm step and lead come from the registered episode table (<code>data/${esc(d.run || S.rrun)}_episodes.csv</code>); the curves come from the archived npz of the same episode. Alarm time = first latched step × 20 ms, the same convention as the local lab.</p>`;
@@ -574,14 +592,14 @@ function replayFrame(d, a) {     // robot frame at launch: rotate world axes by 
 function drawReplay3d(g, P, cv) {
   const d = S.replay, k = Math.min(S.step, d.steps - 1);
   RARMS.forEach((a, j) => {
+    // [확실] neutral marker only: recorded root position and heading. Limb motion was not recorded, so none is drawn.
     const x = d.arms[a], tf = replayFrame(d, a), r = tf(x.root_mm[k]), yaw = (x.yaw_cdeg[k] - x.yaw_cdeg[d.launch_step]) / 100 * Math.PI / 180;
-    const col = ARM_COLOR[a], lat = [-Math.sin(yaw) * 0.17, Math.cos(yaw) * 0.17];
-    g.strokeStyle = col; g.lineWidth = 4; g.lineCap = 'round'; g.globalAlpha = 0.9;
-    const pel = [r[0], r[1], r[2]], neck = [r[0], r[1], r[2] + 0.45];
-    line3(g, P, pel, neck);
-    line3(g, P, [neck[0] - lat[0], neck[1] - lat[1], neck[2]], [neck[0] + lat[0], neck[1] + lat[1], neck[2]]);
-    for (const sgn of [-1, 1]) line3(g, P, [pel[0] + sgn * lat[0] * 0.6, pel[1] + sgn * lat[1] * 0.6, pel[2]], [pel[0] + sgn * lat[0] * 0.7, pel[1] + sgn * lat[1] * 0.7, 0.02]);
-    const h = P([neck[0], neck[1], neck[2] + 0.2]); if (h) { g.fillStyle = col; g.beginPath(); g.arc(h[0], h[1], 7, 0, 7); g.fill(); }
+    const col = ARM_COLOR[a], fwd = [Math.cos(yaw) * 0.3, Math.sin(yaw) * 0.3];
+    g.strokeStyle = col; g.lineWidth = 5; g.lineCap = 'round'; g.globalAlpha = 0.85;
+    const base = [r[0], r[1], 0], top = [r[0], r[1], 1.25], neck = top;
+    line3(g, P, base, top);
+    g.lineWidth = 2; line3(g, P, [r[0], r[1], 1.0], [r[0] + fwd[0], r[1] + fwd[1], 1.0]);
+    const h = P(top); if (h) { g.fillStyle = col; g.beginPath(); g.arc(h[0], h[1], 5, 0, 7); g.fill(); }
     g.globalAlpha = 0.55; g.lineWidth = 1.5;
     for (let i = 1; i <= k; i++) { const p0 = tf(x.root_mm[i - 1]), p1 = tf(x.root_mm[i]); line3(g, P, [p0[0], p0[1], 0.01], [p1[0], p1[1], 0.01]); }
     g.globalAlpha = 1;
@@ -589,7 +607,7 @@ function drawReplay3d(g, P, cv) {
     if (b) { const q = P(b); if (q) { const rad = Math.max(3, cv.height * 1.1 * 0.11 / q[2]); g.fillStyle = x.hit[k] ? '#b3261e' : '#ffb000'; g.strokeStyle = col; g.lineWidth = 2; g.beginPath(); g.arc(q[0], q[1], rad, 0, 7); g.fill(); g.stroke(); } }
     if (x.alarm[k]) label(g, P([neck[0], neck[1], neck[2] + 0.55 + 0.22 * j]), 'ALARM · ' + ARM_NAME[a], col);
   });
-  label(g, P([0, 0, 2.1]), 'recorded replay · schematic figures from recorded root pose', '#6b4fa0');
+  label(g, P([0, 0, 2.1]), 'recorded replay · markers = recorded robot root position and heading (limb motion not recorded)', '#6b4fa0');
 }
 
 function renderReplayStep() {

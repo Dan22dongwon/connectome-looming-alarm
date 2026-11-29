@@ -13,7 +13,13 @@ Replay data is built from the archived records by `scripts/build_replay.py`. It 
 measured from the recorded ball flights, not assumed. The per-condition avoid totals reproduce the registered numbers:
 D450 G0 178 / G1sym 231 / TTC 169 of 256, and D452 135 / 187 / 138 of 192 (= the published left + right counts).
 D450/D452 did not store camera crops, instantaneous GF spikes or limb positions, so replay shows score, latch, decoded
-side, L4 command, robot root pose, ball and hit flag only, and draws a schematic figure.
+side, L4 command, robot root pose, ball and hit flag only. The robot is drawn as a neutral marker at the recorded root
+position with a heading tick, and no limb motion is generated.
+
+When no recorded ball has exactly the chosen setting, the nearest recorded balls are listed with their differences.
+Loading one **moves the editor to that ball's own values** and states *"Shown: a recorded ball, not your setting"*, with
+the differences. If the setting is changed afterwards, the shown replay is marked **stale** and dimmed, so a recorded
+outcome is never displayed as the result of a setting nobody ran.
 The other 439 manifest records are aggregate results, diagnostics or videos with no per-step episode state.
 They cannot drive an interactive replay.
 
@@ -93,7 +99,7 @@ times**. A G0 seed-7 launch was also run twice.
 | Robot root and ball positions, the ball's projected image position | **identical** (ball 0.0 mm difference through launch + 15 steps) |
 | Reset yaw, neural Poisson seed | identical |
 | Neural side given the recorded frames | exact: the replay reproduces the live score to 1.5e-8 and the latch at every step |
-| Camera frames | **differ**: up to 20 grey levels before launch and up to about 105 on the moving ball in flight (renderer) |
+| Camera frames | **differ** from the first frame: before launch max 6–20 grey levels (mean ≤ 0.011); in flight with identical physics max 10–51 (mean ≤ 0.039), mostly on and around the ball; no frame offset (renderer, DLSS active) |
 | Alarm time (step index) | G0 72 / 73 / 67, G1sym 68 / 67 / 68, TTC 72 / 74 / 72 |
 | Outcome | G1sym avoid ×3, TTC hit ×3, **G0 hit, hit, avoid**: an outcome changed |
 
@@ -125,6 +131,7 @@ python3 -B -m unittest discover -s tests -p 'test_lab.py' -v     # geometry, val
 npm run test:web                                                  # includes static-mode Lab checks (jsdom)
 node lab/tests/chrome_check.mjs --launch --out /tmp/lab-chrome    # real Chrome, real launch (needs the server)
 node lab/tests/chrome_check.mjs --static --replay --url http://127.0.0.1:8767/connectome-looming-alarm/#lab
+node lab/tests/chrome_site_check.mjs --url http://127.0.0.1:8767/connectome-looming-alarm/            # all 8 views, 110 videos, links, SHA-256 (add --width 390 --height 844)
 ```
 
 See [PAGES_FEASIBILITY.md](PAGES_FEASIBILITY.md) for why GitHub Pages cannot run the same computation.

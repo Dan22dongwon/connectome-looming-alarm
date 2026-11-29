@@ -50,6 +50,10 @@ async function replayScenario() {
   report.replay_shown = {file, shown, registered: row && row.outcomes};
   check('replayed outcomes equal the registered D450 outcomes', row && shown.length === 3 && shown.every(([n, o], i) => o.startsWith(row.outcomes[['G0', 'G1sym', 'TTC_d321'][i]] === 'avoid' ? 'avoided' : 'hit')), JSON.stringify(report.replay_shown));
   check('replay labelled not a new computation', /not a new computation/i.test(await js(`document.querySelector('#rp-table').innerText`)));
+  const asked = await js(`document.querySelector('.rp-asked').innerText`);
+  check('a nearest (non-identical) record says it is not the visitor\'s setting', /not your setting/i.test(asked) && /None of it is a result for the setting you chose/.test(asked), asked);
+  check('editor snaps to the recorded ball\'s own values', Math.abs(await js(`+document.querySelector('#bearing_deg').value`) - row.bearing_deg) < 1e-9 && Math.abs(await js(`+document.querySelector('#launch_s').value`) - row.launch_step * 0.02) < 1e-9);
+  check('no camera, GF or limb data is drawn in replay', /not recorded/.test(await js(`document.querySelector('#rp-now').innerText`)) && /Limb motion was not recorded/.test(await js(`document.querySelector("#lab-3d-caption").innerText`)));
   const first = row.lead_s ? Math.round((row.launch_step * 0.02 + 0.6 - row.lead_s.G0) / 0.02) - 1 : 80;
   await js(`(()=>{const s=document.querySelector('#lab-time');s.value=${first + 2};s.dispatchEvent(new Event('input'))})()`);
   await js(`document.querySelector('#lab-3d').scrollIntoView({block:'start'})`); await sleep(300);
@@ -67,12 +71,27 @@ async function replayScenario() {
   await js(`document.querySelector('#rp-match').scrollIntoView({block:'start'})`); await sleep(200);
   report.shots.push(await shot('23_replay_unsupported'));
   check('previous replay stays labelled as the recorded ball it is', before === await js(`document.querySelector('#rp-title').textContent`));
+  check('changing the setting marks the shown replay as stale', await js(`!document.querySelector('#rp-stale').hidden && document.querySelector('#rp-table').classList.contains('rp-dim')`));
   // pick a ball on the map
-  const pt = await js(`(()=>{const cv=document.querySelector('#rp-map');cv.scrollIntoView({block:'center'});const r=cv.getBoundingClientRect();return [r.left,r.top,r.width/cv.width]})()`);
+  await js(`document.querySelector('#rp-map').scrollIntoView({block:'center'})`); await sleep(900);   // let smooth scrolling settle
+  const pt = await js(`(()=>{const cv=document.querySelector('#rp-map');const r=cv.getBoundingClientRect();return [r.left,r.top,r.width/cv.width,r.height/cv.height]})()`);
   const tgt = idx.balls.find(b => b.bearing_deg < -15 && b.outcomes.G0 === 'hit') || idx.balls[0];
   const px = 50 + (560 - 70) * (tgt.bearing_deg + 27) / 54, py = 360 - 40 - (360 - 60) * (tgt.launch_step * 0.02 - 0.98) / 0.54;
-  await mouse('mousePressed', pt[0] + px * pt[2], pt[1] + py * pt[2]); await mouse('mouseReleased', pt[0] + px * pt[2], pt[1] + py * pt[2]);
-  await waitFor(`document.querySelector('#rp-title').textContent.includes('b${tgt.block}·e${tgt.env}')`, 8000, 'map click loads ball');
+  report.map_rect_top_measured = pt[1]; report.scroll_measured = await js(`[scrollY, visualViewport.offsetTop, visualViewport.pageTop]`);
+  report.map_aspect = {x_scale: pt[2], y_scale: pt[3], viewport: await js(`[innerWidth, document.documentElement.scrollWidth, visualViewport.scale, visualViewport.width]`)};
+  await js(`(()=>{window.__clicks=[];document.querySelector('#rp-map').addEventListener('click',e=>window.__clicks.push([e.clientX,e.clientY,e.currentTarget.getBoundingClientRect().top,scrollY,visualViewport.offsetTop,visualViewport.pageTop]),{once:true})})()`);
+  check('map canvas is not distorted (x and y display scales within 2 %)', Math.abs(pt[2] / pt[3] - 1) < 0.02, JSON.stringify(report.map_aspect));
+  // input coordinates are relative to the visual viewport, getBoundingClientRect to the layout viewport
+  const vv = await js(`[visualViewport.offsetLeft, visualViewport.offsetTop]`);
+  const cx = pt[0] + px * pt[2] - vv[0], cy = pt[1] + py * pt[3] - vv[1];
+  if (W < 600) {   // phones deliver taps; synthetic mouse events are offset in mobile emulation (layout vs visual viewport)
+    await cdp('Emulation.setTouchEmulationEnabled', {enabled: true, maxTouchPoints: 1});
+    await cdp('Input.dispatchTouchEvent', {type: 'touchStart', touchPoints: [{x: cx, y: cy}]});
+    await cdp('Input.dispatchTouchEvent', {type: 'touchEnd', touchPoints: []});
+  } else { await mouse('mousePressed', cx, cy); await mouse('mouseReleased', cx, cy); }
+  report.map_click = {target: tgt.file, bearing: tgt.bearing_deg, launch: tgt.launch_step * 0.02, at: [pt[0] + px * pt[2], pt[1] + py * pt[3]], scale: [pt[2], pt[3]]};
+  try { await waitFor(`document.querySelector('#rp-title').textContent.includes('b${tgt.block}·e${tgt.env}')`, 8000, 'map click loads ball'); }
+  catch (e) { report.map_click.loaded = await js(`document.querySelector('#rp-title').textContent`); report.map_click.client = await js(`window.__clicks`); throw e; }
   check('clicking the map loads that recorded ball and resets the setting to it', Math.abs(await js(`+document.querySelector('#bearing_deg').value`) - tgt.bearing_deg) < 1e-6);
   // D452 mirror pairs: switch the recorded run, replay a ball, then its mirror partner
   await js(`(()=>{const e=document.querySelector('#rp-run');e.value='d452';e.dispatchEvent(new Event('change'))})()`);
