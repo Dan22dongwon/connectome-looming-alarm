@@ -37,16 +37,19 @@ MAX_BODY = 4096
 
 
 class Lab:
-    def __init__(self, runs: Path, engine: bool):
+    def __init__(self, runs: Path, engine: bool, idle_minutes: float = 20.0):
         self.runs = runs
         self.runs.mkdir(parents=True, exist_ok=True)
         (self.runs / "_queue").mkdir(exist_ok=True)
         self.proc = None
         self.engine_wanted = engine
+        self.idle_minutes = float(idle_minutes)
 
     # ---------------------------------------------------------------- engine ---- #
     def start_engine(self):
         if not self.engine_wanted:
+            return
+        if self.proc is not None and self.proc.poll() is None:
             return
         stop = self.runs / "_stop"
         if stop.exists():
@@ -57,25 +60,40 @@ class Lab:
         log = open(self.runs / "engine.log", "ab")
         env = {k: v for k, v in os.environ.items() if k != "PYTHONPATH"}
         env["OMNI_KIT_ACCEPT_EULA"] = "yes"
-        self.proc = subprocess.Popen([str(rl.ISAAC_PYTHON), str(HERE / "isaac_engine.py"), "--runs_dir", str(self.runs)],
+        self.proc = subprocess.Popen([str(rl.ISAAC_PYTHON), str(HERE / "isaac_engine.py"), "--runs_dir", str(self.runs),
+                                      "--idle_minutes", str(self.idle_minutes)],
                                      cwd=str(self.runs), stdout=log, stderr=subprocess.STDOUT, env=env,
                                      start_new_session=True)   # Ctrl-C on the server stops it via _stop, gracefully
 
     def stop_engine(self):
-        if self.proc and self.proc.poll() is None:
-            (self.runs / "_stop").write_text("stop")
+        """[확실] graceful first (_stop file), then SIGTERM, then SIGKILL to the engine's own process group."""
+        if not self.proc or self.proc.poll() is not None:
+            return "not running"
+        (self.runs / "_stop").write_text("stop")
+        for sig, wait in ((None, 90), (signal.SIGTERM, 20), (signal.SIGKILL, 10)):
+            if sig is not None:
+                try:
+                    os.killpg(self.proc.pid, sig)
+                except ProcessLookupError:
+                    break
             try:
-                self.proc.wait(timeout=60)
+                self.proc.wait(timeout=wait)
+                return "stopped" if sig is None else f"stopped by {sig.name}"
             except subprocess.TimeoutExpired:
-                self.proc.send_signal(signal.SIGTERM)
+                continue
+        return "unknown"
 
     def engine_state(self) -> dict:
+        if not self.engine_wanted:
+            # [확실] a stale _engine.json from an earlier session must not be reported as this server's engine
+            return {"state": "off"}
         f = self.runs / "_engine.json"
         st = json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {"state": "off" if not self.engine_wanted else "starting"}
-        if self.engine_wanted and self.proc is not None and self.proc.poll() is not None and st.get("state") not in ("refused", "stopped"):
+        if self.engine_wanted and self.proc is not None and self.proc.poll() is not None \
+                and st.get("state") not in ("refused", "stopped", "idle_stopped"):
             st = {**st, "state": "exited", "returncode": self.proc.returncode}
         keep = ("state", "problems", "env_seed", "hold", "physics_dt_s", "ball_radius_m", "body_names", "current",
-                "returncode", "runtime")
+                "returncode", "runtime", "idle_minutes", "idle_s", "stop_reason")
         return {k: st.get(k) for k in keep if k in st}
 
     # ------------------------------------------------------------------ runs ---- #
@@ -149,15 +167,28 @@ class Lab:
         cached.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
         return result
 
+    @staticmethod
+    def config_key(request: dict) -> str:
+        """Same launch geometry, speed, launch step and seed → same key (conditions compared per arm)."""
+        keep = {k: request[k] for k in ("bearing_deg", "distance_m", "speed_m_s", "aim_dy_m", "launch_s", "seed")}
+        return hashlib.sha256(json.dumps(keep, sort_keys=True).encode()).hexdigest()[:12]
+
     def list_runs(self) -> list[dict]:
         out = []
         for d in sorted(self.runs.iterdir(), reverse=True):
             if d.is_dir() and RUN_ID.match(d.name) and (d / "config.json").is_file():
                 c = json.loads((d / "config.json").read_text(encoding="utf-8"))
                 st = json.loads((d / "status.json").read_text(encoding="utf-8")) if (d / "status.json").is_file() else {}
-                out.append({"run_id": d.name, "request": c["request"], "state": st.get("state", "queued"),
-                            "inside_d450_envelope": c["envelope"]["inside_d450_envelope"]})
-            if len(out) >= 30:
+                row = {"run_id": d.name, "request": c["request"], "state": st.get("state", "queued"),
+                       "inside_d450_envelope": c["envelope"]["inside_d450_envelope"],
+                       "config_key": self.config_key(c["request"])}
+                er = d / "engine_result.json"
+                if row["state"] == "engine_done" and er.is_file():
+                    arms = json.loads(er.read_text(encoding="utf-8"))["arms"]
+                    row["summary"] = {a["arm"]: {"hit": a["hit"], "t_alarm_s": (a.get("events") or {}).get("t_alarm_s"),
+                                                 "cmd_sign": (a.get("events") or {}).get("cmd_sign")} for a in arms}
+                out.append(row)
+            if len(out) >= 60:
                 break
         return out
 
@@ -242,7 +273,7 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_POST(self):
         sub = self.api_path()
-        if sub != "/runs":
+        if sub not in ("/runs", "/engine/start"):
             return self.send_json(404, {"error": "not found"})
         # [확실] same-origin only: refuse cross-site form/fetch posts to the local engine
         origin = self.headers.get("Origin")
@@ -260,6 +291,11 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_json(400, {"error": "invalid JSON"})
         if not isinstance(req, dict):
             return self.send_json(400, {"error": "JSON object expected"})
+        if sub == "/engine/start":
+            if not self.lab.engine_wanted:
+                return self.send_json(409, {"error": "server was started with --no-engine"})
+            self.lab.start_engine()
+            return self.send_json(202, {"engine": "starting"})
         code, obj = self.lab.submit(req)
         return self.send_json(code, obj)
 
@@ -269,10 +305,15 @@ def main(argv=None):
     ap.add_argument("--port", type=int, default=8768)
     ap.add_argument("--no-engine", action="store_true")
     ap.add_argument("--runs_dir", default=str(rl.RUNS_DIR))
+    ap.add_argument("--idle-minutes", type=float, default=20.0, help="engine exits after this idle time (0 = never)")
     args = ap.parse_args(argv)
     if not (SITE / "index.html").is_file():
         ap.error("Build the site first: python3 scripts/build_site.py")
-    lab = Lab(Path(args.runs_dir), engine=not args.no_engine)
+    lab = Lab(Path(args.runs_dir), engine=not args.no_engine, idle_minutes=args.idle_minutes)
+
+    def _term(*_):
+        raise KeyboardInterrupt          # SIGTERM takes the same graceful path as Ctrl-C
+    signal.signal(signal.SIGTERM, _term)
     lab.start_engine()
     with ThreadingHTTPServer(("127.0.0.1", args.port), partial(Handler, lab=lab)) as server:
         print(f"http://127.0.0.1:{server.server_port}{MOUNT}/#lab", flush=True)
@@ -281,7 +322,7 @@ def main(argv=None):
         except KeyboardInterrupt:
             pass
         finally:
-            lab.stop_engine()
+            print(f"[lab] engine: {lab.stop_engine()}", flush=True)
 
 
 if __name__ == "__main__":

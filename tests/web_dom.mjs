@@ -38,9 +38,13 @@ await route('results');assert.equal(doc.querySelectorAll('.plot-card img').lengt
 for(const routeName of ['reproduce','data','limitations','home']){await route(routeName);assert.ok(doc.querySelector('h1').textContent.length>10);checks++}
 await route('data');assert.equal(doc.querySelectorAll('a[href^="data/recorded_npz/"]').length,66);checks++;
 // [확실] Interactive Lab in static mode: no server answers, so launching must be disabled and labelled as no computation
-await route('lab');await wait(()=>/STATIC PAGE · NO COMPUTATION/.test(doc.querySelector('#lab-mode')?.textContent||''));
+await route('lab');await wait(()=>/RECORDED REPLAY · NO COMPUTATION/.test(doc.querySelector('#lab-mode')?.textContent||''));
+await wait(()=>doc.querySelectorAll('#rp-match tbody tr').length>0);doc.querySelector('#lab-find').click();await wait(()=>/Recorded ball b/.test(doc.querySelector('#rp-title').textContent));
+assert.equal(doc.querySelectorAll('#rp-table tbody tr').length,3);assert.match(doc.querySelector('#rp-table').textContent,/Not a new computation/);checks++;
+const distIn=doc.querySelector('#distance_m');distIn.value='8';distIn.dispatchEvent(new w.Event('input'));assert.match(doc.querySelector('#rp-match').textContent,/No recorded episode for this setting/);assert.equal(doc.querySelector('#lab-find').disabled,true);checks++;
+doc.querySelector('#tab-local').click();await tick();assert.match(doc.querySelector('#lab-mode').textContent,/LOCAL REAL COMPUTATION · NO SERVER/);
 assert.equal(doc.querySelector('#lab-launch').disabled,true);assert.ok(doc.querySelector('#lab-results').hidden);
-assert.ok(doc.querySelector('.lab-pages').textContent.includes('No, not the same computation'));checks++;
+doc.querySelector('#tab-remote').click();await tick();assert.match(doc.querySelector('#lab-mode').textContent,/NOT AVAILABLE/);assert.equal(doc.querySelector('#lab-remote-btn').disabled,true);checks++;
 const bd=doc.querySelector('#bearing_deg');bd.value='40';bd.dispatchEvent(new w.Event('input'));assert.match(doc.querySelector('#lab-envelope').textContent,/may never be seen/);checks++;
 assert.deepEqual(errors,[]);checks++;
 const links=new Set([...doc.querySelectorAll('[href],[src]')].map(e=>e.getAttribute('href')||e.getAttribute('src')).filter(x=>x&&!x.startsWith('#')&&!x.includes(':')));

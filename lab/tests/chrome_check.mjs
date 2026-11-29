@@ -34,6 +34,68 @@ const shot = async (name, full = false) => { const r = await cdp('Page.captureSc
 const mouse = (type, x, y, extra = {}) => cdp('Input.dispatchMouseEvent', {type, x, y, button: 'left', buttons: type === 'mouseReleased' ? 0 : 1, clickCount: 1, ...extra});
 const report = {url: URL_, chrome: (await cdp('Browser.getVersion')).product, viewport: [W, H], checks: [], shots: []};
 const check = (name, ok, detail = '') => { report.checks.push({name, ok: !!ok, detail}); if (!ok) console.error('FAIL', name, detail); };
+async function replayScenario() {
+  const set = async (o) => js(`(()=>{const o=${JSON.stringify(o)};for(const[k,v]of Object.entries(o)){const e=document.querySelector('#'+k);e.value=v;e.dispatchEvent(new Event('input'))}})()`);
+  await waitFor(`!!document.querySelector('#rp-match table')`, 10000, 'match table');
+  await set({bearing_deg: 15, distance_m: 6, speed_m_s: 10, aim_dy_m: 0.15, launch_s: 1.2});
+  await sleep(200);
+  report.replay_match = await js(`document.querySelector('#rp-match').innerText`);
+  check('supported setting lists nearest recorded balls with differences', /nearest recorded balls|matches this setting/.test(report.replay_match) && /Δ bearing/i.test(report.replay_match));
+  await js(`document.querySelector('#lab-find').click()`);
+  await waitFor(`/Recorded ball b/.test(document.querySelector('#rp-title').textContent)`, 10000, 'replay loaded');
+  const file = await js(`(()=>{const t=document.querySelector('#rp-title').textContent.match(/b(\\d+)·e(\\d+)/);return 'ball_b'+t[1]+'_e'+t[2]+'.json'})()`);
+  const idx = await js(`fetch('data/replay/d450/index.json').then(r=>r.json())`);
+  const row = idx.balls.find(b => b.file === file);
+  const shown = await js(`[...document.querySelectorAll('#rp-table tbody tr')].map(r=>[r.children[0].textContent.trim(), r.children[1].textContent.trim().toLowerCase()])`);
+  report.replay_shown = {file, shown, registered: row && row.outcomes};
+  check('replayed outcomes equal the registered D450 outcomes', row && shown.length === 3 && shown.every(([n, o], i) => o.startsWith(row.outcomes[['G0', 'G1sym', 'TTC_d321'][i]] === 'avoid' ? 'avoided' : 'hit')), JSON.stringify(report.replay_shown));
+  check('replay labelled not a new computation', /not a new computation/i.test(await js(`document.querySelector('#rp-table').innerText`)));
+  const first = row.lead_s ? Math.round((row.launch_step * 0.02 + 0.6 - row.lead_s.G0) / 0.02) - 1 : 80;
+  await js(`(()=>{const s=document.querySelector('#lab-time');s.value=${first + 2};s.dispatchEvent(new Event('input'))})()`);
+  await js(`document.querySelector('#lab-3d').scrollIntoView({block:'start'})`); await sleep(300);
+  report.shots.push(await shot('20_replay_3d'));
+  await js(`document.querySelector('#rp-title').scrollIntoView({block:'start'})`); await sleep(300);
+  report.shots.push(await shot('21_replay_table_map'));
+  await js(`document.querySelector('#rp-timeline').scrollIntoView({block:'center'})`); await sleep(300);
+  report.shots.push(await shot('22_replay_timeline'));
+  // a setting that no recorded ball has: must be refused, never substituted
+  const before = await js(`document.querySelector('#rp-title').textContent`);
+  await set({distance_m: 8});
+  await sleep(200);
+  const msg = await js(`document.querySelector('#rp-match').innerText`);
+  check('unrecorded setting is refused, not substituted', /No recorded episode for this setting/.test(msg) && /distance/.test(msg) && await js(`document.querySelector('#lab-find').disabled`), msg);
+  await js(`document.querySelector('#rp-match').scrollIntoView({block:'start'})`); await sleep(200);
+  report.shots.push(await shot('23_replay_unsupported'));
+  check('previous replay stays labelled as the recorded ball it is', before === await js(`document.querySelector('#rp-title').textContent`));
+  // pick a ball on the map
+  const pt = await js(`(()=>{const cv=document.querySelector('#rp-map');cv.scrollIntoView({block:'center'});const r=cv.getBoundingClientRect();return [r.left,r.top,r.width/cv.width]})()`);
+  const tgt = idx.balls.find(b => b.bearing_deg < -15 && b.outcomes.G0 === 'hit') || idx.balls[0];
+  const px = 50 + (560 - 70) * (tgt.bearing_deg + 27) / 54, py = 360 - 40 - (360 - 60) * (tgt.launch_step * 0.02 - 0.98) / 0.54;
+  await mouse('mousePressed', pt[0] + px * pt[2], pt[1] + py * pt[2]); await mouse('mouseReleased', pt[0] + px * pt[2], pt[1] + py * pt[2]);
+  await waitFor(`document.querySelector('#rp-title').textContent.includes('b${tgt.block}·e${tgt.env}')`, 8000, 'map click loads ball');
+  check('clicking the map loads that recorded ball and resets the setting to it', Math.abs(await js(`+document.querySelector('#bearing_deg').value`) - tgt.bearing_deg) < 1e-6);
+  // D452 mirror pairs: switch the recorded run, replay a ball, then its mirror partner
+  await js(`(()=>{const e=document.querySelector('#rp-run');e.value='d452';e.dispatchEvent(new Event('change'))})()`);
+  await sleep(500);
+  await set({bearing_deg: -12, distance_m: 6, speed_m_s: 10, aim_dy_m: -0.15, launch_s: 1.2});
+  await sleep(200);
+  await js(`document.querySelector('#lab-find').click()`);
+  await waitFor(`/D452 · Recorded ball b\\d+·e\\d+ · pair/.test(document.querySelector('#rp-title').textContent)`, 10000, 'd452 replay');
+  const idx2 = await js(`fetch('data/replay/d452/index.json').then(r=>r.json())`);
+  const t1 = await js(`document.querySelector('#rp-title').textContent`);
+  await js(`document.querySelector('#rp-partner').click()`);
+  await waitFor(`document.querySelector('#rp-title').textContent !== ${JSON.stringify(t1)}`, 8000, 'partner loaded');
+  const t2 = await js(`document.querySelector('#rp-title').textContent`);
+  const pair = (t1.match(/pair (\S+)/) || [])[1], pair2 = (t2.match(/pair (\S+)/) || [])[1];
+  const shown2 = await js(`[...document.querySelectorAll('#rp-table tbody tr')].map(r=>r.children[1].textContent.trim().toLowerCase())`);
+  const f2 = await js(`(()=>{const t=document.querySelector('#rp-title').textContent.match(/b(\\d+)·e(\\d+)/);return 'ball_b'+t[1]+'_e'+t[2]+'.json'})()`);
+  const row2 = idx2.balls.find(b => b.file === f2);
+  report.d452 = {t1, t2, shown2, registered: row2 && row2.outcomes};
+  check('D452 mirror partner shares the pair id and shows registered outcomes', pair && pair === pair2 && row2 && shown2.every((o, i) => o.startsWith(row2.outcomes[['G0', 'G1sym', 'TTC_d321'][i]] === 'avoid' ? 'avoided' : 'hit')), JSON.stringify(report.d452));
+  await js(`document.querySelector('#rp-title').scrollIntoView({block:'start'})`); await sleep(300);
+  report.shots.push(await shot('24_d452_partner'));
+}
+
 try {
   await cdp('Runtime.enable'); await cdp('Log.enable'); await cdp('Page.enable');
   await cdp('Emulation.setDeviceMetricsOverride', {width: W, height: H, deviceScaleFactor: 1, mobile: W < 600});
@@ -42,9 +104,23 @@ try {
   await waitFor(`!/Checking/.test(document.querySelector('#lab-mode').textContent)`, 20000, 'mode resolved');
   const mode = await js(`document.querySelector('#lab-mode').textContent`);
   report.mode = mode;
+  check('default mode is recorded replay, labelled no computation', /RECORDED REPLAY · NO COMPUTATION/.test(mode), mode);
+  report.shots.push(await shot('00_replay_default'));
+  if (process.argv.includes('--replay')) await replayScenario();
+  const tab = async m => { await js(`document.querySelector('#tab-${m}').click()`); await sleep(300); return js(`document.querySelector('#lab-mode').textContent`); };
+  const remote = await tab('remote');
+  check('remote tab says not available and its button is disabled', /REMOTE REAL COMPUTATION · NOT AVAILABLE/.test(remote) && await js(`document.querySelector('#lab-remote-btn').disabled && !document.querySelector('#lab-remote').hidden`), remote);
+  const localMode = await tab('local');
   if (STATIC) {
-    check('static mode says no computation', /STATIC PAGE · NO COMPUTATION/.test(mode), mode);
+    check('local tab without server says no server', /LOCAL REAL COMPUTATION · NO SERVER/.test(localMode), localMode);
     check('launch disabled without server', await js(`document.querySelector('#lab-launch').disabled`));
+  } else if (process.argv.includes('--history')) {
+    await waitFor(`/Same configuration, repeated/.test(document.querySelector('#lab-history').innerText)`, 20000, 'history groups');
+    report.history = await js(`document.querySelector('#lab-history').innerText`);
+    check('history shows the repeated configuration with per-condition outcomes', /G0[^\n]*hit, hit, avoid|hit, avoid, hit|avoid, hit, hit/.test(report.history), report.history.slice(-600));
+    { const bt = await js(`document.querySelector('#lab-mode').textContent`); check('engine off is shown, launch disabled', /engine off/.test(bt) && await js(`document.querySelector('#lab-launch').disabled`), bt); }
+    await js(`document.querySelector('#lab-history-box').scrollIntoView({block:'start'})`); await sleep(300);
+    report.shots.push(await shot('30_history_repeats'));
   } else {
     await waitFor(`/engine ready/.test(document.querySelector('#lab-mode').textContent)`, 240000, 'engine ready');
     check('live mode labelled real computation', /LOCAL REAL COMPUTATION · engine ready/.test(await js(`document.querySelector('#lab-mode').textContent`)));
@@ -92,11 +168,13 @@ try {
       await waitFor(`document.querySelector('#lab-progress').textContent===''`, 900000, 'rerun finished');
       const second = await js(`[...document.querySelectorAll('#lab-table tbody tr')].map(r=>[...r.children].slice(0,9).map(c=>c.textContent))`);
       report.rerun = {first, second, run_id: await js(`document.querySelector('#lab-run-title').textContent`)};
-      // [확실] physics and neural seed reproduce, RTX frames carry renderer history → timing may move 1-2 steps (lab/README.md)
+      // [확실] physics and the neural seed repeat exactly, RTX frames do not: outcomes near the threshold can change
+      // (README "Reproducibility"). Record agreement as data; check that the page reports repeats side by side.
       const pick = rows => rows.map(r => [r[0], r[1], r[4], r[5]]);
       report.rerun.alarm_shift_s = first.map((r, i) => Math.round((parseFloat(second[i][2]) - parseFloat(r[2])) * 100) / 100);
-      check('re-run reproduces outcome, decoded side and dodge per condition', JSON.stringify(pick(first)) === JSON.stringify(pick(second)), JSON.stringify(report.rerun));
-      check('re-run alarm time within 2 policy steps', report.rerun.alarm_shift_s.every(x => Math.abs(x) <= 0.04 + 1e-9), JSON.stringify(report.rerun.alarm_shift_s));
+      report.rerun.same_outcome_side_dodge = JSON.stringify(pick(first)) === JSON.stringify(pick(second));
+      await js(`document.querySelector('#tab-local').click()`); await sleep(1500);
+      check('history groups the repeated configuration', /Same configuration, repeated/.test(await js(`document.querySelector('#lab-history').innerText`)));
       report.shots.push(await shot('13_rerun_results'));
     }
     check('opened run shows English failure cause', !/[가-힣]/.test(report.result_table), report.result_table);

@@ -6,7 +6,7 @@ access beyond what WebGL/WebGPU expose to page scripts, and no native code. Each
 | Stage | What the lab runs locally | In a static browser page | Verdict |
 |---|---|---|---|
 | Robot physics + contact | Isaac Lab / PhysX GPU, 1.25 ms physics step × 16 per policy step | No browser build of Isaac Sim, Omniverse Kit or PhysX GPU | **impossible** |
-| Head camera image | RTX renderer, uniform dome light, plain floor (`f3_smoke.build`) | A WebGL camera could draw a similar scene, but different pixels change the encoder input and therefore the alarm. Even local RTX frames shift the alarm by 1–2 steps with renderer history (README). | **not the same input** |
+| Head camera image | RTX renderer, uniform dome light, plain floor (`f3_smoke.build`) | A WebGL camera could draw a similar scene, but different pixels change the encoder input and therefore the alarm. Even local RTX frames vary between repeats enough to move the alarm by several steps and flip a G0 outcome (README). | **not the same input** |
 | R0clip G1 policy | PyTorch MLP, 310 → 37, 7.5 MB checkpoint | Could be exported to ONNX and run with onnxruntime-web | feasible, but it needs the same physics to mean anything |
 | Encoder + input mapping | numpy (`src/encoder`) | Pyodide could run it; a JS port would need equivalence tests | feasible with work |
 | GF circuit | brian2 LIF network, 345 neurons, 1,160 edges, dt 0.1 ms, about 70 ms per 20 ms step natively | brian2's code generation does not run in Pyodide. A JS/WASM port is a **re-implementation** and must be verified spike-for-spike against brian2 on recorded crops before it may carry the research name. | re-implementation only |
@@ -18,14 +18,15 @@ demonstration**, not research results, and would have to be labelled that way ev
 
 ## What the public site does instead (implemented)
 
-* The `#lab` view is shipped in the static build. On a non-loopback host it never probes for a server and says
-  **"STATIC PAGE · NO COMPUTATION"**; on a loopback host with no lab server it gets one 404 from the
-  status probe, says the same, and stops polling. Launching is disabled in both cases.
-* The 3D geometry editor still works and explains the D450 envelope and the camera field of view. It
-  produces no outcome.
-* Recorded simulator videos and recorded-state trajectories remain under **Compare**, labelled as recordings.
-* Real computation stays local (`lab/backend/lab_server.py`). Run outputs are git-ignored and are not
-  part of the release.
+* **Recorded replay** works fully on a static host. All 256 D450 balls and 96 D452 mirror pairs can be replayed,
+  each with G0, G1sym and TTC on the same ball, using archived per-step data (`data/replay/`, built by
+  `scripts/build_replay.py`). The 3D editor chooses which recorded ball to show. Exact or nearest matches are listed
+  with their differences. A setting outside the recorded conditions is refused with the reasons, never substituted.
+* *Local real computation* is visible but disabled on a static host. On a non-loopback host the page never probes for
+  a server.
+* *Remote real computation* is shown as planned and disabled (see [REMOTE_GPU_DESIGN.md](REMOTE_GPU_DESIGN.md)).
+* Recorded simulator videos stay under **Compare**, labelled as recordings. Local run outputs are git-ignored and not
+  part of any release.
 
 ## If a browser tier is wanted later
 

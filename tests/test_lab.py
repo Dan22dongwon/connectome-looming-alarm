@@ -102,6 +102,65 @@ class ResearchLink(unittest.TestCase):
         self.assertEqual(rl.arm_files("G0")["alarm_decoders"]["path"], rl.DEFAULT_ALARM_DECODERS)
 
 
+class Replay(unittest.TestCase):
+    """Static Interactive Replay data = archived registered episodes, nothing else."""
+
+    def load(self, run):
+        return json.loads((ROOT / "data" / "replay" / run / "index.json").read_text(encoding="utf-8"))
+
+    def test_rebuild_is_byte_identical(self):
+        try:
+            import numpy  # noqa: F401
+        except ImportError:
+            self.skipTest("numpy not installed")
+        import subprocess
+        r = subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "build_replay.py"), "--check"],
+                           capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_d450_totals_equal_registered_endpoints(self):
+        d = self.load("d450")
+        self.assertEqual(d["n_balls"], 256)
+        self.assertEqual(d["avoid_totals"], {"G0": 178, "G1sym": 231, "TTC_d321": 169})
+
+    def test_d452_totals_equal_published_counts(self):
+        d = self.load("d452")
+        nums = json.loads((ROOT / "reference/results/f4/f4_d452_paper_numbers.json").read_text(encoding="utf-8"))
+        flat = json.dumps(nums)
+        import re
+        get = lambda k: int(re.search(r'"%s"\s*:\s*(\d+)' % k, flat).group(1))   # noqa: E731
+        self.assertEqual(d["n_balls"], 192)
+        self.assertEqual(d["avoid_totals"], {"G0": get("g0_left_avoid") + get("g0_right_avoid"),
+                                             "G1sym": get("g1_left_avoid") + get("g1_right_avoid"),
+                                             "TTC_d321": get("ttc_left_avoid") + get("ttc_right_avoid")})
+
+    def test_measured_launch_matches_supported_conditions(self):
+        for run in ("d450", "d452"):
+            d = self.load(run)
+            m, sc = d["measured_from_records"], d["supported_conditions"]
+            self.assertAlmostEqual(m["speed_m_s_median"], sc["speed_m_s"], delta=0.01)
+            self.assertAlmostEqual(m["distance_m_median"], sc["distance_m"], delta=0.01)
+
+    def test_every_ball_file_has_three_arms_and_sources(self):
+        for run in ("d450", "d452"):
+            d = self.load(run)
+            files = {p.name for p in (ROOT / "data/replay" / run).glob("ball_*.json")}
+            self.assertEqual(files, {b["file"] for b in d["balls"]})
+            ball = json.loads((ROOT / "data/replay" / run / d["balls"][0]["file"]).read_text(encoding="utf-8"))
+            self.assertEqual(set(ball["arms"]), {"G0", "G1sym", "TTC_d321"})
+            for a in ball["arms"].values():
+                self.assertTrue((ROOT / a["source"]["npz"]).is_file())
+                self.assertIn("not a new computation", ball["kind"])
+
+    @unittest.skipUnless(HAVE_RESEARCH, "frozen research checkout not present")
+    def test_thresholds_equal_research_calibration(self):
+        thr = self.load("d450")["thresholds"]
+        for arm in ("G0", "G1sym", "TTC_d321"):
+            path = rl.RESEARCH_ROOT / rl.ARMS[arm]["timing"]
+            text = path.read_text(encoding="utf-8")
+            self.assertIn(f'"threshold": {thr[arm]["value"]}', text, arm)
+
+
 class Api(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -156,6 +215,10 @@ class Api(unittest.TestCase):
         self.assertEqual(code, 415)
         code, _ = self.req("/api/lab/runs", b"x" * 5000)
         self.assertEqual(code, 413)
+
+    def test_engine_start_refused_without_engine(self):
+        code, body = self.req("/api/lab/engine/start", {})
+        self.assertEqual(code, 409)
 
     def test_download_whitelist(self):
         for p in ("/api/lab/runs/../../etc/passwd", "/api/lab/runs/20261130T000000-deadbeef/download/engine.log",

@@ -35,3 +35,18 @@
 @media (max-width:900px){.lab-grid,.lab-grid2{grid-template-columns:1fr}.lab-fields{grid-template-columns:1fr 1fr}}
 @media (max-width:480px){.lab-fields,.lab-arms{grid-template-columns:1fr}}
 .lab-buttons .primary:disabled{background:#8a98a3;border-color:#8a98a3;color:#fff}
+.lab-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.lab-tabs button{text-align:left;display:grid;grid-template-columns:auto 1fr;column-gap:10px;row-gap:2px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:7px;background:#fff}
+.lab-tabs button b{font-size:14px}.lab-tabs button small{grid-column:2;color:var(--muted);font-size:12px}
+.lab-tabs button.active{border-color:var(--ink);box-shadow:inset 0 -3px 0 var(--ink)}
+.tab-dot{width:11px;height:11px;border-radius:50%;grid-row:span 2}.tab-dot.replay{background:#6b4fa0}.tab-dot.local{background:#0b6b3a}.tab-dot.remote{background:#9aa5ae;outline:2px dashed #9aa5ae;outline-offset:1px}
+.lab-mode.replay{border-color:#b9a7dc;background:#f4f0fb}
+.eyebrow.replay{color:#6b4fa0}.badge.replaybadge{border-color:#b9a7dc;color:#4b3478;background:#f4f0fb}
+.warn-box{border:1px solid #e0c27a;background:#fdf7e8;color:var(--ink)}
+.lab-match table{margin-top:8px}.lab-match .lab-envelope{color:var(--ink)}
+.lab-remote{padding:22px;margin-top:30px;max-width:900px}
+#rp-map{cursor:pointer;background:#fff}
+@media (max-width:700px){.lab-tabs{grid-template-columns:1fr}}
+.lab-h3{font-size:17px;margin-top:22px}
+.lab-run-pick{display:flex;gap:10px;align-items:center;font-size:14px;margin:0 0 12px}.lab-run-pick select{padding:6px 8px}
+.badge-btn{font:11px var(--mono);padding:4px 8px;margin:0 5px 7px 0;border-color:#b9a7dc;background:#fff}

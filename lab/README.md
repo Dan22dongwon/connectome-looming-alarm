@@ -1,5 +1,22 @@
 # Interactive GF-to-G1 Robot Dodge Laboratory
 
+[확실] The `#lab` view has three strictly separated modes:
+
+| Mode | Where it works | What it shows |
+|---|---|---|
+| **Recorded replay** (violet) | any host, including GitHub Pages | archived per-step episodes of the registered **D450** (256 balls) and **D452** (96 mirror pairs) runs, all three conditions on the same ball. Nothing is computed. A setting no recorded ball has is refused, never substituted or interpolated. |
+| **Local real computation** (green) | your machine with the lab server | a new exploratory closed-loop episode per condition (below) |
+| **Remote real computation** (grey) | nowhere yet | design only: [REMOTE_GPU_DESIGN.md](REMOTE_GPU_DESIGN.md) |
+
+Replay data is built from the archived records by `scripts/build_replay.py`. It is deterministic, and
+`--check` verifies the committed copy byte for byte. Speed (10.00 m/s) and launch distance (6.00 m) are
+measured from the recorded ball flights, not assumed. The per-condition avoid totals reproduce the registered numbers:
+D450 G0 178 / G1sym 231 / TTC 169 of 256, and D452 135 / 187 / 138 of 192 (= the published left + right counts).
+D450/D452 did not store camera crops, instantaneous GF spikes or limb positions, so replay shows score, latch, decoded
+side, L4 command, robot root pose, ball and hit flag only, and draws a schematic figure.
+The other 439 manifest records are aggregate results, diagnostics or videos with no per-step episode state.
+They cannot drive an interactive replay.
+
 [확실] A local, working prototype. You place a ball in a 3D editor, fire it, and watch one real closed-loop
 episode per condition:
 
@@ -23,9 +40,12 @@ python3 scripts/build_site.py
 python3 lab/backend/lab_server.py          # prints http://127.0.0.1:8768/connectome-looming-alarm/#lab
 ```
 
-The server binds to 127.0.0.1 only and starts one single-environment Isaac Lab process. It took about
-12 s to become ready with a warm shader cache and several minutes on a cold one. It holds about 7 GB of
-GPU memory while idle. Each condition costs about 38 s of physics plus about 22 s of CPU diagnostic replay.
+The server binds to 127.0.0.1 only and starts one single-environment Isaac Lab process. It was ready in
+12–15 s with a warm shader cache; a cold cache takes minutes. It holds about 3 GB of GPU memory while
+idle, and **exits by itself after 20 idle minutes** (`--idle-minutes`, 0 = never), freeing the GPU. The page then shows
+*engine idle stopped* with a **Start engine** button (`POST api/lab/engine/start`). Ctrl-C or SIGTERM
+on the server stops the engine gracefully (`_stop` file, then SIGTERM, then SIGKILL to its process group). A
+condition that runs longer than 600 s is aborted and reported (`--run_wall_s`). Each condition costs about 38 s of physics plus about 22 s of CPU diagnostic replay.
 Runs are written to `output/lab_runs/<run_id>/`, which is git-ignored. Ctrl-C stops the server and the engine.
 
 ## What is real, what is replayed, what is simplified
@@ -65,18 +85,46 @@ hashes of every decoder and threshold file used.
 
 ## Reproducibility (measured)
 
-The same configuration was re-run with three conditions. Root and ball positions matched exactly through the launch, and the reset yaw was identical.
-Outcome, decoded side and dodge direction matched for every condition. Alarm times moved by +0.02, −0.02 and +0.04 s.
-The cause is the RTX renderer's temporal state: frames depend on the previous episode. The reset frame differed by up to 158 grey levels and pre-launch frames by up to 20. The research runner ran
-episodes back-to-back in the same way, so the lab keeps that camera path unchanged and reports this limit.
+One setting (−12.5°, aim −0.15 m, 10 m/s, 6 m, launch 1.2 s, seed 20261130, G0/G1sym/TTC) was run **three
+times**. A G0 seed-7 launch was also run twice.
+
+| What | Across repeats with the same seed |
+|---|---|
+| Robot root and ball positions, the ball's projected image position | **identical** (ball 0.0 mm difference through launch + 15 steps) |
+| Reset yaw, neural Poisson seed | identical |
+| Neural side given the recorded frames | exact: the replay reproduces the live score to 1.5e-8 and the latch at every step |
+| Camera frames | **differ**: up to 20 grey levels before launch and up to about 105 on the moving ball in flight (renderer) |
+| Alarm time (step index) | G0 72 / 73 / 67, G1sym 68 / 67 / 68, TTC 72 / 74 / 72 |
+| Outcome | G1sym avoid ×3, TTC hit ×3, **G0 hit, hit, avoid**: an outcome changed |
+
+Why: the geometry is identical, so the variation comes entirely from the RTX renderer's images of the moving ball
+(plus a stale reset frame for the first condition of a job). G0 is the most sensitive. Its registered
+decoder outputs discrete probability levels, and one level (0.21098) lies 0.000004 above the registered threshold
+0.210976. A few changed pixels decide whether a frame crosses, and the 2-frame confirmation then moves the alarm
+by several steps. The registered D450 data has the same exposure: in 34 of 256 G0 alarms a confirming frame
+scored within 0.0005 of the threshold. D450 measured each ball once, with this renderer variability included.
+This observation changes no registered result. It means **a single interactive run near the decision boundary is one
+sample, not a deterministic answer.**
+
+What can be improved without changing the scientific model:
+* *Done:* every run stores the exact crops the detector saw, so any run's neural computation can be re-evaluated exactly.
+  The history view groups runs with identical settings and shows outcomes and the alarm-time spread per condition. Result
+  badges say that camera frames, and so single-run outcomes near the boundary, are not reproducible.
+* *Possible, lab-only option:* render warm-up frames after reset. This removes only the stale-reset-frame part and changes the
+  protocol relative to D450, so it would be labelled and off by default.
+* *Not adopted:* deterministic renderer settings (anti-aliasing or denoiser off) would change the stimulus images the
+  decoders and thresholds were calibrated on. That is a change of experimental conditions, not a fix.
+* *Proposed (needs approval):* repeat one or a few settings 10× per condition (≈ 30 single-env episodes and ≈ 35 GPU-minutes per
+  setting) and show outcome frequencies instead of a single outcome for interactive results.
 
 ## Tests
 
 ```bash
-python3 -B -m unittest discover -s tests -p 'test_lab.py' -v     # geometry, validation, envelope, API refusals
+python3 scripts/build_replay.py --check                          # replay data = archived records, byte for byte
+python3 -B -m unittest discover -s tests -p 'test_lab.py' -v     # geometry, validation, envelope, API refusals, replay totals
 npm run test:web                                                  # includes static-mode Lab checks (jsdom)
 node lab/tests/chrome_check.mjs --launch --out /tmp/lab-chrome    # real Chrome, real launch (needs the server)
-node lab/tests/chrome_check.mjs --static --url http://127.0.0.1:8767/connectome-looming-alarm/#lab
+node lab/tests/chrome_check.mjs --static --replay --url http://127.0.0.1:8767/connectome-looming-alarm/#lab
 ```
 
 See [PAGES_FEASIBILITY.md](PAGES_FEASIBILITY.md) for why GitHub Pages cannot run the same computation.

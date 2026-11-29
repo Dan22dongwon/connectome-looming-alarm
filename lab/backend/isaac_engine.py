@@ -65,6 +65,9 @@ def main(argv=None) -> int:              # noqa: C901
     ap.add_argument("--with_camera", action="store_true")
     ap.add_argument("--env_spacing", type=float, default=None)
     ap.add_argument("--smoke", action="store_true")
+    ap.add_argument("--idle_minutes", type=float, default=20.0,
+                    help="exit (freeing the GPU) after this long without a job; 0 = never")
+    ap.add_argument("--run_wall_s", type=float, default=600.0, help="abort a condition that runs longer than this")
     add_launcher_args(ap)
     args = ap.parse_args(argv)
     args.plain_floor = True
@@ -250,6 +253,8 @@ def main(argv=None) -> int:              # noqa: C901
                 ("cell_left", ()), ("cell_right", ()), ("detected", ()), ("size_deg", ()), ("azimuth_deg", ()))}
             try:
                 for k in range(T):
+                    if time.monotonic() - t0 > args.run_wall_s:
+                        raise TimeoutError(f"{arm}: wall-clock limit {args.run_wall_s:.0f} s exceeded at step {k}/{T}")
                     flat = obs["policy"]
                     alarm = flat[:, 0].detach().cpu().numpy()
                     side = flat[:, 2].detach().cpu().numpy()
@@ -373,13 +378,23 @@ def main(argv=None) -> int:              # noqa: C901
                               "frames": [base64.b64encode(crops[i + 1].tobytes()).decode() for i in range(lo, hi)]},
                     "replay": replay}
 
+        engine["idle_minutes"] = args.idle_minutes
+        last_job = time.monotonic()
+        last_beat = 0.0
+        stop_reason = "stop requested"
         while True:
             jobs = sorted(queue.glob("*.json"), key=lambda p: p.stat().st_mtime)
             if not jobs:
-                engine["heartbeat"] = time.time()
-                if int(engine["heartbeat"]) % 10 == 0:
+                now = time.monotonic()
+                if now - last_beat >= 5.0:
+                    engine["heartbeat"] = time.time()
+                    engine["idle_s"] = round(now - last_job, 1)
                     write_json(engine_file, engine)
+                    last_beat = now
                 if (runs / "_stop").exists():
+                    break
+                if args.idle_minutes > 0 and now - last_job > 60.0 * args.idle_minutes:
+                    stop_reason = f"idle for {args.idle_minutes:g} min"
                     break
                 time.sleep(0.2)
                 continue
@@ -414,8 +429,12 @@ def main(argv=None) -> int:              # noqa: C901
             write_json(run_dir / "status.json", st)
             engine.update(state="ready", current=None)
             write_json(engine_file, engine)
+            last_job = time.monotonic()
+        # [확실] record the stop before closing Isaac: Kit may end the process inside close()
+        final = "idle_stopped" if stop_reason.startswith("idle") else "stopped"
+        engine.update(state=final, stop_reason=stop_reason, stopped_at=time.time())
+        write_json(engine_file, engine)
         env.close()
-    engine.update(state="stopped")
     write_json(engine_file, engine)
     return 0
 
