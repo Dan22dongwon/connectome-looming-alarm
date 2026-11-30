@@ -300,6 +300,19 @@ U: dict[str, str] = {
     "Launch": "발사", "Launch settings": "발사 설정",
     "Pick where the ball comes from and where it is aimed. Each choice opens one real run that was computed in advance (6 m, 10 m/s, launch at 1.2 s).":
         "공이 어디서 날아오고 어디를 노리는지 고르십시오. 고를 때마다 미리 계산해 둔 실제 실행 하나가 열립니다(6 m 거리, 초속 10 m, 1.2초에 발사).",
+    "Real G1 video": "실제 G1 영상", "3D skeleton": "3D 뼈대",
+    "rendered from this run's recorded joint angles · 0.5× speed": "이 실행에서 기록된 관절각으로 렌더링 · 0.5배속",
+    "Real G1 appearance rendered from the recorded run": "기록된 실행을 실제 G1 모습으로 렌더링한 영상",
+    "Real G1 video: the G1 visual meshes placed at this run's recorded joint angles and root pose for every 20 ms step (research CPU renderer, no physics re-run). 3D skeleton: the recorded body positions of the run. The ball is the recorded PhysX ball; it turns red after contact.":
+        "실제 G1 영상: 20 ms마다 이 실행에서 기록된 관절각과 몸통 위치·자세에 G1 외형 메시를 그대로 놓아 그렸습니다(연구용 CPU 렌더러, 물리를 다시 계산하지 않음). 3D 뼈대: 이 실행의 기록된 몸 부위 위치입니다. 공은 기록된 PhysX 공이며, 닿은 뒤에는 빨간색으로 바뀝니다.",
+    "Unitree G1 stepping aside as the ball passes, rendered from the recorded joint angles of a precomputed real run": "미리 계산한 실제 실행의 기록된 관절각으로 렌더링한, 공이 지나갈 때 옆으로 비켜서는 Unitree G1",
+    "GF alarm → G1sym decoder → R0clip standing policy → G1 dodge": "GF 경보 → G1sym 판독기 → R0clip 서기 정책 → G1 회피",
+    "0 % → 90.2 %": "0 % → 90.2 %",
+    "Standing still, the G1 is hit by every ball aimed 15 cm beside it (0/32 avoided, no-dodge gate). With the fly GF circuit's alarm read by the symmetric decoder G1sym, it avoided 231 of 256 balls in the registered D450 run. Watch real runs of the same setup, computed in advance on the authors' machine and rendered from their recorded joint angles.":
+        "가만히 서 있으면 몸 옆 15 cm로 오는 공을 모두 맞습니다(회피 0/32, 회피 없음 기준 실행). 초파리 GF 회로의 경보를 대칭 판독기 G1sym으로 읽으면, 등록된 D450 실행에서 공 256개 중 231개를 피했습니다. 같은 구성을 연구자 컴퓨터에서 미리 실제로 계산하고, 기록된 관절각으로 렌더링한 실행을 볼 수 있습니다.",
+    "Pick where the ball comes from. Each choice opens one real run that was computed in advance under the D450 conditions (6 m, 10 m/s, aimed 15 cm to the approach side, launch at 1.2 s), with the GF circuit and the symmetric decoder G1sym.":
+        "공이 날아오는 방향을 고르십시오. 고를 때마다 D450 조건(6 m 거리, 초속 10 m, 공이 오는 쪽 15 cm 조준, 1.2초에 발사)에서 GF 회로와 대칭 판독기 G1sym으로 미리 계산한 실제 실행 하나가 열립니다.",
+    "precomputed real runs · works on any host": "미리 계산한 실제 실행 · 어디서나 작동",
     "Choose a ball": "공 고르기", "Ball comes from": "공이 날아오는 방향", "Aimed at": "조준점", "Highlight condition": "강조할 조건",
     "Ball direction": "공 방향", "Aim point": "조준점", "Condition to highlight": "강조할 조건",
     "front 0°": "정면 0°", "body centre": "몸 가운데",
