@@ -49,7 +49,7 @@ python3 scripts/preview_site.py
 
 브라우저에서 **http://127.0.0.1:8767/connectome-looming-alarm/** 를 엽니다. 실험 검색, 같은 에피소드 비교, 통계·출처·재현 안내를 제공합니다. 기존 물리 시뮬레이션 녹화 110편과 D450의 32개 동일 에피소드에 대한 세 조건의 기록 궤적이 있습니다. 궤적 시각화는 새 물리 시뮬레이터 영상으로 소개하지 않습니다.
 
-**인터랙티브 실험실 (로컬 전용).** 여덟 번째 화면 `#lab`에서 3D로 공을 배치하고 발사하면, 본인 컴퓨터에서 실제 폐루프(Isaac Lab 물리, 연구 GF/TTC 작업자, R0clip G1 정책)가 돕니다. 실행 명령은 `python3 lab/backend/lab_server.py`입니다. 발사할 때마다 탐색적 실행으로 표시되며 D450/D452 결과와 섞이지 않습니다. 정적 호스트를 포함한 어디서나 **기록 재생** 모드로 D450 공 256개와 D452 거울쌍 96개의 단계별 보관 기록을 G0/G1sym/TTC 세 조건으로 재생할 수 있습니다. 새로 계산하지 않으며, 기록에 없는 조건은 다른 공으로 대체하지 않고 거부합니다. 원격 GPU 계산은 설계만 했고 배포하지 않았습니다. [lab/README.md](lab/README.md), [lab/PAGES_FEASIBILITY.md](lab/PAGES_FEASIBILITY.md), [lab/REMOTE_GPU_DESIGN.md](lab/REMOTE_GPU_DESIGN.md)를 보십시오.
+**인터랙티브 실험실.** 어느 호스트에서나 기본 화면인 **로봇 회피**에서 현재 구성(GF 경보 → R0clip G1 정책, 6 m, 초속 10 m)으로 미리 계산한 실제 실행 15개를 볼 수 있습니다. 공의 방향과 조준점을 고르면 기록된 G1 뼈대가 피하거나 맞는 장면이 재생됩니다. 각 조건을 한 번씩 돌린 탐색용 실행이며 D450/D452에 포함되지 않습니다. 사이트 위쪽 버튼으로 전체 화면을 한국어로 바꿀 수 있습니다. 여덟 번째 화면 `#lab`에서 3D로 공을 배치하고 발사하면, 본인 컴퓨터에서 실제 폐루프(Isaac Lab 물리, 연구 GF/TTC 작업자, R0clip G1 정책)가 돕니다. 실행 명령은 `python3 lab/backend/lab_server.py`입니다. 발사할 때마다 탐색적 실행으로 표시되며 D450/D452 결과와 섞이지 않습니다. 정적 호스트를 포함한 어디서나 **기록 재생** 모드로 D450 공 256개와 D452 거울쌍 96개의 단계별 보관 기록을 G0/G1sym/TTC 세 조건으로 재생할 수 있습니다. 새로 계산하지 않으며, 기록에 없는 조건은 다른 공으로 대체하지 않고 거부합니다. 원격 GPU 계산은 설계만 했고 배포하지 않았습니다. [lab/README.md](lab/README.md), [lab/PAGES_FEASIBILITY.md](lab/PAGES_FEASIBILITY.md), [lab/REMOTE_GPU_DESIGN.md](lab/REMOTE_GPU_DESIGN.md)를 보십시오.
 
 ## 전수 목록과 검증 기록
 

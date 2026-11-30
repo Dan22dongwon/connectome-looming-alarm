@@ -21,8 +21,9 @@ let S = null;   // page state (reset on every visit)
 function view() {
   const num = (id, label, step, unit, help) => `<label class="lab-field"><span>${label}</span><input id="${id}" type="number" step="${step}" min="${LIMITS[id][0]}" max="${LIMITS[id][1]}" aria-describedby="${id}-help"><small id="${id}-help">${unit} · ${help}</small></label>`;
   return `<div class="page-head"><p class="eyebrow">Interactive Lab · exploratory</p><h1>Launch a ball at the GF-to-G1 loop</h1>
-  <p class="lede">Place a ball in 3D and follow one causal chain: visual features → LC4/LPLC2 input → GF circuit → alarm decoder → L4 dodge command → Unitree G1 R0clip policy → contact judgment. Three modes are kept strictly apart. <b>Recorded replay</b> plays the registered D450 episodes. <b>Local real computation</b> runs a new exploratory episode on your machine. <b>Remote real computation</b> is planned and not available.</p></div>
+  <p class="lede">Place a ball in 3D and follow one causal chain: visual features → LC4/LPLC2 input → GF circuit → alarm decoder → L4 dodge command → Unitree G1 R0clip policy → contact judgment. Four modes are kept strictly apart. <b>Robot dodge</b> shows real runs of the full loop that were computed in advance for a grid of launches. <b>Recorded replay</b> plays the registered D450 episodes. <b>Local real computation</b> runs a new exploratory episode on your machine. <b>Remote real computation</b> is planned and not available.</p></div>
   <div class="lab-tabs" role="tablist" aria-label="Computation mode">
+    <button role="tab" id="tab-gallery" data-mode="gallery" aria-controls="lab-results"><span class="tab-dot gallery"></span><b>Robot dodge</b><small>15 precomputed real runs · works on any host</small></button>
     <button role="tab" id="tab-replay" data-mode="replay" aria-controls="lab-replay"><span class="tab-dot replay"></span><b>Recorded replay</b><small>registered D450 run · works on any host</small></button>
     <button role="tab" id="tab-local" data-mode="local" aria-controls="lab-results"><span class="tab-dot local"></span><b>Local real computation</b><small>needs the lab server on this machine</small></button>
     <button role="tab" id="tab-remote" data-mode="remote" aria-controls="lab-remote"><span class="tab-dot remote"></span><b>Remote real computation</b><small>planned · not available</small></button>
@@ -30,13 +31,20 @@ function view() {
   <div id="lab-mode" class="lab-mode" role="status" aria-live="polite">Checking for a local lab server…</div>
   <div class="lab-grid">
     <section class="frame lab-stage" aria-label="3D launch editor">
-      <div class="lab-stage-head"><strong>3D launch editor</strong><span id="lab-stage-note" class="muted">Drag on the floor: press at the launch point, release toward the aim. Right-drag or Shift-drag orbits. Wheel zooms.</span></div>
+      <div class="lab-stage-head"><strong id="lab-stage-title">3D launch editor</strong><span id="lab-stage-note" class="muted">Drag on the floor: press at the launch point, release toward the aim. Right-drag or Shift-drag orbits. Wheel zooms.</span></div>
       <canvas id="lab-3d" width="900" height="560" tabindex="0" aria-label="3D scene. The numeric fields set the same launch."></canvas>
       <div class="lab-play"><button id="lab-playbtn" disabled aria-label="Play recorded run">▶</button><input id="lab-time" type="range" min="0" max="0" value="0" disabled aria-label="Run time"><output id="lab-clock">—</output></div>
       <p class="caption" id="lab-3d-caption">Before a run, the robot is a placeholder marker. After a run, the figure is drawn from recorded simulator body positions (a skeleton, not a mesh render).</p>
     </section>
     <section class="frame lab-controls" aria-label="Launch settings">
       <h2>Launch</h2>
+      <div id="lab-gallery-pick" class="lab-gpick" hidden>
+        <p class="caption">Pick where the ball comes from and where it is aimed. Each choice opens one real run that was computed in advance (6 m, 10 m/s, launch at 1.2 s).</p>
+        <div class="lab-gpick-row"><span>Ball comes from</span><div id="gp-bearing" class="lab-chips" role="group" aria-label="Ball direction"></div></div>
+        <div class="lab-gpick-row"><span>Aimed at</span><div id="gp-aim" class="lab-chips" role="group" aria-label="Aim point"></div></div>
+        <div class="lab-gpick-row"><span>Highlight condition</span><div id="gp-arm" class="lab-chips" role="group" aria-label="Condition to highlight"></div></div>
+        <p id="gp-status" class="caption" aria-live="polite"></p>
+      </div>
       <div class="lab-fields">
         ${num('bearing_deg', 'Bearing', 0.1, 'deg, + = robot left', 'approach direction')}
         ${num('distance_m', 'Distance', 0.1, 'm from aim point', 'D450: 6 m')}
@@ -79,7 +87,7 @@ function view() {
     <p>No public GPU service exists for this loop. A remote version would run the same frozen code as Local real computation, one queued job at a time per GPU, with sign-in, quotas and time limits. The design, resource figures and cost inputs are in <code>lab/REMOTE_GPU_DESIGN.md</code>. Until such a service is approved and deployed, this button stays disabled. No request leaves your browser.</p>
   </section>
   <section id="lab-results" class="lab-results" role="tabpanel" aria-labelledby="tab-local" hidden>
-    <div class="lab-results-head"><div><p class="eyebrow">This run · real computation · exploratory</p><h2 id="lab-run-title">Run</h2></div><div id="lab-downloads" class="lab-downloads"></div></div>
+    <div class="lab-results-head"><div><p class="eyebrow" id="lab-results-eyebrow">This run · real computation · exploratory</p><h2 id="lab-run-title">Run</h2></div><div id="lab-downloads" class="lab-downloads"></div></div>
     <div id="lab-table"></div>
     <div class="lab-grid2">
       <figure class="frame lab-camera"><figcaption><strong>What the detector saw</strong> <span class="muted" id="lab-cam-arm"></span><br><small>Grey head-camera crop (55 × 160) fed to the worker at this step. Shown only around the flight.</small></figcaption><canvas id="lab-cam" width="480" height="165"></canvas></figure>
@@ -90,11 +98,11 @@ function view() {
       <p class="caption" id="lab-timeline-note"></p></figure>
   </section>
   <section id="lab-history-box" class="frame lab-history"><h2>Runs on this machine</h2><div id="lab-history"><p class="muted">No server, no history.</p></div></section>
-  <section class="lab-pages"><h2>What runs where</h2><p>On a static host such as GitHub Pages, only <b>Recorded replay</b> works. It plays archived D450/D452 episodes and never computes a new one. A new launch geometry needs Isaac Lab/PhysX with an RTX camera, the R0clip checkpoint and the brian2 GF circuit. Today those run only through the local lab server. The assessment is in <code>lab/PAGES_FEASIBILITY.md</code>.</p></section>`;
+  <section class="lab-pages"><h2>What runs where</h2><p>On a static host such as GitHub Pages, <b>Robot dodge</b> and <b>Recorded replay</b> work. Robot dodge plays real runs that were computed in advance; Recorded replay plays archived D450/D452 episodes. Neither computes anything new in your browser. A new launch geometry needs Isaac Lab/PhysX with an RTX camera, the R0clip checkpoint and the brian2 GF circuit. Today those run only through the local lab server. The assessment is in <code>lab/PAGES_FEASIBILITY.md</code>.</p></section>`;
 }
 
 async function bind(alive) {
-  S = {alive, mode: 'replay', rrun: 'd450', rindex: null, replay: null, cfg: {...D450_EXAMPLE}, arms: ['G0'], status: null, run: null, result: null, step: 0, playing: false,
+  S = {alive, mode: 'gallery', gsel: {bearing: 15, aim: 0.3}, rrun: 'd450', rindex: null, replay: null, cfg: {...D450_EXAMPLE}, arms: ['G0'], status: null, run: null, result: null, step: 0, playing: false,
     cam: {az: Math.PI + 0.55, el: 0.5, dist: 10, target: [3.2, 0, 0.3]}, drag: null, lastTs: 0, frame: null, pollTimer: null};
   for (const k of Object.keys(LIMITS)) { const el = $('#' + k); el.value = S.cfg[k]; el.addEventListener('input', () => { const v = Number(el.value); if (Number.isFinite(v)) { S.cfg[k] = v; refreshEnvelope(); if (S.mode === 'replay') refreshMatch(); draw3d(); } }); }
   document.querySelectorAll('input[name=arm]').forEach(cb => cb.addEventListener('change', () => { S.arms = [...document.querySelectorAll('input[name=arm]:checked')].map(x => x.value); refreshButtons(); }));
@@ -109,12 +117,13 @@ async function bind(alive) {
   $('#lab-launch').addEventListener('click', () => launch({...S.cfg, arms: S.arms}));
   $('#lab-time').addEventListener('input', e => { S.step = Number(e.target.value); S.playing = false; updatePlay(); renderStep(); });
   $('#lab-playbtn').addEventListener('click', () => { if (!active()) return; if (S.step >= maxStep()) S.step = 0; S.playing = !S.playing; updatePlay(); });
-  $('#lab-trace-arm').addEventListener('change', () => renderStep());
+  $('#lab-trace-arm').addEventListener('change', () => { S.garm = $('#lab-trace-arm').value; if (S.mode === 'gallery') renderGalleryPick(); renderStep(); });
   setup3d();
   refreshEnvelope();
   draw3d();
   await loadIndex();
-  setMode(location.hash.split('/')[1] || 'replay', false);
+  await loadGalleryIndex();
+  setMode(location.hash.split('/')[1] || 'gallery', false);
   await refreshStatus();
   const tick = ts => {
     if (!S.alive()) { clearTimeout(S.pollTimer); return; }
@@ -150,6 +159,11 @@ async function refreshStatus() {
 
 function renderBanner() {
   const box = $('#lab-mode'), st = S.status;
+  if (S.mode === 'gallery') {
+    box.className = 'lab-mode gallery';
+    box.innerHTML = '<b>ROBOT DODGE · PRECOMPUTED REAL RUNS.</b> Each choice opens one run of the full loop (head camera → LC4/LPLC2 → GF circuit or TTC → alarm → G1 dodge → contact) that was computed in advance with Isaac Lab and the frozen research code. Your browser only plays it back. These runs are exploratory and are not part of the D450/D452 results. One run per setting: a re-run can change an outcome that sits near the alarm threshold.';
+    return;
+  }
   if (S.mode === 'replay') {
     box.className = 'lab-mode replay';
     box.innerHTML = `<b>RECORDED REPLAY · NO COMPUTATION.</b> You are browsing archived episodes of a registered run (${esc(RUN_TITLE[S.rrun] || S.rrun)} × G0/G1sym/TTC, seed fixed by its plan). Settings choose which recorded ball to show. A setting outside the recorded conditions is reported as unsupported and is never filled in with a different ball.`;
@@ -233,12 +247,14 @@ function showResult(body) {
   const c = body.config, req = c.request;
   setCfg(req, false);
   const arms = S.result.arms.filter(a => a.series);
-  $('#lab-results').hidden = S.mode !== 'local';
+  $('#lab-results').hidden = !(S.mode === 'local' || S.mode === 'gallery');
   $('#lab-run-title').textContent = `Run ${body.run_id}`;
+  $('#lab-results-eyebrow').textContent = S.mode === 'gallery' ? 'Precomputed real run · exploratory · not a new computation in your browser' : 'This run · real computation · exploratory';
   const env = c.envelope;
-  const dl = (f, l) => `<a class="button" href="${API}/runs/${encodeURIComponent(body.run_id)}/download/${f}" download>${l}</a>`;
-  $('#lab-downloads').innerHTML = dl('config.json', 'Config') + dl('result.json', 'Result log') + arms.map(a => dl(a.arm + '.npz', ARM_NAME[a.arm] + ' raw')).join('') + '<button id="lab-rerun">Re-run same config</button>';
-  $('#lab-rerun').addEventListener('click', () => launch(c.rerun.body));
+  const gal = S.mode === 'gallery';
+  const dl = (f, l) => gal ? `<a class="button" href="${GBASE}${encodeURIComponent(body.run_id)}/${f === 'config.json' || f === 'result.json' ? 'run.json' : f}" download>${l}</a>` : `<a class="button" href="${API}/runs/${encodeURIComponent(body.run_id)}/download/${f}" download>${l}</a>`;
+  $('#lab-downloads').innerHTML = (gal ? dl('result.json', 'Config + result log') : dl('config.json', 'Config') + dl('result.json', 'Result log')) + arms.map(a => dl(a.arm + '.npz', ARM_NAME[a.arm] + ' raw')).join('') + (gal ? '' : '<button id="lab-rerun">Re-run same config</button>');
+  if (!gal) $('#lab-rerun').addEventListener('click', () => launch(c.rerun.body));
   const rows = arms.map(a => {
     const ev = a.events || {}, ag = a.replay_agreement;
     const outcome = a.hit ? '<b class="bad">HIT</b>' : '<b class="good">avoided</b>';
@@ -246,7 +262,7 @@ function showResult(body) {
     const ballSide = ev.side_at_alarm == null ? '—' : ev.side_at_alarm > 0 ? 'left' : 'right';
     return `<tr><td><span class="swatch" style="background:${ARM_COLOR[a.arm]}"></span>${esc(ARM_NAME[a.arm])}</td><td>${outcome}${a.fell ? ' · fell' : ''}</td><td>${fmt(ev.t_alarm_s, 2, ' s')}${ev.pre_launch_alarm ? ' (pre-launch)' : ''}</td><td>${fmt(ev.lead_s, 2, ' s')}</td><td>${ballSide}</td><td>${dodgeSide}</td><td>${fmt(ev.alarm_to_move_s, 2, ' s')}</td><td>${fmt(ev.lateral_at_arrival_m, 3, ' m')}</td><td title="${esc(a.failure_cause || '')}">${esc(a.failure_cause ? (CAUSE_EN[a.failure_cause] || a.failure_cause) : '—')}</td><td>${a.kind !== 'worker' ? 'n/a' : ag ? (ag.match ? 'matches live' : 'mismatch') : 'missing'}</td></tr>`;
   }).join('');
-  $('#lab-table').innerHTML = `<div class="lab-badges"><span class="badge real">Real computation · Isaac Lab + research GF/TTC worker + R0clip</span><span class="badge">Exploratory · not D450/D452 evidence</span><span class="badge ${env.inside_d450_envelope ? '' : 'warn'}">${env.inside_d450_envelope ? 'Inside the D450 launch envelope (still a single new run)' : 'Outside the D450 envelope: ' + esc(env.reasons.join('; '))}</span><span class="badge">seed ${esc(req.seed)} · physics repeats exactly; RTX camera frames do not, so one run near the alarm threshold is one sample</span></div>
+  $('#lab-table').innerHTML = `<div class="lab-badges"><span class="badge real">Real computation · Isaac Lab + research GF/TTC worker + R0clip</span>${S.mode === 'gallery' ? `<span class="badge">Computed in advance on ${esc(String(c.created_at).slice(0, 10))} · one run of this setting · shown as recorded</span>` : ''}<span class="badge">Exploratory · not D450/D452 evidence</span><span class="badge ${env.inside_d450_envelope ? '' : 'warn'}">${env.inside_d450_envelope ? 'Inside the D450 launch envelope (still a single new run)' : 'Outside the D450 envelope: ' + esc(env.reasons.join('; '))}</span><span class="badge">seed ${esc(req.seed)} · physics repeats exactly; RTX camera frames do not, so one run near the alarm threshold is one sample</span></div>
   <div class="table-wrap"><table><thead><tr><th>Condition</th><th>Outcome</th><th>Alarm</th><th>Lead</th><th>Decoded ball side</th><th>Dodge</th><th>Alarm→2 cm</th><th>Lateral at arrival</th><th>Failure cause (registered rule)</th><th>Diagnostic replay</th></tr></thead><tbody>${rows}</tbody></table></div>
   <p class="caption">Ball side and dodge use the robot frame at the alarm: + = left. Lead = arrival time − alarm time. Arrival is ${fmt(c.derived.flight_s, 2)} s after launch at t = ${fmt(req.launch_s, 2)} s. "Hit" is any ball contact with the robot body before the ball first touches the floor (research contact rule).</p>`;
   $('#lab-trace-arm').innerHTML = arms.map(a => `<option value="${a.arm}">${esc(ARM_NAME[a.arm])}</option>`).join('');
@@ -255,10 +271,10 @@ function showResult(body) {
   $('#lab-3d-caption').textContent = 'Figures are recorded simulator body positions per condition, drawn as skeletons in the robot frame at launch (not mesh renders). The ball is the recorded PhysX ball.';
   S.step = Math.max(0, (arms[0].series.launch_step || 0) - 10);
   updatePlay(); renderStep();
-  $('#lab-results').scrollIntoView({behavior: 'smooth', block: 'start'});
+  if (S.mode !== 'gallery') $('#lab-results').scrollIntoView({behavior: 'smooth', block: 'start'});
 }
 
-const active = () => S.mode === 'replay' ? S.replay : S.mode === 'local' ? S.result : null;
+const active = () => S.mode === 'replay' ? S.replay : (S.mode === 'local' || S.mode === 'gallery') ? S.result : null;
 const maxStep = () => S.mode === 'replay' ? (S.replay ? S.replay.steps - 1 : 0) : S.result ? Math.max(...S.result.arms.filter(a => a.series).map(a => a.series.steps)) - 1 : 0;
 function updatePlay() { $('#lab-playbtn').textContent = S.playing ? '❚❚' : '▶'; $('#lab-time').value = S.step; }
 
@@ -294,9 +310,11 @@ function drawCamera(arm, k) {
   const cv = $('#lab-cam'), g = cv.getContext('2d'), c = arm.series.crops;
   g.fillStyle = '#172b3b'; g.fillRect(0, 0, cv.width, cv.height);
   $('#lab-cam-arm').textContent = ARM_NAME[arm.arm];
+  if (!c) { g.fillStyle = '#9fb0bd'; g.font = '13px system-ui'; g.fillText('Loading camera frames…', 16, 86); return; }
   const i = k - c.first_step;
   if (i < 0 || i >= c.frames.length) { g.fillStyle = '#9fb0bd'; g.font = '13px system-ui'; g.fillText('No crop stored for this step (only around the flight)', 16, 86); return; }
   const raw = atob(c.frames[i]), img = g.createImageData(c.cols, c.rows);
+  if (!img || !img.data) return;
   for (let p = 0; p < raw.length; p++) { const v = raw.charCodeAt(p); img.data[4 * p] = img.data[4 * p + 1] = img.data[4 * p + 2] = v; img.data[4 * p + 3] = 255; }
   const off = document.createElement('canvas'); off.width = c.cols; off.height = c.rows; off.getContext('2d').putImageData(img, 0, 0);
   g.imageSmoothingEnabled = false; g.drawImage(off, 0, 0, cv.width, cv.height);
@@ -346,7 +364,7 @@ function drawTimeline(arm, k) {
 }
 const sumKeys = (o, side) => { const ks = Object.keys(o).filter(k => k.endsWith('_' + side)); return ks.length ? o[ks[0]].map((_, i) => ks.reduce((a, k) => a + (o[k][i] ?? 0), 0)) : []; };
 const fmtShort = v => Math.abs(v) >= 1000 ? (v / 1000).toFixed(1) + 'k' : Math.abs(v) >= 10 ? v.toFixed(0) : v.toFixed(2);
-function wrap(g, text, x0, y0, w) { let line = '', yy = y0; for (const word of text.split(' ')) { if ((g.measureText(line + word)?.width ?? 0) > w) { g.fillText(line, x0, yy); line = ''; yy += 12; } line += word + ' '; } g.fillText(line, x0, yy); }
+function wrap(g, text, x0, y0, w) { text = window.I18N ? window.I18N.t(text) : text; let line = '', yy = y0; for (const word of text.split(' ')) { if ((g.measureText(line + word)?.width ?? 0) > w) { g.fillText(line, x0, yy); line = ''; yy += 12; } line += word + ' '; } g.fillText(line, x0, yy); }
 function lateral(s) { const q = s.root_quat[0], yaw = Math.atan2(2 * (q[3] * q[2] + q[0] * q[1]), 1 - 2 * (q[1] * q[1] + q[2] * q[2])), ax = [-Math.sin(yaw), Math.cos(yaw)], p0 = s.root[0]; return s.root.map(p => (p[0] - p0[0]) * ax[0] + (p[1] - p0[1]) * ax[1]); }
 
 // ------------------------------------------------------------------ 3D ------------ //
@@ -380,7 +398,7 @@ function setup3d() {
   cv.labProject = p => { const q = project(p, camBasis(), cv), r = cv.getBoundingClientRect(); return q ? [r.left + q[0] * r.width / cv.width, r.top + q[1] * r.height / cv.height] : null; };
   cv.addEventListener('pointerdown', e => {
     cv.setPointerCapture(e.pointerId);
-    const orbit = e.button === 2 || e.shiftKey || e.button === 1;
+    const orbit = e.button === 2 || e.shiftKey || e.button === 1 || S.mode === 'gallery';
     if (orbit) { S.drag = {mode: 'orbit', x: e.clientX, y: e.clientY, az: S.cam.az, el: S.cam.el}; return; }
     if (S.pending) return;
     const p = pick(e); if (!p) return;
@@ -439,30 +457,35 @@ function draw3d() {
   g.strokeStyle = '#d9e0e5'; g.lineWidth = 1;
   for (let i = -6; i <= 14; i++) { line3(g, P, [i, -8, 0], [i, 8, 0]); }
   for (let j = -8; j <= 8; j++) { line3(g, P, [-6, j, 0], [14, j, 0]); }
+  const gal = S.mode === 'gallery';
   g.strokeStyle = '#9fb0bd'; line3(g, P, [0, -1.2, 0], [0, 1.2, 0]);
-  label(g, P([0, 1.35, 0]), 'robot lateral axis (aim line)', '#526371');
+  if (!gal) label(g, P([0, 1.35, 0]), 'robot lateral axis (aim line)', '#526371');
   const c = S.cfg, b = c.bearing_deg * Math.PI / 180, aim = [0, c.aim_dy_m, 0], L = [c.distance_m * Math.cos(b), c.aim_dy_m + c.distance_m * Math.sin(b), 0];
   // camera field of view wedge (±33.7°) from the head
   g.fillStyle = 'rgba(8,126,139,.06)'; poly(g, [P([0, 0, 0.02]), P([14 * Math.cos(0.588), 14 * Math.sin(0.588), 0.02]), P([14 * Math.cos(-0.588), 14 * Math.sin(-0.588), 0.02])]);
-  label(g, P([9, 0, 0]), 'head-camera view ±33.7°', '#087e8b');
-  const showRun = S.mode === 'local' && S.result && S.result.arms.some(a => a.series);
+  if (!gal) label(g, P([9, 0, 0]), 'head-camera view ±33.7°', '#087e8b');
+  const showRun = (S.mode === 'local' || S.mode === 'gallery') && S.result && S.result.arms.some(a => a.series);
   if (S.mode === 'replay' && S.replay) drawReplay3d(g, P, cv);
   if (showRun) {
     const arms = S.result.arms.filter(a => a.series), tf = robotFrame(arms[0].series), k = S.step;
+    const focus = $('#lab-trace-arm') && $('#lab-trace-arm').value, alpha = a => !focus || a.arm === focus ? 1 : 0.16;
+    arms.sort((x, y) => (x.arm === focus) - (y.arm === focus));
     for (const a of arms) {
+      g.globalAlpha = alpha(a);
       const s = a.series, tfa = robotFrame(s), names = S.result.engine && S.result.engine.body_names;
       if (!names) continue;
       const idx = Object.fromEntries(names.map((n, i) => [n, i])), body = s.bodies[Math.min(k, s.steps - 1)].map(tfa);
-      g.strokeStyle = ARM_COLOR[a.arm]; g.lineWidth = 4; g.lineCap = 'round';
+      g.strokeStyle = ARM_COLOR[a.arm]; g.lineWidth = gal ? 6 : 4; g.lineCap = 'round';
       for (const [u, v] of BONES) if (idx[u] !== undefined && idx[v] !== undefined) line3(g, P, body[idx[u]], body[idx[v]]);
-      const h = P(body[idx.head_link]); if (h) { g.fillStyle = ARM_COLOR[a.arm]; g.beginPath(); g.arc(h[0], h[1], 7, 0, 7); g.fill(); }
+      const h = P(body[idx.head_link]); if (h) { g.fillStyle = ARM_COLOR[a.arm]; g.beginPath(); g.arc(h[0], h[1], gal ? 10 : 7, 0, 7); g.fill(); }
       const trail = s.root.slice(0, k + 1).map(tfa);
-      g.lineWidth = 1.5; g.globalAlpha = .6; for (let i = 1; i < trail.length; i++) line3(g, P, [trail[i - 1][0], trail[i - 1][1], 0.01], [trail[i][0], trail[i][1], 0.01]); g.globalAlpha = 1;
+      g.lineWidth = 1.5; g.globalAlpha = .6 * alpha(a); for (let i = 1; i < trail.length; i++) line3(g, P, [trail[i - 1][0], trail[i - 1][1], 0.01], [trail[i][0], trail[i][1], 0.01]); g.globalAlpha = 1;
     }
     for (const a of arms) {
+      if (gal && focus && a.arm !== focus) continue;
       const s = a.series, tfa = robotFrame(s), bp = tfa(s.ball[Math.min(k, s.steps - 1)]);
       if (Math.hypot(bp[0], bp[1]) < 30) { const q = P(bp); if (q) { const r = Math.max(3, cv.height * 1.1 * 0.11 / q[2]); g.fillStyle = s.hit[k] ? '#b3261e' : '#ffb000'; g.strokeStyle = ARM_COLOR[a.arm]; g.lineWidth = 2; g.beginPath(); g.arc(q[0], q[1], r, 0, 7); g.fill(); g.stroke(); } }
-      if (s.alarm[k]) { const j = arms.indexOf(a), hd = tfa(s.bodies[k][(S.result.engine.body_names || []).indexOf('head_link')]); label(g, P([hd[0], hd[1], hd[2] + 0.35 + 0.22 * j]), 'ALARM · ' + ARM_NAME[a.arm], ARM_COLOR[a.arm]); }
+      if (s.alarm[k] && (!focus || a.arm === focus)) { const j = 0, hd = tfa(s.bodies[k][(S.result.engine.body_names || []).indexOf('head_link')]); label(g, P([hd[0], hd[1], hd[2] + 0.35 + 0.22 * j]), 'ALARM · ' + ARM_NAME[a.arm], ARM_COLOR[a.arm]); }
     }
     void tf;
   } else if (!(S.mode === 'replay' && S.replay)) {
@@ -472,9 +495,13 @@ function draw3d() {
   // planned launch: start, path, aim point
   g.strokeStyle = '#ad572c'; g.lineWidth = 2; g.setLineDash([6, 5]); line3(g, P, [L[0], L[1], 0.55], [aim[0], aim[1], 0.55]); g.setLineDash([]);
   g.strokeStyle = 'rgba(173,87,44,.5)'; line3(g, P, L, [L[0], L[1], 0.55]);
-  const lp = P([L[0], L[1], 0.55]); if (lp) { g.fillStyle = '#ad572c'; g.beginPath(); g.arc(lp[0], lp[1], 7, 0, 7); g.fill(); label(g, P([L[0], L[1], 0.95]), `launch · ${c.bearing_deg.toFixed(1)}° · ${c.distance_m.toFixed(1)} m · ${c.speed_m_s.toFixed(1)} m/s`, '#ad572c'); }
+  const lp = P([L[0], L[1], 0.55]); if (lp) { g.fillStyle = '#ad572c'; g.beginPath(); g.arc(lp[0], lp[1], 7, 0, 7); g.fill(); label(g, P([L[0], L[1], 0.95]), gal ? 'launch' : `launch · ${c.bearing_deg.toFixed(1)}° · ${c.distance_m.toFixed(1)} m · ${c.speed_m_s.toFixed(1)} m/s`, '#ad572c'); }
   const ap = P([aim[0], aim[1], 0]); if (ap) { g.strokeStyle = '#ad572c'; g.lineWidth = 2; g.beginPath(); g.moveTo(ap[0] - 6, ap[1] - 6); g.lineTo(ap[0] + 6, ap[1] + 6); g.moveTo(ap[0] + 6, ap[1] - 6); g.lineTo(ap[0] - 6, ap[1] + 6); g.stroke(); label(g, P([0, aim[1], -0.25]), `aim ${c.aim_dy_m.toFixed(2)} m`, '#ad572c'); }
-  label(g, P([3, 0, 0]), 'forward +x', '#9fb0bd'); label(g, P([0, 3, 0]), 'left +y', '#9fb0bd');
+  if (!gal) { label(g, P([3, 0, 0]), 'forward +x', '#9fb0bd'); label(g, P([0, 3, 0]), 'left +y', '#9fb0bd'); }
+  if (gal && showRun) { const sel = S.result.arms.find(a => a.arm === $('#lab-trace-arm').value) || S.result.arms[0], k = S.step, hitNow = sel.series.hit.slice(0, k + 1).some(Boolean);
+    g.font = 'bold 15px system-ui'; g.fillStyle = ARM_COLOR[sel.arm]; g.fillText(ARM_NAME[sel.arm], 12, 22);
+    g.fillStyle = hitNow ? '#b3261e' : '#526371'; g.fillText(hitNow ? 'HIT' : sel.series.alarm[k] ? 'ALARM · dodging' : (k + 1) * 0.02 < S.run.config.request.launch_s ? 'waiting for the ball' : 'ball in flight', 12, 42);
+    if (k >= sel.series.steps - 1 && !sel.hit) { g.fillStyle = '#0b6b3a'; g.fillText('AVOIDED', 12, 42); } }
 }
 function line3(g, P, a, b) { const p = P(a), q = P(b); if (!p || !q) return; g.beginPath(); g.moveTo(p[0], p[1]); g.lineTo(q[0], q[1]); g.stroke(); }
 function poly(g, pts) { if (pts.some(p => !p)) return; g.beginPath(); pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fill(); }
@@ -482,18 +509,26 @@ function label(g, p, text, col) { if (!p) return; g.font = '12px system-ui'; g.f
 
 // ------------------------------------------------------------------ modes --------- //
 function setMode(m, push = true) {
-  if (!['replay', 'local', 'remote'].includes(m)) m = 'replay';
+  if (!['gallery', 'replay', 'local', 'remote'].includes(m)) m = 'gallery';
+  if (m !== S.mode && (m === 'local' || m === 'gallery') && S.result) { S.result = null; S.run = null; }
+  if (m !== 'gallery' && S.cfgSaved) { const c = S.cfgSaved; S.cfgSaved = null; S.mode = m; setCfg(c, false); }
   if (push) history.replaceState(null, '', '#lab/' + m);
   S.mode = m; S.playing = false; S.step = 0;
   document.querySelectorAll('.lab-tabs [data-mode]').forEach(b => { const on = b.dataset.mode === m; b.setAttribute('aria-selected', on); b.classList.toggle('active', on); b.tabIndex = on ? 0 : -1; });
   $('#lab-replay').hidden = m !== 'replay';
   $('#lab-remote').hidden = m !== 'remote';
-  $('#lab-results').hidden = m !== 'local' || !S.result;
+  $('#lab-results').hidden = !(m === 'local' || m === 'gallery') || !S.result;
+  $('#lab-gallery-pick').hidden = m !== 'gallery';
+  document.querySelector('.lab-grid').classList.toggle('gallery', m === 'gallery');
+  $('#lab-stage-title').textContent = m === 'gallery' ? '3D view' : '3D launch editor';
+  $('#lab-mode-note').hidden = m === 'gallery'; document.querySelector('.lab-controls > h2').textContent = m === 'gallery' ? 'Choose a ball' : 'Launch';
+  $('#lab-stage-note').textContent = m === 'gallery' ? 'Drag to turn the view. Wheel or pinch zooms the page.' : 'Drag on the floor: press at the launch point, release toward the aim. Right-drag or Shift-drag orbits. Wheel zooms.';
+  document.querySelector('.lab-fields').hidden = m === 'gallery'; document.querySelector('.lab-arms').hidden = m === 'gallery'; $('#lab-envelope').hidden = m === 'gallery'; $('#lab-example').hidden = m === 'gallery';
   $('#lab-history-box').hidden = m !== 'local';
   $('#lab-find').hidden = m !== 'replay'; $('#lab-launch').hidden = m !== 'local'; $('#lab-remote-btn').hidden = m !== 'remote';
   $('#seed').disabled = m === 'replay';
   document.querySelectorAll('input[name=arm]').forEach(cb => { cb.disabled = m === 'replay'; });
-  $('#lab-mode-note').textContent = m === 'replay' ? 'Recorded replay always shows the three registered conditions on the same ball (NO-DODGE was not part of D450/D452). The seed is fixed by the registered plan.' :
+  $('#lab-mode-note').textContent = m === 'gallery' ? 'Each figure is a recorded skeleton from the simulator body positions of that run (not a mesh render). Drag the 3D view to turn it.' : m === 'replay' ? 'Recorded replay always shows the three registered conditions on the same ball (NO-DODGE was not part of D450/D452). The seed is fixed by the registered plan.' :
     m === 'local' ? 'Each launch runs the frozen research loop on this machine and is labelled exploratory.' : 'Not available: no remote service is deployed.';
   $('#lab-3d-caption').textContent = m === 'replay' ? 'Recorded replay: each condition is a neutral marker at the recorded robot root position, with a tick for its heading. Limb motion was not recorded, so none is drawn. Ball positions are the recorded PhysX ball.' :
     'Before a run, the robot is a placeholder marker. After a run, the figure is drawn from recorded simulator body positions (a skeleton, not a mesh render).';
@@ -501,7 +536,51 @@ function setMode(m, push = true) {
   slider.disabled = !act; $('#lab-playbtn').disabled = !act; slider.max = act ? maxStep() : 0;
   renderBanner(); refreshButtons();
   if (m === 'replay') refreshMatch();
+  if (m === 'gallery') { renderGalleryPick(); if (!S.result) openGallery(); }
   if (act) renderStep(); else { $('#lab-clock').textContent = '—'; draw3d(); }
+}
+
+// ------------------------------------------------------------------ gallery ------- //
+const GBASE = 'data/lab_gallery/';
+async function loadGalleryIndex() {
+  try { const r = await fetch(GBASE + 'index.json'); if (!r.ok) throw Error('HTTP ' + r.status); S.gindex = await r.json();
+    if (!S.gindex.runs.some(e => e.bearing_deg === S.gsel.bearing && e.aim_dy_m === S.gsel.aim)) S.gsel = {bearing: S.gindex.runs[0].bearing_deg, aim: S.gindex.runs[0].aim_dy_m}; }
+  catch (e) { S.gindex = null; }
+}
+const sideWord = b => b > 0 ? 'left' : b < 0 ? 'right' : 'front';
+function renderGalleryPick() {
+  const gi = S.gindex;
+  if (!gi) { $('#gp-status').textContent = 'The precomputed runs could not be loaded.'; return; }
+  const chip = (attr, v, label, on) => `<button class="chip${on ? ' on' : ''}" data-${attr}="${v}" aria-pressed="${on}">${label}</button>`;
+  $('#gp-bearing').innerHTML = gi.bearings_deg.map(b => chip('b', b, b === 0 ? 'front 0°' : `${sideWord(b)} ${Math.abs(b)}°`, b === S.gsel.bearing)).join('');
+  $('#gp-aim').innerHTML = gi.aims_m.map(a => chip('a', a, a === 0 ? 'body centre' : `${Math.abs(a * 100)} cm ${sideWord(a)}`, a === S.gsel.aim)).join('');
+  const armSel = $('#lab-trace-arm') && $('#lab-trace-arm').value || 'G0';
+  $('#gp-arm').innerHTML = RARMS.map(a => chip('arm', a, ARM_NAME[a], a === armSel)).join('');
+  document.querySelectorAll('#gp-arm [data-arm]').forEach(x => x.addEventListener('click', () => { if ($('#lab-trace-arm').querySelector(`option[value="${x.dataset.arm}"]`)) $('#lab-trace-arm').value = x.dataset.arm; S.garm = x.dataset.arm; renderGalleryPick(); renderStep(); }));
+  document.querySelectorAll('#gp-bearing [data-b]').forEach(x => x.addEventListener('click', () => { S.gsel.bearing = Number(x.dataset.b); renderGalleryPick(); openGallery(); }));
+  document.querySelectorAll('#gp-aim [data-a]').forEach(x => x.addEventListener('click', () => { S.gsel.aim = Number(x.dataset.a); renderGalleryPick(); openGallery(); }));
+}
+async function openGallery() {
+  const gi = S.gindex; if (!gi) return;
+  const e = gi.runs.find(r => r.bearing_deg === S.gsel.bearing && r.aim_dy_m === S.gsel.aim);
+  if (!e) { $('#gp-status').textContent = 'No precomputed run for this choice.'; return; }
+  const token = (S.gtoken = (S.gtoken || 0) + 1);
+  $('#gp-status').textContent = 'Loading the recorded run…';
+  try {
+    const body = await (await fetch(GBASE + e.run_id + '/run.json')).json();
+    if (token !== S.gtoken || !S.alive() || S.mode !== 'gallery') return;
+    S.cfgSaved ??= {...S.cfg};          // the editor's own setting is restored when leaving Robot dodge
+    S.cam = {az: Math.PI + 0.5, el: 0.3, dist: 4.6, target: [0.9, 0, 0.6]};
+    showResult(body);
+    if (S.garm) $('#lab-trace-arm').value = S.garm;
+    renderGalleryPick(); renderStep();
+    $('#gp-status').textContent = 'Playing. Use ▶ and the slider below the 3D view to replay.';
+    S.playing = true; updatePlay();
+    const crops = await (await fetch(GBASE + e.run_id + '/crops.json')).json();
+    if (token !== S.gtoken || !S.result) return;
+    for (const a of S.result.arms) if (a.series && crops[a.arm]) a.series.crops = crops[a.arm];
+    if (!S.playing) renderStep();
+  } catch (err) { if (token === S.gtoken) $('#gp-status').textContent = 'Could not load this run (' + err.message + ').'; }
 }
 
 // ------------------------------------------------------------------ replay -------- //
@@ -686,5 +765,6 @@ function mapClick(e) {
   if (best && bd < 14) { setCfg({bearing_deg: best.bearing_deg, aim_dy_m: best.aim_dy_m, distance_m: 6, speed_m_s: 10, launch_s: round(best.launch_step * 0.02, 2)}); loadBall(best.file); }
 }
 
-window.LoomingLab = {view, bind};
+function redraw() { if (!S || !S.alive || !S.alive() || !$('#lab-3d')) return; if (active()) renderStep(); else draw3d(); if (S.mode === 'replay') drawMap(); }
+window.LoomingLab = {view, bind, redraw};
 })();

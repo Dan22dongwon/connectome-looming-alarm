@@ -1,12 +1,24 @@
 # Interactive GF-to-G1 Robot Dodge Laboratory
 
-[확실] The `#lab` view has three strictly separated modes:
+[확실] The `#lab` view has four strictly separated modes:
 
 | Mode | Where it works | What it shows |
 |---|---|---|
+| **Robot dodge** (orange, default) | any host, including GitHub Pages | 15 **precomputed real runs** of the full loop (local real computation below), one per launch direction × aim point, at the D450 speed and distance. Each run was executed once on the authors' machine on 2026-11-30 and is played back as recorded: skeleton from the simulator body positions, the camera crops fed to the worker, alarm, command and contact. Exploratory, not D450/D452 evidence. |
 | **Recorded replay** (violet) | any host, including GitHub Pages | archived per-step episodes of the registered **D450** (256 balls) and **D452** (96 mirror pairs) runs, all three conditions on the same ball. Nothing is computed. A setting no recorded ball has is refused, never substituted or interpolated. |
 | **Local real computation** (green) | your machine with the lab server | a new exploratory closed-loop episode per condition (below) |
 | **Remote real computation** (grey) | nowhere yet | design only: [REMOTE_GPU_DESIGN.md](REMOTE_GPU_DESIGN.md) |
+
+Robot-dodge data is published by `scripts/build_gallery.py` from the local run folders (`output/lab_runs/`, not public). It only
+rounds values, moves the camera crops into a separate file loaded on demand, and replaces absolute local paths. `--verify`
+checks every published file against the SHA-256 in `data/lab_gallery/index.json`. Grid: bearing −30/−15/0/+15/+30° × aim
+−0.3/0/+0.3 m, distance 6 m, 10 m/s, launch 1.2 s, seed 20261130, conditions G0/G1sym/TTC. Outside the D450 envelope
+(|bearing| ≤ 26°, aim ±0.15 m on the approach side) the decoders were not calibrated, and the page says so per run.
+Single runs are not reproducible outcome by outcome (RTX frames vary; see the history table of the local mode).
+
+**Language.** A button in the header switches the whole site, including canvas labels, between English and Korean
+(`web/i18n.js`, dictionary `web/i18n-ko.json` built by `scripts/build_i18n.py`; `--coverage` lists rendered text without a
+translation, collected with `lab/tests/collect_strings.mjs`). Identifiers, numbers, file names and archived record fields stay as recorded.
 
 Replay data is built from the archived records by `scripts/build_replay.py`. It is deterministic, and
 `--check` verifies the committed copy byte for byte. Speed (10.00 m/s) and launch distance (6.00 m) are
