@@ -64,4 +64,6 @@
 .lab-chips .chip{border:1px solid #c9d3da;background:#fff;border-radius:999px;padding:.45rem .8rem;font:inherit;font-size:.9rem;cursor:pointer;min-height:40px}
 .lab-chips .chip.on{background:#c2410c;border-color:#c2410c;color:#fff}
 .lang-toggle{margin-left:.5rem;border:1px solid currentColor;border-radius:999px;padding:.2rem .7rem;background:transparent;color:inherit;font:inherit;font-size:.85rem;cursor:pointer;white-space:nowrap}
-@media (max-width:900px){.lab-grid.gallery .lab-controls{order:-1}}
+
+.lab-gview{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;padding:8px 12px}.lab-gview .chip{border:1px solid #c9d3da;background:#fff;border-radius:999px;padding:.35rem .75rem;font:inherit;font-size:.85rem;cursor:pointer}.lab-gview .chip.on{background:#c2410c;border-color:#c2410c;color:#fff}.lab-gview .muted{font-size:.8rem}
+.lab-gvideo{display:block;width:100%;height:auto;background:#e8ebf0;aspect-ratio:4/3}

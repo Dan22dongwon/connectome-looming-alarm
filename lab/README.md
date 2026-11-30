@@ -4,16 +4,20 @@
 
 | Mode | Where it works | What it shows |
 |---|---|---|
-| **Robot dodge** (orange, default) | any host, including GitHub Pages | 15 **precomputed real runs** of the full loop (local real computation below), one per launch direction × aim point, at the D450 speed and distance. Each run was executed once on the authors' machine on 2026-11-30 and is played back as recorded: skeleton from the simulator body positions, the camera crops fed to the worker, alarm, command and contact. Exploratory, not D450/D452 evidence. |
+| **Robot dodge** (orange, default) | any host, including GitHub Pages | 10 **precomputed real runs** of the full loop (local real computation below) with the GF circuit and the symmetric decoder **G1sym**, one per launch direction, under the D450 launch conditions. Each run was executed once on the authors' machine on 2026-11-30 and is played back as recorded: a **real G1 appearance video** rendered from the recorded joint angles, a skeleton from the recorded body positions, the camera crops fed to the worker, alarm, command and contact. Exploratory, not D450/D452 evidence. |
 | **Recorded replay** (violet) | any host, including GitHub Pages | archived per-step episodes of the registered **D450** (256 balls) and **D452** (96 mirror pairs) runs, all three conditions on the same ball. Nothing is computed. A setting no recorded ball has is refused, never substituted or interpolated. |
 | **Local real computation** (green) | your machine with the lab server | a new exploratory closed-loop episode per condition (below) |
 | **Remote real computation** (grey) | nowhere yet | design only: [REMOTE_GPU_DESIGN.md](REMOTE_GPU_DESIGN.md) |
 
 Robot-dodge data is published by `scripts/build_gallery.py` from the local run folders (`output/lab_runs/`, not public). It only
 rounds values, moves the camera crops into a separate file loaded on demand, and replaces absolute local paths. `--verify`
-checks every published file against the SHA-256 in `data/lab_gallery/index.json`. Grid: bearing −30/−15/0/+15/+30° × aim
-−0.3/0/+0.3 m, distance 6 m, 10 m/s, launch 1.2 s, seed 20261130, conditions G0/G1sym/TTC. Outside the D450 envelope
-(|bearing| ≤ 26°, aim ±0.15 m on the approach side) the decoders were not calibrated, and the page says so per run.
+checks every published file against the SHA-256 in `data/lab_gallery/index.json`. Grid: bearing ±3/±8/±13/±18/±23°, aim 0.15 m on
+the approach side, distance 6 m, 10 m/s, launch 1.2 s, seed 20261130, condition G1sym (all inside the D450 envelope).
+A first grid (±30/±15/0° × aim −0.3/0/+0.3 m, three conditions) lay outside that envelope, where the decoders were not
+calibrated; it was replaced and is not published. Videos: `lab/backend/render_gallery_video.py` draws the g1.usd visual
+meshes by forward kinematics from each step's recorded joint angles and root pose (research CPU renderer used for the
+D435/D445 videos), after checking that the FK link positions reproduce the recorded body positions (max error in
+`data/lab_gallery/render_check.json`). No physics is re-run.
 Single runs are not reproducible outcome by outcome (RTX frames vary; see the history table of the local mode).
 
 **Language.** A button in the header switches the whole site, including canvas labels, between English and Korean

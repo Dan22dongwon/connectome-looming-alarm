@@ -23,7 +23,7 @@ function view() {
   return `<div class="page-head"><p class="eyebrow">Interactive Lab · exploratory</p><h1>Launch a ball at the GF-to-G1 loop</h1>
   <p class="lede">Place a ball in 3D and follow one causal chain: visual features → LC4/LPLC2 input → GF circuit → alarm decoder → L4 dodge command → Unitree G1 R0clip policy → contact judgment. Four modes are kept strictly apart. <b>Robot dodge</b> shows real runs of the full loop that were computed in advance for a grid of launches. <b>Recorded replay</b> plays the registered D450 episodes. <b>Local real computation</b> runs a new exploratory episode on your machine. <b>Remote real computation</b> is planned and not available.</p></div>
   <div class="lab-tabs" role="tablist" aria-label="Computation mode">
-    <button role="tab" id="tab-gallery" data-mode="gallery" aria-controls="lab-results"><span class="tab-dot gallery"></span><b>Robot dodge</b><small>15 precomputed real runs · works on any host</small></button>
+    <button role="tab" id="tab-gallery" data-mode="gallery" aria-controls="lab-results"><span class="tab-dot gallery"></span><b>Robot dodge</b><small>precomputed real runs · works on any host</small></button>
     <button role="tab" id="tab-replay" data-mode="replay" aria-controls="lab-replay"><span class="tab-dot replay"></span><b>Recorded replay</b><small>registered D450 run · works on any host</small></button>
     <button role="tab" id="tab-local" data-mode="local" aria-controls="lab-results"><span class="tab-dot local"></span><b>Local real computation</b><small>needs the lab server on this machine</small></button>
     <button role="tab" id="tab-remote" data-mode="remote" aria-controls="lab-remote"><span class="tab-dot remote"></span><b>Remote real computation</b><small>planned · not available</small></button>
@@ -32,6 +32,8 @@ function view() {
   <div class="lab-grid">
     <section class="frame lab-stage" aria-label="3D launch editor">
       <div class="lab-stage-head"><strong id="lab-stage-title">3D launch editor</strong><span id="lab-stage-note" class="muted">Drag on the floor: press at the launch point, release toward the aim. Right-drag or Shift-drag orbits. Wheel zooms.</span></div>
+      <div id="lab-gview" class="lab-gview" hidden><button id="gv-video" class="chip on" aria-pressed="true">Real G1 video</button><button id="gv-skel" class="chip" aria-pressed="false">3D skeleton</button><span class="muted" id="gv-note">rendered from this run's recorded joint angles · 0.5× speed</span></div>
+      <video id="lab-gvideo" class="lab-gvideo" muted playsinline preload="auto" hidden aria-label="Real G1 appearance rendered from the recorded run"></video>
       <canvas id="lab-3d" width="900" height="560" tabindex="0" aria-label="3D scene. The numeric fields set the same launch."></canvas>
       <div class="lab-play"><button id="lab-playbtn" disabled aria-label="Play recorded run">▶</button><input id="lab-time" type="range" min="0" max="0" value="0" disabled aria-label="Run time"><output id="lab-clock">—</output></div>
       <p class="caption" id="lab-3d-caption">Before a run, the robot is a placeholder marker. After a run, the figure is drawn from recorded simulator body positions (a skeleton, not a mesh render).</p>
@@ -39,7 +41,7 @@ function view() {
     <section class="frame lab-controls" aria-label="Launch settings">
       <h2>Launch</h2>
       <div id="lab-gallery-pick" class="lab-gpick" hidden>
-        <p class="caption">Pick where the ball comes from and where it is aimed. Each choice opens one real run that was computed in advance (6 m, 10 m/s, launch at 1.2 s).</p>
+        <p class="caption">Pick where the ball comes from. Each choice opens one real run that was computed in advance under the D450 conditions (6 m, 10 m/s, aimed 15 cm to the approach side, launch at 1.2 s), with the GF circuit and the symmetric decoder G1sym.</p>
         <div class="lab-gpick-row"><span>Ball comes from</span><div id="gp-bearing" class="lab-chips" role="group" aria-label="Ball direction"></div></div>
         <div class="lab-gpick-row"><span>Aimed at</span><div id="gp-aim" class="lab-chips" role="group" aria-label="Aim point"></div></div>
         <div class="lab-gpick-row"><span>Highlight condition</span><div id="gp-arm" class="lab-chips" role="group" aria-label="Condition to highlight"></div></div>
@@ -102,7 +104,7 @@ function view() {
 }
 
 async function bind(alive) {
-  S = {alive, mode: 'gallery', gsel: {bearing: 15, aim: 0.3}, rrun: 'd450', rindex: null, replay: null, cfg: {...D450_EXAMPLE}, arms: ['G0'], status: null, run: null, result: null, step: 0, playing: false,
+  S = {alive, mode: 'gallery', gsel: {bearing: 13, aim: 0.15}, rrun: 'd450', rindex: null, replay: null, cfg: {...D450_EXAMPLE}, arms: ['G0'], status: null, run: null, result: null, step: 0, playing: false,
     cam: {az: Math.PI + 0.55, el: 0.5, dist: 10, target: [3.2, 0, 0.3]}, drag: null, lastTs: 0, frame: null, pollTimer: null};
   for (const k of Object.keys(LIMITS)) { const el = $('#' + k); el.value = S.cfg[k]; el.addEventListener('input', () => { const v = Number(el.value); if (Number.isFinite(v)) { S.cfg[k] = v; refreshEnvelope(); if (S.mode === 'replay') refreshMatch(); draw3d(); } }); }
   document.querySelectorAll('input[name=arm]').forEach(cb => cb.addEventListener('change', () => { S.arms = [...document.querySelectorAll('input[name=arm]:checked')].map(x => x.value); refreshButtons(); }));
@@ -115,9 +117,12 @@ async function bind(alive) {
   $('#rp-map').addEventListener('click', mapClick);
   $('#rp-run').addEventListener('change', async e => { S.replay = null; S.step = 0; $('#rp-table').innerHTML = ''; $('#rp-links').innerHTML = ''; $('#rp-title').textContent = 'Recorded balls'; $('#rp-now').innerHTML = '<p class="muted">Pick a recorded ball to see its signals.</p>'; await loadIndex(e.target.value); setMode('replay'); });
   $('#lab-launch').addEventListener('click', () => launch({...S.cfg, arms: S.arms}));
-  $('#lab-time').addEventListener('input', e => { S.step = Number(e.target.value); S.playing = false; updatePlay(); renderStep(); });
-  $('#lab-playbtn').addEventListener('click', () => { if (!active()) return; if (S.step >= maxStep()) S.step = 0; S.playing = !S.playing; updatePlay(); });
-  $('#lab-trace-arm').addEventListener('change', () => { S.garm = $('#lab-trace-arm').value; if (S.mode === 'gallery') renderGalleryPick(); renderStep(); });
+  $('#lab-time').addEventListener('input', e => { S.step = Number(e.target.value); S.playing = false; if (useVideo()) { const v = $('#lab-gvideo'); v.pause(); v.currentTime = (S.step + 0.5) * 0.02; } updatePlay(); renderStep(); });
+  $('#lab-playbtn').addEventListener('click', () => { if (!active()) return; if (S.step >= maxStep()) S.step = 0; S.playing = !S.playing; if (useVideo()) { const v = $('#lab-gvideo'); if (S.playing) { v.currentTime = (S.step + 0.5) * 0.02; v.play().catch(() => {}); } else v.pause(); } updatePlay(); });
+  $('#gv-video').addEventListener('click', () => setGView(true));
+  $('#gv-skel').addEventListener('click', () => setGView(false));
+  $('#lab-gvideo').addEventListener('ended', () => { S.playing = false; S.step = maxStep(); updatePlay(); renderStep(); });
+  $('#lab-trace-arm').addEventListener('change', () => { S.garm = $('#lab-trace-arm').value; if (S.mode === 'gallery') { renderGalleryPick(); syncVideo(); } renderStep(); });
   setup3d();
   refreshEnvelope();
   draw3d();
@@ -127,7 +132,10 @@ async function bind(alive) {
   await refreshStatus();
   const tick = ts => {
     if (!S.alive()) { clearTimeout(S.pollTimer); return; }
-    if (S.playing && active()) {
+    if (S.playing && active() && useVideo()) {
+      const v = $('#lab-gvideo'), k = Math.min(maxStep(), Math.floor(v.currentTime / 0.02));
+      if (k !== S.step) { S.step = k; renderStep(); }
+    } else if (S.playing && active()) {
       if (ts - S.lastTs > 40) { S.step = Math.min(maxStep(), S.step + 1); S.lastTs = ts; renderStep(); if (S.step >= maxStep()) { S.playing = false; updatePlay(); } }
     }
     S.frame = requestAnimationFrame(tick);
@@ -268,7 +276,7 @@ function showResult(body) {
   $('#lab-trace-arm').innerHTML = arms.map(a => `<option value="${a.arm}">${esc(ARM_NAME[a.arm])}</option>`).join('');
   const T = Math.max(...arms.map(a => a.series.steps));
   const slider = $('#lab-time'); slider.max = T - 1; slider.value = 0; slider.disabled = false; $('#lab-playbtn').disabled = false;
-  $('#lab-3d-caption').textContent = 'Figures are recorded simulator body positions per condition, drawn as skeletons in the robot frame at launch (not mesh renders). The ball is the recorded PhysX ball.';
+  $('#lab-3d-caption').textContent = S.mode === 'gallery' ? 'Real G1 video: the G1 visual meshes placed at this run\'s recorded joint angles and root pose for every 20 ms step (research CPU renderer, no physics re-run). 3D skeleton: the recorded body positions of the run. The ball is the recorded PhysX ball; it turns red after contact.' : 'Figures are recorded simulator body positions per condition, drawn as skeletons in the robot frame at launch (not mesh renders). The ball is the recorded PhysX ball.';
   S.step = Math.max(0, (arms[0].series.launch_step || 0) - 10);
   updatePlay(); renderStep();
   if (S.mode !== 'gallery') $('#lab-results').scrollIntoView({behavior: 'smooth', block: 'start'});
@@ -519,9 +527,10 @@ function setMode(m, push = true) {
   $('#lab-remote').hidden = m !== 'remote';
   $('#lab-results').hidden = !(m === 'local' || m === 'gallery') || !S.result;
   $('#lab-gallery-pick').hidden = m !== 'gallery';
+  if (m !== 'gallery') { $('#lab-gvideo').pause(); $('#lab-gvideo').hidden = true; $('#lab-gview').hidden = true; $('#lab-3d').hidden = false; }
   document.querySelector('.lab-grid').classList.toggle('gallery', m === 'gallery');
   $('#lab-stage-title').textContent = m === 'gallery' ? '3D view' : '3D launch editor';
-  $('#lab-mode-note').hidden = m === 'gallery'; document.querySelector('.lab-controls > h2').textContent = m === 'gallery' ? 'Choose a ball' : 'Launch';
+  $('#lab-mode-note').hidden = m === 'gallery'; document.querySelector('.lab-buttons').hidden = m === 'gallery'; $('#lab-progress').hidden = m === 'gallery'; document.querySelector('.lab-controls > h2').textContent = m === 'gallery' ? 'Choose a ball' : 'Launch';
   $('#lab-stage-note').textContent = m === 'gallery' ? 'Drag to turn the view. Wheel or pinch zooms the page.' : 'Drag on the floor: press at the launch point, release toward the aim. Right-drag or Shift-drag orbits. Wheel zooms.';
   document.querySelector('.lab-fields').hidden = m === 'gallery'; document.querySelector('.lab-arms').hidden = m === 'gallery'; $('#lab-envelope').hidden = m === 'gallery'; $('#lab-example').hidden = m === 'gallery';
   $('#lab-history-box').hidden = m !== 'local';
@@ -553,17 +562,40 @@ function renderGalleryPick() {
   if (!gi) { $('#gp-status').textContent = 'The precomputed runs could not be loaded.'; return; }
   const chip = (attr, v, label, on) => `<button class="chip${on ? ' on' : ''}" data-${attr}="${v}" aria-pressed="${on}">${label}</button>`;
   $('#gp-bearing').innerHTML = gi.bearings_deg.map(b => chip('b', b, b === 0 ? 'front 0°' : `${sideWord(b)} ${Math.abs(b)}°`, b === S.gsel.bearing)).join('');
-  $('#gp-aim').innerHTML = gi.aims_m.map(a => chip('a', a, a === 0 ? 'body centre' : `${Math.abs(a * 100)} cm ${sideWord(a)}`, a === S.gsel.aim)).join('');
+  const aims = [...new Set(gi.runs.filter(r => r.bearing_deg === S.gsel.bearing).map(r => r.aim_dy_m))].sort((x, y) => x - y);
+  $('#gp-aim').parentElement.hidden = aims.length < 2;
+  $('#gp-aim').innerHTML = aims.map(a => chip('a', a, a === 0 ? 'body centre' : `${Math.abs(a * 100)} cm ${sideWord(a)}`, a === S.gsel.aim)).join('');
   const armSel = $('#lab-trace-arm') && $('#lab-trace-arm').value || 'G0';
-  $('#gp-arm').innerHTML = RARMS.map(a => chip('arm', a, ARM_NAME[a], a === armSel)).join('');
-  document.querySelectorAll('#gp-arm [data-arm]').forEach(x => x.addEventListener('click', () => { if ($('#lab-trace-arm').querySelector(`option[value="${x.dataset.arm}"]`)) $('#lab-trace-arm').value = x.dataset.arm; S.garm = x.dataset.arm; renderGalleryPick(); renderStep(); }));
-  document.querySelectorAll('#gp-bearing [data-b]').forEach(x => x.addEventListener('click', () => { S.gsel.bearing = Number(x.dataset.b); renderGalleryPick(); openGallery(); }));
+  const garms = RARMS.filter(a => gi.runs.some(r => r.summary[a]));
+  $('#gp-arm').innerHTML = garms.map(a => chip('arm', a, ARM_NAME[a], a === armSel)).join('');
+  $('#gp-arm').parentElement.hidden = garms.length < 2;
+  document.querySelectorAll('#gp-arm [data-arm]').forEach(x => x.addEventListener('click', () => { if ($('#lab-trace-arm').querySelector(`option[value="${x.dataset.arm}"]`)) $('#lab-trace-arm').value = x.dataset.arm; S.garm = x.dataset.arm; renderGalleryPick(); renderStep(); syncVideo(); }));
+  document.querySelectorAll('#gp-bearing [data-b]').forEach(x => x.addEventListener('click', () => { S.gsel.bearing = Number(x.dataset.b); const r = gi.runs.filter(e => e.bearing_deg === S.gsel.bearing); if (r.length && !r.some(e => e.aim_dy_m === S.gsel.aim)) S.gsel.aim = r[0].aim_dy_m; renderGalleryPick(); openGallery(); }));
   document.querySelectorAll('#gp-aim [data-a]').forEach(x => x.addEventListener('click', () => { S.gsel.aim = Number(x.dataset.a); renderGalleryPick(); openGallery(); }));
 }
+const useVideo = () => S.mode === 'gallery' && S.gvideo !== false && !!S.result && !$('#lab-gvideo').hidden;
+function setGView(video) {
+  S.gvideo = video;
+  $('#gv-video').classList.toggle('on', video); $('#gv-video').setAttribute('aria-pressed', video);
+  $('#gv-skel').classList.toggle('on', !video); $('#gv-skel').setAttribute('aria-pressed', !video);
+  syncVideo();
+}
+function syncVideo() {
+  const v = $('#lab-gvideo'), e = S.gentry, show = S.mode === 'gallery' && S.gvideo !== false && !!e && !!S.result && !!(e.files || {})[galArm() + '.mp4'];
+  $('#lab-gview').hidden = !(S.mode === 'gallery' && e && (e.files || {})[galArm() + '.mp4']);
+  v.hidden = !show; $('#lab-3d').hidden = show;
+  if (!show) { v.pause(); draw3d(); return; }
+  const src = GBASE + e.run_id + '/' + galArm() + '.mp4';
+  if (!v.src.endsWith(src)) { v.src = src; v.playbackRate = 0.5; v.defaultPlaybackRate = 0.5; }
+  v.currentTime = (S.step + 0.5) * 0.02;
+  if (S.playing) v.play().catch(() => { S.playing = false; updatePlay(); }); else v.pause();
+}
+const galArm = () => ($('#lab-trace-arm') && $('#lab-trace-arm').value) || S.garm || 'G0';
 async function openGallery() {
   const gi = S.gindex; if (!gi) return;
   const e = gi.runs.find(r => r.bearing_deg === S.gsel.bearing && r.aim_dy_m === S.gsel.aim);
   if (!e) { $('#gp-status').textContent = 'No precomputed run for this choice.'; return; }
+  S.gentry = e;
   const token = (S.gtoken = (S.gtoken || 0) + 1);
   $('#gp-status').textContent = 'Loading the recorded run…';
   try {
@@ -575,7 +607,7 @@ async function openGallery() {
     if (S.garm) $('#lab-trace-arm').value = S.garm;
     renderGalleryPick(); renderStep();
     $('#gp-status').textContent = 'Playing. Use ▶ and the slider below the 3D view to replay.';
-    S.playing = true; updatePlay();
+    S.playing = true; updatePlay(); syncVideo();
     const crops = await (await fetch(GBASE + e.run_id + '/crops.json')).json();
     if (token !== S.gtoken || !S.result) return;
     for (const a of S.result.arms) if (a.series && crops[a.arm]) a.series.crops = crops[a.arm];

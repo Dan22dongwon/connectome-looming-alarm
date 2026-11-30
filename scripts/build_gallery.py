@@ -98,10 +98,24 @@ def build(grid_file: Path = SRC / "_gallery_grid.json") -> None:
              "research_head": json.loads((SRC / grid[0]["run_id"] / "config.json").read_text(encoding="utf-8"))["research"]["head"],
              "bearings_deg": sorted({e["bearing_deg"] for e in entries}), "aims_m": sorted({e["aim_dy_m"] for e in entries}),
              "fixed": {"distance_m": 6.0, "speed_m_s": 10.0, "launch_s": 1.2, "seed": 20261130},
+             "conditions": sorted({a for e in entries for a in e["summary"]}),
              "reproducibility": "Physics and neural noise repeat for the same seed; RTX camera frames of the moving ball do not, so the alarm can shift by a few steps and an outcome near the threshold can change on a re-run. Each setting here is one run.",
              "runs": entries}
     (OUT / "index.json").write_text(dumps(index), encoding="utf-8")
     print(f"wrote {len(entries)} runs to {OUT.relative_to(ROOT)}")
+
+
+def rehash() -> None:
+    """Refresh the per-file SHA-256 list after videos are added (lab/backend/render_gallery_video.py)."""
+    index = json.loads((OUT / "index.json").read_text(encoding="utf-8"))
+    for e in index["runs"]:
+        e["files"] = {p.name: sha(p) for p in sorted((OUT / e["run_id"]).iterdir())}
+    rc = OUT / "render_check.json"
+    if rc.is_file():
+        index["video"] = {"what": "real G1 appearance rendered from each run's recorded joint angles and root pose (no physics re-run)",
+                          "check": "render_check.json", **{k: v for k, v in json.loads(rc.read_text(encoding="utf-8")).items() if k != "per_run"}}
+    (OUT / "index.json").write_text(dumps(index), encoding="utf-8")
+    print("rehashed", len(index["runs"]), "runs")
 
 
 def verify() -> int:
@@ -122,6 +136,7 @@ def verify() -> int:
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--verify", action="store_true")
+    ap.add_argument("--rehash", action="store_true")
     ap.add_argument("--grid", type=Path, default=SRC / "_gallery_grid.json")
     a = ap.parse_args()
-    sys.exit(verify() if a.verify else build(a.grid))
+    sys.exit(verify() if a.verify else rehash() if a.rehash else build(a.grid))

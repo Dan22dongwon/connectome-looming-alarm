@@ -242,14 +242,15 @@ class Gallery(unittest.TestCase):
 
     def test_grid_and_labels(self):
         runs = self.index["runs"]
-        self.assertEqual(len(runs), len(self.index["bearings_deg"]) * len(self.index["aims_m"]))
+        self.assertEqual(len({(e["bearing_deg"], e["aim_dy_m"]) for e in runs}), len(runs))
         self.assertIn("not a registered experiment", self.index["kind"])
         for e in runs:
             body = json.loads((self.dir / e["run_id"] / "run.json").read_text(encoding="utf-8"))
             self.assertEqual(body["config"]["kind"], "exploratory interactive launch (not a registered experiment)")
             self.assertTrue(body["config"]["research"]["code_unchanged_vs_head"])
             arms = {a["arm"]: a for a in body["result"]["arms"]}
-            self.assertEqual(set(arms), {"G0", "G1sym", "TTC_d321"})
+            self.assertEqual(set(arms), set(e["summary"]))
+            self.assertLessEqual(set(arms), {"G0", "G1sym", "TTC_d321"})
             for name, a in arms.items():
                 self.assertEqual(bool(a["hit"]), e["summary"][name]["hit"])
                 self.assertEqual(bool(a["hit"]), any(a["series"]["hit"]))     # outcome = recorded contact flag
