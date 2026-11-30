@@ -38,7 +38,10 @@ await route('results');assert.equal(doc.querySelectorAll('.plot-card img').lengt
 for(const routeName of ['reproduce','data','limitations','home']){await route(routeName);assert.ok(doc.querySelector('h1').textContent.length>10);checks++}
 await route('data');assert.equal(doc.querySelectorAll('a[href^="data/recorded_npz/"]').length,66);checks++;
 // [확실] Interactive Lab in static mode: no server answers, so launching must be disabled and labelled as no computation
-await route('lab');await wait(()=>/RECORDED REPLAY · NO COMPUTATION/.test(doc.querySelector('#lab-mode')?.textContent||''));
+await route('lab');await wait(()=>/ROBOT DODGE · PRECOMPUTED REAL RUNS/.test(doc.querySelector('#lab-mode')?.textContent||''));
+await wait(()=>/^Run \d{8}T/.test(doc.querySelector('#lab-run-title')?.textContent||''));assert.ok(doc.querySelectorAll('#gp-bearing .chip').length>=1);assert.equal(doc.querySelector('#lab-results').hidden,false);
+assert.match(doc.querySelector('#lab-table').textContent,/Real computation/);assert.match(doc.querySelector('#lab-table').textContent,/Computed in advance/);assert.equal(doc.querySelector('#lab-rerun'),null);assert.ok(doc.querySelector('.lab-fields').hidden);checks++;
+doc.querySelector('#tab-replay').click();await wait(()=>/RECORDED REPLAY · NO COMPUTATION/.test(doc.querySelector('#lab-mode')?.textContent||''));assert.ok(doc.querySelector('#lab-results').hidden);
 await wait(()=>doc.querySelectorAll('#rp-match tbody tr').length>0);doc.querySelector('#lab-find').click();await wait(()=>/Recorded ball b/.test(doc.querySelector('#rp-title').textContent));
 assert.equal(doc.querySelectorAll('#rp-table tbody tr').length,3);assert.match(doc.querySelector('#rp-table').textContent,/Not a new computation/);checks++;
 const distIn=doc.querySelector('#distance_m');distIn.value='8';distIn.dispatchEvent(new w.Event('input'));assert.match(doc.querySelector('#rp-match').textContent,/No recorded episode for this setting/);assert.equal(doc.querySelector('#lab-find').disabled,true);checks++;

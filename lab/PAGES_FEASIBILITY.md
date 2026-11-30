@@ -18,6 +18,7 @@ demonstration**, not research results, and would have to be labelled that way ev
 
 ## What the public site does instead (implemented)
 
+* **Robot dodge** (precomputed real runs) works fully on a static host: 15 launch settings × 3 conditions, each one real execution done in advance on the authors' machine and played back as recorded (about 1 MB per setting plus 2 MB of camera crops loaded on demand). It covers only those 15 settings; any other setting still needs real computation.
 * **Recorded replay** works fully on a static host. All 256 D450 balls and 96 D452 mirror pairs can be replayed,
   each with G0, G1sym and TTC on the same ball, using archived per-step data (`data/replay/`, built by
   `scripts/build_replay.py`). The 3D editor chooses which recorded ball to show. Exact or nearest matches are listed

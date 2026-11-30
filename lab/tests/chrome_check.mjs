@@ -123,9 +123,12 @@ try {
   await waitFor(`!/Checking/.test(document.querySelector('#lab-mode').textContent)`, 20000, 'mode resolved');
   const mode = await js(`document.querySelector('#lab-mode').textContent`);
   report.mode = mode;
-  check('default mode is recorded replay, labelled no computation', /RECORDED REPLAY · NO COMPUTATION/.test(mode), mode);
-  report.shots.push(await shot('00_replay_default'));
-  if (process.argv.includes('--replay')) await replayScenario();
+  check('default mode is Robot dodge, labelled precomputed real runs', /ROBOT DODGE · PRECOMPUTED REAL RUNS/.test(mode), mode);
+  await waitFor(`/^Run \\d{8}T/.test(document.querySelector('#lab-run-title')?.textContent||'')`, 20000, 'gallery run loaded');
+  check('gallery opens a real run, labelled computed in advance, with no re-run button', /Computed in advance/.test(await js(`document.querySelector('#lab-table').textContent`)) && await js(`!document.querySelector('#lab-rerun') && document.querySelectorAll('#gp-bearing .chip').length >= 1`));
+  { const st = await js(`Promise.all([...document.querySelectorAll('#lab-downloads a')].map(async a=>[a.getAttribute('href'),(await fetch(a.href,{headers:{Range:'bytes=0-0'},cache:'no-store'})).status]))`); report.gallery_downloads = st; check('gallery downloads answer', st.length >= 4 && st.every(x => x[1] === 200 || x[1] === 206), JSON.stringify(st)); }
+  report.shots.push(await shot('00_gallery_default'));
+  if (process.argv.includes('--replay')) { await js(`document.querySelector('#tab-replay').click()`); await sleep(400); check('replay tab labelled no computation', /RECORDED REPLAY · NO COMPUTATION/.test(await js(`document.querySelector('#lab-mode').textContent`))); await replayScenario(); }
   const tab = async m => { await js(`document.querySelector('#tab-${m}').click()`); await sleep(300); return js(`document.querySelector('#lab-mode').textContent`); };
   const remote = await tab('remote');
   check('remote tab says not available and its button is disabled', /REMOTE REAL COMPUTATION · NOT AVAILABLE/.test(remote) && await js(`document.querySelector('#lab-remote-btn').disabled && !document.querySelector('#lab-remote').hidden`), remote);

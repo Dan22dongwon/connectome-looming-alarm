@@ -227,5 +227,51 @@ class Api(unittest.TestCase):
             self.assertEqual(code, 404, p)
 
 
+
+class Gallery(unittest.TestCase):
+    """Precomputed real runs published for static hosts: files match the index, outcomes match the logs, no local paths."""
+
+    def setUp(self):
+        self.dir = ROOT / "data" / "lab_gallery"
+        self.index = json.loads((self.dir / "index.json").read_text(encoding="utf-8"))
+
+    def test_files_match_index(self):
+        import subprocess
+        r = subprocess.run([sys.executable, "-B", str(ROOT / "scripts" / "build_gallery.py"), "--verify"], capture_output=True, text=True)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+
+    def test_grid_and_labels(self):
+        runs = self.index["runs"]
+        self.assertEqual(len(runs), len(self.index["bearings_deg"]) * len(self.index["aims_m"]))
+        self.assertIn("not a registered experiment", self.index["kind"])
+        for e in runs:
+            body = json.loads((self.dir / e["run_id"] / "run.json").read_text(encoding="utf-8"))
+            self.assertEqual(body["config"]["kind"], "exploratory interactive launch (not a registered experiment)")
+            self.assertTrue(body["config"]["research"]["code_unchanged_vs_head"])
+            arms = {a["arm"]: a for a in body["result"]["arms"]}
+            self.assertEqual(set(arms), {"G0", "G1sym", "TTC_d321"})
+            for name, a in arms.items():
+                self.assertEqual(bool(a["hit"]), e["summary"][name]["hit"])
+                self.assertEqual(bool(a["hit"]), any(a["series"]["hit"]))     # outcome = recorded contact flag
+                self.assertEqual(len(a["series"]["bodies"]), a["series"]["steps"])
+
+    def test_no_local_paths(self):
+        for p in self.dir.rglob("*.json"):
+            self.assertNotIn("/home/", p.read_text(encoding="utf-8"), p)
+
+
+class Korean(unittest.TestCase):
+    def test_dictionary_loads_and_patterns_compile(self):
+        import re
+        d = json.loads((ROOT / "web" / "i18n-ko.json").read_text(encoding="utf-8"))
+        self.assertGreater(len(d["units"]), 400)
+        for src, rep in d["patterns"]:
+            re.compile("^" + src + "$")
+            self.assertNotIn("\\", rep)
+        for k, v in d["units"].items():
+            self.assertEqual(k.count("<code>"), v.count("<code>"), k)      # code spans and file names are kept
+            self.assertEqual(len(re.findall(r'href="([^"]+)"', k)), len(re.findall(r'href="([^"]+)"', v)), k)
+
+
 if __name__ == "__main__":
     unittest.main()
